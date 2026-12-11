@@ -142,9 +142,11 @@ file (with cache-busting and ETags), and backs off up to 5 minutes when a reques
 
 - **Running now** (which model is on which task, its clock, spend so far and compactions) comes from a separate status
   record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new
-  version at once, so a change shows on an open page within about a minute (measured below). If that API's hourly
+  version at once. Measured on 11 Dec 2026: the update is pushed in about 1 s and showed on an open page 49 s and
+  53 s later; the worst case is about 61 s (one poll interval). If that API's hourly
   request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.
-- **Results** (the table) are published when a run ends. They are served by GitHub Pages, which rebuilds after each publish.
+- **Results** (the table) are published when a run ends. They are served by GitHub Pages, which rebuilt in 20 s after a publish
+  (measured 11 Dec 2026), so a new result shows on an open page within about 80 s.
 
 ## Data {#data}
 

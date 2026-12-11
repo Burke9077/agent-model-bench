@@ -12,11 +12,11 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T01:24:10Z">
+<body data-page="method" data-generated="2026-12-11T01:27:33Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Results</a><a href="METHOD.html" class="cur" aria-current="page">Method &amp; caveats</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T01:24:10Z">2026-12-11 01:24Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T01:27:33Z">2026-12-11 01:27Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -58,7 +58,7 @@
 <ul><li><b>Wall time</b>: minutes from the first prompt to the end of the agent loop, judge calls included.</li><li><b>Cost</b>: tokens × the route's published price (input, cache read, cache write and output priced separately). It is an estimate, not a bill.</li><li>Routes: <b>via Qwen Cloud</b> uses Alibaba Model Studio list prices (Singapore region, 10 Dec 2026). <b>via GitHub Copilot</b> uses GitHub's published per-token prices, with credits counted at face value. <b>via Anthropic API</b> uses Anthropic's list price. <b>via local GPU</b> is an open-weights model on our own 2× RTX 3090 (4-bit AWQ, vLLM) and costs $0 in API fees.</li></ul>
 <h2 id="live">Live updates</h2>
 <p>The results page refreshes itself while it is open. Every 60 seconds it re-reads the results file and the running-now file (with cache-busting and ETags), and backs off up to 5 minutes when a request fails. The header shows "live · updated Xs ago", or "reconnecting…" while it retries.</p>
-<ul><li><b>Running now</b> (which model is on which task, its clock, spend so far and compactions) comes from a separate status record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new version at once, so a change shows on an open page within about a minute (measured below). If that API's hourly request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.</li><li><b>Results</b> (the table) are published when a run ends. They are served by GitHub Pages, which rebuilds after each publish.</li></ul>
+<ul><li><b>Running now</b> (which model is on which task, its clock, spend so far and compactions) comes from a separate status record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new version at once. Measured on 11 Dec 2026: the update is pushed in about 1 s and showed on an open page 49 s and 53 s later; the worst case is about 61 s (one poll interval). If that API's hourly request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.</li><li><b>Results</b> (the table) are published when a run ends. They are served by GitHub Pages, which rebuilt in 20 s after a publish (measured 11 Dec 2026), so a new result shows on an open page within about 80 s.</li></ul>
 <h2 id="data">Data</h2>
 <ul><li><a href="data/results.json">data/results.json</a>: what the table shows. <code>groups[].rows[]</code> has <code>round</code> ("replay" or "live"), <code>model</code>, <code>route_name</code>, <code>setting</code> and <code>cells[]</code>; each cell has <code>task</code>, <code>state</code> (pass, fail, dq, queued, gated, none), <code>o</code> (outcome), <code>wall_min</code>, <code>cost_usd</code>, <code>compactions</code>, <code>peak</code>, <code>context_limit</code> and <code>trigger</code>. <code>tasks</code> lists the tasks with their public statements and links.</li><li><a href="data/results.csv">data/results.csv</a>: one line per scored run, with columns model, setting, route, harness, task, outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit, compaction_trigger, compactions and peak_prompt_tokens.</li><li><code>data/status.json</code> on the repository's <code>status</code> branch: the running-now record (<code>running[]</code> and <code>recent[]</code>).</li></ul>
 <h2 id="caveats">Caveats</h2>
@@ -69,7 +69,7 @@
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T01:24:10Z">2026-12-11 01:24Z</time></span>
+<span>Generated <time datetime="2026-12-11T01:27:33Z">2026-12-11 01:27Z</time></span>
 </div></footer>
 <script src="live.js?v=484ea47817" defer></script>
 </body></html>
