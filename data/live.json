@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:00:38Z",
+ "generated": "2026-12-11T09:04:19Z",
  "empty": false,
  "counters": {
   "finished": 19,
@@ -177,11 +177,11 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 2.5963,
-     "n": 2,
+     "cost_to_finish": 3.0855,
+     "n": 3,
      "ci": [
-      0.7963,
-      4.3495
+      1.2755,
+      4.5552
      ],
      "eligible": false
     },
@@ -212,8 +212,8 @@
      "cost_to_finish": 3.4657,
      "n": 1,
      "ci": [
-      1.1366,
-      5.0337
+      1.1579,
+      5.0322
      ],
      "eligible": false
     },
@@ -245,7 +245,7 @@
      "n": 1,
      "ci": [
       2.1485,
-      8.867
+      8.9322
      ],
      "eligible": false
     }
@@ -253,10 +253,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 75,
+    "n": 76,
     "live_finished": 0,
-    "great_max": 0.0365,
-    "fine_max": 0.1949
+    "great_max": 0.0374,
+    "fine_max": 0.1892
    }
   },
   {
@@ -669,11 +669,11 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 2.5963,
-     "n": 2,
+     "cost_to_finish": 3.0855,
+     "n": 3,
      "ci": [
-      0.714,
-      4.3725
+      1.3266,
+      4.5705
      ],
      "eligible": false
     },
@@ -688,8 +688,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      1.1986,
-      4.9189
+      1.1957,
+      4.9207
      ],
      "eligible": false
     },
@@ -737,7 +737,7 @@
      "n": 1,
      "ci": [
       2.1778,
-      9.1964
+      9.1684
      ],
      "eligible": false
     }
@@ -1331,18 +1331,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 2,
-      "edits": 0,
+      "steps": 3,
+      "edits": 1,
       "reads": 7,
       "shell": 0,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 8188
+      "ctx_now": 30385
      },
-     "cost_so_far": 0.0163,
-     "last_event": "2026-12-11T08:55:53Z"
+     "cost_so_far": 0.4766,
+     "last_event": "2026-12-11T09:01:45Z"
     }
    ],
    "total_cost": 0.011,
@@ -1834,18 +1834,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 8,
-      "edits": 4,
+      "steps": 13,
+      "edits": 9,
       "reads": 9,
       "shell": 0,
-      "judge_calls": 4,
+      "judge_calls": 9,
       "judge_pass": 0,
-      "judge_fail": 4,
+      "judge_fail": 9,
       "nudges": 0,
-      "ctx_now": 39200
+      "ctx_now": 61777
      },
-     "cost_so_far": 0.1031,
-     "last_event": "2026-12-11T09:00:37Z"
+     "cost_so_far": 0.3789,
+     "last_event": "2026-12-11T09:03:43Z"
     }
    ],
    "total_cost": 2.0666,

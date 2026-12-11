@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:00:38Z",
+ "generated": "2026-12-11T09:04:19Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -132,18 +132,18 @@
    "harness_epoch": "e1",
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 8,
-    "edits": 4,
+    "steps": 13,
+    "edits": 9,
     "reads": 9,
     "shell": 0,
-    "judge_calls": 4,
+    "judge_calls": 9,
     "judge_pass": 0,
-    "judge_fail": 4,
+    "judge_fail": 9,
     "nudges": 0,
-    "ctx_now": 39200
+    "ctx_now": 61777
    },
-   "cost_so_far": 0.1031,
-   "last_event": "2026-12-11T09:00:37Z"
+   "cost_so_far": 0.3789,
+   "last_event": "2026-12-11T09:03:43Z"
   }
  ],
  "feeds": [
@@ -854,7 +854,8 @@
     {
      "t": 1796979621.5,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 1
     },
     {
      "t": 1796979621.6,
@@ -879,7 +880,8 @@
     {
      "t": 1796979633.8,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 2
     },
     {
      "t": 1796979637.1,
@@ -890,6 +892,84 @@
      "tools": {
       "read": 1
      }
+    },
+    {
+     "t": 1796979668.8,
+     "k": "step",
+     "n": 9,
+     "ctx": 39873,
+     "usd": 0.1364,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979668.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1796979689.9,
+     "k": "step",
+     "n": 10,
+     "ctx": 44132,
+     "usd": 0.1517,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979689.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 11
+    },
+    {
+     "t": 1796979732.9,
+     "k": "step",
+     "n": 11,
+     "ctx": 45615,
+     "usd": 0.1936,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979732.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796979805.5,
+     "k": "step",
+     "n": 12,
+     "ctx": 50920,
+     "usd": 0.2787,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979805.5,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796979823.6,
+     "k": "step",
+     "n": 13,
+     "ctx": 61777,
+     "usd": 0.3789,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979823.6,
+     "k": "judge",
+     "v": "FAIL"
     }
    ]
   }
