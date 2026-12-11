@@ -1,0 +1,267 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T10:11:27Z",
+ "id": "889ba89e2528",
+ "url": "https://opengoat.com/pnp/lemmas/og-889ba89e2528",
+ "label": "L2 task #30",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "open PEqualNP.Library PEqualNP.CircuitLowerBounds PEqualNP.Search in let P := ℤ × ℤ; let pt := fun z : P => encodeInt z.1 ++ encodeInt z.2; let d := fun a b : P => (a.1 - b.1).natAbs + (a.2 - b.2).natAbs; let X := CNF × List P × List P × List (List (List P)); let eX := fun x : X => encodeList (encodeList fun l : ℕ × Bool => encodeNat l.1 ++ encodeNat l.2.toNat) x.1 ++ encodeList pt x.2.1 ++ encodeList pt x.2.2.1 ++ encodeList (encodeList (encodeList pt)) x.2.2.2; let W := List (List P) × List P × ℕ; let eW := fun w : W => encodeList (encodeList pt) w.1 ++ encodeList pt w.2.1 ++ encodeNat w.2.2; let pl := fun x : X => let f := x.1; let V := x.2.1; let K := x.2.2.1; let p := fun i j => (x.2.2.2.getD i []).getD j []; let o := fun i j => i < f.length ∧ j < (f.getD i []).length; (∀ C ∈ f, C.length ≤ 3) ∧ (∀ v : ℕ, (f.flatten.filter fun l => l.1 == v).length ≤ 3) ∧ K.length = f.length ∧ (V ++ K).Nodup ∧ ∀ i j, o i j → ((f.getD i []).getD j (0, true)).1 < V.length ∧ (p i j).head? = some (V.getD ((f.getD i []).getD j (0, true)).1 (0, 0)) ∧ (p i j).getLast? = some (K.getD i (0, 0)) ∧ (p i j).Nodup ∧ (p i j).IsChain (fun a b => d a b = 1) ∧ ∀ z ∈ (p i j).tail.dropLast, z ∉ V ∧ z ∉ K ∧ ∀ i' j', o i' j' → (i, j) ≠ (i', j') → z ∉ (p i' j').tail.dropLast; let raw := fun w : W => let r := fun i : Fin w.1.length => (w.1.get i).toFinset; w.1.length = 3 * w.2.2 + 1 ∧ (∀ i, w.1.get i ≠ [] ∧ (∀ a ∈ r i, ∀ b ∈ r i, Relation.ReflTransGen (fun u v => u ∈ r i ∧ v ∈ r i ∧ d u v = 1) a b)) ∧ (∀ i j, i …",
+ "taken": "2026-12-11T10:07:08Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T10:07:11Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6-luna",
+   "setting": "xhigh",
+   "setting_pill": "effort: xhigh",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "gpt-6-luna",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "xhigh",
+   "match": "gpt-6-luna|xhigh|GitHub Copilot",
+   "setting_pill": "effort: xhigh",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T10:07:11Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 17,
+    "edits": 5,
+    "reads": 11,
+    "shell": 0,
+    "judge_calls": 4,
+    "judge_pass": 0,
+    "judge_fail": 4,
+    "nudges": 0,
+    "ctx_now": 38807
+   },
+   "cost_so_far": 0.0174,
+   "last_event": "2026-12-11T10:11:21Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "gpt-6-luna",
+   "events": [
+    {
+     "t": 1796983631.7,
+     "k": "start"
+    },
+    {
+     "t": 1796983635.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 6147,
+     "usd": 0.0003,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796983637.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 6357,
+     "usd": 0.0005,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1796983640.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 25522,
+     "usd": 0.0031,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796983660.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 33312,
+     "usd": 0.0057,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983696.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1796983697.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 34397,
+     "usd": 0.0063
+    },
+    {
+     "t": 1796983714.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 34657,
+     "usd": 0.0078,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796983731.0,
+     "k": "step",
+     "n": 7,
+     "ctx": 34867,
+     "usd": 0.0091,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796983747.1,
+     "k": "step",
+     "n": 8,
+     "ctx": 35077,
+     "usd": 0.0105
+    },
+    {
+     "t": 1796983765.3,
+     "k": "step",
+     "n": 9,
+     "ctx": 35347,
+     "usd": 0.0119,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983798.4,
+     "k": "step",
+     "n": 10,
+     "ctx": 36445,
+     "usd": 0.0124
+    },
+    {
+     "t": 1796983798.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796983808.2,
+     "k": "step",
+     "n": 11,
+     "ctx": 36534,
+     "usd": 0.0133,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983841.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1796983841.2,
+     "k": "step",
+     "n": 12,
+     "ctx": 36685,
+     "usd": 0.0137
+    },
+    {
+     "t": 1796983851.2,
+     "k": "step",
+     "n": 13,
+     "ctx": 36793,
+     "usd": 0.0147,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983859.9,
+     "k": "step",
+     "n": 14,
+     "ctx": 36885,
+     "usd": 0.0156,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796983860.8,
+     "k": "step",
+     "n": 15,
+     "ctx": 37048,
+     "usd": 0.016,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796983868.8,
+     "k": "step",
+     "n": 16,
+     "ctx": 38686,
+     "usd": 0.017,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983881.3,
+     "k": "step",
+     "n": 17,
+     "ctx": 38807,
+     "usd": 0.0174
+    },
+    {
+     "t": 1796983881.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    }
+   ]
+  }
+ ]
+}
