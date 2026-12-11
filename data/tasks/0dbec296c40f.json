@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:59:50Z",
+ "generated": "2026-12-11T21:03:27Z",
  "id": "0dbec296c40f",
  "url": "https://opengoat.com/pnp/lemmas/og-0dbec296c40f",
  "label": "L2 task #127",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {R : Type} [Ring R] (a b c d l x y f g : R), let s := d-c*l*b; let t := g-c*l*f; l*a=1 → a*x+b*y=0 → c*x+d*y=0 → (∀ z : R, s*z=0 → z=0) → x=0 ∧ y=0",
  "taken": "2026-12-11T20:56:41Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T20:58:41Z",
-  "note": "independent re-check of the proof"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T20:59:49Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,
