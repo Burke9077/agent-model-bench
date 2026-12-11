@@ -4,7 +4,9 @@
 // and again only when status.json says a newer copy is live on Pages (its "results" stamp). Between fetches the page
 // overlays status onto the table: running / re-running cells with a local clock, finished runs at once (before the
 // results rebuild lands), temporary rows for runs that have no row yet, stale runs (no update for 10 min).
-// No server, no websockets, no third-party service.
+// The Live page (live.html) shows live-task entries (round "live": level, role and the masked task label) and swaps
+// in a fresh copy of its main block when the same stamp moves on; the other pages show replay entries only, plus one
+// pointer line to the Live page. No server, no websockets, no third-party service.
 (function () {
   'use strict';
   var REPO = 'Burke9077/agent-model-bench';
@@ -66,6 +68,7 @@
     if (r.setting_pill) pill = r.setting_tip ? tt(esc(r.setting_pill), J.tips[r.setting_tip], 'tt pill setting')
                                              : '<span class="pill setting">' + esc(r.setting_pill) + '</span>';
     if (r.role === 'setting' && J.tips.setrow) pill += ' ' + tt('setting comparison', J.tips.setrow, 'tt pill role');
+    if (r.lifecycle && r.lifecycle.text) pill += ' ' + tt(esc(r.lifecycle.text), J.tips[r.lifecycle.tip] || '', 'tt pill life l-' + esc(r.lifecycle.kind));
     var rt = J.routes[r.route];
     var via = tt('<span class="via">via</span> ' + esc(rt.name), rt.tip, 'tt pill r-' + esc(r.route));
     return '<tr data-match="' + esc(r.match) + '"' + (r.role === 'setting' ? ' class="setrow"' : '') + '><td class="model"><span class="mname">' + esc(r.model) + '</span> ' +
@@ -73,8 +76,14 @@
   }
   function renderTable() {
     var tb = document.getElementById('tb'); if (!tb || !J) return;
-    var h = [];
+    var h = [], open = !!tb.querySelector('.archt[aria-expanded="true"]');
     J.groups.forEach(function (g) {
+      if (g.archived) {
+        h.push('<tr class="grp arch-h"><td colspan="' + (1 + J.tasks.length) + '"><button type="button" class="archt" aria-expanded="' +
+               open + '">' + esc(g.name) + ' (' + g.rows.length + ')</button></td></tr>');
+        g.rows.forEach(function (r) { h.push(rowHtml(r).replace('<tr ', '<tr' + (open ? '' : ' hidden') + ' data-arch="1" ')); });
+        return;
+      }
       h.push('<tr class="grp"><td colspan="' + (1 + J.tasks.length) + '">' + esc(g.name) + '</td></tr>');
       g.rows.forEach(function (r) { h.push(rowHtml(r)); });
     });
@@ -117,25 +126,39 @@
       (trg > 0 && trg < lim ? '<span class="ctxtick" style="left:' + (100 * trg / lim).toFixed(1) + '%"></span>' : '') +
       '</span> <span class="ctxt">context ' + kt(c) + '/' + kt(lim) + esc(note) + '</span></span>';
   }
+  function isLive(r) { return r && r.round === 'live'; }
+  function mine(list) { return (list || []).filter(function (r) { return page === 'live' ? isLive(r) : !isLive(r); }); }
+  var ROLE = {first: 'first try', rescue: 'rescue', bailout: 'bailout', backstop: 'backstop'};
+  function renderBanner() {
+    var b = document.getElementById('pausebanner'); if (!b || !S || !S.flags) return;
+    var t = [];
+    if (S.flags['first-tries-paused']) t.push('First tries are paused: the Qwen + Copilot budget is nearly used up.');
+    if (S.flags['bailouts-paused']) t.push('Bailouts are paused: this month\'s Anthropic credit is nearly used up; failed first tries go straight to the backstop.');
+    if (t.length) { b.textContent = t.join(' '); b.hidden = false; }
+  }
   function renderStrip() {
     var el = document.getElementById('running'); if (!el) return;
     if (!S) { el.hidden = true; return; }
-    var run = S.running || [], now = Date.now();
-    var recent = (S.recent || []).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 4);
+    var run = mine(S.running), now = Date.now(), nlive = (S.running || []).filter(isLive).length;
+    var recent = mine(S.recent).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 4);
     var h = '<h2>Running now</h2>';
-    if (!run.length) h += '<div class="idle">No runs in progress.</div>';
+    if (!run.length) h += '<div class="idle">' + (page === 'live' ? 'No live tasks running.' : 'No runs in progress.') + '</div>';
     else h += '<ul>' + run.map(function (r) {
       var st = staleText(r.updated);
+      var what = isLive(r) ? 'L' + esc(r.level) + ' ' + esc(ROLE[r.role] || '') + ' · ' + esc(r.task) : esc(taskLabel(r.task));
       return '<li data-upd="' + esc(r.updated) + '"' + (st ? ' class="stale"' : '') + '><b>' + esc(r.model) + '</b>' +
         (r.setting && r.setting !== 'default' ? ' ' + esc(r.setting) : '') +
-        ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + esc(taskLabel(r.task)) +
+        ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + what +
         ' · <span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span>' +
-        ' · $' + Number(r.spend_usd || 0).toFixed(2) + ' so far · ' + (r.compactions || 0) + ' compaction' +
+        (r.metered === false ? ' · not metered · ' : ' · $' + Number(r.spend_usd || 0).toFixed(2) + ' so far · ') + (r.compactions || 0) + ' compaction' +
         (r.compactions === 1 ? '' : 's') + ctxBar(r) + '<span class="stl">' + esc(st) + '</span></li>';
     }).join('') + '</ul>';
     if (recent.length) h += '<div class="done">Finished: ' + recent.map(function (r) {
-      return esc(r.model) + ' ' + esc((taskLabel(r.task) || '').split(' ')[0]) + ' ' + esc(r.outcome) + ' (' + ago(now - Date.parse(r.end)) + ')';
+      return esc(r.model) + ' ' + (isLive(r) ? esc(r.task) + ' ' + esc(ROLE[r.role] || '') : esc((taskLabel(r.task) || '').split(' ')[0])) +
+        ' ' + esc(r.outcome) + ' (' + ago(now - Date.parse(r.end)) + ')';
     }).join(' · ') + '</div>';
+    if (page !== 'live' && nlive) h += '<div class="ptr"><a href="live.html">' + nlive + ' live task' + (nlive === 1 ? '' : 's') +
+      ' running → Live</a></div>';
     el.innerHTML = h; el.hidden = false;
   }
 
@@ -192,7 +215,7 @@
   function overlay() {
     if (!S || !J || page !== 'results') return;
     // 1. finished runs that results.json does not include yet (it was generated before the run ended)
-    (S.recent || []).forEach(function (r) {
+    mine(S.recent).forEach(function (r) {
       if (!r.end || !(r.end > J.generated)) return;
       var td = cellFor(r); if (!td) return;
       var st = /^DQ/.test(r.outcome) ? 'dq' : String(r.outcome).toLowerCase();
@@ -202,7 +225,7 @@
         '<span class="fresh">just finished · full row updating</span>';
     });
     // 2. runs in progress: running, or re-running over an earlier result (kept in small type until the new one lands)
-    (S.running || []).forEach(function (r) {
+    mine(S.running).forEach(function (r) {
       var td = cellFor(r); if (!td) return;
       var m = /c-(pass|fail|dq)/.exec(td.className), was = '';
       if (m) {
@@ -220,7 +243,62 @@
   }
   function render(table) {
     if (page === 'results' && J && (table || S)) { renderTable(); overlay(); }
-    renderStrip();
+    renderStrip(); renderBanner();
+  }
+
+  // ---- Live page: sorting, the visitor's $/hour, and swapping in a newer copy of the page's main block ----
+  function rate() { var i = document.getElementById('perhour'); var v = i ? parseFloat(i.value) : NaN; return v > 0 ? v : 0; }
+  function num(tr, k) { var v = tr.getAttribute('data-' + k); return v === '' || v == null ? NaN : +v; }
+  function sortKey(tr, k) {
+    var r = rate();
+    if (k === 'ctf') { var c = num(tr, 'ctf'), t = num(tr, 'ttf'); return r && !isNaN(t) ? c + t / 60 * r : c; }
+    if (k === 'rate') return -num(tr, 'rate');
+    return num(tr, k);
+  }
+  function sortLevel(box) {
+    var k = (box.querySelector('button.on') || {}).getAttribute ? box.querySelector('button.on').getAttribute('data-k') : 'ctf';
+    var tb = document.querySelector('table.live-t[data-level="' + box.getAttribute('data-level') + '"] tbody'); if (!tb) return;
+    var rows = Array.prototype.slice.call(tb.rows);
+    rows.sort(function (a, b) {
+      var pa = a.hasAttribute('data-prov'), pb = b.hasAttribute('data-prov');
+      if (pa !== pb) return pa ? 1 : -1;   // provisional rows stay below the ranked ones
+      var x = sortKey(a, k), y = sortKey(b, k);
+      if (isNaN(x)) return isNaN(y) ? 0 : 1; if (isNaN(y)) return -1; return x - y;
+    });
+    rows.forEach(function (tr) { tb.appendChild(tr); });
+  }
+  function hourly() {
+    var r = rate();
+    document.querySelectorAll('table.live-t').forEach(function (t) {
+      t.querySelectorAll('.hcost, .ccost').forEach(function (c) { c.hidden = !r; });
+      Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
+        var c = num(tr, 'ctf'), m = num(tr, 'ttf'), td = tr.querySelector('.ccost');
+        if (td) td.textContent = r && !isNaN(c) && !isNaN(m) ? '$' + (c + m / 60 * r).toFixed(2) : '–';
+      });
+    });
+    document.querySelectorAll('.sorts').forEach(sortLevel);
+  }
+  function liveBind() {
+    document.querySelectorAll('.sorts').forEach(function (box) {
+      box.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        box.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+        sortLevel(box);
+      });
+    });
+    var i = document.getElementById('perhour');
+    if (i) { try { var v = localStorage.getItem('perhour'); if (v) i.value = v; } catch (e) {}
+      i.addEventListener('input', function () { try { localStorage.setItem('perhour', i.value); } catch (e) {} hourly(); }); }
+    hourly(); renderBanner(); renderStrip();
+  }
+  function liveStamp() { var m = document.getElementById('livemain'); return m ? m.getAttribute('data-generated') : ''; }
+  function refreshLive() {
+    return get('live', 'live.html', {etag: true, raw: true}).then(function (h) {
+      if (!h) return;
+      var d = new DOMParser().parseFromString(h, 'text/html'), nm = d.getElementById('livemain'), om = document.getElementById('livemain');
+      if (!nm || !om || !(nm.getAttribute('data-generated') > liveStamp())) return;
+      om.replaceWith(document.importNode(nm, true)); liveBind();
+    }, function () { return null; });
   }
 
   // ---- fetching ----
@@ -244,7 +322,7 @@
       return r.text();
     }).then(function (t) {
       if (t == null || t === text[name]) return null;   // unchanged: no re-render
-      text[name] = t; return JSON.parse(t);
+      text[name] = t; return opt.raw ? t : JSON.parse(t);
     });
   }
   // status.json lives on the `status` branch. The GitHub contents API sees a push at once; raw.githubusercontent.com
@@ -263,6 +341,10 @@
     clearTimeout(timer); lastPoll = Date.now();
     getStatus().then(function (st) {
       if (st && !(S && S.updated && st.updated && st.updated < S.updated)) S = st; else st = null;
+      if (page === 'live') {   // live.html carries its own data; results.json is not needed here
+        if (S && S.results && S.results > liveStamp()) return refreshLive().then(function () { return [null, true]; });
+        return [null, !!st];
+      }
       if (!needResults()) return [null, !!st];
       return get('res', RES, {etag: true}).then(function (j) { if (j) J = j; return [j, !!st]; });
     }).then(function (v) {
@@ -289,6 +371,12 @@
   }
 
   popovers();
+  document.addEventListener('click', function (e) {   // Qualifier: the collapsed Archived group
+    var b = e.target.closest && e.target.closest('button.archt'); if (!b) return;
+    var open = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', open);
+    document.querySelectorAll('tr[data-arch]').forEach(function (tr) { tr.hidden = !open; });
+  });
+  if (page === 'live') liveBind();
   if (location.protocol === 'file:') {   // static render (image export): no polling; report the page height
     document.body.setAttribute('data-h', document.documentElement.scrollHeight); return;
   }

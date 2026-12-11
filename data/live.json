@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T03:11:23Z",
+ "empty": true,
+ "counters": {
+  "finished": 0,
+  "solved_first": 0,
+  "bailouts": 0,
+  "running": 0,
+  "rescued": 0,
+  "by_opus": 0,
+  "backstop": 0,
+  "handed_back": 0
+ },
+ "budget": {
+  "qc": {
+   "spent": 7.64,
+   "cap": 40.0,
+   "qualifier": 7.64,
+   "live": 0.0,
+   "reserved": 0.0
+  },
+  "an": {
+   "spent_month": 0.0,
+   "live_month": 0.0,
+   "cap": 200.0,
+   "resets_day": 18,
+   "month_start": "2026-11-18"
+  }
+ },
+ "paused": {},
+ "levels": [
+  {
+   "level": 1,
+   "tasks": 0,
+   "rows": [],
+   "B": null,
+   "W": null,
+   "policy": null,
+   "pool": [],
+   "bailout": {
+    "model": "claude-opus-5-5",
+    "route": "anthropic",
+    "route_name": "Anthropic API",
+    "setting": "high",
+    "match": "claude-opus-5-5|high|Anthropic API",
+    "setting_pill": "effort: high",
+    "setting_tip": "effort",
+    "reason": "initial",
+    "cost_to_finish": null,
+    "n": null,
+    "ci": null,
+    "assumed": true
+   },
+   "bailout_candidates": [],
+   "method": null
+  },
+  {
+   "level": 2,
+   "tasks": 0,
+   "rows": [],
+   "B": null,
+   "W": null,
+   "policy": null,
+   "pool": [],
+   "bailout": {
+    "model": "claude-opus-5-5",
+    "route": "anthropic",
+    "route_name": "Anthropic API",
+    "setting": "high",
+    "match": "claude-opus-5-5|high|Anthropic API",
+    "setting_pill": "effort: high",
+    "setting_tip": "effort",
+    "reason": "initial",
+    "cost_to_finish": null,
+    "n": null,
+    "ci": null,
+    "assumed": true
+   },
+   "bailout_candidates": [],
+   "method": null
+  }
+ ],
+ "tasks": [],
+ "archived": [],
+ "method": {
+  "provisional_n": 10,
+  "bootstrap": 2000,
+  "wilson": "95%"
+ }
+}

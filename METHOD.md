@@ -4,19 +4,29 @@ Agent Model Bench compares LLMs, from cheap to frontier, as the model behind one
 tasks. Every model gets the same agent harness, the same brief, the same tools, the same judge and the same clock. A
 cell records whether the agent produced a checked proof, how long it took and what it cost.
 
+The site has three tabs: **Qualifier** (can the model do the job? Round 1), **Live** (real, open tasks from the board,
+Round 2) and **Method** (this page).
+
 ## Rounds {#rounds}
 
-**Round 1: replay (in progress).** Every model gets the same already-solved tasks, gated in order: T1 (level L1), then
+**Round 1: Qualifier, replay (in progress).** Every model gets the same already-solved tasks, gated in order: T1 (level L1), then
 T2 (L1) if T1 passed, then T3 (L2) if T2 passed. All runs stay inside the cost and time caps below. Some extra settings
 of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) are setting comparisons,
 shown under the model's main row: they run T1, and go on to T2 and T3 (with the same pass rule) only if they pass T1
-at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the results table has `"round": "replay"`.
+at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the Qualifier table has `"round": "replay"`.
 
-**Round 2: live tasks (planned, after Round 1).** Models that qualify on L1 and are good value get one real, open L1
-task from the board. Cost-effective models that also pass the L2 replay task get an L2 task too. Each run records cost,
-wall time and outcome under the same caps. If a model fails, the task goes to a model already known to handle that
-level, and the run is recorded as FAIL. Live tasks are unseen: no public answer exists when the run starts. Round 2
-rows will carry `"round": "live"`.
+**Value cutoff (from 11 Dec 2026).** The $2.00 per-task cap stays the hard budget guard. In addition, a row that is
+clearly not cost-competitive is stopped early and labelled as such, never as FAIL: (a) a main-setting row that passes T1
+but spends more than $0.50 on it does not run T2 or T3 and shows "stopped: not cost-competitive" with its T1 cost (a
+cheaper thinking or effort setting of the same model may run T1 instead, and goes on under the setting-comparison rule
+if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00 of spend is stopped and shown as DQ-OTHER "over
+value cutoff ($1.00)". The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both.
+
+**Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
+tasks from the board at that level (L1 and L2). Each task gets one first try under the same harness, brief, judge and
+caps; a failed first try goes to a rescue model or the bailout model and, last, to the backstop agent, so every task is
+finished or handed back. Live tasks are unseen: no public answer exists when the run starts. See
+[Live tasks](#live-tasks) for how models are picked and scored.
 
 **Later.** More rounds may follow, for example more tasks per level or repeated runs per cell.
 
@@ -79,7 +89,8 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
 | **DQ-COST** | Spend reached the $2.00 per-task cap. Not a FAIL. |
 | **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which. |
-| **DQ-OTHER** | Disqualified for another reason, which is always stated. |
+| **DQ-OTHER** | Disqualified for another reason, which is always stated ("over value cutoff ($1.00)" is one, see Rounds). |
+| **stopped** | Not cost-competitive: passed T1 for more than $0.50, so no T2 or T3 (value cutoff, see Rounds). Not a FAIL. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure) is also shown as queued and run again. |
 | **gated** | Runs only if the task before it passes. |
 | **if cheaper** | Setting comparison: runs only if this setting passes T1 at a lower cost than the model's main setting (and the task before passes). |
@@ -137,10 +148,46 @@ compaction.
   Anthropic's list price. **via local GPU** is an open-weights model on our own 2× RTX 3090 (4-bit AWQ, vLLM) and costs
   $0 in API fees.
 
+## Live tasks {#live-tasks}
+
+*Added 11 Dec 2026.* The Live tab shows Round 2: real, open L1 and L2 proof tasks from the board.
+
+- **Who gets a task.** At each level there is a pool of Qualifier models that passed that level. The next first try
+  goes to a pool model picked at random with a weight ("next-pick chance"): Thompson sampling on each model's expected
+  cost to finish a task, so the weights shift toward models that finish tasks cheaply, and a new or rarely tried model
+  still gets some exploration tries. A model with no live tries starts from a prior built from its Qualifier cost and
+  pass record. There is no fixed entry price or time limit: the pool is whichever models currently score best by cost to
+  finish, and a model leaves it (it is archived) when a newer version of it joins, its route drops it or it stops working
+  unattended, it gets no live task for 60 days, or a harness change makes its rows non-comparable. Archived models keep
+  their results and move to a collapsed group.
+- **Bailout model.** Each level also has one bailout model, chosen by the same measure among models with enough live
+  tries at that level or higher. It starts as claude-opus-5-5 via the Anthropic API until another model earns the place.
+  The Live page shows per level the current pool with each model's weight and numbers, the current bailout model and why.
+- **Scoring.** Only first tries are scored, per level (no cross-level total). For a model m at level L: p = solved
+  first tries / first tries, with a Wilson 95% interval; c = mean metered cost of its first tries; B = mean metered cost
+  of finishing a task at that level after a failed first try (rescue, bailout and backstop rungs, pooled over all
+  models; until the first bailout it is the bailout model's mean Qualifier cost on that level's tasks, marked as a
+  prior). **Cost to finish a task = c + (1 − p) × B**, the headline number; time to finish is the same formula in
+  minutes. Intervals for both come from a bootstrap over the model's tasks (2,000 resamples, fixed seed, B held fixed).
+  Costs are re-priced at today's list prices for ranking; the task log shows the cost as run.
+- **Small samples.** A model is provisional (unranked, listed below the ranked rows) until it has 10 first tries at
+  that level. Ranks whose intervals overlap are ties in practice, and the page says so. With 10 tries, 7 solved gives a
+  Wilson interval of about 40% to 89%.
+- **Best ladder.** The page also shows the cheapest measured ladder per level, E = c1 + (1 − p1) × (c2 + (1 − p2) × B)
+  over first-try models and rescue models with data, and marks it provisional while any rung has fewer than 10 tries.
+- **After a failed first try.** Rescues, bailouts and backstop finishes are shown apart from the first-try ranking:
+  they work on harder leftovers and are not comparable with first tries. The backstop agent is not metered per token,
+  so its cost is shown as "not metered", never as $0.
+- **Privacy of open work.** A task's id and link appear only once it is settled (solved and accepted, handed back or
+  withdrawn); until then the task log shows only its label, such as "L1 task #12". No proof text, reviewer feedback text
+  or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
+- **Budget.** The Live page shows the Qwen + Copilot spend against its cap and the Anthropic credit for the month.
+  When a budget is close to its cap, first tries or bailouts pause and a banner says so.
+
 ## Live updates {#live}
 
-The results page updates itself while it is open, without reloading. It checks one small file, the running-now
-record, every 60 seconds while a run is in progress and every 5 minutes when nothing is running, and not at all while
+The site updates itself while it is open, without reloading. It checks one small file, the running-now
+record, every 75 seconds while a run is in progress and every 5 minutes when nothing is running, and not at all while
 the tab is in the background. The results file is downloaded again only when the running-now record says a newer one
 is live. The header shows "live · checked Xs ago", or "reconnecting…" while it retries (backing off up to 10 minutes).
 
@@ -165,9 +212,16 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
 ## Data {#data}
 
 - [data/results.json](data/results.json): what the table shows. `groups[].rows[]` has `round` ("replay" or "live"),
-  `model`, `route_name`, `setting`, `role` ("setting" on setting-comparison rows) and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, cond, none),
+  `model`, `route_name`, `setting`, `role` ("setting" on setting-comparison rows), `lifecycle` (in the live pool, or archived) and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, cond, none),
   `o` (outcome), `wall_min`, `cost_usd`, `compactions`, `peak`, `context_limit` and `trigger`. `tasks` lists the
   tasks with their public statements and links.
+- [data/live.json](data/live.json): what the Live tab shows. `levels[]` has per level `pool[]` (model, route_name,
+  setting, `weight`, `n`, `s`, `cost_to_finish` and its `ci`, `source` "live" or "prior", `explore`), `bailout` (the
+  current bailout model, `reason` "initial" or "earned", its numbers) and `rows[]` (scored first tries: `n`, `s`, `p`,
+  `wilson`, `mean_cost`, `cost_to_finish`, `ctf_ci`, `time_to_finish`, `ttf_ci`, `badge`, `rank`, `tied_with`), plus `B`
+  and the best `policy`. `tasks[]` is the task log, newest first (`id` and `url` only once settled; `attempts[]` with
+  role, model, outcome, `cost_usd` (null when not metered), `wall_min`). `budget` and `paused` describe the spend meters.
+- [data/live.csv](data/live.csv): one line per live attempt.
 - [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,
   outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit,
   compaction_trigger, compactions and peak_prompt_tokens.
@@ -175,7 +229,7 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
 
 ## Caveats
 
-- n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this
+- Qualifier: n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this
   harness to a checked Lean proof on tasks of this size", not as a general ranking.
 - Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.
 - The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a

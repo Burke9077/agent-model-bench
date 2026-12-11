@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T02:56:52Z",
+ "generated": "2026-12-11T03:11:23Z",
  "spend_usd": 7.64,
  "npass": 14,
- "nqueued": 78,
+ "nqueued": 87,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -113,6 +113,8 @@
   "pre": "Ran before the sandbox, with an earlier judge and a restricted tool set. A re-run in the hardened harness is queued; its result will replace this one.",
   "running": "Running now. The clock counts locally; spend, compactions and context come from the runner's status updates (at most 5 minutes apart).",
   "rerun": "Re-running in the hardened harness. The earlier result stays until the new one lands.",
+  "pool": "In the Live pool: this model gets real, open tasks from the board at the levels shown. See the Live tab.",
+  "archived": "Archived: no longer picked for live tasks (a newer version joined, the route or price changed, or no tries for 60 days). Its results stay here.",
   "stale": "No status update from this run for over 10 minutes; it may have stopped. The table will catch up."
  },
  "groups": [
@@ -1293,6 +1295,33 @@
     },
     {
      "round": "replay",
+     "model": "gpt-5.3-codex",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-5.3-codex|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
      "model": "gpt-5.6-luna",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -1487,6 +1516,33 @@
     },
     {
      "round": "replay",
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
      "model": "claude-opus-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
@@ -1514,13 +1570,13 @@
     },
     {
      "round": "replay",
-     "model": "claude-sonnet-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "claude-sonnet-5.5|high|GitHub Copilot",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
      "cells": [
       {
        "task": "T1",
@@ -1553,6 +1609,33 @@
      "setting_pill": "effort: high",
      "setting_tip": "effort",
      "match": "gemini-3.8-flash|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
