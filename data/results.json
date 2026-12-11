@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:08:20Z",
- "npass": 89,
- "nqueued": 22,
+ "generated": "2026-12-11T08:10:09Z",
+ "npass": 90,
+ "nqueued": 21,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -145,8 +145,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3-coder-flash|default|Qwen Cloud",
      "cells": [
       {
@@ -205,8 +205,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.5-397b-a17b|default|Qwen Cloud",
      "cells": [
       {
@@ -266,8 +266,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.6-plus|default|Qwen Cloud",
      "cells": [
       {
@@ -331,8 +331,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.7-flash|default|Qwen Cloud",
      "cells": [
       {
@@ -391,8 +391,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.7-max|default|Qwen Cloud",
      "cells": [
       {
@@ -561,8 +561,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.8-2.4t-a95b|default|Qwen Cloud",
      "cells": [
       {
@@ -644,8 +644,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.8-27b|default|Qwen Cloud",
      "cells": [
       {
@@ -709,8 +709,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "cells": [
       {
@@ -879,8 +879,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen4-35b-a3b|default|Qwen Cloud",
      "cells": [
       {
@@ -1385,8 +1385,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "deepseek-v4-pro-0813|default|Qwen Cloud",
      "cells": [
       {
@@ -1527,8 +1527,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "cells": [
       {
@@ -1729,8 +1729,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "kimi-k2.7-code|default|Qwen Cloud",
      "cells": [
       {
@@ -1860,8 +1860,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "kimi-k3|default|Qwen Cloud",
      "cells": [
       {
@@ -1987,8 +1987,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "kimi-k3.1-pro|default|Qwen Cloud",
      "cells": [
       {
@@ -2097,8 +2097,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "glm-5.3|default|Qwen Cloud",
      "cells": [
       {
@@ -2159,8 +2159,8 @@
      "route": "qwen",
      "route_name": "Qwen Cloud",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "glm-5.4|default|Qwen Cloud",
      "cells": [
       {
@@ -3663,12 +3663,34 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 1.9,
+       "cost_usd": 0.0117,
+       "compactions": 0,
+       "peak": 32282,
+       "context_limit": 1000000,
+       "trigger": 904000,
+       "nudges": 0,
+       "s": "1.9 min · $0.01",
+       "k": [
+        {
+         "text": "compacts at 904k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 32k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T3",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       },
       {
@@ -3679,10 +3701,10 @@
       }
      ],
      "nudge_sum": {
-      "runs": 1,
+      "runs": 2,
       "total": 0,
-      "passes": 1,
-      "unprompted": 1
+      "passes": 2,
+      "unprompted": 2
      },
      "role": "setting"
     },
@@ -4737,8 +4759,8 @@
      "route": "local",
      "route_name": "local GPU",
      "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "match": "qwen3.8-27b-awq|default|local GPU",
      "cells": [
       {

@@ -27,7 +27,7 @@ but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does n
 DQ-COST "T1 $X > $0.50" (value cutoff; a cheaper thinking or effort setting of the same model may run T1 instead,
 and goes on under the setting-comparison rule if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00
 of spend is stopped and shown as DQ-COST "over value cutoff ($1.00)" (earlier runs labelled this DQ-OTHER; they are
-shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only
+shown as DQ-COST too). The bailout baseline row (claude-opus-5-5, effort high, via the Anthropic API) is exempt from both. Rule (a) counts only
 runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.
 
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
@@ -73,12 +73,12 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:08 UTC:
+Limits as of 11 Dec 2026, 08:10 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
 | T1 | L1 | 27 (45) | 3.8 min, $0.080 | $2.15 (the $2.00 cap is lower) | 38 min | 122 min (spend up to $0.003) |
-| T2 | L1 | 17 (21) | 6.1 min, $0.207 | $2.66 (the $2.00 cap is lower) | 64 min | 207 min (spend up to $0.016) |
+| T2 | L1 | 17 (22) | 6.1 min, $0.207 | $2.73 (the $2.00 cap is lower) | 64 min | 208 min (spend up to $0.016) |
 | T3 | L2 | 13 (17) | 12.4 min, $0.231 | $2.63 (the $2.00 cap is lower) | 108 min | 317 min (spend up to $0.020) |
 | T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
@@ -245,9 +245,11 @@ we take has its own section, with an honest empty state until its first task arr
   unattended, it gets no live task for 60 days, or a harness change makes its rows non-comparable. Archived models keep
   their results and move to a collapsed group.
 - **Bailout model.** Each level also has one bailout model, chosen by the same measure among models with enough live
-  tries at that level or higher. It starts as claude-opus-5-5 via the Anthropic API until another model earns the place.
+  tries at that level or higher. It starts as claude-opus-5-5 (effort high, via the Anthropic API) until another model earns the place.
   The Live page shows one table per level: each model's first-try record, cost to finish and next-pick chance, with the
-  current bailout model and why in its footer.
+  current bailout model and why in its footer. Wherever a model is named, its setting (effort) and route (API,
+  Copilot or Qwen, which is also its price basis) are named with it: the same model at another setting or on another
+  route is a different row.
 - **Scoring.** Only first tries are scored, per level (no cross-level total). For a model m at level L: p = solved
   first tries / first tries, with a Wilson 95% interval; c = mean metered cost of its first tries; B = mean metered cost
   of finishing a task at that level after a failed first try (rescue, bailout and backstop rungs, pooled over all

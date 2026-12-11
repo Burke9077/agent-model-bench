@@ -172,7 +172,7 @@
     bits.push(plural(r.compactions, 'compaction'));
     return '<div class="work" data-upd="' + esc(r.updated) + '"><div class="wh"><span class="role ro-' + esc(r.role) + '">' +
       esc(ROLE[r.role] || '') + '</span> <span class="mn">' + esc(r.model) + '</span>' +
-      (r.setting && r.setting !== 'default' ? ' <span class="set">' + esc(r.setting) + '</span>' : '') +
+      ' <span class="set">' + esc(r.setting || 'default') + '</span>' +
       ' <span class="muted">via ' + esc(r.route) + '</span> <span class="wst">' + (run ? '<span class="clock" data-start="' +
       esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>' : '<b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
       '">' + esc(r.outcome) + '</b>') + '</span></div><div class="wf">' + bits.join(' · ') + '</div>' +
@@ -261,7 +261,7 @@
     var recent = mine(S.recent).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 3);
     var d = el.querySelector('.rcdone');
     if (d) d.innerHTML = recent.length ? 'Just finished: ' + recent.map(function (r) {
-      return esc(r.task) + ' · ' + esc(ROLE[r.role] || '') + ' by ' + esc(r.model) + ' <b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
+      return esc(r.task) + ' · ' + esc(ROLE[r.role] || '') + ' by ' + whoTxt(r) + ' <b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
         '">' + esc(r.outcome) + '</b> ' + ago(now - Date.parse(r.end));
     }).join(' · ') : '';
   }
@@ -305,7 +305,7 @@
       var st = staleText(r.updated);
       var what = isLive(r) ? 'L' + esc(r.level) + ' ' + esc(ROLE[r.role] || '') + ' · ' + esc(r.task) : esc(taskLabel(r.task));
       return '<li data-upd="' + esc(r.updated) + '"' + (st ? ' class="stale"' : '') + '><b>' + esc(r.model) + '</b>' +
-        (r.setting && r.setting !== 'default' ? ' ' + esc(r.setting) : '') +
+        ' ' + esc(r.setting || 'default') +
         ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + what +
         ' · <span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span>' +
         (r.metered === false ? ' · not metered · ' : r.spend_usd == null ? ' · ' : ' · $' + Number(r.spend_usd).toFixed(2) + ' so far · ') +
@@ -314,7 +314,7 @@
           (r.judge_calls ? ' (' + (+r.judge_pass || 0) + ' ✓ ' + (+r.judge_fail || 0) + ' ✕)' : '') : '') + ctxBar(r) + '<span class="stl">' + esc(st) + '</span></li>';
     }).join('') + '</ul>';
     if (recent.length) h += '<div class="done">Finished: ' + recent.map(function (r) {
-      return esc(r.model) + ' ' + (isLive(r) ? esc(r.task) + ' ' + esc(ROLE[r.role] || '') : esc((taskLabel(r.task) || '').split(' ')[0])) +
+      return whoTxt(r) + ' ' + (isLive(r) ? esc(r.task) + ' ' + esc(ROLE[r.role] || '') : esc((taskLabel(r.task) || '').split(' ')[0])) +
         ' ' + esc(r.outcome) + ' (' + ago(now - Date.parse(r.end)) + ')';
     }).join(' · ') + '</div>';
     if (page !== 'live' && nlive) h += '<div class="ptr"><a href="live.html">' + nlive + ' live task' + (nlive === 1 ? '' : 's') +
@@ -326,9 +326,13 @@
   var MAKERS = [['qwen', 'Alibaba (Qwen)'], ['deepseek', 'DeepSeek'], ['kimi', 'Moonshot (Kimi)'], ['glm', 'Zhipu (GLM)'],
                 ['mai', 'Microsoft'], ['gpt', 'OpenAI'], ['claude', 'Anthropic'], ['gemini', 'Google'], ['grok', 'xAI']];
   var EFFORT = ['none', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'];
+  function whoTxt(r) {   // a model is never named bare: setting and route always go with it
+    var RTS = {'Anthropic API': 'API', 'GitHub Copilot': 'Copilot', 'Qwen Cloud': 'Qwen'};
+    return esc(r.model) + ' (' + esc(r.setting || 'default') + (r.route ? ', ' + esc(RTS[r.route] || r.route) : '') + ')';
+  }
   function settingPill(r) {
     var s = r.setting, m;
-    if (!s || s === 'default') return r.route === 'GitHub Copilot' ? ['effort: default', 'effort'] : null;
+    if (!s || s === 'default') return ['effort: default', 'effort'];
     if (EFFORT.indexOf(s) >= 0) return ['effort: ' + s, 'effort'];
     if (s === 'no-variant') return ['effort: default', 'effort'];
     if ((m = /^think-(off|\d+k)$/.exec(s))) return ['thinking: ' + (m[1] === 'off' ? 'off' : m[1] + ' tokens'), 'think'];

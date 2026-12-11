@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:08:20Z",
+ "generated": "2026-12-11T08:10:09Z",
  "id": "905c378edac3",
  "url": "https://opengoat.com/pnp/lemmas/og-905c378edac3",
  "label": "L2 task #10",
@@ -17,19 +17,25 @@
  },
  "plan": [
   {
-   "role": "first",
    "model": "deepseek-v4.1-flash-1017",
-   "setting": "default"
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
   },
   {
-   "role": "rescue",
    "model": "claude-haiku-5-5",
-   "setting": "high"
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
   },
   {
-   "role": "bailout",
    "model": "claude-opus-5-5",
-   "setting": "high"
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
   }
  ],
  "attempts": [
@@ -39,8 +45,8 @@
    "route_name": "Qwen Cloud",
    "setting": "default",
    "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-   "setting_pill": null,
-   "setting_tip": null,
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
    "rung": 1,
    "role": "first",
    "outcome": "PASS",

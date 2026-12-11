@@ -454,3 +454,5 @@ span[title]:not(.rb):not(.sg):not(.fb), th[title], code[title], b[title] { text-
   text-underline-offset:3px; text-decoration-color:rgba(90,100,120,.6); }
 .tipb { position:absolute; z-index:60; max-width:min(320px, calc(100vw - 16px)); background:#1d2330; color:#fff; font-size:12px;
   line-height:1.4; padding:6px 9px; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.18); }
+/* a model is never named bare: small setting + route tags next to every name (task table, ladder text, candidates) */
+.lv2 .sv, .lv2 .best .rt, .lv2 .bo .rt, .lv2 .bo1 .rt, .lv2 .tdet .rt { font-size:10.5px; color:var(--mute); border:1px solid var(--line); border-radius:3px; padding:0 3px; margin-left:3px; white-space:nowrap; font-weight:400; }

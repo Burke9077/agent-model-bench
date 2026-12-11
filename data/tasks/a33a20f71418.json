@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:08:20Z",
+ "generated": "2026-12-11T08:10:09Z",
  "id": "a33a20f71418",
  "url": "https://opengoat.com/pnp/lemmas/og-a33a20f71418",
  "label": "L2 task #3",
@@ -17,19 +17,25 @@
  },
  "plan": [
   {
-   "role": "first",
    "model": "claude-haiku-5-5",
-   "setting": "high"
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "first"
   },
   {
-   "role": "rescue",
    "model": "claude-haiku-5.5",
-   "setting": "high"
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
   },
   {
-   "role": "bailout",
    "model": "claude-opus-5-5",
-   "setting": "high"
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
   }
  ],
  "attempts": [

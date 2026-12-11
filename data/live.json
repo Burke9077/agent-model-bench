@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:08:20Z",
+ "generated": "2026-12-11T08:10:09Z",
  "empty": false,
  "counters": {
   "finished": 9,
   "solved_first": 9,
   "bailouts": 0,
-  "running": 4,
+  "running": 5,
   "waiting": 1,
   "rescued": 0,
   "by_opus": 0,
@@ -149,15 +149,15 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 67,
+    "n": 68,
     "live_finished": 0,
-    "great_max": 0.0346,
-    "fine_max": 0.2062
+    "great_max": 0.0315,
+    "fine_max": 0.2005
    }
   },
   {
    "level": 2,
-   "tasks": 14,
+   "tasks": 15,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -165,8 +165,8 @@
      "route_name": "Qwen Cloud",
      "setting": "default",
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "n": 1,
      "s": 1,
      "p": 1.0,
@@ -332,8 +332,8 @@
       "route_name": "Qwen Cloud",
       "setting": "default",
       "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-      "setting_pill": null,
-      "setting_tip": null
+      "setting_pill": "effort: default",
+      "setting_tip": "effort"
      }
     ],
     "B_source": "prior"
@@ -385,8 +385,8 @@
      "route_name": "Qwen Cloud",
      "setting": "default",
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "weight": 0.2102,
      "n": 1,
      "s": 1,
@@ -586,6 +586,90 @@
  ],
  "tasks": [
   {
+   "id": "b261f189bb63",
+   "url": "https://opengoat.com/pnp/lemmas/og-b261f189bb63",
+   "label": "L2 task #15",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ {G : Type} [Group G] [Fintype G] (f : G → ℚ), let μ : ℚ := (∑ x : G, f x) / (Fintype.card G : ℚ); (∑ x : G, (f x - μ)) = 0 ∧ (∑ x : G, (f x) ^ 2) = (Fintype.card G : ℚ) * μ ^ 2 + ∑ x : G, (f x - μ) ^ 2",
+   "taken": "2026-12-11T08:09:34Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": null,
+     "role": "first",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T08:09:38Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 2,
+      "edits": 0,
+      "reads": 4,
+      "shell": 1,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 9909
+     },
+     "cost_so_far": 0.0007,
+     "last_event": "2026-12-11T08:09:45Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T08:09:38Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-opus-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "323dae5dc577",
    "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
    "label": "L2 task #12",
@@ -655,19 +739,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -741,19 +831,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -824,19 +920,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "low"
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -910,19 +1012,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1024,19 +1132,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "gpt-6.1-terra",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1110,19 +1224,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1146,8 +1266,8 @@
      "route_name": "Qwen Cloud",
      "setting": "default",
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-     "setting_pill": null,
-     "setting_tip": null,
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
      "rung": 1,
      "role": "first",
      "outcome": "PASS",
@@ -1196,19 +1316,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "deepseek-v4.1-flash-1017",
-     "setting": "default"
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1244,18 +1370,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 33,
-      "edits": 27,
+      "steps": 37,
+      "edits": 35,
       "reads": 3,
       "shell": 3,
-      "judge_calls": 23,
+      "judge_calls": 27,
       "judge_pass": 0,
-      "judge_fail": 23,
+      "judge_fail": 27,
       "nudges": 4,
-      "ctx_now": 333771
+      "ctx_now": 357387
      },
-     "cost_so_far": 0.227,
-     "last_event": "2026-12-11T08:08:10Z"
+     "cost_so_far": 0.2524,
+     "last_event": "2026-12-11T08:09:57Z"
     }
    ],
    "total_cost": 0,
@@ -1274,19 +1400,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1360,19 +1492,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1446,19 +1584,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1555,24 +1699,30 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T07:58:21Z",
+    "since": "2026-12-11T08:08:21Z",
     "note": null
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1684,19 +1834,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1770,19 +1926,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
@@ -1958,19 +2120,25 @@
    },
    "plan": [
     {
-     "role": "first",
      "model": "claude-haiku-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "first"
     },
     {
-     "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
     },
     {
-     "role": "bailout",
      "model": "claude-opus-5-5",
-     "setting": "high"
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
     }
    ]
   },
