@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:21:09Z",
+ "generated": "2026-12-11T09:22:39Z",
  "npass": 103,
  "nqueued": 13,
  "tasks": [
@@ -1700,11 +1700,6 @@
       "total": 7,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1 · L2",
-      "tip": "pool"
      }
     },
     {
@@ -2483,11 +2478,6 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
      }
     },
     {
@@ -3258,7 +3248,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L1",
       "tip": "pool"
      }
     }
@@ -3822,11 +3812,6 @@
       "total": 3,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L2",
-      "tip": "pool"
      }
     },
     {
@@ -4042,7 +4027,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     },

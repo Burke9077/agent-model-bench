@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:21:09Z",
+ "generated": "2026-12-11T09:22:39Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:59:35Z",
+  "since": "2026-12-11T09:22:31Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0735,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 22.9,
    "start": "2026-12-11T08:59:35Z",
-   "end": null,
+   "end": "2026-12-11T09:22:27Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 214105,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 24,
+   "nudges": 0,
+   "load1_mean": 3.8,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 27,
-    "edits": 23,
+    "steps": 28,
+    "edits": 24,
     "reads": 9,
     "shell": 0,
-    "judge_calls": 23,
+    "judge_calls": 24,
     "judge_pass": 0,
-    "judge_fail": 23,
+    "judge_fail": 24,
     "nudges": 0,
-    "ctx_now": 196235
-   },
-   "cost_so_far": 1.9061,
-   "last_event": "2026-12-11T09:20:25Z"
+    "ctx_now": 214105
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T09:22:31Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -1152,7 +1176,8 @@
     {
      "t": 1796980599.3,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 7
     },
     {
      "t": 1796980599.4,
@@ -1193,6 +1218,26 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1796980947.4,
+     "k": "step",
+     "n": 28,
+     "ctx": 214105,
+     "usd": 2.0735,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796980947.4,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796980947.9,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }

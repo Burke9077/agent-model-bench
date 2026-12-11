@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:21:09Z",
+ "generated": "2026-12-11T09:22:39Z",
  "id": "d4310f7e46a3",
  "url": "https://opengoat.com/pnp/lemmas/og-d4310f7e46a3",
  "label": "L2 task #22",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T09:06:36Z",
+  "since": "2026-12-11T09:22:38Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "FAIL",
+   "cost_usd": 1.399,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 16.0,
    "start": "2026-12-11T09:06:36Z",
-   "end": null,
+   "end": "2026-12-11T09:22:34Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 84574,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 0,
+   "nudges": 3,
+   "load1_mean": 3.7,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 6,
+    "steps": 7,
     "edits": 0,
     "reads": 0,
     "shell": 2,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
-    "nudges": 2,
-    "ctx_now": 83761
-   },
-   "cost_so_far": 0.9304,
-   "last_event": "2026-12-11T09:16:18Z"
+    "nudges": 3,
+    "ctx_now": 84574
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T09:22:38Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -420,7 +444,7 @@
      "k": "step",
      "n": 4,
      "ctx": 56256,
-     "usd": 0.7524
+     "usd": 0.7525
     },
     {
      "t": 1796980490.7,
@@ -440,6 +464,23 @@
      "n": 6,
      "ctx": 83761,
      "usd": 0.9304
+    },
+    {
+     "t": 1796980580.8,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796980952.4,
+     "k": "step",
+     "n": 7,
+     "ctx": 84574,
+     "usd": 1.399
+    },
+    {
+     "t": 1796980955.0,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
