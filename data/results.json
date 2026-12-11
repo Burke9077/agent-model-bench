@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T04:40:47Z",
+ "generated": "2026-12-11T04:41:35Z",
  "spend_usd": 14.02,
  "npass": 45,
  "nqueued": 61,
@@ -2916,7 +2916,7 @@
        "context_limit": 262144,
        "trigger": 196608,
        "nudges": 0,
-       "s": "stopped at 54 min (too slow) · 54.0 min · $0.000",
+       "s": "operator stop (too slow) · 54.0 min · $0.000",
        "k": [
         {
          "text": "compacts at 197k",

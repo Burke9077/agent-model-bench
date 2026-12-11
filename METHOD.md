@@ -100,7 +100,7 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
 | **DQ-COST** | Out on cost: spend reached the $2.00 per-task cap, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
-| **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which. |
+| **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
@@ -193,6 +193,8 @@ compaction.
   withdrawn); until then the task log shows only its label, such as "L1 task #12". No proof text, reviewer feedback text
   or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
 - **Budget.** The Live page shows the Qwen + Copilot spend against its cap and the Anthropic credit for the month.
+  The Qwen + Copilot cap is $60 for the Qualifier and Live rounds together (raised on 11 Dec 2026); a new run
+  on those routes starts only if spend so far, plus what running jobs have reserved, plus $2 stays within $58.
   The pauses follow the budgets, not the ladder roles: when the Qwen + Copilot budget nears its cap, no new run starts on
   a Qwen Cloud or GitHub Copilot model (including a cheap model acting as the bailout model); when the Anthropic credit
   nears its cap, no new run starts on an Anthropic API model. A banner says which budget is paused. Runs skipped this way
