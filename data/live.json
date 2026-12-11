@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:53:29Z",
+ "generated": "2026-12-11T08:53:48Z",
  "empty": false,
  "counters": {
   "finished": 17,
@@ -237,10 +237,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 72,
+    "n": 73,
     "live_finished": 0,
-    "great_max": 0.0331,
-    "fine_max": 0.1949
+    "great_max": 0.0346,
+    "fine_max": 0.1892
    }
   },
   {
@@ -867,7 +867,7 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 1,
+      "steps": 2,
       "edits": 0,
       "reads": 0,
       "shell": 1,
@@ -875,10 +875,10 @@
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 9966
+      "ctx_now": 13352
      },
-     "cost_so_far": 0.0004,
-     "last_event": "2026-12-11T08:52:59Z"
+     "cost_so_far": 0.0053,
+     "last_event": "2026-12-11T08:53:41Z"
     }
    ],
    "total_cost": 0,
@@ -1333,18 +1333,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 22,
-      "edits": 7,
+      "steps": 24,
+      "edits": 8,
       "reads": 0,
       "shell": 3,
-      "judge_calls": 9,
+      "judge_calls": 10,
       "judge_pass": 0,
-      "judge_fail": 9,
+      "judge_fail": 10,
       "nudges": 0,
-      "ctx_now": 128363
+      "ctx_now": 130530
      },
-     "cost_so_far": 1.5582,
-     "last_event": "2026-12-11T08:53:23Z"
+     "cost_so_far": 1.5986,
+     "last_event": "2026-12-11T08:53:41Z"
     }
    ],
    "total_cost": 0.0205,
