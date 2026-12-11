@@ -115,6 +115,10 @@
     var s = Math.max(0, Math.floor(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
     s = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (s < 10 ? '0' : '') + s;
   }
+  function durm(ms) {   // same style as livegen.tmin: 7 min / 2 h 05 min
+    var m = Math.max(0, Math.floor(ms / 60000));
+    return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + (m % 60 < 10 ? '0' : '') + m % 60 + ' min';
+  }
   function ago(ms) {
     var s = Math.round(ms / 1000);
     if (s < 90) return s + ' s ago'; if (s < 5400) return Math.round(s / 60) + ' min ago';
@@ -496,7 +500,10 @@
       if (fails) { el.className = 'live retry'; el.textContent = 'reconnecting…'; }
       else if (okAt) { el.className = 'live on'; el.textContent = 'live · checked ' + ago(Date.now() - okAt); }
     }
-    document.querySelectorAll('.clock[data-start]').forEach(function (c) { c.textContent = dur(Date.now() - Date.parse(c.getAttribute('data-start'))); });
+    document.querySelectorAll('.clock[data-start]').forEach(function (c) {
+      var ms = Date.now() - Date.parse(c.getAttribute('data-start'));
+      c.textContent = c.classList.contains('cm') ? durm(ms) : dur(ms);   // .cm: the task table's minute style
+    });
     document.querySelectorAll('[data-upd]').forEach(function (c) {
       var st = staleText(c.getAttribute('data-upd')), l = c.querySelector('.stl');
       c.classList.toggle('stale', !!st); if (l && l.textContent !== st) l.textContent = st;
