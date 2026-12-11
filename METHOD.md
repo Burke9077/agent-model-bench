@@ -1,110 +1,168 @@
 # Method and caveats
 
-This page compares LLMs, from cheap to frontier, as drivers of one coding agent on real Lean 4 proof tasks. Every
-model gets the same agent harness, the same prompt, the same tools and the same judge. A cell records whether the agent
-produced a checked proof, how long it took, and what it cost.
+Agent Model Bench compares LLMs, from cheap to frontier, as the model behind one coding agent working on Lean 4 proof
+tasks. Every model gets the same agent harness, the same brief, the same tools, the same judge and the same clock. A
+cell records whether the agent produced a checked proof, how long it took and what it cost.
 
-Results page: [index.html](index.html) · data: [data/results.csv](data/results.csv)
+## Rounds {#rounds}
+
+**Round 1: replay (in progress).** Every model gets the same already-solved tasks, gated in order: T1 (level L1), then
+T2 (L1) if T1 passed, then T3 (L2) if T2 passed. All runs stay inside the cost and time caps below. Some extra settings
+of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) run T1 only, next to the
+model's main setting. Every row in the results table has `"round": "replay"`.
+
+**Round 2: live tasks (planned, after Round 1).** Models that qualify on L1 and are good value get one real, open L1
+task from the board. Cost-effective models that also pass the L2 replay task get an L2 task too. Each run records cost,
+wall time and outcome under the same caps. If a model fails, the task goes to a model already known to handle that
+level, and the run is recorded as FAIL. Live tasks are unseen: no public answer exists when the run starts. Round 2
+rows will carry `"round": "live"`.
+
+**Later.** More rounds may follow, for example more tasks per level or repeated runs per cell.
+
+## Tasks {#tasks}
+
+Round 1 uses real, already-solved Lean 4 lemmas from a public collaborative formalization project. Each statement is
+public, and each task links to its public page and data record. The agent gets the statement and a brief; it never
+gets a reference proof.
+
+### T1 RANK-MONO (level L1) {#t1}
+
+If a 3-tensor over ℚ has rank at most r, it has rank at most any r′ ≥ r. A small bookkeeping lemma.
+
+```
+∀ (a b c r r' : ℕ) (T : PEqualNP.TensorRank.Tensor3 ℚ a b c), PEqualNP.TensorRank.HasRankLE T r → r ≤ r' → PEqualNP.TensorRank.HasRankLE T r'
+```
+
+Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp/lemmas/og-2876cea80f3f), [statement record (JSON) ↗](https://data.pequalnp.com/data/lemma/og-2876cea80f3f.397703.json).
+
+### T2 IKW-POLY-DESIGN (level L1) {#t2}
+
+Graphs of low-degree polynomials over ZMod q form a Nisan–Wigderson design: q^(a+1) sets of size l whose pairwise overlaps are at most a.
+
+```
+∀ (q a l : ℕ), Nat.Prime q → l ≤ q → let S : (Fin (a + 1) → ZMod q) → Finset (Fin l × ZMod q) := fun c => Finset.univ.image (fun x : Fin l => (x, Finset.univ.sum (fun k : Fin (a + 1) => c k * (x.val : ZMod q) ^ k.val))); (∀ c, (S c).card = l) ∧ (∀ c1 c2, c1 ≠ c2 → (S c1 ∩ S c2).card ≤ a)
+```
+
+Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp/lemmas/og-f792bad1bded), [statement record (JSON) ↗](https://data.pequalnp.com/data/lemma/og-f792bad1bded.397703.json).
+
+### T3 MATMUL-N-SUBCUBIC (level L2) {#t3}
+
+Strassen-style bound: for n ≤ 2^k, the n×n matrix multiplication tensor has rank at most 7^k over ℚ.
+
+```
+∀ (n k : ℕ), n ≤ 2 ^ k → PEqualNP.TensorRank.HasRankLE (fun (x : Fin (n * n)) (y : Fin (n * n)) (z : Fin (n * n)) => if (finProdFinEquiv.symm x).2 = (finProdFinEquiv.symm y).1 ∧ (finProdFinEquiv.symm y).2 = (finProdFinEquiv.symm z).1 ∧ (finProdFinEquiv.symm z).2 = (finProdFinEquiv.symm x).1 then (1 : ℚ) else 0) (7 ^ k)
+```
+
+Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp/lemmas/og-7927d19f4de5), [statement record (JSON) ↗](https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json).
+
 
 ## Harness
 
 - Agent: OpenCode 1.18.30, headless (`opencode run --format json`), one fresh session per task, one frozen config for
-  every model ("bench cfg"). No project config, no external skills, no MCP, no LSP, no subagents, no web.
-- Tools: read, edit, write, glob, grep, list, todowrite, and a bash tool limited to `./judge`, ls, cat, head, tail, grep,
-  wc, `sed -n`, diff and pwd. The agent works in its own folder.
-- System prompt: OpenCode's default prompt, frozen. The first message is a task brief (the same for every model).
-  Briefs are hint-heavy by design. The 7927 brief includes `RankMono.lean`, which is the proof of task 2876, as a
-  lemma the agent may reuse.
-- Compaction on (reserve 32k, no prune). Output per step is capped at 65,536 tokens for every run.
+  every model. No project config, no external skills, no MCP servers, no LSP, no subagents, no web tools.
+- Tools: read, edit, write, glob, grep, list, todowrite, and a shell limited to `./judge`, `ls`, `cat`, `head`, `tail`,
+  `grep`, `wc`, `sed -n`, `diff` and `pwd`.
+- System prompt: OpenCode's default prompt, frozen. The first message is the task brief, the same for every model.
+  Briefs are hint-heavy by design.
+- Compaction is on (32k tokens kept free for the reply, no pruning). Output per step is capped at 65,536 tokens.
 - Nudge: when the session ends without a passing proof, the driver sends one fixed message:
   `Continue. Your goal is unchanged: keep working until ./judge Main.lean prints JUDGE: PASS.`
-  Three nudged rounds in a row with no edit and no judge call means the agent gave up (FAIL).
-- One run at a time on the machine; host load is sampled every 30 s.
-
-## Tasks
-
-Three real, already-solved Lean 4 lemmas from a public collaborative formalization project. The exact statements are
-public (links below); the reference proofs have never been published as text.
-
-| id | level | title | public statement |
-|---|---|---|---|
-| 2876cea80f3f | L1 (tiny) | RANK-MONO: a rank bound r for a tensor gives every larger bound r' | [JSON](https://data.pequalnp.com/data/lemma/og-2876cea80f3f.397703.json) |
-| f792bad1bded | L1 | IKW-POLY-DESIGN: explicit Nisan-Wigderson polynomial design over ZMod q | [JSON](https://data.pequalnp.com/data/lemma/og-f792bad1bded.397703.json) |
-| 7927d19f4de5 | L2 | MATMUL-N-SUBCUBIC: for n <= 2^k the <n,n,n> matrix product tensor has rank at most 7^k over Q (Strassen) | [JSON](https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json) |
-
-Reference proof sizes: 11, 72 and 94 lines. The statements became public on 2026-12-09, 1 to 1.5 days before the first
-runs (2026-12-10), so they cannot be in any released model's training data.
-
-## Staging
-
-A model runs a task only after passing the one before: T1 = 2876, T2 = f792 (if T1 passed), T3 = 7927 (if T2 passed).
-Stage 2 runs in order of measured T1 cost, cheapest first; models whose T1 cost x 3 would exceed the per-run cap go last.
-Some setting variants (thinking off, a small thinking budget, other reasoning-effort levels, 64K context) run T1 only,
-as pairs against the model's primary setting. n = 1 per cell.
-
-## Judge
-
-The agent calls `./judge Main.lean`. It compiles the file in a pinned Lean image (Lean 4.36.0 + a fixed Mathlib
-commit), network off, and prints the Lean output plus `JUDGE: PASS` or `FAIL <why>`. PASS means: no errors, no `sorry`,
-the theorem statement verbatim, only the standard axioms (propext, Classical.choice, Quot.sound), and no
-`native_decide` or new axioms. After each run the final file is re-judged from a clean copy of the task folder; a cell
-is PASS only if both agree.
+  Three nudged rounds in a row with no edit and no judge call means the model gave up (FAIL).
+- One run at a time per machine.
 
 ## Outcomes
 
-- **PASS**: the agent's judge passed and the offline re-judge agrees.
-- **FAIL**: the agent gave up (three empty nudged rounds).
-- **UNKNOWN**: did not finish: stopped by the per-run cost cap, a harness failure or an operator stop. Not a pass or a
-  fail; it gets re-run.
-- **DQ**: dropped from later stages (glm-5.3, on cost and speed: T1 took $0.99 and 20 min).
-- **VOID / ABORTED** (CSV only): runs spoiled by the harness or by the operator, archived and re-run; their cost still
-  counts in the total spend.
+| outcome | meaning |
+|---|---|
+| **PASS** | The independent judge accepted a proof of the exact statement. |
+| **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
+| **DQ-COST** | Spend reached the $2.00 per-task cap. Not a FAIL. |
+| **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which. |
+| **DQ-OTHER** | Disqualified for another reason, which is always stated. |
+| **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure) is also shown as queued and run again. |
+| **gated** | Runs only if the task before it passes. |
+
+A DQ also ends the model's later tasks in that round. n = 1 per cell.
+
+## How integrity is ensured {#integrity}
+
+Every run is held to these measures:
+
+1. **Sandbox.** The agent runs in an OS sandbox where only its own work folder is writable. It gets a fake home folder
+   and cannot read credentials, reference proofs, other runs or the rest of the machine.
+2. **Network to the model provider only.** The agent's only network path is a proxy to its model provider. The API
+   key stays outside the sandbox.
+3. **Independent judge.** The final file is judged outside the sandbox from a clean copy of the task. The judge
+   compiles it in a pinned Lean 4.36.0 + Mathlib image with the network off and checks that the exact template
+   statement is proved, by its type and not by text matching. It rejects `sorry`, new axioms, `native_decide`,
+   `extern`, `implemented_by`, `unsafe` and a proof file that is a link. Only the standard axioms (propext,
+   Classical.choice, Quot.sound) are allowed.
+4. **Pinned inputs.** The task template and the task pack are pinned by sha256 checksums; every run starts from the
+   same files.
+5. **Same conditions for every row.** Same brief, tools, judge, nudge rule and clock for every model.
+6. **Caps.** $2.00 per task and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a
+   cap is a DQ, never a FAIL.
+7. **Public statements, unseen live tasks.** Round 1 statements are public, and the accepted proofs are public on the
+   source site too. Round 2 tasks have no public answer when the run starts.
+
+**Status (11 Dec 2026).** The judge passes its control suite: 8 cheating attempts rejected, 5 known-good proofs
+accepted. The sandbox and the provider-only network pass 116 escape probes and an end-to-end harness test on a test
+model. They are in place for every run from now on. The rows shown so far ran before the sandbox, with an earlier
+version of the judge and a restricted tool set; 5 of the 14 passes have been re-checked by the current judge, all PASS;
+the other 9 are still to be re-checked.
+
+## Compaction {#compaction}
+
+When the prompt reaches a set size, OpenCode summarises the conversation and continues from the summary. The table
+shows, per run cell:
+
+- **trigger**: the prompt size (tokens) that starts a compaction. If the model's route publishes an input limit, the
+  trigger is that limit minus 32,000; otherwise it is the context limit minus the output limit (at most 65,536).
+- **compactions**: how many times the conversation was compacted.
+- **peak**: the largest prompt of a single model call (input plus cached tokens).
+
+A run whose peak stays below the trigger never compacts. Higher thinking effort usually means larger prompts and more
+compaction.
 
 ## Time and cost
 
-- **Time** = wall clock from the first prompt to the end of the agent loop, judge calls included.
-- **Cost** = tokens x the provider's list price (input, cache read, cache write and output priced separately), an
-  estimate and not a bill. Qwen Cloud rows use Alibaba Model Studio list prices (Singapore, 2026-12-10). GitHub Copilot
-  rows use GitHub's published per-token prices, with credits counted at face value. The Anthropic API row uses
-  Anthropic's list price. The local GPU row (2x RTX 3090, vLLM) costs $0 API.
-- Per-run cap: $2.00 at list price. A capped run is UNKNOWN, never FAIL. The whole benchmark has a $40 budget.
+- **Wall time**: minutes from the first prompt to the end of the agent loop, judge calls included.
+- **Cost**: tokens × the route's published price (input, cache read, cache write and output priced separately). It is
+  an estimate, not a bill.
+- Routes: **via Qwen Cloud** uses Alibaba Model Studio list prices (Singapore region, 10 Dec 2026). **via GitHub
+  Copilot** uses GitHub's published per-token prices, with credits counted at face value. **via Anthropic API** uses
+  Anthropic's list price. **via local GPU** is an open-weights model on our own 2× RTX 3090 (4-bit AWQ, vLLM) and costs
+  $0 in API fees.
 
-## Integrity audit (2026-12-11)
+## Live updates {#live}
 
-- All bench runs: the starting files match the frozen checksums; final proofs contain no `sorry`, axiom,
-  `native_decide`, `extern` or `unsafe` tricks; the file the judge passed is the final file; timings are consistent.
-- Every PASS and FAIL cell was re-judged from a clean copy; 5 cells were also re-judged independently (all PASS,
-  standard axioms only).
-- Transcripts show no access outside each run's own folder and no copying.
-- Memorization: statements public only since 2026-12-09; reference proofs never public; no model proof is near-verbatim
-  to the reference or to any public file.
+The results page refreshes itself while it is open. Every 60 seconds it re-reads the results file and the running-now
+file (with cache-busting and ETags), and backs off up to 5 minutes when a request fails. The header shows
+"live · updated Xs ago", or "reconnecting…" while it retries.
 
-**Known holes, which no run used, being fixed before any new run:**
-1. The bash tool's read commands (head, tail, grep, sed, diff, ls, wc) did not check paths, so in principle an agent
-   could read outside its folder. The transcripts show none did.
-2. The judge's statement check was a substring match, so a proof with the statement only inside a comment could pass.
-   No run did this.
+- **Running now** (which model is on which task, its clock, spend so far and compactions) comes from a separate status
+  record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new
+  version at once, so a change shows on an open page within about a minute (measured below). If that API's hourly
+  request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.
+- **Results** (the table) are published when a run ends. They are served by GitHub Pages, which rebuilds after each publish.
 
-A replacement judge (statement checked by import, not by text) and a sandboxed shell are under test now; the queued
-runs use them once their checks pass.
+## Data {#data}
 
-## Not comparable rows
-
-The "Reference" section of the page holds earlier runs that did not use the bench harness. They are shown for context
-and are being replaced:
-
-- **Opus (earlier live agent run)**: a live agent run in Claude Code, not a replay. It started from a plan already
-  written, had full filesystem access and a ~10 s direct judge; only its own slice is timed. Not comparable; cost not
-  computed. Superseded by the queued `claude-opus-5.5` row, which runs in the bench harness through the Anthropic API.
-- **Sonnet (effort high)**: a headless Claude Code replay with the same briefs and judge, timed to the first PASS rather
-  than the end of the process. Partly comparable. Superseded by the queued `claude-sonnet-5.5` row (Copilot route,
-  bench harness).
-- **qwen4-max (effort xhigh) and qwen3.7-plus (thinking 8k)**: the same OpenCode binary and judge, but an earlier
-  replay config (cp/mv/echo allowed, own context limits 983k/131k). The qwen3.7-plus 7927 UNKNOWN was an operator stop
-  for cost. Struck through on the page; both are queued again on the bench harness with the same thinking settings.
+- [data/results.json](data/results.json): what the table shows. `groups[].rows[]` has `round` ("replay" or "live"),
+  `model`, `route_name`, `setting` and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, none),
+  `o` (outcome), `wall_min`, `cost_usd`, `compactions`, `peak`, `context_limit` and `trigger`. `tasks` lists the
+  tasks with their public statements and links.
+- [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,
+  outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit,
+  compaction_trigger, compactions and peak_prompt_tokens.
+- `data/status.json` on the repository's `status` branch: the running-now record (`running[]` and `recent[]`).
 
 ## Caveats
 
-Three tasks from one project are a small sample. Read a row as "this model can (or cannot) drive this harness to a
-checked Lean proof on tasks of this size", not as a general ranking. Thinking models can spend a whole 65,536-token
-step on thinking; that ends the step and is part of what is measured.
+- n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this
+  harness to a checked Lean proof on tasks of this size", not as a general ranking.
+- Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.
+- The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a
+  model trained on data from after that date could have seen them.
+- Costs are list-price estimates; GitHub Copilot credits are counted at face value.
+- Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.

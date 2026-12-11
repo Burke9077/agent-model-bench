@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Method &amp; caveats · Agent Model Bench</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cheap-to-frontier LLM coding agents on real Lean 4 proof tasks in one frozen agent harness: pass/fail, wall time, cost.">
+<meta property="og:title" content="Method &amp; caveats · Agent Model Bench">
+<meta property="og:description" content="Cheap-to-frontier LLM coding agents on real Lean 4 proof tasks in one frozen agent harness: pass/fail, wall time, cost.">
+<meta property="og:image" content="https://burke9077.github.io/agent-model-bench/results.png">
+<meta property="og:url" content="https://burke9077.github.io/agent-model-bench/METHOD.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css?v=484ea47817">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-page="method" data-generated="2026-12-11T01:24:10Z">
+<header class="top"><div class="bar">
+<a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
+<nav aria-label="Pages"><a href="./">Results</a><a href="METHOD.html" class="cur" aria-current="page">Method &amp; caveats</a></nav>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T01:24:10Z">2026-12-11 01:24Z</time></span>
+</div></header>
+<main class="wrap">
+<section id="running" class="running" aria-label="Running now" hidden></section>
+<article class="doc">
+<h1 id="method-and-caveats">Method and caveats</h1>
+<p>Agent Model Bench compares LLMs, from cheap to frontier, as the model behind one coding agent working on Lean 4 proof tasks. Every model gets the same agent harness, the same brief, the same tools, the same judge and the same clock. A cell records whether the agent produced a checked proof, how long it took and what it cost.</p>
+<h2 id="rounds">Rounds</h2>
+<p><b>Round 1: replay (in progress).</b> Every model gets the same already-solved tasks, gated in order: T1 (level L1), then T2 (L1) if T1 passed, then T3 (L2) if T2 passed. All runs stay inside the cost and time caps below. Some extra settings of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) run T1 only, next to the model's main setting. Every row in the results table has <code>&quot;round&quot;: &quot;replay&quot;</code>.</p>
+<p><b>Round 2: live tasks (planned, after Round 1).</b> Models that qualify on L1 and are good value get one real, open L1 task from the board. Cost-effective models that also pass the L2 replay task get an L2 task too. Each run records cost, wall time and outcome under the same caps. If a model fails, the task goes to a model already known to handle that level, and the run is recorded as FAIL. Live tasks are unseen: no public answer exists when the run starts. Round 2 rows will carry <code>&quot;round&quot;: &quot;live&quot;</code>.</p>
+<p><b>Later.</b> More rounds may follow, for example more tasks per level or repeated runs per cell.</p>
+<h2 id="tasks">Tasks</h2>
+<p>Round 1 uses real, already-solved Lean 4 lemmas from a public collaborative formalization project. Each statement is public, and each task links to its public page and data record. The agent gets the statement and a brief; it never gets a reference proof.</p>
+<h3 id="t1">T1 RANK-MONO (level L1)</h3>
+<p>If a 3-tensor over ℚ has rank at most r, it has rank at most any r′ ≥ r. A small bookkeeping lemma.</p>
+<pre>∀ (a b c r r&#x27; : ℕ) (T : PEqualNP.TensorRank.Tensor3 ℚ a b c), PEqualNP.TensorRank.HasRankLE T r → r ≤ r&#x27; → PEqualNP.TensorRank.HasRankLE T r&#x27;</pre>
+<p>Statement public since 2026-12-09: <a href="https://opengoat.com/pnp/lemmas/og-2876cea80f3f">statement page ↗</a>, <a href="https://data.pequalnp.com/data/lemma/og-2876cea80f3f.397703.json">statement record (JSON) ↗</a>.</p>
+<h3 id="t2">T2 IKW-POLY-DESIGN (level L1)</h3>
+<p>Graphs of low-degree polynomials over ZMod q form a Nisan–Wigderson design: q^(a+1) sets of size l whose pairwise overlaps are at most a.</p>
+<pre>∀ (q a l : ℕ), Nat.Prime q → l ≤ q → let S : (Fin (a + 1) → ZMod q) → Finset (Fin l × ZMod q) := fun c =&gt; Finset.univ.image (fun x : Fin l =&gt; (x, Finset.univ.sum (fun k : Fin (a + 1) =&gt; c k * (x.val : ZMod q) ^ k.val))); (∀ c, (S c).card = l) ∧ (∀ c1 c2, c1 ≠ c2 → (S c1 ∩ S c2).card ≤ a)</pre>
+<p>Statement public since 2026-12-09: <a href="https://opengoat.com/pnp/lemmas/og-f792bad1bded">statement page ↗</a>, <a href="https://data.pequalnp.com/data/lemma/og-f792bad1bded.397703.json">statement record (JSON) ↗</a>.</p>
+<h3 id="t3">T3 MATMUL-N-SUBCUBIC (level L2)</h3>
+<p>Strassen-style bound: for n ≤ 2^k, the n×n matrix multiplication tensor has rank at most 7^k over ℚ.</p>
+<pre>∀ (n k : ℕ), n ≤ 2 ^ k → PEqualNP.TensorRank.HasRankLE (fun (x : Fin (n * n)) (y : Fin (n * n)) (z : Fin (n * n)) =&gt; if (finProdFinEquiv.symm x).2 = (finProdFinEquiv.symm y).1 ∧ (finProdFinEquiv.symm y).2 = (finProdFinEquiv.symm z).1 ∧ (finProdFinEquiv.symm z).2 = (finProdFinEquiv.symm x).1 then (1 : ℚ) else 0) (7 ^ k)</pre>
+<p>Statement public since 2026-12-09: <a href="https://opengoat.com/pnp/lemmas/og-7927d19f4de5">statement page ↗</a>, <a href="https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json">statement record (JSON) ↗</a>.</p>
+<h2 id="harness">Harness</h2>
+<ul><li>Agent: OpenCode 1.18.30, headless (<code>opencode run --format json</code>), one fresh session per task, one frozen config for every model. No project config, no external skills, no MCP servers, no LSP, no subagents, no web tools.</li><li>Tools: read, edit, write, glob, grep, list, todowrite, and a shell limited to <code>./judge</code>, <code>ls</code>, <code>cat</code>, <code>head</code>, <code>tail</code>, <code>grep</code>, <code>wc</code>, <code>sed -n</code>, <code>diff</code> and <code>pwd</code>.</li><li>System prompt: OpenCode's default prompt, frozen. The first message is the task brief, the same for every model. Briefs are hint-heavy by design.</li><li>Compaction is on (32k tokens kept free for the reply, no pruning). Output per step is capped at 65,536 tokens.</li><li>Nudge: when the session ends without a passing proof, the driver sends one fixed message: <code>Continue. Your goal is unchanged: keep working until ./judge Main.lean prints JUDGE: PASS.</code> Three nudged rounds in a row with no edit and no judge call means the model gave up (FAIL).</li><li>One run at a time per machine.</li></ul>
+<h2 id="outcomes">Outcomes</h2>
+<table class="md"><thead><tr><th>outcome</th><th>meaning</th></tr></thead><tbody><tr><td><b>PASS</b></td><td>The independent judge accepted a proof of the exact statement.</td></tr><tr><td><b>FAIL</b></td><td>The model gave up: three nudges in a row with no edit and no judge call.</td></tr><tr><td><b>DQ-COST</b></td><td>Spend reached the $2.00 per-task cap. Not a FAIL.</td></tr><tr><td><b>DQ-TIME</b></td><td>Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which.</td></tr><tr><td><b>DQ-OTHER</b></td><td>Disqualified for another reason, which is always stated.</td></tr><tr><td><b>queued</b></td><td>Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure) is also shown as queued and run again.</td></tr><tr><td><b>gated</b></td><td>Runs only if the task before it passes.</td></tr></tbody></table>
+<p>A DQ also ends the model's later tasks in that round. n = 1 per cell.</p>
+<h2 id="integrity">How integrity is ensured</h2>
+<p>Every run is held to these measures:</p>
+<ol><li><b>Sandbox.</b> The agent runs in an OS sandbox where only its own work folder is writable. It gets a fake home folder and cannot read credentials, reference proofs, other runs or the rest of the machine.</li><li><b>Network to the model provider only.</b> The agent's only network path is a proxy to its model provider. The API key stays outside the sandbox.</li><li><b>Independent judge.</b> The final file is judged outside the sandbox from a clean copy of the task. The judge compiles it in a pinned Lean 4.36.0 + Mathlib image with the network off and checks that the exact template statement is proved, by its type and not by text matching. It rejects <code>sorry</code>, new axioms, <code>native_decide</code>, <code>extern</code>, <code>implemented_by</code>, <code>unsafe</code> and a proof file that is a link. Only the standard axioms (propext, Classical.choice, Quot.sound) are allowed.</li><li><b>Pinned inputs.</b> The task template and the task pack are pinned by sha256 checksums; every run starts from the same files.</li><li><b>Same conditions for every row.</b> Same brief, tools, judge, nudge rule and clock for every model.</li><li><b>Caps.</b> $2.00 per task and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a cap is a DQ, never a FAIL.</li><li><b>Public statements, unseen live tasks.</b> Round 1 statements are public, and the accepted proofs are public on the source site too. Round 2 tasks have no public answer when the run starts.</li></ol>
+<p><b>Status (11 Dec 2026).</b> The judge passes its control suite: 8 cheating attempts rejected, 5 known-good proofs accepted. The sandbox and the provider-only network pass 116 escape probes and an end-to-end harness test on a test model. They are in place for every run from now on. The rows shown so far ran before the sandbox, with an earlier version of the judge and a restricted tool set; 5 of the 14 passes have been re-checked by the current judge, all PASS; the other 9 are still to be re-checked.</p>
+<h2 id="compaction">Compaction</h2>
+<p>When the prompt reaches a set size, OpenCode summarises the conversation and continues from the summary. The table shows, per run cell:</p>
+<ul><li><b>trigger</b>: the prompt size (tokens) that starts a compaction. If the model's route publishes an input limit, the trigger is that limit minus 32,000; otherwise it is the context limit minus the output limit (at most 65,536).</li><li><b>compactions</b>: how many times the conversation was compacted.</li><li><b>peak</b>: the largest prompt of a single model call (input plus cached tokens).</li></ul>
+<p>A run whose peak stays below the trigger never compacts. Higher thinking effort usually means larger prompts and more compaction.</p>
+<h2 id="time-and-cost">Time and cost</h2>
+<ul><li><b>Wall time</b>: minutes from the first prompt to the end of the agent loop, judge calls included.</li><li><b>Cost</b>: tokens × the route's published price (input, cache read, cache write and output priced separately). It is an estimate, not a bill.</li><li>Routes: <b>via Qwen Cloud</b> uses Alibaba Model Studio list prices (Singapore region, 10 Dec 2026). <b>via GitHub Copilot</b> uses GitHub's published per-token prices, with credits counted at face value. <b>via Anthropic API</b> uses Anthropic's list price. <b>via local GPU</b> is an open-weights model on our own 2× RTX 3090 (4-bit AWQ, vLLM) and costs $0 in API fees.</li></ul>
+<h2 id="live">Live updates</h2>
+<p>The results page refreshes itself while it is open. Every 60 seconds it re-reads the results file and the running-now file (with cache-busting and ETags), and backs off up to 5 minutes when a request fails. The header shows "live · updated Xs ago", or "reconnecting…" while it retries.</p>
+<ul><li><b>Running now</b> (which model is on which task, its clock, spend so far and compactions) comes from a separate status record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new version at once, so a change shows on an open page within about a minute (measured below). If that API's hourly request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.</li><li><b>Results</b> (the table) are published when a run ends. They are served by GitHub Pages, which rebuilds after each publish.</li></ul>
+<h2 id="data">Data</h2>
+<ul><li><a href="data/results.json">data/results.json</a>: what the table shows. <code>groups[].rows[]</code> has <code>round</code> ("replay" or "live"), <code>model</code>, <code>route_name</code>, <code>setting</code> and <code>cells[]</code>; each cell has <code>task</code>, <code>state</code> (pass, fail, dq, queued, gated, none), <code>o</code> (outcome), <code>wall_min</code>, <code>cost_usd</code>, <code>compactions</code>, <code>peak</code>, <code>context_limit</code> and <code>trigger</code>. <code>tasks</code> lists the tasks with their public statements and links.</li><li><a href="data/results.csv">data/results.csv</a>: one line per scored run, with columns model, setting, route, harness, task, outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit, compaction_trigger, compactions and peak_prompt_tokens.</li><li><code>data/status.json</code> on the repository's <code>status</code> branch: the running-now record (<code>running[]</code> and <code>recent[]</code>).</li></ul>
+<h2 id="caveats">Caveats</h2>
+<ul><li>n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this harness to a checked Lean proof on tasks of this size", not as a general ranking.</li><li>Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.</li><li>The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a model trained on data from after that date could have seen them.</li><li>Costs are list-price estimates; GitHub Copilot credits are counted at face value.</li><li>Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.</li></ul>
+</article>
+</main>
+<footer class="foot"><div class="bar">
+<span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
+<span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
+<span>n = 1 per cell; costs are list-price estimates</span>
+<span>Generated <time datetime="2026-12-11T01:24:10Z">2026-12-11 01:24Z</time></span>
+</div></footer>
+<script src="live.js?v=484ea47817" defer></script>
+</body></html>

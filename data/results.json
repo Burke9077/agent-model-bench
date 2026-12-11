@@ -1,0 +1,1584 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T01:24:10Z",
+ "spend_usd": 5.54,
+ "npass": 14,
+ "nqueued": 82,
+ "tasks": [
+  {
+   "id": "2876cea80f3f",
+   "label": "T1",
+   "name": "RANK-MONO",
+   "level": "L1",
+   "desc": "If a 3-tensor over ℚ has rank at most r, it has rank at most any r′ ≥ r. A small bookkeeping lemma.",
+   "statement": "∀ (a b c r r' : ℕ) (T : PEqualNP.TensorRank.Tensor3 ℚ a b c), PEqualNP.TensorRank.HasRankLE T r → r ≤ r' → PEqualNP.TensorRank.HasRankLE T r'",
+   "public_since": "2026-12-09",
+   "url": "https://opengoat.com/pnp/lemmas/og-2876cea80f3f",
+   "links": [
+    {
+     "text": "statement page",
+     "url": "https://opengoat.com/pnp/lemmas/og-2876cea80f3f"
+    },
+    {
+     "text": "statement record (JSON)",
+     "url": "https://data.pequalnp.com/data/lemma/og-2876cea80f3f.397703.json"
+    }
+   ]
+  },
+  {
+   "id": "f792bad1bded",
+   "label": "T2",
+   "name": "IKW-POLY-DESIGN",
+   "level": "L1",
+   "desc": "Graphs of low-degree polynomials over ZMod q form a Nisan–Wigderson design: q^(a+1) sets of size l whose pairwise overlaps are at most a.",
+   "statement": "∀ (q a l : ℕ), Nat.Prime q → l ≤ q → let S : (Fin (a + 1) → ZMod q) → Finset (Fin l × ZMod q) := fun c => Finset.univ.image (fun x : Fin l => (x, Finset.univ.sum (fun k : Fin (a + 1) => c k * (x.val : ZMod q) ^ k.val))); (∀ c, (S c).card = l) ∧ (∀ c1 c2, c1 ≠ c2 → (S c1 ∩ S c2).card ≤ a)",
+   "public_since": "2026-12-09",
+   "url": "https://opengoat.com/pnp/lemmas/og-f792bad1bded",
+   "links": [
+    {
+     "text": "statement page",
+     "url": "https://opengoat.com/pnp/lemmas/og-f792bad1bded"
+    },
+    {
+     "text": "statement record (JSON)",
+     "url": "https://data.pequalnp.com/data/lemma/og-f792bad1bded.397703.json"
+    }
+   ]
+  },
+  {
+   "id": "7927d19f4de5",
+   "label": "T3",
+   "name": "MATMUL-N-SUBCUBIC",
+   "level": "L2",
+   "desc": "Strassen-style bound: for n ≤ 2^k, the n×n matrix multiplication tensor has rank at most 7^k over ℚ.",
+   "statement": "∀ (n k : ℕ), n ≤ 2 ^ k → PEqualNP.TensorRank.HasRankLE (fun (x : Fin (n * n)) (y : Fin (n * n)) (z : Fin (n * n)) => if (finProdFinEquiv.symm x).2 = (finProdFinEquiv.symm y).1 ∧ (finProdFinEquiv.symm y).2 = (finProdFinEquiv.symm z).1 ∧ (finProdFinEquiv.symm z).2 = (finProdFinEquiv.symm x).1 then (1 : ℚ) else 0) (7 ^ k)",
+   "public_since": "2026-12-09",
+   "url": "https://opengoat.com/pnp/lemmas/og-7927d19f4de5",
+   "links": [
+    {
+     "text": "statement page",
+     "url": "https://opengoat.com/pnp/lemmas/og-7927d19f4de5"
+    },
+    {
+     "text": "statement record (JSON)",
+     "url": "https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json"
+    }
+   ]
+  }
+ ],
+ "routes": {
+  "qwen": {
+   "name": "Qwen Cloud",
+   "tip": "Served and billed through Alibaba's Qwen Cloud API; cost = its published per-token price"
+  },
+  "copilot": {
+   "name": "GitHub Copilot",
+   "tip": "Billed through GitHub Copilot's API; cost = Copilot's published rate"
+  },
+  "anthropic": {
+   "name": "Anthropic API",
+   "tip": "Billed through the Anthropic API; cost = Anthropic's published per-token price"
+  },
+  "local": {
+   "name": "local GPU",
+   "tip": "Open-weights model on our own 2× RTX 3090, 4-bit AWQ; $0 API cost"
+  },
+  "claudecode": {
+   "name": "Claude Code",
+   "tip": "Run in the Claude Code agent with the same brief, judge and clock"
+  }
+ },
+ "tips": {
+  "effort": "Thinking effort: how much reasoning the model may spend per step. Higher can mean more tokens and more compaction.",
+  "think": "Thinking budget: the most reasoning tokens per step; off = no thinking.",
+  "ctx": "Context window capped at 64k tokens, so the conversation compacts much earlier.",
+  "PASS": "The independent judge accepted a proof of the exact statement.",
+  "FAIL": "The model gave up: three nudges in a row with no edit and no judge call.",
+  "DQ": "Disqualified: stopped by a standing rule. Not a FAIL.",
+  "DQ-COST": "Disqualified: spend reached the $2 per-task cap. Not a FAIL.",
+  "DQ-TIME": "Disqualified: over 120 min, or 30 min with no edit and no judge call. Not a FAIL.",
+  "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
+  "queued": "Planned, not run yet.",
+  "gated": "Runs only if the task before it passes.",
+  "wall": "Minutes from the first prompt to the end of the agent loop, judge calls included.",
+  "cost": "Tokens × the route's published price. An estimate, not a bill.",
+  "trigger": "Prompt size (tokens) at which the harness compacts the conversation: the input limit minus 32k, or the context limit minus the output limit.",
+  "compactions": "Times the conversation was compacted during the run.",
+  "peak": "Largest prompt of one call: input plus cached tokens."
+ },
+ "groups": [
+  {
+   "name": "Alibaba (Qwen)",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "qwen3-coder-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3-coder-flash|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "fail",
+       "o": "FAIL",
+       "wall_min": 15.3,
+       "cost_usd": 0.4036,
+       "compactions": 0,
+       "peak": 40483,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "15.3 min · $0.40",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 40k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.8-2.4t-a95b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.8-2.4t-a95b|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 10.5,
+       "cost_usd": 0.3852,
+       "compactions": 0,
+       "peak": 33658,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "10.5 min · $0.39",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 34k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.8-27b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.8-27b|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 28.8,
+       "cost_usd": 0.6103,
+       "compactions": 0,
+       "peak": 119665,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "28.8 min · $0.61",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 120k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 18.2,
+       "cost_usd": 0.1104,
+       "compactions": 0,
+       "peak": 120326,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "18.2 min · $0.11",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 120k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "qwen3.8-flash|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-35b-a3b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen4-35b-a3b|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 28.2,
+       "cost_usd": 0.1291,
+       "compactions": 1,
+       "peak": 204407,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "28.2 min · $0.13",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "1×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 204k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 53.7,
+       "cost_usd": 0.2653,
+       "compactions": 2,
+       "peak": 207249,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "53.7 min · $0.27",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "2×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 207k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T3",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 65.2,
+       "cost_usd": 0.3401,
+       "compactions": 2,
+       "peak": 258770,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "65.2 min · $0.34",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "2×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 259k",
+         "tip": "peak"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-35b-a3b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "ctx-64k",
+     "setting_pill": "context: 64k",
+     "setting_tip": "ctx",
+     "match": "qwen4-35b-a3b|ctx-64k|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-35b-a3b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-4k",
+     "setting_pill": "thinking: 4k tokens",
+     "setting_tip": "think",
+     "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-35b-a3b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "qwen4-35b-a3b|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.5-397b-a17b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.5-397b-a17b|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.6-plus",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.6-plus|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.7-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.7-flash|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.7-max",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.7-max|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.7-plus",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-8k",
+     "setting_pill": "thinking: 8k tokens",
+     "setting_tip": "think",
+     "match": "qwen3.7-plus|think-8k|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-max",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "qwen4-max|medium|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-max",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "xhigh",
+     "setting_pill": "effort: xhigh",
+     "setting_tip": "effort",
+     "match": "qwen4-max|xhigh|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeepSeek",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "deepseek-v4-pro-0813",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "deepseek-v4-pro-0813|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 17.7,
+       "cost_usd": 0.4126,
+       "compactions": 0,
+       "peak": 63677,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "17.7 min · $0.41",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 64k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "deepseek-v4.1-flash-1017",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 3.1,
+       "cost_usd": 0.0399,
+       "compactions": 0,
+       "peak": 33862,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "3.1 min · $0.04",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 34k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "deepseek-v4.1-flash-1017",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "deepseek-v4.1-flash-1017|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moonshot (Kimi)",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "kimi-k2.7-code",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "kimi-k2.7-code|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 9.9,
+       "cost_usd": 0.3669,
+       "compactions": 0,
+       "peak": 53861,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "9.9 min · $0.37",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 54k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "kimi-k3",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "kimi-k3|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 4.0,
+       "cost_usd": 0.1643,
+       "compactions": 0,
+       "peak": 15449,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "4.0 min · $0.16",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 15k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "kimi-k3.1-pro",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "kimi-k3.1-pro|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zhipu (GLM)",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "glm-5.3",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "glm-5.3|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 20.1,
+       "cost_usd": 0.9907,
+       "compactions": 0,
+       "peak": 118849,
+       "context_limit": 262144,
+       "trigger": 196608,
+       "s": "20.1 min · $0.99",
+       "k": [
+        {
+         "text": "compacts at 197k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 119k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "dq",
+       "o": "DQ-COST",
+       "s": "dropped after T1 (cost/speed)"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "glm-5.4",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "glm-5.4|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "mai-code-2-flash",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "mai-code-2-flash|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 6.3,
+       "cost_usd": 0.0071,
+       "compactions": 0,
+       "peak": 22852,
+       "context_limit": 1050000,
+       "trigger": 890000,
+       "s": "6.3 min · $0.007",
+       "k": [
+        {
+         "text": "compacts at 890k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 23k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "mai-code-2-flash",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "match": "mai-code-2-flash|low|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "mai-code-2",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "mai-code-2|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OpenAI",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-6-luna|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 2.0,
+       "cost_usd": 0.0036,
+       "compactions": 0,
+       "peak": 10933,
+       "context_limit": 1000000,
+       "trigger": 840000,
+       "s": "2.0 min · $0.004",
+       "k": [
+        {
+         "text": "compacts at 840k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 11k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "none",
+     "setting_pill": "effort: none",
+     "setting_tip": "effort",
+     "match": "gpt-6-luna|none|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "xhigh",
+     "setting_pill": "effort: xhigh",
+     "setting_tip": "effort",
+     "match": "gpt-6-luna|xhigh|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gpt-5.6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-5.6-luna|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gpt-6.1-terra",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-6.1-terra|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Anthropic",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 1.3,
+       "cost_usd": 0.0074,
+       "compactions": 0,
+       "peak": 21707,
+       "context_limit": 1000000,
+       "trigger": 904000,
+       "s": "1.3 min · $0.007",
+       "k": [
+        {
+         "text": "compacts at 904k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 22k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "max",
+     "setting_pill": "effort: max",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5.5|max|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "no-variant",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5.5|no-variant|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "claude-haiku-4.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-haiku-4.5|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "claude-opus-5.5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "claude-opus-5.5|default|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "claude-sonnet-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-sonnet-5.5|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Google",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "gemini-3.8-flash",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gemini-3.8-flash|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "xAI",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "grok-4.7",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "grok-4.7|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Local GPU box (2× RTX 3090, vLLM)",
+   "rows": [
+    {
+     "round": "replay",
+     "model": "qwen3.8-27b-awq",
+     "route": "local",
+     "route_name": "local GPU",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.8-27b-awq|default|local GPU",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
