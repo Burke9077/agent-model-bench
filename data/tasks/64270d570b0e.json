@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T17:46:14Z",
+ "generated": "2026-12-11T17:47:08Z",
  "id": "64270d570b0e",
  "url": "https://opengoat.com/pnp/lemmas/og-64270d570b0e",
  "label": "L2 task #91",
@@ -14,7 +14,7 @@
  "stage": {
   "at": 1,
   "since": "2026-12-11T17:43:45Z",
-  "note": null
+  "note": "the backstop agent took over"
  },
  "plan": [
   {
@@ -124,12 +124,12 @@
    "setting_tip": null,
    "rung": 5,
    "role": "backstop",
-   "outcome": "RUNNING",
-   "cost_usd": 0.2834,
+   "outcome": "FAIL",
+   "cost_usd": 0.3945,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 3.3,
    "start": "2026-12-11T17:43:45Z",
-   "end": null,
+   "end": "2026-12-11T17:47:03Z",
    "harness_epoch": "e1",
    "passes": [
     {
@@ -138,14 +138,20 @@
      "end": "2026-12-11T17:45:48Z",
      "cost_usd": 0.2834,
      "judge": null
+    },
+    {
+     "n": 2,
+     "start": "2026-12-11T17:46:10Z",
+     "end": "2026-12-11T17:47:03Z",
+     "cost_usd": 0.111,
+     "judge": null
     }
    ],
    "activity": {
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0
-   },
-   "cost_so_far": 0.2834
+   }
   }
  ],
  "feeds": [
