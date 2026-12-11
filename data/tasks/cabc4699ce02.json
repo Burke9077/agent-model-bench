@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:13:05Z",
+ "generated": "2026-12-11T11:16:18Z",
  "id": "cabc4699ce02",
  "url": "https://opengoat.com/pnp/lemmas/og-cabc4699ce02",
  "label": "L2 task #29",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let H := fun (T : List P → Prop → Prop) => ({w : List Bool | ∃ (k : ℕ) (L : List P), w = E k L ∧ L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q) ∧ T L ((∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)) ∧ ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2)} : Language Bool); let A := H (fun L t => (∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q) ∧ t); let Z := H (fun L t => (∀ q : P, q ∉ L → O L (0,0) q) ∧ t); let M := fun (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ r ∉ L ∧ ¬ O L (0,0) r; let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let aligned := fun (axis : P → ℕ) (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ r ∉ L ∧ ¬ O L (0,0) q ∧ ¬ …",
  "taken": "2026-12-11T09:54:34Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "BACKSTOP",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": "2026-12-11T11:10:42Z"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -168,7 +167,7 @@
    "end": "2026-12-11T11:10:42Z",
    "harness_epoch": "e1",
    "handin": {
-    "result": "handed-in",
+    "result": "accepted",
     "at": "2026-12-11T11:10:42Z"
    },
    "passes": [

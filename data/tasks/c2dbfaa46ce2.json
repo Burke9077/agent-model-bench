@@ -1,0 +1,193 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T11:16:18Z",
+ "id": "c2dbfaa46ce2",
+ "url": "https://opengoat.com/pnp/lemmas/og-c2dbfaa46ce2",
+ "label": "L2 task #36",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (M E A B optY optN p q : ℕ), (96 * A < 95 * B → optY ≤ A * M + E → B * M ≤ optN + E → 191 * E < (95 * B - 96 * A) * M → 96 * optY < 95 * optN) ∧ (95 * p < 96 * q → optY ≤ 95 * M + E → 96 * M ≤ optN + E → (p + q) * E < (96 * q - 95 * p) * M → p * optY < q * optN)",
+ "taken": "2026-12-11T11:15:07Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T11:15:11Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "low",
+   "setting_pill": "effort: low",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "gpt-6.1-terra",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gpt-6.1-terra|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T11:15:11Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 10,
+    "edits": 3,
+    "reads": 5,
+    "shell": 1,
+    "judge_calls": 2,
+    "judge_pass": 0,
+    "judge_fail": 2,
+    "nudges": 0,
+    "ctx_now": 21878
+   },
+   "cost_so_far": 0.0483,
+   "last_event": "2026-12-11T11:16:16Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "gpt-6.1-terra",
+   "events": [
+    {
+     "t": 1796987711.6,
+     "k": "start"
+    },
+    {
+     "t": 1796987716.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 5284,
+     "usd": 0.0071,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796987719.5,
+     "k": "step",
+     "n": 2,
+     "ctx": 5472,
+     "usd": 0.0082,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1796987723.9,
+     "k": "step",
+     "n": 3,
+     "ctx": 19906,
+     "usd": 0.0279,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796987731.2,
+     "k": "step",
+     "n": 4,
+     "ctx": 20338,
+     "usd": 0.0311,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796987741.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 20526,
+     "usd": 0.0357,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796987748.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796987748.6,
+     "k": "step",
+     "n": 6,
+     "ctx": 20823,
+     "usd": 0.0373
+    },
+    {
+     "t": 1796987750.7,
+     "k": "step",
+     "n": 7,
+     "ctx": 20901,
+     "usd": 0.0389,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796987760.1,
+     "k": "step",
+     "n": 8,
+     "ctx": 21089,
+     "usd": 0.0438,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796987773.6,
+     "k": "step",
+     "n": 9,
+     "ctx": 21607,
+     "usd": 0.0461
+    },
+    {
+     "t": 1796987773.6,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796987776.7,
+     "k": "step",
+     "n": 10,
+     "ctx": 21878,
+     "usd": 0.0483,
+     "tools": {
+      "edit": 1
+     }
+    }
+   ]
+  }
+ ]
+}
