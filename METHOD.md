@@ -77,7 +77,7 @@ Limits as of 11 Dec 2026, 07:46 UTC:
 |---|---|---|---|---|---|---|
 | T1 | L1 | 27 (43) | 3.8 min, $0.080 | $2.27 (the $2.00 cap is lower) | 39 min | 126 min (spend up to $0.003) |
 | T2 | L1 | 17 (21) | 6.1 min, $0.207 | $2.67 (the $2.00 cap is lower) | 64 min | 208 min (spend up to $0.016) |
-| T3 | L2 | 13 (16) | 12.4 min, $0.231 | $2.66 (the $2.00 cap is lower) | 108 min | 321 min (spend up to $0.020) |
+| T3 | L2 | 13 (17) | 12.4 min, $0.231 | $2.64 (the $2.00 cap is lower) | 108 min | 318 min (spend up to $0.020) |
 | T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
