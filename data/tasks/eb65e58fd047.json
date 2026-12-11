@@ -1,0 +1,271 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T08:38:57Z",
+ "id": "eb65e58fd047",
+ "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
+ "label": "L2 task #21",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let N := fun (L : List P) (q : P) => (q.1+1,q.2) ∈ L ∧ (q.1,q.2+1) ∈ L ∧ (q.1-1,q.2) ∈ L ∧ (q.1,q.2-1) ∈ L; let A := fun (s : List ℕ) => 0 :: s.flatMap (fun i => [i-1,i,i+1]); let V := fun (L : List P) (q : P) => q.1 ∈ A (L.map Prod.fst) ∧ q.2 ∈ A (L.map Prod.snd); let J := fun (s : List ℕ) (a b : ℕ) => a ≠ b ∧ ∀ z ∈ s, ¬ (min a b < z ∧ z < max a b); let G := fun (L : List P) => Relation.ReflTransGen (fun a b : P => V L a ∧ V L b ∧ a ∉ L ∧ b ∉ L ∧ ((a.1=b.1 ∧ J (A (L.map Prod.snd)) a.2 b.2) ∨ (a.2=b.2 ∧ J (A (L.map Prod.fst)) a.1 b.1))); PEqualNP.Library.DecidableInPolyTime (fun x : List Bool => x) {w : List Bool | ∃ (k : ℕ) (L : List P), w = E k L ∧ ∀ q : P, V L q → q ∉ L → ¬ G L (0,0) q → N L q}",
+ "taken": "2026-12-11T08:35:23Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T08:38:54Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "FAIL",
+   "cost_usd": 0.0205,
+   "metered": true,
+   "wall_min": 3.0,
+   "start": "2026-12-11T08:35:26Z",
+   "end": "2026-12-11T08:38:24Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 55026,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 3,
+   "nudges": 5,
+   "load1_mean": 4.3,
+   "activity": {
+    "steps": 11,
+    "edits": 2,
+    "reads": 5,
+    "shell": 1,
+    "judge_calls": 3,
+    "judge_pass": 0,
+    "judge_fail": 3,
+    "nudges": 5,
+    "ctx_now": 55026
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:38:54Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:38:54Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796978126.6,
+     "k": "start"
+    },
+    {
+     "t": 1796978131.6,
+     "k": "step",
+     "n": 1,
+     "ctx": 9828,
+     "usd": 0.0014,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796978135.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 10545,
+     "usd": 0.002,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1796978192.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796978192.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 34758,
+     "usd": 0.0105,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796978197.4,
+     "k": "step",
+     "n": 4,
+     "ctx": 47300,
+     "usd": 0.0128
+    },
+    {
+     "t": 1796978200.6,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796978230.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796978230.9,
+     "k": "step",
+     "n": 5,
+     "ctx": 48243,
+     "usd": 0.0142,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796978234.4,
+     "k": "step",
+     "n": 6,
+     "ctx": 49910,
+     "usd": 0.0151
+    },
+    {
+     "t": 1796978236.7,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796978254.8,
+     "k": "step",
+     "n": 7,
+     "ctx": 50566,
+     "usd": 0.0173
+    },
+    {
+     "t": 1796978258.7,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796978284.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796978284.3,
+     "k": "step",
+     "n": 8,
+     "ctx": 53920,
+     "usd": 0.0183
+    },
+    {
+     "t": 1796978285.7,
+     "k": "step",
+     "n": 9,
+     "ctx": 54240,
+     "usd": 0.019
+    },
+    {
+     "t": 1796978288.7,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796978293.8,
+     "k": "step",
+     "n": 10,
+     "ctx": 54544,
+     "usd": 0.0197
+    },
+    {
+     "t": 1796978296.7,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1796978302.2,
+     "k": "step",
+     "n": 11,
+     "ctx": 55026,
+     "usd": 0.0205
+    },
+    {
+     "t": 1796978304.7,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796978334.6,
+     "k": "start"
+    }
+   ]
+  }
+ ]
+}
