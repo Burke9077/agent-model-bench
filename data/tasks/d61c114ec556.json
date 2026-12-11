@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T12:53:14Z",
+ "id": "d61c114ec556",
+ "url": "https://opengoat.com/pnp/lemmas/og-d61c114ec556",
+ "label": "L2 task #48",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (L : List ℕ), ((L ++ L).map (fun w => (1 + Polynomial.X ^ w : Polynomial ℕ))).prod = ((L.map (fun w => (1 + Polynomial.X ^ w : Polynomial ℕ))).prod ^ 2 : Polynomial ℕ)",
+ "taken": "2026-12-11T12:53:07Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T12:53:11Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T12:53:11Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "stronger",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T12:53:11Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796993591.1,
+     "k": "start"
+    }
+   ]
+  }
+ ]
+}
