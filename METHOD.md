@@ -38,6 +38,33 @@ finished or handed back. Live tasks are unseen: no public answer exists when the
 
 **Later.** More rounds may follow, for example more tasks per level or repeated runs per cell.
 
+### Time and cost limits per task {#time-limits}
+
+From 11 Dec 2026 (about 07:00 UTC) each Qualifier task has its own wall-time cap, replacing the single 120-minute cap.
+Strong models finish T1 in a few minutes for a few cents; a run still going long after that is not competitive, so it
+stops as DQ-TIME (never FAIL).
+
+**Rule.** Time cap = 10 × the median wall time of the passing runs on that task, rounded to the nearest 5 minutes, at
+least 30 minutes and never more than the earlier 120 minutes. The 30-minute no-progress rule (no change to the proof
+file and no judge call) stays the same on every task: the longest such gap in any passing run so far is 18 minutes.
+We checked the caps against every recorded pass, including the earlier runs from before the sandbox: none would have
+been cut. The closest is a T1 pass at 28.3 minutes (its first judge pass came at 26.0 minutes; a cap never stops a
+run after an in-run judge pass).
+
+| task | level | passes | median pass | slowest pass | time cap | cost cap | value cutoff |
+|---|---|---|---|---|---|---|---|
+| T1 | L1 | 27 | 3.0 min | 28.3 min | 30 min | $2.00 | $1.00 in a run; a T1 pass over $0.50 skips T2 and T3 |
+| T2 | L1 | 17 | 6.1 min | 45.6 min (53.7 before the sandbox) | 60 min | $2.00 | $1.00 in a run |
+| T3 | L2 | 12 | 9.5 min | 45.8 min (65.2 before the sandbox) | 95 min | $2.00 | $1.00 in a run |
+| T4 | L3 | 3 | 24.2 min | 32.3 min | 120 min | $6.00 | none |
+
+Pass counts and times are as of 11 Dec 2026, 06:45 UTC (wall time from the first prompt to the end of the agent
+loop). On T4, 10 × the median would be 242 minutes, so the 120-minute ceiling applies. The caps are fixed: they
+change only with a new published decision, not as more results come in. A run the operator stops by hand because it
+is too slow is also DQ-TIME, with the reason "operator stop". Runs already in progress at the change keep the
+120-minute cap in the harness; the operator stops any that run past their new cap by hand. The cost rules are unchanged. Round 2
+(Live) runs keep the 120-minute cap.
+
 ## Tasks {#tasks}
 
 Round 1 uses real, already-solved Lean 4 lemmas from a public collaborative formalization project. Each statement is
@@ -116,7 +143,7 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
 | **DQ-COST** | Out on cost: spend reached the per-task cap ($2.00; $6.00 on T4), or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
-| **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
+| **DQ-TIME** | Over the task's time cap (T1 30, T2 60, T3 95, T4 120 minutes; see [time limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC and on Live tasks), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
@@ -142,7 +169,8 @@ Every run is held to these measures:
 4. **Pinned inputs.** The task template and the task pack are pinned by sha256 checksums; every run starts from the
    same files.
 5. **Same conditions for every row.** Same brief, tools, judge, nudge rule and clock for every model.
-6. **Caps.** $2.00 per task ($6.00 on T4) and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a
+6. **Caps.** $2.00 per task ($6.00 on T4) and a time cap per task (30 to 120 minutes on the Qualifier,
+   120 on Live; 30 without progress), enforced by the harness; a run that hits a
    cap is a DQ, never a FAIL.
 7. **Public statements, unseen live tasks.** Round 1 statements are public, and the accepted proofs are public on the
    source site too. Round 2 tasks have no public answer when the run starts.
