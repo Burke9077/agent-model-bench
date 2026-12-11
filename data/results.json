@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:07:31Z",
+ "generated": "2026-12-11T07:10:13Z",
  "npass": 60,
- "nqueued": 42,
+ "nqueued": 38,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -195,6 +195,67 @@
      "nudge_sum": {
       "runs": 1,
       "total": 47,
+      "passes": 0,
+      "unprompted": 0
+     }
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.5-397b-a17b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.5-397b-a17b|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "dq",
+       "o": "DQ-COST",
+       "wall_min": 11.5,
+       "cost_usd": 1.0368,
+       "compactions": 0,
+       "peak": 45730,
+       "context_limit": 262144,
+       "trigger": 226048,
+       "nudges": 0,
+       "tip": "valuecut",
+       "s": "value cutoff: $1.00 spent · 11.5 min · $1.04",
+       "k": [
+        {
+         "text": "compacts at 226k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 46k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
       "passes": 0,
       "unprompted": 0
      }
@@ -1143,40 +1204,6 @@
       "passes": 3,
       "unprompted": 3
      }
-    },
-    {
-     "round": "replay",
-     "model": "qwen3.5-397b-a17b",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
-     "match": "qwen3.5-397b-a17b|default|Qwen Cloud",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T4",
-       "state": "gated",
-       "o": "queued",
-       "s": "if T3 passes"
-      }
-     ],
-     "nudge_sum": null
     },
     {
      "round": "replay",
