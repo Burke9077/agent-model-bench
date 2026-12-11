@@ -150,7 +150,8 @@
   var WHY = {stronger: 'picked as the cheapest model measured stronger than the failed one',
     'as-strong': 'no stronger model left: picked as the cheapest model measured as strong',
     'cheapest-different': 'picked as the cheapest model not yet tried on this task',
-    'strongest-in-cap': 'picked as the strongest measured model not yet tried that fits the cost cap'};
+    'strongest-in-cap': 'picked as the strongest measured model not yet tried that fits the cost cap',
+    learned: 'picked by a random draw weighted by past rescue results (models measured at least as strong as the failed one)'};
   function renderBanner() {
     var b = document.getElementById('pausebanner'); if (!b || !S || !S.flags) return;
     var t = [];
