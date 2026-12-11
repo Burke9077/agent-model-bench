@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:33:28Z",
+ "generated": "2026-12-11T11:39:26Z",
  "id": "21ced3213472",
  "url": "https://opengoat.com/pnp/lemmas/og-21ced3213472",
  "label": "L2 task #33",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:24:03Z",
+  "since": "2026-12-11T11:39:24Z",
   "note": null
  },
  "plan": [
@@ -86,27 +86,64 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.0754,
+   "metered": true,
+   "wall_min": 14.9,
+   "start": "2026-12-11T11:24:03Z",
+   "end": "2026-12-11T11:38:58Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 94002,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 4,
+   "load1_mean": 3.2,
+   "why": "stronger",
+   "activity": {
+    "steps": 8,
+    "edits": 0,
+    "reads": 1,
+    "shell": 3,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 4,
+    "ctx_now": 94002
+   }
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gemini-4-hydrogen|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T11:24:03Z",
+   "start": "2026-12-11T11:39:24Z",
    "end": null,
    "harness_epoch": "e1",
-   "why": "stronger",
+   "why": "strongest-in-cap",
    "activity": {
-    "steps": 6,
+    "steps": 0,
     "edits": 0,
-    "reads": 1,
-    "shell": 3,
+    "reads": 0,
+    "shell": 0,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
-    "nudges": 2,
-    "ctx_now": 63925
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.7258,
-   "last_event": "2026-12-11T11:32:28Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T11:39:24Z"
   }
  ],
  "feeds": [
@@ -302,6 +339,52 @@
      "n": 6,
      "ctx": 63925,
      "usd": 0.7258
+    },
+    {
+     "t": 1796988752.1,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796988946.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796988946.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 73536,
+     "usd": 0.9604
+    },
+    {
+     "t": 1796988993.6,
+     "k": "step",
+     "n": 8,
+     "ctx": 94002,
+     "usd": 1.0754
+    },
+    {
+     "t": 1796988996.2,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796989138.4,
+     "k": "end",
+     "o": "HOLD-CUT"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "gemini-4-hydrogen",
+   "events": [
+    {
+     "t": 1796989164.3,
+     "k": "start"
     }
    ]
   }
