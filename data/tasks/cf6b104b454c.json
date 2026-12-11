@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:24:07Z",
+ "generated": "2026-12-11T11:29:12Z",
  "id": "cf6b104b454c",
  "url": "https://opengoat.com/pnp/lemmas/og-cf6b104b454c",
  "label": "L2 task #34",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:17:55Z",
+  "since": "2026-12-11T11:29:07Z",
   "note": null
  },
  "plan": [
@@ -86,27 +86,64 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
+   "outcome": "FAIL",
+   "cost_usd": 1.0185,
+   "metered": true,
+   "wall_min": 10.8,
+   "start": "2026-12-11T11:17:55Z",
+   "end": "2026-12-11T11:28:42Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 86832,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 4,
+   "load1_mean": 5.1,
+   "why": "stronger",
+   "activity": {
+    "steps": 12,
+    "edits": 1,
+    "reads": 1,
+    "shell": 3,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 4,
+    "ctx_now": 86832
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "max",
+   "match": "claude-haiku-5.5|max|GitHub Copilot",
+   "setting_pill": "effort: max",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T11:17:55Z",
+   "start": "2026-12-11T11:29:07Z",
    "end": null,
    "harness_epoch": "e1",
-   "why": "stronger",
+   "why": "strongest-in-cap",
    "activity": {
-    "steps": 2,
+    "steps": 1,
     "edits": 0,
     "reads": 0,
-    "shell": 2,
+    "shell": 1,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 13658
+    "ctx_now": null
    },
-   "cost_so_far": 0.0367,
-   "last_event": "2026-12-11T11:18:01Z"
+   "cost_so_far": 0.0014,
+   "last_event": "2026-12-11T11:29:12Z"
   }
  ],
  "feeds": [
@@ -609,6 +646,136 @@
      "n": 2,
      "ctx": 13658,
      "usd": 0.0367,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796988329.1,
+     "k": "step",
+     "n": 3,
+     "ctx": 15954,
+     "usd": 0.5783
+    },
+    {
+     "t": 1796988332.2,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796988383.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 69498,
+     "usd": 0.7901
+    },
+    {
+     "t": 1796988385.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 75692,
+     "usd": 0.8135,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796988388.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 77146,
+     "usd": 0.8286,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796988396.8,
+     "k": "step",
+     "n": 7,
+     "ctx": 77930,
+     "usd": 0.8528,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796988417.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796988417.6,
+     "k": "step",
+     "n": 8,
+     "ctx": 79392,
+     "usd": 0.865
+    },
+    {
+     "t": 1796988421.8,
+     "k": "step",
+     "n": 9,
+     "ctx": 79517,
+     "usd": 0.8777
+    },
+    {
+     "t": 1796988424.3,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796988465.7,
+     "k": "step",
+     "n": 10,
+     "ctx": 80091,
+     "usd": 0.9331
+    },
+    {
+     "t": 1796988468.3,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796988485.6,
+     "k": "step",
+     "n": 11,
+     "ctx": 84872,
+     "usd": 0.97
+    },
+    {
+     "t": 1796988488.3,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796988519.0,
+     "k": "step",
+     "n": 12,
+     "ctx": 86832,
+     "usd": 1.0185
+    },
+    {
+     "t": 1796988522.3,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796988547.6,
+     "k": "start"
+    },
+    {
+     "t": 1796988552.0,
+     "k": "step",
+     "n": 1,
+     "usd": 0.0014,
      "tools": {
       "shell": 1
      }
