@@ -1,6 +1,6 @@
 task_label,task_id,level,settled,final,rung,role,model,route,setting,outcome,cost_usd,metered,wall_min,compactions,peak_context,context_limit,judge_calls,nudges,harness_epoch
 L2 task #4,12665e67c872,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.0226,True,2.5,0,57984,1000000,1,0,e1
-L2 task #14,133eceb7c106,2,,OPEN,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.3605,True,11.0,0,193462,1000000,7,0,e1
+L2 task #14,133eceb7c106,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.3605,True,11.0,0,193462,1000000,7,0,e1
 L2 task #2,1d23da95905b,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0019,True,0.6,0,15911,1000000,1,0,e1
 L2 task,2478c3b5c63d,2,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,,,,,,,e1
 L2 task #12,323dae5dc577,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0076,True,1.0,0,34710,1000000,1,0,e1

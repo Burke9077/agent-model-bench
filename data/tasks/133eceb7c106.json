@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:13:48Z",
+ "generated": "2026-12-11T08:13:59Z",
  "id": "133eceb7c106",
  "url": "https://opengoat.com/pnp/lemmas/og-133eceb7c106",
  "label": "L2 task #14",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let B : ℕ → List Bool := fun n => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E : ℕ → List (ℕ × ℕ) → List Bool := fun k L => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); ∃ f : List Bool → List Bool, PEqualNP.Library.ComputableInPolyTime id id f ∧ ∀ w k L, f w = E k L ↔ w = E k L ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2)",
  "taken": "2026-12-11T07:54:17Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 7,
    "nudges": 0,
    "load1_mean": 4.7,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 12,
     "edits": 11,
