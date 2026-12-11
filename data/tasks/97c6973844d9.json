@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:21:31Z",
+ "generated": "2026-12-11T08:22:12Z",
  "id": "97c6973844d9",
  "url": "https://opengoat.com/pnp/lemmas/og-97c6973844d9",
  "label": "L2 task #8",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:18:21Z",
-  "note": null
+  "since": "2026-12-11T08:22:04Z",
+  "note": "the backstop agent took over"
  },
  "plan": [
   {
@@ -40,37 +40,6 @@
   }
  ],
  "attempts": [
-  {
-   "model": "claude-opus-5-5",
-   "route": "anthropic",
-   "route_name": "Anthropic API",
-   "setting": "high",
-   "match": "claude-opus-5-5|high|Anthropic API",
-   "setting_pill": "effort: high",
-   "setting_tip": "effort",
-   "rung": null,
-   "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
-   "metered": true,
-   "wall_min": null,
-   "start": "2026-12-11T07:51:21Z",
-   "end": null,
-   "harness_epoch": "e1",
-   "activity": {
-    "steps": 5,
-    "edits": 0,
-    "reads": 4,
-    "shell": 2,
-    "judge_calls": 0,
-    "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": 42526
-   },
-   "cost_so_far": 1.5941,
-   "last_event": "2026-12-11T08:02:53Z"
-  },
   {
    "model": "claude-haiku-5-5",
    "route": "anthropic",
@@ -106,67 +75,45 @@
     "nudges": 6,
     "ctx_now": 61108
    }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-opus-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "DQ-TIME",
+   "cost_usd": 3.4058,
+   "metered": true,
+   "wall_min": 30.2,
+   "start": "2026-12-11T07:51:21Z",
+   "end": "2026-12-11T08:21:36Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 108161,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 0,
+   "nudges": 1,
+   "load1_mean": 5.8,
+   "activity": {
+    "steps": 8,
+    "edits": 1,
+    "reads": 4,
+    "shell": 2,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 1,
+    "ctx_now": 108161
+   }
   }
  ],
  "feeds": [
-  {
-   "rung": null,
-   "role": "first",
-   "model": "claude-opus-5-5",
-   "events": [
-    {
-     "t": 1796975482.0,
-     "k": "start"
-    },
-    {
-     "t": 1796975506.0,
-     "k": "step",
-     "n": 1,
-     "ctx": 10335,
-     "usd": 0.0978,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796975508.7,
-     "k": "step",
-     "n": 2,
-     "ctx": 18252,
-     "usd": 0.1443,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796975511.0,
-     "k": "step",
-     "n": 3,
-     "ctx": 18886,
-     "usd": 0.1551,
-     "tools": {
-      "read": 3
-     }
-    },
-    {
-     "t": 1796975512.7,
-     "k": "step",
-     "n": 4,
-     "ctx": 23601,
-     "usd": 0.184,
-     "tools": {
-      "read": 1
-     }
-    },
-    {
-     "t": 1796976173.9,
-     "k": "step",
-     "n": 5,
-     "ctx": 42526,
-     "usd": 1.5941
-    }
-   ]
-  },
   {
    "rung": 1,
    "role": "first",
@@ -335,6 +282,96 @@
      "t": 1796975456.7,
      "k": "end",
      "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "events": [
+    {
+     "t": 1796975482.0,
+     "k": "start"
+    },
+    {
+     "t": 1796975506.0,
+     "k": "step",
+     "n": 1,
+     "ctx": 10335,
+     "usd": 0.0772,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796975508.7,
+     "k": "step",
+     "n": 2,
+     "ctx": 18252,
+     "usd": 0.1139,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796975511.0,
+     "k": "step",
+     "n": 3,
+     "ctx": 18886,
+     "usd": 0.1225,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796975512.7,
+     "k": "step",
+     "n": 4,
+     "ctx": 23601,
+     "usd": 0.1453,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796976173.9,
+     "k": "step",
+     "n": 5,
+     "ctx": 42526,
+     "usd": 1.2589
+    },
+    {
+     "t": 1796976176.2,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796977294.0,
+     "k": "step",
+     "n": 8,
+     "usd": 3.4058
+    },
+    {
+     "t": 1796977296.1,
+     "k": "end",
+     "o": "DQ-TIME"
+    },
+    {
+     "t": 1796977316.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 108161,
+     "usd": 1.9363,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977321.0,
+     "k": "step",
+     "n": 7,
+     "usd": 1.9751
     }
    ]
   }
