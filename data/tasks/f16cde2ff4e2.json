@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:38:57Z",
+ "generated": "2026-12-11T08:39:14Z",
  "id": "f16cde2ff4e2",
  "url": "https://opengoat.com/pnp/lemmas/og-f16cde2ff4e2",
  "label": "L2 task #20",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (A B : Finset (Finset (Bool × Bool))) (D : Finset (Bool × Bool)), A.card = 0 → B.card = 0 → insert D A = insert D B",
  "taken": "2026-12-11T08:33:18Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T08:35:07Z"
+   },
    "activity": {
     "steps": 4,
     "edits": 1,
