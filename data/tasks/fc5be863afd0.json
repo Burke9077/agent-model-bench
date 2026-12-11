@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:18:58Z",
+ "generated": "2026-12-11T10:26:04Z",
  "id": "fc5be863afd0",
  "url": "https://opengoat.com/pnp/lemmas/og-fc5be863afd0",
  "label": "L2 task #26",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:11:23Z",
+  "since": "2026-12-11T10:26:01Z",
   "note": null
  },
  "plan": [
@@ -86,27 +86,64 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.1219,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 14.5,
    "start": "2026-12-11T10:11:23Z",
-   "end": null,
+   "end": "2026-12-11T10:25:56Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 36163,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 0,
+   "nudges": 2,
+   "load1_mean": 3.0,
    "why": "stronger",
    "activity": {
-    "steps": 5,
+    "steps": 6,
     "edits": 0,
     "reads": 8,
     "shell": 2,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
+    "nudges": 2,
+    "ctx_now": 36163
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T10:26:01Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "strongest-in-cap",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 32943
+    "ctx_now": null
    },
-   "cost_so_far": 0.623,
-   "last_event": "2026-12-11T10:18:00Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T10:26:01Z"
   }
  ],
  "feeds": [
@@ -1402,14 +1439,47 @@
      "usd": 0.5531
     },
     {
+     "t": 1796984257.7,
+     "k": "nudge",
+     "n": 1
+    },
+    {
      "t": 1796984280.7,
      "k": "step",
      "n": 5,
      "ctx": 32943,
-     "usd": 0.623,
+     "usd": 0.6231,
      "tools": {
       "read": 1
      }
+    },
+    {
+     "t": 1796984633.4,
+     "k": "step",
+     "n": 6,
+     "ctx": 36163,
+     "usd": 1.1219
+    },
+    {
+     "t": 1796984635.8,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796984756.0,
+     "k": "end",
+     "o": "HOLD-CUT"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796984761.5,
+     "k": "start"
     }
    ]
   }

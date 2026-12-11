@@ -59,3 +59,4 @@ L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,2,rescue,claude-haiku-5.5,GitHub 
 L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0696,True,10.2,0,107218,1000000,0,0,e1
 L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,2.9857,True,25.3,,,,,,e1
 L2 task #26,fc5be863afd0,2,,OPEN,1,first,gpt-6.1-terra,GitHub Copilot,high,HOLD-CUT,0.6899,True,33.9,0,80883,1000000,48,2,e1
+L2 task #26,fc5be863afd0,2,,OPEN,2,rescue,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.1219,True,14.5,0,36163,1048576,0,2,e1
