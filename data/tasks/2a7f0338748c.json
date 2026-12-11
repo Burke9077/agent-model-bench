@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:59:43Z",
+ "generated": "2026-12-11T13:04:36Z",
  "id": "2a7f0338748c",
  "url": "https://opengoat.com/pnp/lemmas/og-2a7f0338748c",
  "label": "L2 task #39",
@@ -132,7 +132,7 @@
    "harness_epoch": "e1",
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 1,
+    "steps": 2,
     "edits": 0,
     "reads": 3,
     "shell": 1,
@@ -140,10 +140,10 @@
     "judge_pass": 0,
     "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 10456
+    "ctx_now": 36675
    },
-   "cost_so_far": 0.0006,
-   "last_event": "2026-12-11T12:58:23Z"
+   "cost_so_far": 0.0367,
+   "last_event": "2026-12-11T13:03:08Z"
   }
  ],
  "feeds": [
@@ -839,6 +839,13 @@
       "shell": 1,
       "read": 3
      }
+    },
+    {
+     "t": 1796994188.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 36675,
+     "usd": 0.0367
     }
    ]
   }
