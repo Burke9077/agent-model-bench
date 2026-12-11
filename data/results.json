@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:40:23Z",
+ "generated": "2026-12-11T20:10:16Z",
  "npass": 123,
- "nqueued": 17,
+ "nqueued": 5,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -117,6 +117,7 @@
   "deferred": "T4 (L3) is run selectively: first the reference row, then only rows that passed T1-T3 and are in the L2 live pool. Not run is not a fail.",
   "t4run": "Running T4 (L3) now. The clock, spend, steps, judge runs and context show here as status updates arrive (about once a minute).",
   "gated": "Runs only if the task before it passes.",
+  "skiplvl": "Not run: this row went straight to a later Qualifier test. Since 2026-12-11 a T3 PASS alone qualifies for L2 and a T4 PASS alone for L3; the lower tests are not required.",
   "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
   "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",
   "setrow": "Setting comparison: the same model with another setting, measured on T1 against its main row. It runs T2 and T3 only if it passes T1 for less than the main setting.",
@@ -810,7 +811,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L2",
       "tip": "pool"
      }
     },
@@ -1195,7 +1196,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L1",
       "tip": "pool"
      }
     },
@@ -1860,26 +1861,45 @@
       {
        "task": "T2",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
-       "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "state": "fail",
+       "o": "FAIL",
+       "wall_min": 7.4,
+       "cost_usd": 0.0916,
+       "compactions": 0,
+       "peak": 52939,
+       "context_limit": 1000000,
+       "trigger": 968000,
+       "nudges": 0,
+       "s": "7.4 min · $0.09",
+       "k": [
+        {
+         "text": "compacts at 968k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 53k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
-      "runs": 1,
+      "runs": 2,
       "total": 0,
       "passes": 1,
       "unprompted": 1
@@ -2256,11 +2276,6 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
      }
     },
     {
@@ -3088,6 +3103,11 @@
       "total": 0,
       "passes": 2,
       "unprompted": 2
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3314,18 +3334,24 @@
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T2",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",
@@ -3486,6 +3512,11 @@
       "total": 9,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3592,7 +3623,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -3800,18 +3836,24 @@
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T2",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",
@@ -4553,7 +4595,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -4567,18 +4614,24 @@
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T2",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",
@@ -4761,16 +4814,16 @@
       {
        "task": "T2",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",
@@ -4806,7 +4859,12 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5080,16 +5138,16 @@
       {
        "task": "T2",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",
@@ -5493,7 +5551,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5619,6 +5682,11 @@
       "total": 0,
       "passes": 4,
       "unprompted": 4
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
      }
     },
     {
@@ -5831,7 +5899,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5845,18 +5918,24 @@
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T2",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "skipped",
+       "s": "later test run",
+       "tip": "skiplvl"
       },
       {
        "task": "T4",

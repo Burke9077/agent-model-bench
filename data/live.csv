@@ -101,6 +101,7 @@ L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,2,rescue,claude-haiku-5-5,Anth
 L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0884,True,11.5,0,108550,1000000,1,0,e1
 L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,other,0.5438,True,3.5,,,,,,e1
 L2 task #50,6e4f2cb13fdc,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.053,True,0.9,0,15923,1000000,1,0,e1
+L2 task #117,6e667d29bf40,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0052,True,1.9,0,14737,1000000,2,0,e1
 L2 task #74,73f157ed643a,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0507,True,0.7,0,12751,1000000,1,0,e1
 L2 task #52,77b0f98ab6fc,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.0116,True,0.5,0,10360,1000000,1,0,e1
 L2 task #89,77ed0800515a,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0025,True,0.9,0,10056,1000000,1,0,e1
@@ -179,6 +180,7 @@ L2 task #21,eb65e58fd047,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude 
 L2 task #77,ebfb1bee358c,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0427,True,3.4,0,32785,1000000,6,0,e1
 L2 task #20,f16cde2ff4e2,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,high,PASS,0.0277,True,0.6,0,7817,1048576,1,0,e1
 L2 task #59,f2ae777765d6,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0058,True,1.5,0,14709,1000000,2,0,e1
+L2 task #116,f37132ccf5a6,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.037,True,8.1,0,48961,1000000,6,0,e1
 L2 task #25,f3e79a8616e7,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.404,True,14.6,0,206202,1000000,15,0,e1
 L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-TIME,0.2302,True,20.3,0,130412,1000000,9,0,e1
 L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,2,rescue,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0638,True,6.3,0,100596,1000000,2,7,e1

@@ -237,6 +237,7 @@ body[data-page="live"] .wrap { max-width:1080px; }
 .lv2 .pk { display:inline-flex; align-items:center; gap:6px; font-variant-numeric:tabular-nums; }
 .lv2 .pkb { display:inline-block; width:56px; height:6px; background:#eef0f4; border-radius:3px; overflow:hidden; }
 .lv2 .pkb span { display:block; height:100%; background:var(--s2); }
+.lv2 .paused { font-size:11px; color:var(--mute); border:1px solid var(--line, #ccc); border-radius:3px; padding:0 5px; background:repeating-linear-gradient(135deg, transparent 0 4px, rgba(127,127,127,.16) 4px 8px); }
 .lv2 .ex { font-size:10.5px; color:var(--qi); background:var(--q); border-radius:3px; padding:0 4px; margin-left:4px; }
 /* task log: each row is a <details>; tap or click opens per-attempt cost and time (hover titles stay on desktop) */
 .lv2 .log { list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:10px; }
