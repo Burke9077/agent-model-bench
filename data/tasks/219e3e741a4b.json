@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:19:12Z",
+ "generated": "2026-12-11T08:20:54Z",
  "id": "219e3e741a4b",
  "url": "https://opengoat.com/pnp/lemmas/og-219e3e741a4b",
  "label": "L2 task #17",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:16:52Z",
+  "since": "2026-12-11T08:20:50Z",
   "note": null
  },
  "plan": [
@@ -41,6 +41,37 @@
  ],
  "attempts": [
   {
+   "model": "",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "deepseek-v4.1-flash-1017",
+   "match": "|deepseek-v4.1-flash-1017|Qwen Cloud",
+   "setting_pill": "deepseek-v4.1-flash-1017",
+   "setting_tip": null,
+   "rung": null,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:20:52Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:20:52Z"
+  },
+  {
    "model": "claude-haiku-5.5",
    "route": "copilot",
    "route_name": "GitHub Copilot",
@@ -48,33 +79,49 @@
    "match": "claude-haiku-5.5|high|GitHub Copilot",
    "setting_pill": "effort: high",
    "setting_tip": "effort",
-   "rung": null,
+   "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "FAIL",
+   "cost_usd": 0.0286,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 3.6,
    "start": "2026-12-11T08:16:52Z",
-   "end": null,
+   "end": "2026-12-11T08:20:28Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 67164,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 1,
+   "nudges": 4,
+   "load1_mean": 6.7,
    "activity": {
-    "steps": 4,
-    "edits": 0,
+    "steps": 9,
+    "edits": 1,
     "reads": 4,
     "shell": 1,
-    "judge_calls": 0,
+    "judge_calls": 1,
     "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": 58846
-   },
-   "cost_so_far": 0.0198,
-   "last_event": "2026-12-11T08:18:59Z"
+    "judge_fail": 1,
+    "nudges": 4,
+    "ctx_now": 67164
+   }
   }
  ],
  "feeds": [
   {
    "rung": null,
+   "role": "first",
+   "model": "",
+   "events": [
+    {
+     "t": 1796977252.0,
+     "k": "start"
+    }
+   ]
+  },
+  {
+   "rung": 1,
    "role": "first",
    "model": "claude-haiku-5.5",
    "events": [
@@ -110,11 +157,80 @@
      "usd": 0.0164
     },
     {
+     "t": 1796977134.9,
+     "k": "nudge",
+     "n": 1
+    },
+    {
      "t": 1796977139.6,
      "k": "step",
      "n": 4,
      "ctx": 58846,
      "usd": 0.0198
+    },
+    {
+     "t": 1796977174.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977174.9,
+     "k": "step",
+     "n": 5,
+     "ctx": 59076,
+     "usd": 0.0219,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977177.5,
+     "k": "step",
+     "n": 6,
+     "ctx": 62221,
+     "usd": 0.0231
+    },
+    {
+     "t": 1796977180.9,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796977198.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 62731,
+     "usd": 0.0251
+    },
+    {
+     "t": 1796977201.0,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796977210.6,
+     "k": "step",
+     "n": 8,
+     "ctx": 65635,
+     "usd": 0.0267
+    },
+    {
+     "t": 1796977213.0,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796977226.7,
+     "k": "step",
+     "n": 9,
+     "ctx": 67164,
+     "usd": 0.0286
+    },
+    {
+     "t": 1796977229.0,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
