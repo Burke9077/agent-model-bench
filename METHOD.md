@@ -74,8 +74,8 @@ Limits as of 11 Dec 2026, 07:38 UTC:
 | task | level | passes counted | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
 | T1 | L1 | 41 | 2.2 min, $0.072 | $2.72 (the $2.00 cap is lower) | 25 min | 85 min (spend up to $0.002) |
-| T2 | L1 | 19 | 6.1 min, $0.230 | $2.80 (the $2.00 cap is lower) | 61 min | 195 min (spend up to $0.019) |
-| T3 | L2 | 14 | 12.6 min, $0.313 | $3.67 (the $2.00 cap is lower) | 110 min | 324 min (spend up to $0.027) |
+| T2 | L1 | 20 | 5.5 min, $0.184 | $2.62 (the $2.00 cap is lower) | 54 min | 171 min (spend up to $0.013) |
+| T3 | L2 | 14 | 12.6 min, $0.313 | $3.70 (the $2.00 cap is lower) | 110 min | 324 min (spend up to $0.026) |
 | T4 | L3 | 5 | fewer than 8 passes: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
