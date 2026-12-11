@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:53:03Z",
+ "generated": "2026-12-11T10:53:44Z",
  "id": "2400357251e3",
  "url": "https://opengoat.com/pnp/lemmas/og-2400357251e3",
  "label": "L2 task #31",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b k1 k2 : ℕ) (m1 : Fin k1 → ℕ) (m2 : Fin k2 → ℕ), 1 ≤ a → a ≤ b → a + b = 16 → k1 + k2 = 26 → (∀ j : Fin k1, m1 j ≤ a) → (∀ j : Fin k2, m2 j ≤ b) → (∑ j : Fin k1, m1 j) = 5 * a → (∑ j : Fin k1, m1 j ^ 2) ≤ 16 * a → (∑ j : Fin k2, m2 j) = 5 * b → (∑ j : Fin k2, m2 j ^ 2) ≤ 16 * b → (a = 3 ∧ b = 13 ∧ k1 = 5 ∧ k2 = 21) ∨ (a = 4 ∧ b = 12 ∧ k1 = 7 ∧ k2 = 19) ∨ (a = 5 ∧ b = 11 ∧ k1 = 8 ∧ k2 = 18) ∨ (a = 6 ∧ b = 10 ∧ k1 = 10 ∧ k2 = 16) ∨ (a = 8 ∧ b = 8 ∧ k1 = 13 ∧ k2 = 13)",
  "taken": "2026-12-11T10:44:08Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 2.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T10:48:16Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 4,
