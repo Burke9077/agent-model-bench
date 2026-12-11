@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:14:04Z",
+ "generated": "2026-12-11T18:15:48Z",
  "id": "2663eb399a69",
  "url": "https://opengoat.com/pnp/lemmas/og-2663eb399a69",
  "label": "L2 task #100",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (w : ℕ → ℤ) (t m : ℤ) (L : List ℕ), (∃ s : List ℕ, s.Sublist (L.reverse) ∧ ((s.map w).sum % m = t % m)) ↔ (∃ s : List ℕ, s.Sublist (L) ∧ ((s.map w).sum % m = t % m))",
  "taken": "2026-12-11T17:51:07Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.6,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T17:54:09Z"
+   },
    "activity": {
     "steps": 10,
     "edits": 2,

@@ -33,6 +33,7 @@ L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,Git
 L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.3469,True,2.4,,,,,,e1
 L2 task #75,19b947525459,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.013,True,2.9,0,21556,1000000,2,0,e1
 L2 task #2,1d23da95905b,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0019,True,0.6,0,15911,1000000,1,0,e1
+L2 task #107,1e2fc0848485,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.1034,True,1.2,0,17123,1000000,2,0,e1
 L2 task #17,219e3e741a4b,2,2026-12-11,HANDED-BACK,1,first,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0286,True,3.6,0,67164,1000000,1,4,e1
 L2 task #17,219e3e741a4b,2,2026-12-11,HANDED-BACK,2,rescue,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-TIME,0.1322,True,20.3,0,99521,1000000,8,0,e1
 L2 task #17,219e3e741a4b,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0235,True,11.1,0,105421,1000000,1,1,e1
@@ -46,7 +47,7 @@ L2 task #31,2400357251e3,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Cop
 L2 task,2478c3b5c63d,2,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,4.8,,,,,,e1
 L2 task #57,24cac2d83c0b,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0389,True,7.6,0,54877,1000000,4,0,e1
 L2 task #71,257897da843e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0121,True,3.3,0,21570,1000000,4,0,e1
-L2 task #100,2663eb399a69,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.009,True,1.9,0,17149,1000000,2,0,e1
+L2 task #100,2663eb399a69,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.009,True,1.9,0,17149,1000000,2,0,e1
 L2 task #102,27c2bf2c8862,2,,OPEN,2,rescue,qwen3.8-flash,Qwen Cloud,default,PASS,0.0136,True,2.6,0,30491,1000000,2,0,e1
 L2 task #41,2a659bce4942,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.017,True,1.1,0,27858,1000000,1,0,e1
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,HOLD-CUT,0.4677,True,33.3,0,239146,1000000,23,0,e1
