@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:56:47Z",
+ "generated": "2026-12-11T08:57:37Z",
  "empty": false,
  "counters": {
   "finished": 18,
@@ -232,6 +232,22 @@
       6.4333
      ],
      "eligible": true
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "cost_to_finish": 5.3796,
+     "n": 1,
+     "ci": [
+      2.1485,
+      8.867
+     ],
+     "eligible": false
     }
    ],
    "method": "thompson",
@@ -515,13 +531,13 @@
      "match": "gemini-4-hydrogen|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.43,
+     "weight": 0.425,
      "n": 1,
      "s": 1,
      "cost_to_finish": 0.8786,
      "ci": [
-      0.1557,
-      2.1846
+      0.1549,
+      2.1932
      ],
      "source": "live",
      "explore": true,
@@ -535,13 +551,13 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.2868,
+     "weight": 0.2965,
      "n": 0,
      "s": 0,
      "cost_to_finish": 1.0888,
      "ci": [
-      0.2194,
-      2.5559
+      0.2197,
+      2.5998
      ],
      "source": "prior",
      "explore": true,
@@ -555,13 +571,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.1578,
+     "weight": 0.1557,
      "n": 3,
      "s": 2,
      "cost_to_finish": 1.2421,
      "ci": [
-      0.3458,
-      2.4824
+      0.3583,
+      2.509
      ],
      "source": "live",
      "explore": true,
@@ -575,13 +591,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.076,
+     "weight": 0.0785,
      "n": 1,
      "s": 0,
      "cost_to_finish": 1.6751,
      "ci": [
-      0.4737,
-      3.1475
+      0.4723,
+      3.134
      ],
      "source": "live",
      "explore": true,
@@ -591,21 +607,21 @@
      "model": "claude-haiku-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
-     "setting": "low",
-     "match": "claude-haiku-5-5|low|Anthropic API",
-     "setting_pill": "effort: low",
+     "setting": "medium",
+     "match": "claude-haiku-5-5|medium|Anthropic API",
+     "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.0257,
-     "n": 1,
+     "weight": 0.0262,
+     "n": 0,
      "s": 0,
-     "cost_to_finish": 1.6512,
+     "cost_to_finish": 1.652,
      "ci": [
-      0.7738,
-      2.6479
+      0.7662,
+      2.6201
      ],
-     "source": "live",
+     "source": "prior",
      "explore": true,
-     "time_prior": 3.8
+     "time_prior": 3.9
     },
     {
      "model": "claude-haiku-5.5",
@@ -615,13 +631,13 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.0238,
+     "weight": 0.018,
      "n": 9,
      "s": 6,
-     "cost_to_finish": 1.5956,
+     "cost_to_finish": 1.6785,
      "ci": [
-      0.8355,
-      2.4622
+      0.8977,
+      2.5325
      ],
      "source": "live",
      "explore": true,
@@ -708,6 +724,22 @@
       5.8617
      ],
      "eligible": true
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "cost_to_finish": 5.3796,
+     "n": 1,
+     "ci": [
+      2.1778,
+      9.1964
+     ],
+     "eligible": false
     }
    ],
    "method": "thompson",
@@ -1789,18 +1821,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 6,
+      "steps": 8,
       "edits": 0,
       "reads": 4,
       "shell": 3,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 82020
+      "nudges": 2,
+      "ctx_now": 91221
      },
-     "cost_so_far": 0.0337,
-     "last_event": "2026-12-11T08:56:27Z"
+     "cost_so_far": 0.0409,
+     "last_event": "2026-12-11T08:57:17Z"
     }
    ],
    "total_cost": 0.2302,
