@@ -255,9 +255,24 @@
         '<span class="stl">' + esc(stl) + '</span>';
     });
   }
+  // Rounds block (Qualifier page): states follow the polled data, so they change without a new build
+  function setSt(id, text, cls) {
+    var e = document.getElementById(id); if (!e) return;
+    e.textContent = text; e.className = 'st ' + cls;
+  }
+  function renderRounds() {
+    if (!document.getElementById('r1st')) return;
+    var run = (S && S.running) || [], fl = (S && S.flags) || {};
+    var r1run = run.filter(function (r) { return !isLive(r); }).length, r2run = run.filter(isLive).length;
+    if (J) setSt('r1st', J.nqueued || r1run ? 'in progress' : 'finished', J.nqueued || r1run ? 'st-run' : 'st-on');
+    if (!S) return;
+    if (r2run) setSt('r2st', 'active · ' + r2run + ' running', 'st-run');
+    else if (fl['first-tries-paused'] && fl['bailouts-paused']) setSt('r2st', 'paused (budget)', 'st-plan');
+    else setSt('r2st', 'idle · no task running', 'st-plan');
+  }
   function render(table) {
     if (page === 'results' && J && (table || S)) { renderTable(); overlay(); }
-    renderStrip(); renderBanner();
+    renderStrip(); renderBanner(); renderRounds();
   }
 
   // ---- Live page: sorting, the visitor's $/hour, and swapping in a newer copy of the page's main block ----

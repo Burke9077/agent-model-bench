@@ -45,7 +45,6 @@ td.cell:nth-last-child(-n+1) .tt .tip { left:auto; right:0; }
 .legend { display:flex; gap:16px; flex-wrap:wrap; align-items:center; font-size:12.5px; color:var(--mute); margin:0 0 8px; }
 .legend .tt { color:var(--ink); }
 .sw { display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:-2px; margin-right:5px; border:1px solid rgba(0,0,0,.08); }
-.cellkey { font-size:12.5px; color:var(--mute); margin:0 0 12px; }
 /* results table */
 table.res { width:100%; border-collapse:separate; border-spacing:0; background:var(--card); border:1px solid var(--line); border-radius:10px; }
 table.res th { text-align:left; font-size:13px; font-weight:600; color:var(--mute); background:#fafbfc; padding:9px 12px; border-bottom:1px solid var(--line); position:relative; }
@@ -108,9 +107,9 @@ tr.grp td { background:#f0f2f6; font-weight:700; font-size:12.5px; letter-spacin
 tr.tmp .mname::after { content:"new row"; font:600 10px/1 inherit; color:var(--runi); background:var(--run); border:1px solid #f0dca5;
   border-radius:3px; padding:1px 4px; margin-left:6px; vertical-align:2px; }
 /* rounds */
-table.rtab { border-collapse:collapse; width:100%; max-width:1150px; background:var(--card); border:1px solid var(--line); font-size:13px; }
-table.rtab th { text-align:left; white-space:nowrap; vertical-align:top; padding:7px 12px; width:190px; border-bottom:1px solid var(--line); }
-table.rtab td { padding:7px 12px; border-bottom:1px solid var(--line); color:#3b4456; }
+ul.rlist { list-style:none; margin:0; padding:0; font-size:13.5px; }
+ul.rlist li { padding:3px 0; } ul.rlist .rnote { color:var(--mute); font-size:12.5px; margin-left:6px; }
+.st-run { background:var(--run); color:var(--runi); }
 .st { display:inline-block; font-size:11px; font-weight:600; border-radius:3px; padding:0 5px; margin-left:4px; }
 .st-on { background:var(--pass); color:var(--passi); } .st-plan { background:var(--q); color:var(--qi); }
 /* method page */
