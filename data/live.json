@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:38:18Z",
+ "generated": "2026-12-11T07:39:36Z",
  "empty": false,
  "counters": {
   "finished": 3,
   "solved_first": 3,
   "bailouts": 0,
-  "running": 4,
-  "waiting": 3,
+  "running": 3,
+  "waiting": 4,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -20,8 +20,8 @@
    "tasks": 0,
    "rows": [],
    "B": {
-    "usd": 0.1176,
-    "n": 4,
+    "usd": 0.1282,
+    "n": 5,
     "source": "prior"
    },
    "W": null,
@@ -141,10 +141,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 62,
+    "n": 63,
     "live_finished": 0,
-    "great_max": 0.0315,
-    "fine_max": 0.2433
+    "great_max": 0.0331,
+    "fine_max": 0.2368
    }
   },
   {
@@ -384,22 +384,29 @@
    "final_text": "in progress",
    "attempts": [
     {
-     "model": "",
+     "model": "deepseek-v4.1-flash-1017",
      "route": "qwen",
      "route_name": "Qwen Cloud",
-     "setting": "deepseek-v4.1-flash-1017",
-     "match": "|deepseek-v4.1-flash-1017|Qwen Cloud",
-     "setting_pill": "deepseek-v4.1-flash-1017",
+     "setting": "default",
+     "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+     "setting_pill": null,
      "setting_tip": null,
-     "rung": null,
+     "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0037,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 0.7,
      "start": "2026-12-11T07:37:14Z",
-     "end": null,
+     "end": "2026-12-11T07:37:58Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 8890,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 12.7,
      "activity": {
       "steps": 5,
       "edits": 1,
@@ -410,13 +417,11 @@
       "judge_fail": 0,
       "nudges": 0,
       "ctx_now": 8890
-     },
-     "cost_so_far": 0.0037,
-     "last_event": "2026-12-11T07:37:55Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0037,
+   "total_min": 0.7,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -425,9 +430,9 @@
    "backstop": false,
    "feedback": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T07:37:14Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -601,7 +606,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T07:28:21Z",
+    "since": "2026-12-11T07:38:21Z",
     "note": "waiting for a model slot"
    },
    "plan": [
@@ -735,18 +740,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 154,
+      "steps": 160,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 50,
+      "judge_calls": 52,
       "judge_pass": 0,
-      "judge_fail": 50,
-      "nudges": 99,
-      "ctx_now": 107811
+      "judge_fail": 52,
+      "nudges": 104,
+      "ctx_now": 109283
      },
-     "cost_so_far": 0.1782,
-     "last_event": "2026-12-11T07:38:18Z"
+     "cost_so_far": 0.1851,
+     "last_event": "2026-12-11T07:39:32Z"
     }
    ],
    "total_cost": 0,

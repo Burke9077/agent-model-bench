@@ -48,7 +48,9 @@ expensive one.
 **Typical pass and spread.** Pass times and costs on one task span a factor of 100 or more (a 0.6-minute, $0.004
 pass and a 28-minute, $0.77 pass solve the same task), so both are compared on a log scale. The typical pass is the
 median; the spread is the standard deviation of the logs, blended with the spread seen across all tasks (weighted
-as 3 extra runs) so that a task with few passes does not get an extreme spread. "2 spreads above typical" means 2 standard deviations above
+as 3 extra runs) so that a task with few passes does not get an extreme spread. Each model counts once per task:
+when a model passes a task with several thinking or effort settings, those passes are merged into one (their
+geometric mean), so a batch of cheap setting comparisons does not pull the limits down for everyone else. "2 spreads above typical" means 2 standard deviations above
 the median on that log scale.
 
 **Cost.** A run goes DQ-COST once its spend passes 2 spreads above the typical pass cost on its task. The fixed caps
@@ -61,7 +63,7 @@ spend so far, so for the same pass data a run's time limit only shrinks as it sp
 shorter clock; the cost limit handles it. The 30-minute no-progress rule (no change to the proof file and no judge
 call) is unchanged on every task. A limit never stops a run after an in-run judge pass.
 
-**When it applies.** A task gets dynamic limits once it has at least 8 passes. Before that, the fixed caps
+**When it applies.** A task gets dynamic limits once at least 8 models have passed it. Before that, the fixed caps
 apply: time 30 / 60 / 95 / 120 minutes on T1 / T2 / T3 / T4 (10 × the median pass
 time, at least 30 and at most 120 minutes), plus the cost caps above. The harness recomputes the limits every minute
 during a run, and each result records the limits in force and the pass statistics they came from. The passes counted
@@ -69,14 +71,14 @@ are the current result of each row (not results it replaced) that passed in the 
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:38 UTC:
+Limits as of 11 Dec 2026, 07:39 UTC:
 
-| task | level | passes counted | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
+| task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
-| T1 | L1 | 41 | 2.2 min, $0.072 | $2.72 (the $2.00 cap is lower) | 25 min | 85 min (spend up to $0.002) |
-| T2 | L1 | 20 | 5.5 min, $0.184 | $2.62 (the $2.00 cap is lower) | 54 min | 171 min (spend up to $0.013) |
-| T3 | L2 | 14 | 12.6 min, $0.313 | $3.70 (the $2.00 cap is lower) | 110 min | 324 min (spend up to $0.026) |
-| T4 | L3 | 5 | fewer than 8 passes: fixed caps | $6.00 | 120 min | 120 min |
+| T1 | L1 | 27 (41) | 3.1 min, $0.080 | $2.48 (the $2.00 cap is lower) | 32 min | 104 min (spend up to $0.003) |
+| T2 | L1 | 17 (21) | 6.1 min, $0.207 | $2.69 (the $2.00 cap is lower) | 64 min | 208 min (spend up to $0.016) |
+| T3 | L2 | 13 (14) | 12.4 min, $0.231 | $2.63 (the $2.00 cap is lower) | 112 min | 338 min (spend up to $0.020) |
+| T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
 transcript. We did this in two ways: against all other passes, and against only the passes that had finished before

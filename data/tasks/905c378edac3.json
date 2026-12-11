@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:38:18Z",
+ "generated": "2026-12-11T07:39:36Z",
  "id": "905c378edac3",
  "url": "https://opengoat.com/pnp/lemmas/og-905c378edac3",
  "label": "L2 task #10",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T07:37:14Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -35,22 +35,29 @@
  ],
  "attempts": [
   {
-   "model": "",
+   "model": "deepseek-v4.1-flash-1017",
    "route": "qwen",
    "route_name": "Qwen Cloud",
-   "setting": "deepseek-v4.1-flash-1017",
-   "match": "|deepseek-v4.1-flash-1017|Qwen Cloud",
-   "setting_pill": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": null,
    "setting_tip": null,
-   "rung": null,
+   "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0037,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 0.7,
    "start": "2026-12-11T07:37:14Z",
-   "end": null,
+   "end": "2026-12-11T07:37:58Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 8890,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 12.7,
    "activity": {
     "steps": 5,
     "edits": 1,
@@ -61,16 +68,14 @@
     "judge_fail": 0,
     "nudges": 0,
     "ctx_now": 8890
-   },
-   "cost_so_far": 0.0037,
-   "last_event": "2026-12-11T07:37:55Z"
+   }
   }
  ],
  "feeds": [
   {
-   "rung": null,
+   "rung": 1,
    "role": "first",
-   "model": "",
+   "model": "deepseek-v4.1-flash-1017",
    "events": [
     {
      "t": 1796974634.4,
@@ -125,6 +130,11 @@
      "n": 5,
      "ctx": 8890,
      "usd": 0.0037
+    },
+    {
+     "t": 1796974678.4,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
