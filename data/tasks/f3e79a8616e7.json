@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:52:03Z",
+ "generated": "2026-12-11T09:52:17Z",
  "id": "f3e79a8616e7",
  "url": "https://opengoat.com/pnp/lemmas/og-f3e79a8616e7",
  "label": "L2 task #25",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (F : Type) [Field F] (m n k : ℕ) (S : Fin m → Finset (Fin n)) (R : Finset (Fin n)) (y : Fin m → Bool) (lt : Finset (Fin n) → Finset (Fin n) → Prop) (I₁ I₂ : Finset (Fin m)) (V₁ M : Finset (Fin n)) (q : Finset (Fin n) → F), Odd k → (∀ j : Fin m, (S j).card = k) → (∀ A, ¬ lt A A) → (∀ A B C, lt A B → lt B C → lt A C) → (∀ A B : Finset (Fin n), A.card < B.card → lt A B) → I₁ ⊆ I₂ → let S' : Fin m → Finset (Fin n) := fun j => S j \\ R; I₁.biUnion S' ⊆ V₁ → M ⊆ V₁ → (∀ J : Finset (Fin m), J.Nonempty → J ⊆ I₂ \\ I₁ → (12 * k + 4) * J.card ≤ 16 * ((J.biUnion S') \\ V₁).card) → let evalB (p : Finset (Fin n) → F) (x : Fin n → Bool) : F := ∑ T : Finset (Fin n), p T * ∏ i ∈ T, (if x i = true then (1 : F) else 0); let Sat (j : Fin m) (x : Fin n → Bool) : Prop := if y j then k / 2 + 1 ≤ ((S' j).filter (fun i => x i = true)).card else ((S' j).filter (fun i => x i = true)).card ≤ k / 2; q M ≠ 0 → (∀ T : Finset (Fin n), q T ≠ 0 → T = M ∨ lt T M) → (∀ x : Fin n → Bool, (∀ j ∈ I₂, Sat j x) → evalB q x = 0) → ∃ q' : Finset (Fin n) → F, q' M ≠ 0 ∧ (∀ T : Finset (Fin n), q' T ≠ 0 → T = M ∨ lt T M) ∧ ∀ x : Fin n → Bool, (∀ j ∈ I₁, Sat j x) → evalB q' x = 0",
  "taken": "2026-12-11T09:31:53Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 15,
    "nudges": 0,
    "load1_mean": 4.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T09:48:00Z"
+   },
    "activity": {
     "steps": 43,
     "edits": 26,
