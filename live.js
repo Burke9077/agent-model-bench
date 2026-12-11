@@ -516,6 +516,20 @@
     var open = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', open);
     document.querySelectorAll('tr[data-arch]').forEach(function (tr) { tr.hidden = !open; });
   });
+  // title= hints on touch screens (no hover): a tap shows the text in a small bubble; tap anywhere else hides it
+  var tipb = null;
+  function hideTip() { if (tipb) { tipb.remove(); tipb = null; } }
+  document.addEventListener('click', function (e) {
+    if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
+    var el = e.target.closest && e.target.closest('[title]:not(a)'), txt = el && el.getAttribute('title');
+    hideTip(); if (!txt) return;
+    tipb = document.createElement('div'); tipb.className = 'tipb'; tipb.setAttribute('role', 'tooltip'); tipb.textContent = txt;
+    document.body.appendChild(tipb);
+    var r = el.getBoundingClientRect(), w = tipb.offsetWidth, vw = document.documentElement.clientWidth;
+    tipb.style.left = Math.max(8, Math.min(r.left, vw - w - 8)) + window.scrollX + 'px';
+    tipb.style.top = r.bottom + 6 + window.scrollY + 'px';
+  });
+  window.addEventListener('scroll', hideTip, { passive: true });
   if (page === 'live') liveBind();
   if (location.protocol === 'file:') {   // static render (image export): no polling; report the page height
     document.body.setAttribute('data-h', document.documentElement.scrollHeight); return;

@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:59:39Z",
+ "generated": "2026-12-11T08:07:38Z",
  "empty": false,
  "counters": {
   "finished": 9,
   "solved_first": 9,
   "bailouts": 0,
-  "running": 5,
-  "waiting": 0,
+  "running": 4,
+  "waiting": 1,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -24,7 +24,11 @@
     "n": 5,
     "source": "prior"
    },
-   "W": null,
+   "W": {
+    "min": 1.0,
+    "n": 5,
+    "source": "prior"
+   },
    "policy": null,
    "pool": [
     {
@@ -44,7 +48,8 @@
       0.9137
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 1.5
     },
     {
      "model": "claude-haiku-5.5",
@@ -63,7 +68,8 @@
       0.9152
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 1.4
     },
     {
      "model": "gpt-6-luna",
@@ -82,7 +88,8 @@
       0.9172
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 3.0
     },
     {
      "model": "gpt-6.1-terra",
@@ -101,7 +108,8 @@
       0.9234
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 1.1
     }
    ],
    "bailout": {
@@ -149,7 +157,7 @@
   },
   {
    "level": 2,
-   "tasks": 9,
+   "tasks": 14,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -172,50 +180,15 @@
      "mean_min": 0.7,
      "cost_to_finish": 0.0037,
      "ctf_ci": null,
-     "time_to_finish": null,
+     "time_to_finish": 0.7,
      "ttf_ci": null,
+     "ttf_prior": true,
      "spent_as_run": 0.0037,
      "spent_now": 0.0037,
      "compacted": {
       "k": 0,
       "n": 1,
       "median_peak_pct": 1
-     },
-     "badge": "provisional",
-     "rank": null
-    },
-    {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "n": 4,
-     "s": 4,
-     "p": 1.0,
-     "wilson": [
-      0.5101,
-      1.0
-     ],
-     "mean_cost": 0.008,
-     "spend_per_solved": 0.008,
-     "median_min_solved": 0.9,
-     "mean_min": 1.1,
-     "cost_to_finish": 0.008,
-     "ctf_ci": [
-      0.0033,
-      0.0136
-     ],
-     "time_to_finish": null,
-     "ttf_ci": null,
-     "spent_as_run": 0.0321,
-     "spent_now": 0.0321,
-     "compacted": {
-      "k": 0,
-      "n": 4,
-      "median_peak_pct": 3
      },
      "badge": "provisional",
      "rank": null
@@ -244,14 +217,58 @@
       0.0111,
       0.1924
      ],
-     "time_to_finish": null,
-     "ttf_ci": null,
+     "time_to_finish": 3.8,
+     "ttf_ci": [
+      1.4171,
+      7.2696
+     ],
+     "ttf_prior": true,
      "spent_as_run": 0.3116,
      "spent_now": 0.3116,
      "compacted": {
       "k": 0,
       "n": 4,
       "median_peak_pct": 7
+     },
+     "badge": "provisional",
+     "rank": null
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "n": 6,
+     "s": 4,
+     "p": 0.6667,
+     "wilson": [
+      0.3,
+      0.9032
+     ],
+     "mean_cost": 0.1399,
+     "spend_per_solved": 0.2099,
+     "median_min_solved": 0.9,
+     "mean_min": 9.5,
+     "cost_to_finish": 0.2631,
+     "ctf_ci": [
+      0.0066,
+      0.6447
+     ],
+     "time_to_finish": 10.6,
+     "ttf_ci": [
+      0.9111,
+      27.6175
+     ],
+     "ttf_prior": true,
+     "spent_as_run": 0.8395,
+     "spent_now": 0.8395,
+     "compacted": {
+      "k": 0,
+      "n": 6,
+      "median_peak_pct": 4
      },
      "badge": "provisional",
      "rank": null
@@ -262,7 +279,11 @@
     "n": 2,
     "source": "prior"
    },
-   "W": null,
+   "W": {
+    "min": 3.2,
+    "n": 2,
+    "source": "prior"
+   },
    "policy": {
     "E": 0.0037,
     "ci": null,
@@ -301,7 +322,8 @@
       0.4431
      ],
      "source": "live",
-     "explore": true
+     "explore": true,
+     "time_prior": 6.7
     },
     {
      "model": "claude-haiku-5-5",
@@ -320,7 +342,8 @@
       0.6993
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 3.8
     },
     {
      "model": "gpt-6.1-terra",
@@ -339,7 +362,8 @@
       0.7231
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 2.9
     },
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -358,7 +382,8 @@
       0.6756
      ],
      "source": "live",
-     "explore": true
+     "explore": true,
+     "time_prior": 12.4
     }
    ],
    "bailout": {
@@ -413,7 +438,11 @@
     "n": 2,
     "source": "prior"
    },
-   "W": null,
+   "W": {
+    "min": 20.8,
+    "n": 2,
+    "source": "prior"
+   },
    "policy": null,
    "pool": [
     {
@@ -433,7 +462,8 @@
       11.315
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 17.4
     },
     {
      "model": "gemini-4-hydrogen",
@@ -452,7 +482,8 @@
       12.6146
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 34.3
     },
     {
      "model": "claude-sonnet-5-5",
@@ -471,7 +502,8 @@
       13.6972
      ],
      "source": "prior",
-     "explore": true
+     "explore": true,
+     "time_prior": 32.3
     }
    ],
    "bailout": {
@@ -713,32 +745,37 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "rung": null,
+     "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.3605,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 11.0,
      "start": "2026-12-11T07:54:21Z",
-     "end": null,
+     "end": "2026-12-11T08:05:23Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 193462,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 7,
+     "nudges": 0,
+     "load1_mean": 4.7,
      "activity": {
-      "steps": 4,
-      "edits": 2,
+      "steps": 12,
+      "edits": 11,
       "reads": 5,
-      "shell": 1,
-      "judge_calls": 2,
-      "judge_pass": 0,
-      "judge_fail": 2,
+      "shell": 2,
+      "judge_calls": 7,
+      "judge_pass": 1,
+      "judge_fail": 6,
       "nudges": 0,
-      "ctx_now": 43593
-     },
-     "cost_so_far": 0.0213,
-     "last_event": "2026-12-11T07:57:04Z"
+      "ctx_now": 193462
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.3605,
+   "total_min": 11.0,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -747,9 +784,9 @@
    "backstop": false,
    "feedback": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T07:54:21Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -887,18 +924,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 55,
-      "edits": 25,
+      "steps": 106,
+      "edits": 46,
       "reads": 9,
       "shell": 0,
-      "judge_calls": 20,
+      "judge_calls": 38,
       "judge_pass": 0,
-      "judge_fail": 20,
-      "nudges": 3,
-      "ctx_now": 54359
+      "judge_fail": 38,
+      "nudges": 15,
+      "ctx_now": 73807
      },
-     "cost_so_far": 0.2592,
-     "last_event": "2026-12-11T07:59:30Z"
+     "cost_so_far": 0.5038,
+     "last_event": "2026-12-11T08:07:19Z"
     }
    ],
    "total_cost": 0,
@@ -1137,18 +1174,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 17,
-      "edits": 7,
+      "steps": 31,
+      "edits": 25,
       "reads": 3,
-      "shell": 2,
-      "judge_calls": 7,
+      "shell": 3,
+      "judge_calls": 21,
       "judge_pass": 0,
-      "judge_fail": 7,
+      "judge_fail": 21,
       "nudges": 4,
-      "ctx_now": 125799
+      "ctx_now": 314840
      },
-     "cost_so_far": 0.1119,
-     "last_event": "2026-12-11T07:59:38Z"
+     "cost_so_far": 0.2087,
+     "last_event": "2026-12-11T08:06:37Z"
     }
    ],
    "total_cost": 0,
@@ -1387,7 +1424,7 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 4,
+      "steps": 5,
       "edits": 0,
       "reads": 4,
       "shell": 2,
@@ -1395,10 +1432,10 @@
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 23601
+      "ctx_now": 42526
      },
-     "cost_so_far": 0.184,
-     "last_event": "2026-12-11T07:51:52Z"
+     "cost_so_far": 1.5941,
+     "last_event": "2026-12-11T08:02:53Z"
     },
     {
      "model": "claude-haiku-5-5",
@@ -1501,18 +1538,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 6,
+      "edits": 1,
       "reads": 2,
-      "shell": 2,
-      "judge_calls": 0,
+      "shell": 3,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 14877
+      "judge_fail": 1,
+      "nudges": 1,
+      "ctx_now": 118820
      },
-     "cost_so_far": 0.0462,
-     "last_event": "2026-12-11T07:54:20Z"
+     "cost_so_far": 2.3341,
+     "last_event": "2026-12-11T08:07:18Z"
     },
     {
      "model": "claude-haiku-5-5",
@@ -1562,7 +1599,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T07:54:34Z",
+    "since": "2026-12-11T08:04:34Z",
     "note": null
    },
    "plan": [

@@ -447,3 +447,10 @@ td.model .nsum { font-size:11px; color:#6b7385; white-space:nowrap; margin-left:
   .lv2 .tl td.c-l { grid-area:l; font-size:12px; } .lv2 .tl tbody tr:not(.gh) td.c-m::before { content:"total "; } .lv2 .tl td.c-b { grid-area:b; } .lv2 .tl td.c-d { grid-area:d; }
   .lv2 .tl tr td.c-k { box-shadow:none !important; }
 }
+
+/* Every title= tooltip gets a visible hint (12-11): help cursor, dotted underline on inline text; tap shows it on touch (live.js) */
+[title]:not(a):not(link):not(html) { cursor:help; }
+span[title]:not(.rb):not(.sg):not(.fb), th[title], code[title], b[title] { text-decoration:underline dotted; text-decoration-thickness:1px;
+  text-underline-offset:3px; text-decoration-color:rgba(90,100,120,.6); }
+.tipb { position:absolute; z-index:60; max-width:min(320px, calc(100vw - 16px)); background:#1d2330; color:#fff; font-size:12px;
+  line-height:1.4; padding:6px 9px; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.18); }

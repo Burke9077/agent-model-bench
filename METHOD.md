@@ -70,9 +70,10 @@ time, at least 30 and at most 120 minutes), plus the cost caps above. The harnes
 during a run, and each result records the limits in force and the pass statistics they came from. The passes counted
 are the current result of each row (not results it replaced) that passed in the hardened, sandboxed harness. Runs
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
-DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
+DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
+(see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:59 UTC:
+Limits as of 11 Dec 2026, 08:07 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -169,7 +170,7 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
 | **DQ-COST** | Out on cost: spend went over the task's cost limit (see [time and cost limits](#time-limits)), reached the per-task cap ($2.00; $6.00 on T4), was stopped by the operator as too costly, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
-| **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once 8 models have passed a task; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC and on Live tasks), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
+| **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once 8 models have passed a task; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC; Live attempts: [their own limits](#live-limits)), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
@@ -196,7 +197,7 @@ Every run is held to these measures:
    same files.
 5. **Same conditions for every row.** Same brief, tools, judge, nudge rule and clock for every model.
 6. **Caps.** $2.00 per task ($6.00 on T4), plus per-task time and cost limits on the Qualifier that come from the
-   passes on that task ([details](#time-limits); 120 minutes on Live; 30 without progress), enforced by the harness; a run that hits a
+   passes on that task ([details](#time-limits); Live: [per-attempt limits](#live-limits), at most 120 minutes; 30 without progress), enforced by the harness; a run that hits a
    cap is a DQ, never a FAIL.
 7. **Public statements, unseen live tasks.** Round 1 statements are public, and the accepted proofs are public on the
    source site too. Round 2 tasks have no public answer when the run starts.
@@ -267,6 +268,27 @@ we take has its own section, with an honest empty state until its first task arr
   cheap model acting as the bailout model), or on Anthropic API models. A banner on the Live page says which routes are
   paused; a task that would go to a paused model goes on to the next step instead. Runs skipped this way are not
   counted as tries. The per-task caps ($2, $6 on T4) and the value cutoff above are unchanged by a pause.
+
+### Live attempt limits {#live-limits}
+
+*Added 11 Dec 2026, about 08:00 UTC; attempts started before then ran with 120 minutes and the per-task cap.* Ending a
+live attempt never gives the task up: the task moves to the next step of the ladder (rescue, bailout, backstop).
+
+- **Going in circles.** An attempt ends after 4 judge calls in a row with no new proof-file content and no new judge
+  result, or after 4 nudges in a row with no new content and no new judge result. Checking an unchanged file again is
+  not progress; a reply that is still arriving from the model is never counted against it. The final file is then
+  judged as usual, so the outcome is PASS or FAIL, with the reason "stalled". On every earlier run that reached a pass,
+  the most it ever did before passing was 1 repeated check and 1 nudge without progress.
+- **Cost and time, per model.** Each attempt gets limits from earlier passes at the same level (Qualifier and Live):
+  this model's own passes if it has at least 3, else the same model on another route, else all models (one vote per
+  model). On a log scale: cost limit = typical pass cost × e^(2 × spread), time limit = typical pass time ×
+  e^((2 + up to 1 more for a run that is cheaper than typical) × spread); with all models as the basis, 3.5 spreads.
+  The limits never go below $0.50 and 20 minutes (L3: $1.50 and 40 minutes) and never above the per-task cap and 120
+  minutes. A cheap, fast model therefore gets a short leash and a slow, costly one a long one. Checked against every
+  earlier pass: none would have been cut.
+- **Time left on the task.** The board holds a task for us for a limited time (about 90 minutes from the take). Each
+  attempt also ends early enough for the later steps of the ladder and the backstop to fit inside that time. An attempt
+  ended this way is DQ-TIME with the reason "hold deadline".
 
 ### What the Live page shows of a task {#live-privacy}
 
