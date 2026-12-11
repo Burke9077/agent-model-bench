@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T06:16:05Z",
+ "id": "c6f02b6055ff",
+ "url": "https://opengoat.com/pnp/lemmas/og-c6f02b6055ff",
+ "label": "Reading task",
+ "level": null,
+ "kind": "read",
+ "title": "Review a finding (a reading task: handled outside the bench, not scored)",
+ "goal": null,
+ "taken": "2026-12-11T05:32:15Z",
+ "settled": "2026-12-11",
+ "final": "OUT-OF-SCOPE",
+ "stage": {
+  "at": 5,
+  "verdict": "not scored",
+  "outside": true
+ },
+ "plan": null,
+ "attempts": [
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 1,
+   "role": "backstop",
+   "outcome": "PASS",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T05:32:30Z",
+   "end": "2026-12-11T05:35:00Z",
+   "harness_epoch": "e1"
+  }
+ ],
+ "feeds": []
+}

@@ -1,6 +1,6 @@
 {
- "schema": 1,
- "generated": "2026-12-11T06:12:18Z",
+ "schema": 2,
+ "generated": "2026-12-11T06:16:05Z",
  "empty": false,
  "counters": {
   "finished": 0,
@@ -14,11 +14,11 @@
  },
  "budget": {
   "qc": {
-   "spent": 24.09,
+   "spent": 24.3,
    "cap": 60.0,
-   "qualifier": 24.05,
+   "qualifier": 24.26,
    "live": 0.04,
-   "reserved": 10.0
+   "reserved": 16.0
   },
   "an": {
    "spent_month": 5.81,
@@ -288,17 +288,23 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 9,
+    "n": 10,
     "live_finished": 0,
-    "great_max": 0.1092,
-    "fine_max": 0.2953
+    "great_max": 0.139,
+    "fine_max": 0.2306
    }
   }
  ],
  "tasks": [
   {
+   "id": "1d23da95905b",
+   "url": "https://opengoat.com/pnp/lemmas/og-1d23da95905b",
    "label": "L2 task #2",
    "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ {α β αΓ βΓ : Type} (ea : α → List αΓ) (eb : β → List βΓ) (f : α → β) (T T' : ℕ → ℕ), PEqualNP.Library.ComputableInTime ea eb f T → (∀ l, T l ≤ T' l) → PEqualNP.Library.ComputableInTime ea eb f T'",
+   "taken": "2026-12-11T05:39:35Z",
    "settled": null,
    "final": "OPEN",
    "final_text": "in progress",
@@ -317,6 +323,8 @@
      "cost_usd": 0.0019,
      "metered": true,
      "wall_min": 0.6,
+     "start": "2026-12-11T05:40:36Z",
+     "end": "2026-12-11T05:41:10Z",
      "harness_epoch": "e1",
      "compactions": 0,
      "peak_context": 15911,
@@ -324,7 +332,22 @@
      "compaction_trigger": 934464,
      "judge_calls": 1,
      "nudges": 0,
-     "load1_mean": 5.8
+     "load1_mean": 5.8,
+     "handin": {
+      "result": "handed-in",
+      "at": "2026-12-11T05:43:06Z"
+     },
+     "activity": {
+      "steps": 3,
+      "edits": 0,
+      "reads": 1,
+      "shell": 1,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 15911
+     }
     }
    ],
    "total_cost": 0.0019,
@@ -335,28 +358,121 @@
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
-   "feedback": []
+   "feedback": [],
+   "stage": {
+    "at": 4,
+    "verdict": "pending",
+    "since": "2026-12-11T05:43:06Z"
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
   },
   {
+   "id": "b16d39ce9a18",
+   "url": "https://opengoat.com/pnp/lemmas/og-b16d39ce9a18",
    "label": "L2 task #1",
    "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (k d : ℕ) (p : Finset (Fin k) → ℚ), (∀ S : Finset (Fin k), d < S.card → p S = 0) → (∃ S : Finset (Fin k), p S ≠ 0) → 2 ^ (k - d) ≤ ((Finset.univ : Finset (Fin k → Bool)).filter (fun x => (Finset.univ : Finset (Finset (Fin k))).sum (fun S => if ∀ i ∈ S, x i = true then p S else 0) ≠ 0)).card",
+   "taken": "2026-12-11T05:35:50Z",
    "settled": null,
    "final": "OPEN",
    "final_text": "in progress",
-   "attempts": [],
-   "total_cost": 0,
-   "total_min": 0,
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.0379,
+     "metered": true,
+     "wall_min": 3.9,
+     "start": "2026-12-11T05:35:53Z",
+     "end": "2026-12-11T05:39:45Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 80830,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 2,
+     "nudges": 0,
+     "load1_mean": 4.4,
+     "activity": {
+      "steps": 6,
+      "edits": 2,
+      "reads": 4,
+      "shell": 2,
+      "judge_calls": 2,
+      "judge_pass": 1,
+      "judge_fail": 1,
+      "nudges": 0,
+      "ctx_now": 80830
+     }
+    }
+   ],
+   "total_cost": 0.0379,
+   "total_min": 3.9,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
-   "feedback": []
+   "feedback": [],
+   "stage": {
+    "at": 4,
+    "verdict": "pending",
+    "since": null
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
   },
   {
-   "label": "LNone task",
+   "id": "c6f02b6055ff",
+   "url": "https://opengoat.com/pnp/lemmas/og-c6f02b6055ff",
+   "label": "Reading task",
    "level": null,
+   "kind": "read",
+   "title": "Review a finding (a reading task: handled outside the bench, not scored)",
+   "goal": null,
+   "taken": "2026-12-11T05:32:15Z",
    "settled": "2026-12-11",
    "final": "OUT-OF-SCOPE",
    "final_text": "handled by Opus, not scored",
@@ -375,6 +491,8 @@
      "cost_usd": null,
      "metered": false,
      "wall_min": null,
+     "start": "2026-12-11T05:32:30Z",
+     "end": "2026-12-11T05:35:00Z",
      "harness_epoch": "e1"
     }
    ],
@@ -389,8 +507,11 @@
    "feedback": [
     "tooling"
    ],
-   "id": "c6f02b6055ff",
-   "url": "https://opengoat.com/pnp/lemmas/og-c6f02b6055ff"
+   "stage": {
+    "at": 5,
+    "verdict": "not scored",
+    "outside": true
+   }
   }
  ],
  "archived": [],
@@ -406,5 +527,6 @@
    "live_from": 20,
    "window": 50
   }
- }
+ },
+ "detail": "data/tasks/<id>.json"
 }

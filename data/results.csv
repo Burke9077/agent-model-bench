@@ -25,6 +25,7 @@ claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7,57229,218442,0,5417,0.0796,1048576,951040,0,14816,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,9.8,195300,1795913,0,20705,0.3588,1048576,951040,0,37221,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.2,27133,68659,0,3443,0.0717,1048576,951040,0,12791,0
+gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.3,41128,197326,0,18124,0.2124,1048576,951040,0,32861,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.6,35630,161801,0,10908,0.1474,1048576,951040,0,22707,0
 gpt-5.3-codex,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,14786,152192,0,9766,0.1892,400000,240000,0,12932,0
 gpt-5.3-codex,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,15.0,61102,1027968,0,51565,1.0087,400000,240000,0,32582,0

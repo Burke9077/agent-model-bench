@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:12:18Z",
- "spend_usd": 24.09,
- "npass": 54,
- "nqueued": 44,
+ "generated": "2026-12-11T06:16:05Z",
+ "spend_usd": 24.3,
+ "npass": 55,
+ "nqueued": 59,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -271,9 +271,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -524,9 +524,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "queued",
+       "o": "queued",
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
@@ -864,9 +864,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -969,9 +969,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "queued",
+       "o": "queued",
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
@@ -1008,9 +1008,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": null
@@ -1042,9 +1042,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": null
@@ -1076,9 +1076,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": null
@@ -1110,9 +1110,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": null
@@ -1357,9 +1357,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "queued",
+       "o": "queued",
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
@@ -1669,9 +1669,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -1775,9 +1775,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": null
@@ -1858,9 +1858,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -2170,9 +2170,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "queued",
+       "o": "queued",
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
@@ -2458,9 +2458,10 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
@@ -3430,9 +3431,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -3508,21 +3509,43 @@
       },
       {
        "task": "T3",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 3.3,
+       "cost_usd": 0.2124,
+       "compactions": 0,
+       "peak": 32861,
+       "context_limit": 1048576,
+       "trigger": 951040,
+       "nudges": 0,
+       "s": "3.3 min · $0.21",
+       "k": [
+        {
+         "text": "compacts at 951k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 33k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "queued",
+       "o": "queued",
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
-      "runs": 2,
+      "runs": 3,
       "total": 0,
-      "passes": 2,
-      "unprompted": 2
+      "passes": 3,
+      "unprompted": 3
      }
     }
    ]

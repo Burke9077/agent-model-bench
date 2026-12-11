@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T06:16:05Z",
+ "id": "b16d39ce9a18",
+ "url": "https://opengoat.com/pnp/lemmas/og-b16d39ce9a18",
+ "label": "L2 task #1",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (k d : ℕ) (p : Finset (Fin k) → ℚ), (∀ S : Finset (Fin k), d < S.card → p S = 0) → (∃ S : Finset (Fin k), p S ≠ 0) → 2 ^ (k - d) ≤ ((Finset.univ : Finset (Fin k → Bool)).filter (fun x => (Finset.univ : Finset (Finset (Fin k))).sum (fun S => if ∀ i ∈ S, x i = true then p S else 0) ≠ 0)).card",
+ "taken": "2026-12-11T05:35:50Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "setting": "high"
+  },
+  {
+   "role": "rescue",
+   "model": "claude-haiku-5-5",
+   "setting": "high"
+  },
+  {
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "setting": "high"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0379,
+   "metered": true,
+   "wall_min": 3.9,
+   "start": "2026-12-11T05:35:53Z",
+   "end": "2026-12-11T05:39:45Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 80830,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 2,
+   "nudges": 0,
+   "load1_mean": 4.4,
+   "activity": {
+    "steps": 6,
+    "edits": 2,
+    "reads": 4,
+    "shell": 2,
+    "judge_calls": 2,
+    "judge_pass": 1,
+    "judge_fail": 1,
+    "nudges": 0,
+    "ctx_now": 80830
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796967353.5,
+     "k": "start"
+    },
+    {
+     "t": 1796967358.0,
+     "k": "step",
+     "n": 1,
+     "ctx": 9303,
+     "usd": 0.0013,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796967359.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 9939,
+     "usd": 0.0016,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796967549.9,
+     "k": "step",
+     "n": 3,
+     "ctx": 29502,
+     "usd": 0.0284,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796967549.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796967579.7,
+     "k": "step",
+     "n": 4,
+     "ctx": 78429,
+     "usd": 0.0358,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796967579.7,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796967581.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 80681,
+     "usd": 0.037,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796967582.8,
+     "k": "step",
+     "n": 6,
+     "ctx": 80830,
+     "usd": 0.0379
+    },
+    {
+     "t": 1796967585.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
