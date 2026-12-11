@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:16:10Z",
+ "generated": "2026-12-11T09:16:37Z",
  "empty": false,
  "counters": {
   "finished": 19,
@@ -1428,18 +1428,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 12,
-      "edits": 10,
+      "steps": 13,
+      "edits": 11,
       "reads": 7,
       "shell": 0,
-      "judge_calls": 10,
+      "judge_calls": 11,
       "judge_pass": 0,
-      "judge_fail": 10,
+      "judge_fail": 11,
       "nudges": 0,
-      "ctx_now": 189455
+      "ctx_now": 204753
      },
-     "cost_so_far": 1.7206,
-     "last_event": "2026-12-11T09:14:43Z"
+     "cost_so_far": 1.8279,
+     "last_event": "2026-12-11T09:16:12Z"
     }
    ],
    "total_cost": 0.011,
@@ -1809,18 +1809,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 4,
+      "steps": 6,
       "edits": 0,
       "reads": 0,
       "shell": 2,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
-      "nudges": 1,
-      "ctx_now": 56256
+      "nudges": 2,
+      "ctx_now": 83761
      },
-     "cost_so_far": 0.7524,
-     "last_event": "2026-12-11T09:14:47Z"
+     "cost_so_far": 0.9304,
+     "last_event": "2026-12-11T09:16:18Z"
     }
    ],
    "total_cost": 2.2152,
