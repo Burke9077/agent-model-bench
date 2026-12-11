@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T20:35:34Z",
+ "generated": "2026-12-11T20:36:59Z",
  "empty": false,
  "counters": {
   "finished": 111,
@@ -1984,30 +1984,35 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0687,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 13.2,
      "start": "2026-12-11T20:22:59Z",
-     "end": null,
+     "end": "2026-12-11T20:36:10Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 83968,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 6,
+     "nudges": 0,
+     "load1_mean": 3.4,
      "activity": {
-      "steps": 20,
-      "edits": 7,
+      "steps": 23,
+      "edits": 8,
       "reads": 6,
-      "shell": 6,
-      "judge_calls": 5,
-      "judge_pass": 0,
+      "shell": 7,
+      "judge_calls": 6,
+      "judge_pass": 1,
       "judge_fail": 5,
       "nudges": 0,
-      "ctx_now": 81716
-     },
-     "cost_so_far": 0.0638,
-     "last_event": "2026-12-11T20:35:18Z"
+      "ctx_now": 83968
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0687,
+   "total_min": 13.2,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -2017,9 +2022,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T20:22:59Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T20:36:10Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
@@ -2199,12 +2204,17 @@
      "rung": 2,
      "role": "backstop",
      "outcome": "RUNNING",
-     "cost_usd": null,
-     "metered": false,
+     "cost_usd": 0.0,
+     "metered": true,
      "wall_min": null,
      "start": "2026-12-11T20:35:29Z",
      "end": null,
      "harness_epoch": "e1",
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     },
      "cost_so_far": null
     }
    ],
