@@ -3,6 +3,7 @@ claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PA
 claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,4.1,22,424768,63952,49598,0.037,1000000,934464,0,72258,0
 claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.7,18,219142,51500,29443,0.0234,1000000,934464,0,51502,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,21320,12991,1032,0.0899,1000000,934464,0,12993,0
+claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,24.2,108,5655577,197919,127328,4.6677,1000000,934464,0,176541,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461,0
@@ -46,6 +47,7 @@ qwen3.8-2.4t-a95b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,P
 qwen3.8-2.4t-a95b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,28.1,84,518846,160708,75617,1.0632,1000000,951616,0,90772,0
 qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,28.3,120,1348500,144931,98694,0.5216,1000000,951616,0,115656,0
 qwen3.8-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,6.9,66,276913,39147,28555,0.0257,1000000,951616,0,39153,0
+qwen3.8-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,31.3,222,4573606,369895,149399,0.2174,1000000,951616,0,199274,0
 qwen3.8-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,45.6,204,5446948,401215,227262,0.2742,1000000,951616,0,252929,0
 qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,21.8,216,3222479,204335,187495,0.1215,1000000,951000,0,204342,0
 qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,65.2,235,2517288,1223960,605646,0.3401,262144,196608,2,258770,5

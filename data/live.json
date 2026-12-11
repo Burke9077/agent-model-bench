@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:11:30Z",
+ "generated": "2026-12-11T05:28:19Z",
  "empty": true,
  "counters": {
   "finished": 0,
@@ -14,14 +14,14 @@
  },
  "budget": {
   "qc": {
-   "spent": 18.84,
+   "spent": 19.06,
    "cap": 60.0,
-   "qualifier": 18.84,
+   "qualifier": 19.06,
    "live": 0.0,
    "reserved": 10.0
   },
   "an": {
-   "spent_month": 1.12,
+   "spent_month": 5.79,
    "live_month": 0.0,
    "cap": 200.0,
    "resets_day": 18,
@@ -269,10 +269,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 6,
+    "n": 7,
     "live_finished": 0,
-    "great_max": 0.109,
-    "fine_max": 0.2671
+    "great_max": 0.139,
+    "fine_max": 0.2306
    }
   }
  ],
