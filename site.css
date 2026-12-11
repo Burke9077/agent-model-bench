@@ -34,6 +34,7 @@ a.tlink:hover { color:var(--qi); }
   box-shadow:0 4px 14px rgba(0,0,0,.18); clip-path:inset(50%); opacity:0; pointer-events:none; text-transform:none; letter-spacing:0; }
 .tt:hover .tip, .tt:focus .tip, .tt:focus-within .tip { clip-path:none; opacity:1; }
 td.cell:nth-last-child(-n+1) .tt .tip { left:auto; right:0; }
+.legend > :nth-last-child(-n+2) .tip { left:auto; right:0; }
 /* pills */
 .pill { display:inline-block; border-radius:4px; padding:0 6px; font-size:11.5px; border:1px solid var(--line); background:var(--card); margin-left:4px; white-space:nowrap; }
 .pill .via { color:#8a92a3; font-weight:400; }
