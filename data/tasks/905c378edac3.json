@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T07:37:51Z",
+ "id": "905c378edac3",
+ "url": "https://opengoat.com/pnp/lemmas/og-905c378edac3",
+ "label": "L2 task #10",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ a b c d e f g h i : ℚ, a+b+c=1 → d+e+f=1 → g+h+i=1 → (e-b)*(i-c)-(f-c)*(h-b) = a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g)",
+ "taken": "2026-12-11T07:37:11Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T07:37:14Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default"
+  },
+  {
+   "role": "rescue",
+   "model": "claude-haiku-5-5",
+   "setting": "high"
+  },
+  {
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "setting": "high"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "deepseek-v4.1-flash-1017",
+   "match": "|deepseek-v4.1-flash-1017|Qwen Cloud",
+   "setting_pill": "deepseek-v4.1-flash-1017",
+   "setting_tip": null,
+   "rung": null,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T07:37:14Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 3,
+    "edits": 1,
+    "reads": 3,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 7741
+   },
+   "cost_so_far": 0.0029,
+   "last_event": "2026-12-11T07:37:52Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": null,
+   "role": "first",
+   "model": "",
+   "events": [
+    {
+     "t": 1796974634.4,
+     "k": "start"
+    },
+    {
+     "t": 1796974640.2,
+     "k": "step",
+     "n": 1,
+     "ctx": 6424,
+     "usd": 0.0006,
+     "tools": {
+      "read": 3,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796974646.5,
+     "k": "step",
+     "n": 2,
+     "ctx": 7741,
+     "usd": 0.0023,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796974672.0,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796974672.1,
+     "k": "step",
+     "n": 3,
+     "usd": 0.0029
+    }
+   ]
+  }
+ ]
+}

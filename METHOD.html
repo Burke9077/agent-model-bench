@@ -21,11 +21,11 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T07:35:35Z">
+<body data-page="method" data-generated="2026-12-11T07:37:51Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Qualifier</a><a href="live.html">Live</a><a href="METHOD.html" class="cur" aria-current="page">Method</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T07:35:35Z">2026-12-11 07:35Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T07:37:51Z">2026-12-11 07:37Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -45,8 +45,8 @@
 <p><b>Cost.</b> A run goes DQ-COST once its spend passes 2 spreads above the typical pass cost on its task. The fixed caps stay on top, whichever comes first: $2.00 per task ($6.00 on T4) and the $1.00 value cutoff (see Rounds).</p>
 <p><b>Time.</b> A run that has spent at least the typical pass cost may run until 2 spreads above the typical pass time. A cheaper run gets more: half a time-spread more for each cost-spread its spend is below typical, up to 3 spreads. That maximum applies to a run 2 or more cost-spreads below typical and to a $0 run on a local model. The limit uses the spend so far, so for the same pass data a run's time limit only shrinks as it spends, never below 2 spreads. An expensive run gets no shorter clock; the cost limit handles it. The 30-minute no-progress rule (no change to the proof file and no judge call) is unchanged on every task. A limit never stops a run after an in-run judge pass.</p>
 <p><b>When it applies.</b> A task gets dynamic limits once it has at least 8 passes. Before that, the fixed caps apply: time 30 / 60 / 95 / 120 minutes on T1 / T2 / T3 / T4 (10 × the median pass time, at least 30 and at most 120 minutes), plus the cost caps above. The harness recomputes the limits every minute during a run, and each result records the limits in force and the pass statistics they came from. The passes counted are the current result of each row (not results it replaced) that passed in the hardened, sandboxed harness. Runs already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.</p>
-<p>Limits as of 11 Dec 2026, 07:35 UTC:</p>
-<table class="md"><thead><tr><th>task</th><th>level</th><th>passes counted</th><th>typical pass</th><th>cost limit</th><th>time limit (spend at or above typical)</th><th>most time (cheap run)</th></tr></thead><tbody><tr><td>T1</td><td>L1</td><td>39</td><td>2.0 min, $0.058</td><td>$2.25 (the $2.00 cap is lower)</td><td>24 min</td><td>82 min (spend up to $0.002)</td></tr><tr><td>T2</td><td>L1</td><td>19</td><td>6.1 min, $0.230</td><td>$2.80 (the $2.00 cap is lower)</td><td>61 min</td><td>195 min (spend up to $0.019)</td></tr><tr><td>T3</td><td>L2</td><td>14</td><td>12.6 min, $0.313</td><td>$3.67 (the $2.00 cap is lower)</td><td>110 min</td><td>325 min (spend up to $0.027)</td></tr><tr><td>T4</td><td>L3</td><td>5</td><td>fewer than 8 passes: fixed caps</td><td>$6.00</td><td>120 min</td><td>120 min</td></tr></tbody></table>
+<p>Limits as of 11 Dec 2026, 07:37 UTC:</p>
+<table class="md"><thead><tr><th>task</th><th>level</th><th>passes counted</th><th>typical pass</th><th>cost limit</th><th>time limit (spend at or above typical)</th><th>most time (cheap run)</th></tr></thead><tbody><tr><td>T1</td><td>L1</td><td>40</td><td>2.1 min, $0.065</td><td>$2.54 (the $2.00 cap is lower)</td><td>24 min</td><td>82 min (spend up to $0.002)</td></tr><tr><td>T2</td><td>L1</td><td>19</td><td>6.1 min, $0.230</td><td>$2.81 (the $2.00 cap is lower)</td><td>61 min</td><td>194 min (spend up to $0.019)</td></tr><tr><td>T3</td><td>L2</td><td>14</td><td>12.6 min, $0.313</td><td>$3.68 (the $2.00 cap is lower)</td><td>110 min</td><td>324 min (spend up to $0.027)</td></tr><tr><td>T4</td><td>L3</td><td>5</td><td>fewer than 8 passes: fixed caps</td><td>$6.00</td><td>120 min</td><td>120 min</td></tr></tbody></table>
 <p><b>Back-test.</b> We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the transcript. We did this in two ways: against all other passes, and against only the passes that had finished before the run started. No pass would have been cut either way. One run would have stopped earlier: a T3 run that stopped at the 120-minute cap would have stopped 5 to 10 minutes sooner (110 to 115 minutes, depending on how many passes the task had). A lower minimum than 8 passes would have cut real passes, because the first passes on a task are the fast ones. That is why dynamic limits wait for 8 passes. A ceiling of 8 hours on any dynamic time limit guards against faults only; with current data the highest limit is far below it.</p>
 <h2 id="tasks">Tasks</h2>
 <p>Round 1 uses real, already-solved Lean 4 lemmas from a public collaborative formalization project. Each statement is public, and each task links to its public page and data record. The agent gets the statement and a brief; it never gets a reference proof.</p>
@@ -101,7 +101,7 @@
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T07:35:35Z">2026-12-11 07:35Z</time></span>
+<span>Generated <time datetime="2026-12-11T07:37:51Z">2026-12-11 07:37Z</time></span>
 </div></footer>
 <script src="live.js?v=a75cefe1d5" defer></script>
 </body></html>
