@@ -73,7 +73,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:13 UTC:
+Limits as of 11 Dec 2026, 08:14 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -237,7 +237,7 @@ compaction.
 we take has its own section, with an honest empty state until its first task arrives.
 
 - **Who gets a task.** At each level there is a pool of Qualifier models that passed that level. The next first try
-  goes to a pool model picked at random with a weight ("next-pick chance"): Thompson sampling on each model's expected
+  goes to a pool model picked at random with a weight (the "chance of next try" column): Thompson sampling on each model's expected
   cost to finish a task, so the weights shift toward models that finish tasks cheaply, and a new or rarely tried model
   still gets some exploration tries. A model with no live tries starts from a prior built from its Qualifier cost and
   pass record. There is no fixed entry price or time limit: the pool is whichever models currently score best by cost to
@@ -246,7 +246,7 @@ we take has its own section, with an honest empty state until its first task arr
   their results and move to a collapsed group.
 - **Bailout model.** Each level also has one bailout model, chosen by the same measure among models with enough live
   tries at that level or higher. It starts as claude-opus-5-5 (effort high, via the Anthropic API) until another model earns the place.
-  The Live page shows one table per level: each model's first-try record, cost to finish and next-pick chance, with the
+  The Live page shows one table per level: each model's first-try record, cost to finish and chance of next try, with the
   current bailout model and why in its footer. Wherever a model is named, its setting (effort) and route (API,
   Copilot or Qwen, which is also its price basis) are named with it: the same model at another setting or on another
   route is a different row.

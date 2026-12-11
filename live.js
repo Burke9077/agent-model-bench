@@ -61,7 +61,7 @@
     var s = (c.s || c.nudges) ? '<span class="s">' + esc(c.s || '') + nudgeHtml(c.nudges, tips) + '</span>' : '';
     var k = '';
     if (c.k && c.k.length) k = '<span class="k">' + c.k.map(function (p) { return tt(esc(p.text), tips[p.tip], 'tt'); }).join(' · ') + '</span>';
-    if (c.pre) k += tt('pre-sandbox · re-run queued', tips.pre, 'tt pre');
+    if (c.pre) k += c.pre_q ? tt('pre-sandbox · re-run queued', tips.pre, 'tt pre') : tt('pre-sandbox', tips.prenorerun, 'tt pre pre-no');
     return '<td class="cell c-' + esc(c.state) + '" data-task="' + esc(c.task) + '">' + o + s + k + '</td>';
   }
   // mirror sitegen.nudge_html / nsum_html

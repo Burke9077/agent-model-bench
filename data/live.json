@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:13:59Z",
+ "generated": "2026-12-11T08:14:45Z",
  "empty": false,
  "counters": {
   "finished": 11,
   "solved_first": 10,
   "bailouts": 1,
-  "running": 3,
+  "running": 4,
   "waiting": 1,
   "rescued": 0,
   "by_opus": 0,
@@ -157,7 +157,7 @@
   },
   {
    "level": 2,
-   "tasks": 15,
+   "tasks": 16,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -585,6 +585,90 @@
   }
  ],
  "tasks": [
+  {
+   "id": "169e62809d0b",
+   "url": "https://opengoat.com/pnp/lemmas/og-169e62809d0b",
+   "label": "L2 task #16",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n → Plan n G → (∀ K : SimpleGraph (Fin n), G ≤ K → Plan n K → K = G) → ∀ (a : Fin n) (s : Finset (Fin n)), (∀ x, x ∈ s ↔ G.Adj a x) → s.card = 5 → n ≤ 6 → ∀ x : Fin n, x ≠ a → (∃ u v w : Fin n, u ≠ v ∧ u ≠ x ∧ v ≠ x ∧ ¬ G.Adj u v ∧ w ≠ a ∧ G.Adj x w ∧ w ≠ u ∧ w ≠ v) → ∃ y z : Fin n, y ≠ z ∧ y ≠ a ∧ z ≠ a ∧ G.Adj x y ∧ G.Adj x z",
+   "taken": "2026-12-11T08:14:43Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "low",
+     "match": "claude-haiku-5-5|low|Anthropic API",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "rung": null,
+     "role": "first",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": null,
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
+     },
+     "cost_so_far": 0.0,
+     "last_event": null
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 1,
+    "since": null,
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "claude-haiku-5-5",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "route_name": "Anthropic API",
+     "role": "first"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-opus-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
   {
    "id": "133eceb7c106",
    "url": "https://opengoat.com/pnp/lemmas/og-133eceb7c106",
@@ -1222,18 +1306,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 10,
+      "steps": 14,
       "edits": 2,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 2,
+      "judge_calls": 3,
       "judge_pass": 0,
-      "judge_fail": 2,
-      "nudges": 3,
-      "ctx_now": 70156
+      "judge_fail": 3,
+      "nudges": 5,
+      "ctx_now": 74473
      },
-     "cost_so_far": 0.0268,
-     "last_event": "2026-12-11T08:13:50Z"
+     "cost_so_far": 0.032,
+     "last_event": "2026-12-11T08:14:43Z"
     },
     {
      "model": "gpt-6.1-terra",
@@ -1526,18 +1610,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 48,
+      "steps": 51,
       "edits": 43,
       "reads": 4,
       "shell": 3,
-      "judge_calls": 33,
+      "judge_calls": 34,
       "judge_pass": 0,
-      "judge_fail": 33,
-      "nudges": 8,
-      "ctx_now": 405941
+      "judge_fail": 34,
+      "nudges": 10,
+      "ctx_now": 408702
      },
-     "cost_so_far": 0.3161,
-     "last_event": "2026-12-11T08:13:55Z"
+     "cost_so_far": 0.3293,
+     "last_event": "2026-12-11T08:14:42Z"
     }
    ],
    "total_cost": 0,

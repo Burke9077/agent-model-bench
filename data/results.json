@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:13:59Z",
+ "generated": "2026-12-11T08:14:45Z",
  "npass": 90,
  "nqueued": 21,
  "tasks": [
@@ -129,6 +129,7 @@
   "compactions": "Times the conversation was compacted during the run.",
   "peak": "Largest prompt of one call: input plus cached tokens.",
   "pre": "Ran before the sandbox, with an earlier judge and a restricted tool set. A re-run in the hardened harness is queued; its result will replace this one.",
+  "prenorerun": "Ran before the sandbox, with an earlier judge and a restricted tool set. This row is out of the Qualifier (DQ) or not in the run plan, so it will not be re-run: the result stays as recorded.",
   "running": "Running now. The clock counts locally; spend, compactions and context come from the runner's status updates (at most 5 minutes apart).",
   "rerun": "Re-running in the hardened harness. The earlier result stays until the new one lands.",
   "pool": "In the Live pool: this model gets real, open tasks from the board at the levels shown. See the Live tab.",
@@ -2127,13 +2128,14 @@
          "tip": "peak"
         }
        ],
-       "pre": true
+       "pre": true,
+       "pre_q": false
       },
       {
        "task": "T2",
        "state": "dq",
        "o": "DQ-COST",
-       "s": "dropped after T1 (cost/speed)"
+       "s": "dropped after T1 ($0.99, 20 min): not run"
       },
       {
        "task": "T3",
