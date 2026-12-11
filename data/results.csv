@@ -19,6 +19,7 @@ gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7
 gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.0,12934,187825,0,4805,0.0121,1050000,890000,0,12877,0
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.1,9346,69749,0,4645,0.004,1000000,840000,0,9319,0
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.9,47401,1282660,0,24919,0.03,1000000,840000,0,47263,0
+gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,11528,81704,0,1347,0.0223,1000000,968000,0,11501,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,135373,254976,0,8319,0.4481,500000,340000,0,18747,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,FAIL,15.0,331059,5980160,0,32456,0.0546,1050000,890000,0,76654,9

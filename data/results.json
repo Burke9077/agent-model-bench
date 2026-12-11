@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T04:08:43Z",
- "spend_usd": 11.11,
- "npass": 35,
- "nqueued": 74,
+ "generated": "2026-12-11T04:10:01Z",
+ "spend_usd": 11.13,
+ "npass": 36,
+ "nqueued": 73,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1719,22 +1719,44 @@
     },
     {
      "round": "replay",
-     "model": "gpt-5.3-codex",
+     "model": "gpt-6.1-terra",
      "route": "copilot",
      "route_name": "GitHub Copilot",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "gpt-5.3-codex|high|GitHub Copilot",
+     "match": "gpt-6.1-terra|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 0.9,
+       "cost_usd": 0.0223,
+       "compactions": 0,
+       "peak": 11501,
+       "context_limit": 1000000,
+       "trigger": 968000,
+       "nudges": 0,
+       "s": "0.9 min · $0.02",
+       "k": [
+        {
+         "text": "compacts at 968k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 12k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T2",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       },
       {
@@ -1743,17 +1765,22 @@
        "o": "queued"
       }
      ],
-     "nudge_sum": null
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
-     "model": "gpt-6.1-terra",
+     "model": "gpt-5.3-codex",
      "route": "copilot",
      "route_name": "GitHub Copilot",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "gpt-6.1-terra|high|GitHub Copilot",
+     "match": "gpt-5.3-codex|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
