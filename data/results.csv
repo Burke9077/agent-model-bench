@@ -18,6 +18,7 @@ deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad
 claude-haiku-4.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.2,676,1708837,95156,33263,0.4568,144000,96000,0,53177,1
 claude-haiku-4.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,21.3,1743,6061449,84478,61569,1.0213,144000,96000,0,84491,0
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,38610,17040,4661,0.0048,1000000,904000,0,17042,0
+claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,FAIL,3.8,26,305534,52373,40589,0.0299,1000000,904000,0,60682,3
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,6.7,28,825611,79039,61875,0.0491,1000000,904000,0,87346,0
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.0,20,197012,37108,17559,0.0154,1000000,904000,0,37110,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7,57229,218442,0,5417,0.0796,1048576,951040,0,14816,0

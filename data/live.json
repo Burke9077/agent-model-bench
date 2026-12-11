@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:43:26Z",
+ "generated": "2026-12-11T05:52:27Z",
  "empty": false,
  "counters": {
   "finished": 0,
@@ -14,11 +14,11 @@
  },
  "budget": {
   "qc": {
-   "spent": 21.1,
+   "spent": 21.13,
    "cap": 60.0,
-   "qualifier": 21.07,
+   "qualifier": 21.1,
    "live": 0.04,
-   "reserved": 16.0
+   "reserved": 10.0
   },
   "an": {
    "spent_month": 5.81,
@@ -313,7 +313,7 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "REFUSED",
+     "outcome": "PASS",
      "cost_usd": 0.0019,
      "metered": true,
      "wall_min": 0.6,
