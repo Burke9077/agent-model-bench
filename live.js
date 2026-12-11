@@ -149,7 +149,30 @@
     if (S.flags['bailouts-paused']) t.push("Anthropic budget paused: this month's Anthropic credit is nearly used up, so no new runs start on Anthropic API models; a task that would go to one goes on to the next step instead.");
     if (t.length) { b.textContent = t.join(' '); b.hidden = false; }
   }
+  // Live page: running tasks as small cards (level, role, clock, spend, context); other pages keep the old strip.
   function renderStrip() {
+    if (page !== 'live') return renderStripOld();
+    var el = document.getElementById('running'); if (!el) return;
+    if (!S) { el.hidden = true; return; }
+    var run = mine(S.running), now = Date.now();
+    var recent = mine(S.recent).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 3);
+    var h = '<div class="rnh"><h2>Running now</h2><span class="muted">' + (run.length ? run.length + ' task' + (run.length === 1 ? '' : 's') : 'nothing running') + '</span></div>';
+    if (run.length) h += '<div class="rcs">' + run.map(function (r) {
+      var st = staleText(r.updated), sp = r.metered === false ? 'not metered' : '$' + Number(r.spend_usd || 0).toFixed(2);
+      return '<div class="rc' + (st ? ' stale' : '') + '" data-upd="' + esc(r.updated) + '">' +
+        '<div class="rct"><span class="role ro-' + esc(r.role) + '">L' + esc(r.level) + ' ' + esc(ROLE[r.role] || '') + '</span>' +
+        '<span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span></div>' +
+        '<div class="rcm"><span class="mn">' + esc(r.model) + '</span>' + (r.setting && r.setting !== 'default' ? ' <span class="set">' + esc(r.setting) + '</span>' : '') + '</div>' +
+        '<div class="rcs2 muted">' + esc(r.task) + ' · via ' + esc(r.route) + '</div>' +
+        '<div class="rcf"><span class="sp">' + sp + ' so far</span><span class="muted">' + (r.compactions || 0) + ' compaction' + (r.compactions === 1 ? '' : 's') + '</span></div>' +
+        ctxBar(r).replace(/^ · /, '') + '<span class="stl">' + esc(st) + '</span></div>';
+    }).join('') + '</div>';
+    if (recent.length) h += '<div class="done">Just finished: ' + recent.map(function (r) {
+      return esc(r.task) + ' ' + esc(ROLE[r.role] || '') + ' by ' + esc(r.model) + ' <b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') + '">' + esc(r.outcome) + '</b> ' + ago(now - Date.parse(r.end));
+    }).join(' · ') + '</div>';
+    el.innerHTML = h; el.hidden = false;
+  }
+  function renderStripOld() {
     var el = document.getElementById('running'); if (!el) return;
     if (!S) { el.hidden = true; return; }
     var run = mine(S.running), now = Date.now(), nlive = (S.running || []).filter(isLive).length;
@@ -275,51 +298,8 @@
     renderStrip(); renderBanner(); renderRounds();
   }
 
-  // ---- Live page: sorting, the visitor's $/hour, and swapping in a newer copy of the page's main block ----
-  function rate() { var i = document.getElementById('perhour'); var v = i ? parseFloat(i.value) : NaN; return v > 0 ? v : 0; }
-  function num(tr, k) { var v = tr.getAttribute('data-' + k); return v === '' || v == null ? NaN : +v; }
-  function sortKey(tr, k) {
-    var r = rate();
-    if (k === 'ctf') { var c = num(tr, 'ctf'), t = num(tr, 'ttf'); return r && !isNaN(t) ? c + t / 60 * r : c; }
-    if (k === 'rate') return -num(tr, 'rate');
-    return num(tr, k);
-  }
-  function sortLevel(box) {
-    var k = (box.querySelector('button.on') || {}).getAttribute ? box.querySelector('button.on').getAttribute('data-k') : 'ctf';
-    var tb = document.querySelector('table.live-t[data-level="' + box.getAttribute('data-level') + '"] tbody'); if (!tb) return;
-    var rows = Array.prototype.slice.call(tb.rows);
-    rows.sort(function (a, b) {
-      var pa = a.hasAttribute('data-prov'), pb = b.hasAttribute('data-prov');
-      if (pa !== pb) return pa ? 1 : -1;   // provisional rows stay below the ranked ones
-      var x = sortKey(a, k), y = sortKey(b, k);
-      if (isNaN(x)) return isNaN(y) ? 0 : 1; if (isNaN(y)) return -1; return x - y;
-    });
-    rows.forEach(function (tr) { tb.appendChild(tr); });
-  }
-  function hourly() {
-    var r = rate();
-    document.querySelectorAll('table.live-t').forEach(function (t) {
-      t.querySelectorAll('.hcost, .ccost').forEach(function (c) { c.hidden = !r; });
-      Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
-        var c = num(tr, 'ctf'), m = num(tr, 'ttf'), td = tr.querySelector('.ccost');
-        if (td) td.textContent = r && !isNaN(c) && !isNaN(m) ? '$' + (c + m / 60 * r).toFixed(2) : '–';
-      });
-    });
-    document.querySelectorAll('.sorts').forEach(sortLevel);
-  }
-  function liveBind() {
-    document.querySelectorAll('.sorts').forEach(function (box) {
-      box.addEventListener('click', function (e) {
-        var b = e.target.closest('button'); if (!b) return;
-        box.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
-        sortLevel(box);
-      });
-    });
-    var i = document.getElementById('perhour');
-    if (i) { try { var v = localStorage.getItem('perhour'); if (v) i.value = v; } catch (e) {}
-      i.addEventListener('input', function () { try { localStorage.setItem('perhour', i.value); } catch (e) {} hourly(); }); }
-    hourly(); renderBanner(); renderStrip();
-  }
+  // ---- Live page: swapping in a newer copy of the page's main block (rows open with <details>; no script needed) ----
+  function liveBind() { renderBanner(); renderStrip(); }
   function liveStamp() { var m = document.getElementById('livemain'); return m ? m.getAttribute('data-generated') : ''; }
   function refreshLive() {
     return get('live', 'live.html', {etag: true, raw: true}).then(function (h) {
