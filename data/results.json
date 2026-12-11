@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:57:30Z",
+ "generated": "2026-12-11T06:58:16Z",
  "npass": 59,
- "nqueued": 49,
+ "nqueued": 45,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -195,6 +195,66 @@
      "nudge_sum": {
       "runs": 1,
       "total": 47,
+      "passes": 0,
+      "unprompted": 0
+     }
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.7-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "qwen3.7-flash|default|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "dq",
+       "o": "DQ-OTHER",
+       "wall_min": 30.4,
+       "cost_usd": 0.2081,
+       "compactions": 0,
+       "peak": 92446,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 0,
+       "s": "[AS=DQ-TIME] past 30-min T1 cap (10x med · 30.4 min · $0.21",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 92k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T3",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
       "passes": 0,
       "unprompted": 0
      }
@@ -1062,40 +1122,6 @@
      "setting_pill": null,
      "setting_tip": null,
      "match": "qwen3.6-plus|default|Qwen Cloud",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T4",
-       "state": "gated",
-       "o": "queued",
-       "s": "if T3 passes"
-      }
-     ],
-     "nudge_sum": null
-    },
-    {
-     "round": "replay",
-     "model": "qwen3.7-flash",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
-     "match": "qwen3.7-flash|default|Qwen Cloud",
      "cells": [
       {
        "task": "T1",
