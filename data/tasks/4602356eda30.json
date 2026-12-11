@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:28:44Z",
+ "generated": "2026-12-11T12:29:13Z",
  "id": "4602356eda30",
  "url": "https://opengoat.com/pnp/lemmas/og-4602356eda30",
  "label": "L2 task #37",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let W := (fun (n m : ℕ) (A : Fin m → Fin n → ℤ) (b : Fin m → ℤ) => (List.finRange m).flatMap (fun r => (List.finRange n).flatMap (fun j => (fun z : ℤ => [decide (0 ≤ z)] ++ (z.natAbs.bits.flatMap fun d => [true, d]) ++ [false, false]) (A r j)) ++ (fun z : ℤ => [decide (0 ≤ z)] ++ (z.natAbs.bits.flatMap fun d => [true, d]) ++ [false, false]) (b r))); let G := (fun r : ℕ => (r.bits.flatMap (fun b => [true,b])) ++ [false]); let B := (fun (n m r : ℕ) (A : Fin m → Fin n → ℤ) (d : Fin m → ℤ) => ∃ v : Fin n → Set.Icc (-(r : ℤ)) (r : ℤ), ∀ i : Fin m, Finset.univ.sum (fun j : Fin n => A i j * (v j : ℤ)) ≤ d i); ∃ f : List Bool → Bool, PEqualNP.Library.ComputableInPolyTime (fun x : List Bool => x) Computability.encodeBool f ∧ ∀ (m r : ℕ) (A : Fin m → Fin 2 → ℤ) (d : Fin m → ℤ), f (G r ++ W 2 m A d) = true ↔ B 2 m r A d",
  "taken": "2026-12-11T11:20:14Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T12:24:07Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
