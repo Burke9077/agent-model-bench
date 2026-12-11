@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:50:18Z",
- "spend_usd": 9.4,
- "npass": 31,
- "nqueued": 79,
+ "generated": "2026-12-11T03:51:07Z",
+ "spend_usd": 9.6,
+ "npass": 32,
+ "nqueued": 78,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -175,6 +175,61 @@
       "total": 47,
       "passes": 0,
       "unprompted": 0
+     }
+    },
+    {
+     "round": "replay",
+     "model": "qwen3.7-plus",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-8k",
+     "setting_pill": "thinking: 8k tokens",
+     "setting_tip": "think",
+     "match": "qwen3.7-plus|think-8k|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 22.3,
+       "cost_usd": 0.2062,
+       "compactions": 0,
+       "peak": 88498,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 0,
+       "s": "22.3 min · $0.21",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 88k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
      }
     },
     {
@@ -771,34 +826,6 @@
      "setting_pill": null,
      "setting_tip": null,
      "match": "qwen3.7-max|default|Qwen Cloud",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ],
-     "nudge_sum": null
-    },
-    {
-     "round": "replay",
-     "model": "qwen3.7-plus",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "think-8k",
-     "setting_pill": "thinking: 8k tokens",
-     "setting_tip": "think",
-     "match": "qwen3.7-plus|think-8k|Qwen Cloud",
      "cells": [
       {
        "task": "T1",
