@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T21:41:21Z",
+ "generated": "2026-12-11T21:46:32Z",
  "id": "0a2c22b423ca",
  "url": "https://opengoat.com/pnp/lemmas/og-0a2c22b423ca",
  "label": "L2 task #135",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ σ : Equiv.Perm (Fin 8), ((∀ i : Fin 4, σ (Fin.castAdd 4 i) = 0 ∨ σ (Fin.castAdd 4 i) = 1 ∨ σ (Fin.castAdd 4 i) = 4 ∨ σ (Fin.castAdd 4 i) = 5) ↔ (∀ i : Fin 4, σ (Fin.natAdd 4 i) = 2 ∨ σ (Fin.natAdd 4 i) = 3 ∨ σ (Fin.natAdd 4 i) = 6 ∨ σ (Fin.natAdd 4 i) = 7))",
  "taken": "2026-12-11T21:39:48Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T21:39:52Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,26 +49,35 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0258,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 2.2,
    "start": "2026-12-11T21:39:52Z",
-   "end": null,
+   "end": "2026-12-11T21:42:04Z",
    "harness_epoch": "e1",
-   "activity": {
-    "steps": 5,
-    "edits": 2,
-    "reads": 3,
-    "shell": 1,
-    "judge_calls": 2,
-    "judge_pass": 0,
-    "judge_fail": 2,
-    "nudges": 0,
-    "ctx_now": 22497
+   "compactions": 0,
+   "peak_context": 25000,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 4,
+   "nudges": 0,
+   "load1_mean": 2.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T21:43:23Z"
    },
-   "cost_so_far": 0.0194,
-   "last_event": "2026-12-11T21:41:14Z"
+   "activity": {
+    "steps": 10,
+    "edits": 3,
+    "reads": 3,
+    "shell": 2,
+    "judge_calls": 4,
+    "judge_pass": 1,
+    "judge_fail": 3,
+    "nudges": 0,
+    "ctx_now": 25000
+   }
   }
  ],
  "feeds": [
@@ -111,7 +119,7 @@
      "k": "step",
      "n": 3,
      "ctx": 15541,
-     "usd": 0.0172
+     "usd": 0.0171
     },
     {
      "t": 1797025269.1,
@@ -131,10 +139,67 @@
      "k": "step",
      "n": 5,
      "ctx": 22497,
-     "usd": 0.0194,
+     "usd": 0.0193,
      "tools": {
       "edit": 2
      }
+    },
+    {
+     "t": 1797025284.7,
+     "k": "step",
+     "n": 6,
+     "ctx": 22836,
+     "usd": 0.0202
+    },
+    {
+     "t": 1797025284.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797025292.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 22927,
+     "usd": 0.0231,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797025317.3,
+     "k": "step",
+     "n": 8,
+     "ctx": 24801,
+     "usd": 0.024
+    },
+    {
+     "t": 1797025317.3,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797025319.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 24917,
+     "usd": 0.0249,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797025321.8,
+     "k": "step",
+     "n": 10,
+     "ctx": 25000,
+     "usd": 0.0258
+    },
+    {
+     "t": 1797025324.3,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }

@@ -9,6 +9,7 @@ L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,1,first,qwen4-35b-a3b,Qwen Cloud,
 L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,2.884,True,19.9,,,,,,e1
 L2 task #129,08fdc0c5e47b,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.1491,True,8.0,0,97969,1000000,14,0,e1
 L2 task #120,09d601a06869,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0089,True,0.7,0,23132,1000000,1,0,e1
+L2 task #135,0a2c22b423ca,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0258,True,2.2,0,25000,1000000,4,0,e1
 L2 task #104,0aaae0493d94,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0162,True,1.5,0,17933,1000000,4,0,e1
 L2 task #126,0aec63a83cc6,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0121,True,2.5,0,20116,1000000,3,0,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,1,first,qwen3.8-flash,Qwen Cloud,default,FAIL,0.1983,True,35.7,0,181333,1000000,18,9,e1
