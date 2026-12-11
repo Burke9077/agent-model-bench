@@ -1,13 +1,13 @@
 model,setting,route,harness,task,outcome,wall_min,input_tokens,cache_read_tokens,cache_write_tokens,output_tokens,cost_usd,context_limit,compaction_trigger,compactions,peak_prompt_tokens,nudges
-an/claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,8,21710,15264,2921,0.0036,1000000,934464,0,15266,0
-an/claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,4.1,22,424768,63952,49598,0.037,1000000,934464,0,72258,0
-an/claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.7,18,219142,51500,29443,0.0234,1000000,934464,0,51502,0
-an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,21320,12991,1032,0.0899,1000000,934464,0,12993,0
-an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
-an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215,0
-an/claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461,0
-an/claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
-an/claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
+claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,8,21710,15264,2921,0.0036,1000000,934464,0,15266,0
+claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,4.1,22,424768,63952,49598,0.037,1000000,934464,0,72258,0
+claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.7,18,219142,51500,29443,0.0234,1000000,934464,0,51502,0
+claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,21320,12991,1032,0.0899,1000000,934464,0,12993,0
+claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
+claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215,0
+claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461,0
+claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
+claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,10.3,35303,305152,0,22771,0.1771,1000000,968000,0,33548,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,33.0,114201,1005056,0,102657,0.6899,1000000,968000,0,118258,0
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316,0
@@ -18,6 +18,7 @@ claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,6.7
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.0,20,197012,37108,17559,0.0154,1000000,904000,0,37110,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7,57229,218442,0,5417,0.0796,1048576,951040,0,14816,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.2,27133,68659,0,3443,0.0717,1048576,951040,0,12791,0
+gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.6,35630,161801,0,10908,0.1474,1048576,951040,0,22707,0
 gpt-5.3-codex,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,14786,152192,0,9766,0.1892,400000,240000,0,12932,0
 gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.0,12934,187825,0,4805,0.0121,1050000,890000,0,12877,0
 gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,13.4,214059,19297937,0,40177,0.6523,1050000,890000,0,218257,0
@@ -33,6 +34,7 @@ mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,6.1,65407
 glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,262144,196608,0,118849,1
 kimi-k2.7-code,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,14.3,192,2260593,84447,65720,0.7728,262144,197376,0,84451,0
 kimi-k3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,9.6,198,521682,40526,28085,0.7,1048576,1016576,0,40537,0
+qwen3.8-27b-awq,default,local vLLM,OpenCode 1.18.30 (bench cfg),2876cea80f3f,DQ-TIME,54.0,1633603,0,0,94482,0.0,262144,196608,0,110876,0
 qwen3-coder-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,FAIL,26.1,640,4768307,551428,37588,0.7301,1000000,965952,0,57587,47
 qwen3.7-plus,think-8k,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,22.3,156,1332066,88492,67903,0.2062,1000000,951616,0,88498,0
 qwen3.8-2.4t-a95b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.9,108,494066,37902,26308,0.4504,1000000,951616,0,37908,0

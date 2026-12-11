@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T04:37:36Z",
+ "generated": "2026-12-11T04:40:38Z",
  "empty": true,
  "counters": {
   "finished": 0,
@@ -14,9 +14,9 @@
  },
  "budget": {
   "qc": {
-   "spent": 13.36,
+   "spent": 13.51,
    "cap": 40.0,
-   "qualifier": 13.36,
+   "qualifier": 13.51,
    "live": 0.0,
    "reserved": 10.0
   },
