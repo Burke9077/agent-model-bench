@@ -14,12 +14,14 @@ claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,P
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,32.3,146,11536935,290439,219831,4.0784,1000000,934464,0,290441,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
+claude-sonnet-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,29574,3369,978,0.0212,1000000,934464,0,12442,0
 claude-sonnet-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,14,62229,14191,1667,0.0584,1000000,934464,0,14193,0
 claude-sonnet-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,34.5,166,13482653,307120,226149,4.3779,1000000,934464,0,292297,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,10.3,35303,305152,0,22771,0.1771,1000000,968000,0,33548,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,DQ-COST,46.0,150538,2643200,0,124427,1.0403,1000000,968000,0,147272,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,33.0,114201,1005056,0,102657,0.6899,1000000,968000,0,118258,0
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316,0
+deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),5e542b0ced27,FAIL,55.5,362656,22356864,0,281545,1.1174,1000000,968000,0,356257,7
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,12.4,118248,2738560,0,94160,0.2306,1000000,968000,0,116748,0
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.6,56962,672128,0,38596,0.0836,1000000,968000,0,56719,0
 claude-haiku-4.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.2,676,1708837,95156,33263,0.4568,144000,96000,0,53177,1

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:31:49Z",
- "npass": 72,
+ "generated": "2026-12-11T07:32:50Z",
+ "npass": 73,
  "nqueued": 28,
  "tasks": [
   {
@@ -1258,9 +1258,10 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
@@ -1510,15 +1511,35 @@
       },
       {
        "task": "T4",
-       "state": "running",
-       "o": "running",
-       "s": "L3 run",
-       "tip": "t4run"
+       "state": "fail",
+       "o": "FAIL",
+       "wall_min": 55.5,
+       "cost_usd": 1.1174,
+       "compactions": 0,
+       "peak": 356257,
+       "context_limit": 1000000,
+       "trigger": 968000,
+       "nudges": 7,
+       "s": "55.5 min · $1.12",
+       "k": [
+        {
+         "text": "compacts at 968k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 356k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
-      "total": 0,
+      "runs": 4,
+      "total": 7,
       "passes": 3,
       "unprompted": 3
      },
@@ -3644,20 +3665,40 @@
      "cells": [
       {
        "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 0.6,
+       "cost_usd": 0.0212,
+       "compactions": 0,
+       "peak": 12442,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 0,
+       "s": "0.6 min · $0.02",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 12k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
        "state": "queued",
        "o": "queued"
       },
       {
-       "task": "T2",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
-      },
-      {
        "task": "T3",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
+       "state": "gated",
+       "o": "queued"
       },
       {
        "task": "T4",
@@ -3666,7 +3707,12 @@
        "tip": "deferred"
       }
      ],
-     "nudge_sum": null,
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     },
      "role": "setting"
     },
     {

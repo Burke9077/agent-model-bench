@@ -69,13 +69,13 @@ are the current result of each row (not results it replaced) that passed in the 
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:31 UTC:
+Limits as of 11 Dec 2026, 07:32 UTC:
 
 | task | level | passes counted | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
-| T1 | L1 | 35 | 2.2 min, $0.080 | $2.81 (the $2.00 cap is lower) | 26 min | 89 min (spend up to $0.002) |
-| T2 | L1 | 18 | 6.2 min, $0.241 | $3.05 (the $2.00 cap is lower) | 61 min | 192 min (spend up to $0.019) |
-| T3 | L2 | 14 | 12.6 min, $0.313 | $3.63 (the $2.00 cap is lower) | 110 min | 326 min (spend up to $0.027) |
+| T1 | L1 | 36 | 2.1 min, $0.076 | $2.59 (the $2.00 cap is lower) | 25 min | 88 min (spend up to $0.002) |
+| T2 | L1 | 18 | 6.2 min, $0.241 | $3.04 (the $2.00 cap is lower) | 61 min | 193 min (spend up to $0.019) |
+| T3 | L2 | 14 | 12.6 min, $0.313 | $3.62 (the $2.00 cap is lower) | 111 min | 327 min (spend up to $0.027) |
 | T4 | L3 | 4 | fewer than 8 passes: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
