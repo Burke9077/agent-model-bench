@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:31:38Z",
+ "generated": "2026-12-11T07:31:49Z",
  "empty": false,
  "counters": {
   "finished": 3,
@@ -141,10 +141,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 53,
+    "n": 54,
     "live_finished": 0,
-    "great_max": 0.042,
-    "fine_max": 0.2666
+    "great_max": 0.0464,
+    "fine_max": 0.2589
    }
   },
   {
