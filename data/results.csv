@@ -7,6 +7,7 @@ claude-haiku-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PAS
 claude-haiku-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.8,18,284793,52589,40634,0.0297,1000000,934464,0,60895,0
 claude-haiku-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.2,24,263253,27632,14030,0.0131,1000000,934464,0,35938,0
 claude-haiku-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,10,40541,9905,5307,0.0043,1000000,934464,0,18211,0
+claude-haiku-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.6,20,174265,30261,13006,0.012,1000000,934464,0,30263,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,21320,12991,1032,0.0899,1000000,934464,0,12993,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,24.2,108,5655577,197919,127328,4.6677,1000000,934464,0,176541,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
