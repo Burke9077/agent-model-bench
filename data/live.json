@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:35:09Z",
+ "generated": "2026-12-11T03:35:30Z",
  "empty": true,
  "counters": {
   "finished": 0,
@@ -21,7 +21,7 @@
    "reserved": 10.0
   },
   "an": {
-   "spent_month": 0.82,
+   "spent_month": 0.84,
    "live_month": 0.0,
    "cap": 200.0,
    "resets_day": 18,
