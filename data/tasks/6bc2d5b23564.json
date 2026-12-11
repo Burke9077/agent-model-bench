@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:10:13Z",
+ "generated": "2026-12-11T07:12:57Z",
  "id": "6bc2d5b23564",
  "url": "https://opengoat.com/pnp/lemmas/og-6bc2d5b23564",
  "label": "L2 task #5",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T07:02:45Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -42,33 +42,38 @@
    "match": "claude-haiku-5.5|high|GitHub Copilot",
    "setting_pill": "effort: high",
    "setting_tip": "effort",
-   "rung": null,
+   "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.249,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 8.4,
    "start": "2026-12-11T07:02:45Z",
-   "end": null,
+   "end": "2026-12-11T07:11:09Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 154708,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 2,
+   "nudges": 1,
+   "load1_mean": 7.5,
    "activity": {
-    "steps": 3,
-    "edits": 0,
+    "steps": 6,
+    "edits": 2,
     "reads": 5,
     "shell": 1,
-    "judge_calls": 0,
-    "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": 37267
-   },
-   "cost_so_far": 0.0371,
-   "last_event": "2026-12-11T07:07:27Z"
+    "judge_calls": 2,
+    "judge_pass": 1,
+    "judge_fail": 1,
+    "nudges": 1,
+    "ctx_now": 154708
+   }
   }
  ],
  "feeds": [
   {
-   "rung": null,
+   "rung": 1,
    "role": "first",
    "model": "claude-haiku-5.5",
    "events": [
@@ -102,6 +107,54 @@
      "n": 3,
      "ctx": 37267,
      "usd": 0.0371
+    },
+    {
+     "t": 1796972851.2,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796973032.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796973032.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 102902,
+     "usd": 0.2008,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796973063.3,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796973063.4,
+     "k": "step",
+     "n": 5,
+     "ctx": 153330,
+     "usd": 0.2398,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796973065.4,
+     "k": "step",
+     "n": 6,
+     "ctx": 154708,
+     "usd": 0.249
+    },
+    {
+     "t": 1796973069.2,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }

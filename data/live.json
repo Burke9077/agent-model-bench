@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:10:13Z",
+ "generated": "2026-12-11T07:12:57Z",
  "empty": false,
  "counters": {
   "finished": 2,
   "solved_first": 2,
   "bailouts": 0,
-  "running": 2,
-  "waiting": 2,
+  "running": 1,
+  "waiting": 3,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -359,10 +359,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 12,
+    "n": 13,
     "live_finished": 2,
-    "great_max": 0.1879,
-    "fine_max": 0.4763
+    "great_max": 0.2124,
+    "fine_max": 0.5798
    }
   }
  ],
@@ -398,18 +398,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 13,
+      "steps": 27,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 3,
+      "judge_calls": 8,
       "judge_pass": 0,
-      "judge_fail": 3,
-      "nudges": 6,
-      "ctx_now": 77055
+      "judge_fail": 8,
+      "nudges": 14,
+      "ctx_now": 80886
      },
-     "cost_so_far": 0.0364,
-     "last_event": "2026-12-11T07:09:54Z"
+     "cost_so_far": 0.0487,
+     "last_event": "2026-12-11T07:12:55Z"
     }
    ],
    "total_cost": 0,
@@ -465,32 +465,37 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "rung": null,
+     "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.249,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 8.4,
      "start": "2026-12-11T07:02:45Z",
-     "end": null,
+     "end": "2026-12-11T07:11:09Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 154708,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 2,
+     "nudges": 1,
+     "load1_mean": 7.5,
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 6,
+      "edits": 2,
       "reads": 5,
       "shell": 1,
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 37267
-     },
-     "cost_so_far": 0.0371,
-     "last_event": "2026-12-11T07:07:27Z"
+      "judge_calls": 2,
+      "judge_pass": 1,
+      "judge_fail": 1,
+      "nudges": 1,
+      "ctx_now": 154708
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.249,
+   "total_min": 8.4,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -499,9 +504,9 @@
    "backstop": false,
    "feedback": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T07:02:45Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
