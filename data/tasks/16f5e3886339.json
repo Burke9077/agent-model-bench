@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T15:14:57Z",
+ "generated": "2026-12-11T15:17:14Z",
  "id": "16f5e3886339",
  "url": "https://opengoat.com/pnp/lemmas/og-16f5e3886339",
  "label": "L2 task #63",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (k : ℕ) (L₁ L₂ : Language Bool), PEqualNP.Library.PolyTimeReducible L₁ L₂ → L₂ ∈ PEqualNP.Library.SigmaLevel k → L₁ ∈ PEqualNP.Library.SigmaLevel k",
  "taken": "2026-12-11T13:51:59Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T15:14:51Z",
-  "note": null
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
@@ -116,14 +115,14 @@
    "setting_tip": null,
    "rung": 3,
    "role": "backstop",
-   "outcome": "RUNNING",
+   "outcome": "other",
    "cost_usd": null,
    "metered": false,
-   "wall_min": null,
+   "wall_min": 2.3,
    "start": "2026-12-11T15:14:51Z",
-   "end": null,
+   "end": "2026-12-11T15:17:09Z",
    "harness_epoch": "e1",
-   "cost_so_far": null
+   "outcome_txt": "HANDED BACK"
   }
  ],
  "feeds": [
