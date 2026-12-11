@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:37:54Z",
+ "generated": "2026-12-11T20:40:21Z",
  "id": "2b2a4781eafb",
  "url": "https://opengoat.com/pnp/lemmas/og-2b2a4781eafb",
  "label": "L2 task #121",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T20:36:10Z",
-  "note": "independent re-check of the proof"
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {

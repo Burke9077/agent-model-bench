@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:37:54Z",
+ "generated": "2026-12-11T20:40:21Z",
  "npass": 123,
  "nqueued": 6,
  "tasks": [
@@ -687,20 +687,39 @@
       {
        "task": "T3",
        "state": "dq",
-       "o": "DQ-COST",
-       "tip": "valuet1",
-       "s": "T1 $0.52 > $0.50"
+       "o": "DQ-TIME",
+       "wall_min": 30.0,
+       "cost_usd": 0.0897,
+       "compactions": 0,
+       "peak": 15965,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 1,
+       "s": "30 min, no progress · 30.0 min · $0.09",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 16k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
-      "runs": 1,
-      "total": 0,
+      "runs": 2,
+      "total": 1,
       "passes": 1,
       "unprompted": 1
      }
@@ -811,7 +830,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L2",
       "tip": "pool"
      }
     },
@@ -1197,7 +1216,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L1",
       "tip": "pool"
      }
     },
@@ -2277,11 +2296,6 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
      }
     },
     {
@@ -3109,6 +3123,11 @@
       "total": 0,
       "passes": 2,
       "unprompted": 2
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3513,6 +3532,11 @@
       "total": 9,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3619,7 +3643,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -4586,7 +4615,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -4845,7 +4879,12 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5532,7 +5571,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5658,6 +5702,11 @@
       "total": 0,
       "passes": 4,
       "unprompted": 4
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
      }
     },
     {
@@ -5870,7 +5919,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
