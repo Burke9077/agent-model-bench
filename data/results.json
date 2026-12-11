@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:38:18Z",
- "spend_usd": 8.73,
- "npass": 24,
- "nqueued": 77,
+ "generated": "2026-12-11T03:41:04Z",
+ "spend_usd": 8.98,
+ "npass": 25,
+ "nqueued": 76,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -528,6 +528,81 @@
     },
     {
      "round": "replay",
+     "model": "qwen4-max",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "qwen4-max|medium|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "qwen4-max",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "xhigh",
+     "setting_pill": "effort: xhigh",
+     "setting_tip": "effort",
+     "match": "qwen4-max|xhigh|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 6.5,
+       "cost_usd": 0.2499,
+       "compactions": 0,
+       "peak": 35667,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "s": "6.5 min · $0.25",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 36k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ]
+    },
+    {
+     "round": "replay",
      "model": "qwen3.5-397b-a17b",
      "route": "qwen",
      "route_name": "Qwen Cloud",
@@ -643,60 +718,6 @@
      "setting_pill": "thinking: 8k tokens",
      "setting_tip": "think",
      "match": "qwen3.7-plus|think-8k|Qwen Cloud",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ]
-    },
-    {
-     "round": "replay",
-     "model": "qwen4-max",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "medium",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "match": "qwen4-max|medium|Qwen Cloud",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ]
-    },
-    {
-     "round": "replay",
-     "model": "qwen4-max",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "xhigh",
-     "setting_pill": "effort: xhigh",
-     "setting_tip": "effort",
-     "match": "qwen4-max|xhigh|Qwen Cloud",
      "cells": [
       {
        "task": "T1",
