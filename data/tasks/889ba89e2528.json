@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:12:15Z",
+ "generated": "2026-12-11T11:13:05Z",
  "id": "889ba89e2528",
  "url": "https://opengoat.com/pnp/lemmas/og-889ba89e2528",
  "label": "L2 task #30",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "open PEqualNP.Library PEqualNP.CircuitLowerBounds PEqualNP.Search in let P := ℤ × ℤ; let pt := fun z : P => encodeInt z.1 ++ encodeInt z.2; let d := fun a b : P => (a.1 - b.1).natAbs + (a.2 - b.2).natAbs; let X := CNF × List P × List P × List (List (List P)); let eX := fun x : X => encodeList (encodeList fun l : ℕ × Bool => encodeNat l.1 ++ encodeNat l.2.toNat) x.1 ++ encodeList pt x.2.1 ++ encodeList pt x.2.2.1 ++ encodeList (encodeList (encodeList pt)) x.2.2.2; let W := List (List P) × List P × ℕ; let eW := fun w : W => encodeList (encodeList pt) w.1 ++ encodeList pt w.2.1 ++ encodeNat w.2.2; let pl := fun x : X => let f := x.1; let V := x.2.1; let K := x.2.2.1; let p := fun i j => (x.2.2.2.getD i []).getD j []; let o := fun i j => i < f.length ∧ j < (f.getD i []).length; (∀ C ∈ f, C.length ≤ 3) ∧ (∀ v : ℕ, (f.flatten.filter fun l => l.1 == v).length ≤ 3) ∧ K.length = f.length ∧ (V ++ K).Nodup ∧ ∀ i j, o i j → ((f.getD i []).getD j (0, true)).1 < V.length ∧ (p i j).head? = some (V.getD ((f.getD i []).getD j (0, true)).1 (0, 0)) ∧ (p i j).getLast? = some (K.getD i (0, 0)) ∧ (p i j).Nodup ∧ (p i j).IsChain (fun a b => d a b = 1) ∧ ∀ z ∈ (p i j).tail.dropLast, z ∉ V ∧ z ∉ K ∧ ∀ i' j', o i' j' → (i, j) ≠ (i', j') → z ∉ (p i' j').tail.dropLast; let raw := fun w : W => let r := fun i : Fin w.1.length => (w.1.get i).toFinset; w.1.length = 3 * w.2.2 + 1 ∧ (∀ i, w.1.get i ≠ [] ∧ (∀ a ∈ r i, ∀ b ∈ r i, Relation.ReflTransGen (fun u v => u ∈ r i ∧ v ∈ r i ∧ d u v = 1) a b)) ∧ (∀ i j, i …",
  "taken": "2026-12-11T10:07:08Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T11:10:39Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
