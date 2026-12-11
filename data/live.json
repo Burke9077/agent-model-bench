@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T12:57:40Z",
+ "generated": "2026-12-11T12:58:22Z",
  "empty": false,
  "counters": {
   "finished": 42,
@@ -1098,18 +1098,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 1,
+      "steps": 2,
       "edits": 0,
-      "reads": 2,
-      "shell": 1,
+      "reads": 3,
+      "shell": 2,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 6583
+      "ctx_now": 7534
      },
-     "cost_so_far": 0.0003,
-     "last_event": "2026-12-11T12:57:22Z"
+     "cost_so_far": 0.0025,
+     "last_event": "2026-12-11T12:58:17Z"
     }
    ],
    "total_cost": 0,
@@ -1748,18 +1748,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 40,
-      "edits": 15,
+      "steps": 43,
+      "edits": 17,
       "reads": 8,
       "shell": 10,
-      "judge_calls": 13,
+      "judge_calls": 14,
       "judge_pass": 0,
-      "judge_fail": 13,
+      "judge_fail": 14,
       "nudges": 0,
-      "ctx_now": 80758
+      "ctx_now": 85519
      },
-     "cost_so_far": 0.0708,
-     "last_event": "2026-12-11T12:57:24Z"
+     "cost_so_far": 0.0774,
+     "last_event": "2026-12-11T12:58:19Z"
     }
    ],
    "total_cost": 0,
@@ -2459,42 +2459,79 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-COST",
+     "cost_usd": 0.7238,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 10.9,
      "start": "2026-12-11T12:47:17Z",
-     "end": null,
+     "end": "2026-12-11T12:58:12Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 21216,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 0,
+     "nudges": 1,
+     "load1_mean": 3.9,
      "why": "stronger",
      "activity": {
-      "steps": 3,
+      "steps": 4,
       "edits": 0,
       "reads": 1,
       "shell": 4,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
+      "nudges": 1,
+      "ctx_now": 21216
+     }
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "max",
+     "match": "claude-haiku-5.5|max|GitHub Copilot",
+     "setting_pill": "effort: max",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T12:58:18Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 16243
+      "ctx_now": null
      },
-     "cost_so_far": 0.0544,
-     "last_event": "2026-12-11T12:47:53Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T12:58:18Z"
     }
    ],
-   "total_cost": 0.4677,
-   "total_min": 33.3,
+   "total_cost": 1.1915,
+   "total_min": 44.2,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
-   "bailout": false,
+   "rescue_cost": 0.7238,
+   "bailout": true,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T12:47:17Z",
+    "since": "2026-12-11T12:58:18Z",
     "note": null
    },
    "plan": [
