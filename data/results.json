@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:24:44Z",
- "npass": 64,
- "nqueued": 32,
+ "generated": "2026-12-11T07:27:37Z",
+ "npass": 65,
+ "nqueued": 31,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -110,8 +110,8 @@
   "PASS": "The independent judge accepted a proof of the exact statement.",
   "FAIL": "The model gave up: three nudges in a row with no edit and no judge call.",
   "DQ": "Disqualified: stopped by a standing rule. Not a FAIL.",
-  "DQ-COST": "Disqualified on cost: spend reached the per-task cap ($2; $6 on T4), or the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run; never on T4). Not a FAIL.",
-  "DQ-TIME": "Disqualified on time: over the task's time cap (T1 30, T2 60, T3 95, T4 120 min), or 30 min with no edit and no judge call, or stopped by the operator as too slow. Not a FAIL.",
+  "DQ-COST": "Disqualified on cost: spend went over the task's cost limit (2 spreads above the typical pass cost on that task), reached the per-task cap ($2; $6 on T4), or hit the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run; never on T4), or stopped by the operator as too costly. Not a FAIL.",
+  "DQ-TIME": "Disqualified on time: over the task's time limit (2 spreads above the typical pass time, more for a cheap run; fixed caps T1 30, T2 60, T3 95, T4 120 min before a task has enough passes and for earlier runs), or 30 min with no edit and no judge call, or stopped by the operator as too slow. Not a FAIL.",
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
   "deferred": "T4 (L3) is run selectively: first the reference row, then only rows that passed T1-T3 and are in the L2 live pool. Not run is not a fail.",
@@ -1840,21 +1840,43 @@
       },
       {
        "task": "T3",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 12.9,
+       "cost_usd": 0.5312,
+       "compactions": 0,
+       "peak": 43066,
+       "context_limit": 1048576,
+       "trigger": 1016576,
+       "nudges": 0,
+       "s": "12.9 min · $0.53",
+       "k": [
+        {
+         "text": "compacts at 1017k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 43k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
-       "state": "gated",
+       "state": "queued",
        "o": "queued",
-       "s": "if T3 passes"
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
-      "runs": 2,
+      "runs": 3,
       "total": 0,
-      "passes": 2,
-      "unprompted": 2
+      "passes": 3,
+      "unprompted": 3
      }
     }
    ]
