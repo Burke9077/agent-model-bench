@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T20:44:42Z",
+ "generated": "2026-12-11T20:45:39Z",
  "empty": false,
  "counters": {
   "finished": 113,
   "solved_first": 68,
   "bailouts": 33,
-  "running": 2,
-  "waiting": 7,
+  "running": 0,
+  "waiting": 9,
   "rescued": 5,
   "by_opus": 12,
   "backstop": 7,
@@ -1962,9 +1962,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 2,
-    "since": "2026-12-11T20:44:02Z",
-    "note": "independent re-check of the proof"
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -2052,9 +2052,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 2,
-    "since": "2026-12-11T20:44:15Z",
-    "note": "independent re-check of the proof"
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
