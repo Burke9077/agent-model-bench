@@ -44,6 +44,7 @@ claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,6.7
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.0,20,197012,37108,17559,0.0154,1000000,904000,0,37110,0
 claude-haiku-5.5,max,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.3,14,99446,20356,11676,0.0094,1000000,904000,0,29428,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7,57229,218442,0,5417,0.0796,1048576,951040,0,14816,0
+gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,DQ-COST,71.7,967151,27978320,0,401946,4.331,1048576,951040,1,317213,3
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,13.9,262828,6881564,0,51785,0.9074,1048576,951040,0,131885,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,9.8,195300,1795913,0,20705,0.3588,1048576,951040,0,37221,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.2,27133,68659,0,3443,0.0717,1048576,951040,0,12791,0
@@ -108,5 +109,6 @@ qwen4-max,medium,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,7.5,1
 qwen4-max,medium,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,20.9,216,2631416,136117,96871,1.042,1000000,951616,0,125360,0
 qwen4-max,medium,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,11.5,167,902328,75580,58046,0.5559,1000000,951616,0,75587,0
 qwen4-max,xhigh,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,6.5,118,444114,35660,24324,0.2499,1000000,951616,0,35667,0
+qwen4-max,xhigh,Qwen Cloud,OpenCode 1.18.30 (bench cfg),5e542b0ced27,DQ-COST,73.7,678,25378329,543435,494618,5.7605,1000000,951616,0,543442,0
 qwen4-max,xhigh,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,12.9,146,1000401,79941,58830,0.5798,1000000,951616,0,79948,0
 qwen4-max,xhigh,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,9.9,195,1161112,67290,50352,0.5158,1000000,951616,0,67297,0

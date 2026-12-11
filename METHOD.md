@@ -73,7 +73,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:43 UTC:
+Limits as of 11 Dec 2026, 08:47 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -247,7 +247,12 @@ we take has its own section, with an honest empty state until its first task arr
   cost to finish a task, so the weights shift toward models that finish tasks cheaply, and a new or rarely tried model
   still gets some exploration tries. A model with no live tries starts from a prior built from its Qualifier cost and
   pass record. There is no fixed entry price or time limit: the pool is whichever models currently score best by cost to
-  finish, and a model leaves it (it is archived) when a newer version of it joins, its route drops it or it stops working
+  finish (*changed 11 Dec 2026, about 09:00 UTC:* up to 6 models at L1 and L2, was 4; 4 at L3; at most 2 per provider
+  family and one setting per model). The Qualifier only gets a model into the pool; live results over time decide how
+  often it is drawn: each live first try updates the model's pass rate and cost, so a model that fails live tasks
+  loses draw weight (for example a model at 6 passes in 9 live tries drops to a few percent) and one that finishes them
+  cheaply gains it. Live first tries of another setting or route of the same model count at half weight toward its pass
+  rate (not its cost). A model leaves the pool (it is archived) when a newer version of it joins, its route drops it or it stops working
   unattended, it gets no live task for 60 days, or a harness change makes its rows non-comparable. Archived models keep
   their results and move to a collapsed group.
 - **After a failed first try: one step up.** *Changed 11 Dec 2026, about 09:00 UTC; earlier tasks used a rescue from

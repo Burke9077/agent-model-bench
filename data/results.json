@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:43:48Z",
+ "generated": "2026-12-11T08:47:46Z",
  "npass": 91,
- "nqueued": 20,
+ "nqueued": 18,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1367,14 +1367,34 @@
       },
       {
        "task": "T4",
-       "state": "running",
-       "o": "running",
-       "s": "L3 run",
-       "tip": "t4run"
+       "state": "dq",
+       "o": "DQ-COST",
+       "wall_min": 73.7,
+       "cost_usd": 5.7605,
+       "compactions": 0,
+       "peak": 543442,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 0,
+       "s": "over cap $6 · 73.7 min · $5.76",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 543k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
+      "runs": 4,
       "total": 0,
       "passes": 3,
       "unprompted": 3
@@ -1683,7 +1703,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L2",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     },
@@ -2357,6 +2377,11 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3068,7 +3093,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     }
@@ -3267,7 +3292,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     },
@@ -4495,15 +4520,35 @@
       },
       {
        "task": "T4",
-       "state": "running",
-       "o": "running",
-       "s": "L3 run",
-       "tip": "t4run"
+       "state": "dq",
+       "o": "DQ-COST",
+       "wall_min": 71.7,
+       "cost_usd": 4.331,
+       "compactions": 1,
+       "peak": 317213,
+       "context_limit": 1048576,
+       "trigger": 951040,
+       "nudges": 3,
+       "s": "over cap $6 · 71.7 min · $4.33",
+       "k": [
+        {
+         "text": "compacts at 951k",
+         "tip": "trigger"
+        },
+        {
+         "text": "1×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 317k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
-      "total": 0,
+      "runs": 4,
+      "total": 3,
       "passes": 3,
       "unprompted": 3
      }
