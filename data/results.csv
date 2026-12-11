@@ -29,6 +29,7 @@ gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.
 gpt-5.3-codex,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,14786,152192,0,9766,0.1892,400000,240000,0,12932,0
 gpt-5.3-codex,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,15.0,61102,1027968,0,51565,1.0087,400000,240000,0,32582,0
 gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.0,12934,187825,0,4805,0.0121,1050000,890000,0,12877,0
+gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,35.1,223087,22726920,0,92155,0.7522,1050000,890000,0,222463,1
 gpt-5.6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,13.4,214059,19297937,0,40177,0.6523,1050000,890000,0,218257,0
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.1,9346,69749,0,4645,0.004,1000000,840000,0,9319,0
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,DQ-TIME,120.3,656538,49157143,0,168397,0.9885,1000000,840000,0,352506,0
