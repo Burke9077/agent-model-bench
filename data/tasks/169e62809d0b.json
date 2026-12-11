@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:16:28Z",
+ "generated": "2026-12-11T08:17:36Z",
  "id": "169e62809d0b",
  "url": "https://opengoat.com/pnp/lemmas/og-169e62809d0b",
  "label": "L2 task #16",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:14:46Z",
+  "since": "2026-12-11T08:17:31Z",
   "note": null
  },
  "plan": [
@@ -41,12 +41,12 @@
  ],
  "attempts": [
   {
-   "model": "claude-haiku-5-5",
-   "route": "anthropic",
-   "route_name": "Anthropic API",
-   "setting": "low",
-   "match": "claude-haiku-5-5|low|Anthropic API",
-   "setting_pill": "effort: low",
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": null,
    "role": "first",
@@ -54,27 +54,74 @@
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T08:14:46Z",
+   "start": "2026-12-11T08:17:34Z",
    "end": null,
    "harness_epoch": "e1",
    "activity": {
-    "steps": 7,
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:17:34Z"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "low",
+   "match": "claude-haiku-5-5|low|Anthropic API",
+   "setting_pill": "effort: low",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "FAIL",
+   "cost_usd": 0.0148,
+   "metered": true,
+   "wall_min": 2.4,
+   "start": "2026-12-11T08:14:46Z",
+   "end": "2026-12-11T08:17:08Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 48032,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 2,
+   "nudges": 5,
+   "load1_mean": 7.5,
+   "activity": {
+    "steps": 11,
     "edits": 1,
     "reads": 4,
     "shell": 1,
-    "judge_calls": 1,
+    "judge_calls": 2,
     "judge_pass": 0,
-    "judge_fail": 1,
-    "nudges": 2,
-    "ctx_now": 45983
-   },
-   "cost_so_far": 0.0122,
-   "last_event": "2026-12-11T08:16:20Z"
+    "judge_fail": 2,
+    "nudges": 5,
+    "ctx_now": 48032
+   }
   }
  ],
  "feeds": [
   {
    "rung": null,
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796977054.5,
+     "k": "start"
+    }
+   ]
+  },
+  {
+   "rung": 1,
    "role": "first",
    "model": "claude-haiku-5-5",
    "events": [
@@ -155,6 +202,60 @@
      "n": 7,
      "ctx": 45983,
      "usd": 0.0122
+    },
+    {
+     "t": 1796976982.8,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796977007.4,
+     "k": "step",
+     "n": 8,
+     "ctx": 46993,
+     "usd": 0.0129
+    },
+    {
+     "t": 1796977007.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977009.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 47160,
+     "usd": 0.0135
+    },
+    {
+     "t": 1796977012.8,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796977017.6,
+     "k": "step",
+     "n": 10,
+     "ctx": 47554,
+     "usd": 0.0142
+    },
+    {
+     "t": 1796977020.8,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1796977025.3,
+     "k": "step",
+     "n": 11,
+     "ctx": 48032,
+     "usd": 0.0148
+    },
+    {
+     "t": 1796977028.8,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
