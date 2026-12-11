@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:49:17Z",
+ "generated": "2026-12-11T07:49:48Z",
  "id": "a33a20f71418",
  "url": "https://opengoat.com/pnp/lemmas/og-a33a20f71418",
  "label": "L2 task #3",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c : ℚ × ℚ), let orient := fun (v w p : ℚ × ℚ) => (w.1-v.1)*(p.2-v.2)-(w.2-v.2)*(p.1-v.1); let q : ℚ × ℚ := ((a.1+b.1+c.1)/3,(a.2+b.2+c.2)/3); ∀ t : ℚ, let p : ℚ × ℚ := ((1-t)*q.1+t*a.1,(1-t)*q.2+t*a.2); orient a b p = (1-t)/3 * orient a b c",
  "taken": "2026-12-11T06:58:45Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T07:49:01Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -44,7 +43,7 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "REJECTED",
+   "outcome": "PASS",
    "cost_usd": 0.0067,
    "metered": true,
    "wall_min": 0.8,
@@ -59,10 +58,9 @@
    "nudges": 0,
    "load1_mean": 5.9,
    "handin": {
-    "result": "rejected",
-    "at": null
+    "result": "accepted",
+    "at": "2026-12-11T06:59:33Z"
    },
-   "board": "rejected",
    "activity": {
     "steps": 6,
     "edits": 2,
