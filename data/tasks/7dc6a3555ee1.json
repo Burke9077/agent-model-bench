@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:53:52Z",
+ "generated": "2026-12-11T13:54:56Z",
  "id": "7dc6a3555ee1",
  "url": "https://opengoat.com/pnp/lemmas/og-7dc6a3555ee1",
  "label": "L2 task #60",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d k : ℤ), a < b → c < d → 0 < k → ∀ L U : ℤ, ((Finset.Icc L U).filter (fun x => (x+k < a) ∧ (d = x))).card = ((min U (min (a-k-1) (d)) - max L (d) + 1).toNat)",
  "taken": "2026-12-11T13:43:42Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 2.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:49:20Z"
+   },
    "activity": {
     "steps": 11,
     "edits": 2,
