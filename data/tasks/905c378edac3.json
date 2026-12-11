@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:43:12Z",
+ "generated": "2026-12-11T07:45:01Z",
  "id": "905c378edac3",
  "url": "https://opengoat.com/pnp/lemmas/og-905c378edac3",
  "label": "L2 task #10",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ a b c d e f g h i : ℚ, a+b+c=1 → d+e+f=1 → g+h+i=1 → (e-b)*(i-c)-(f-c)*(h-b) = a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g)",
  "taken": "2026-12-11T07:37:11Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 12.7,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
