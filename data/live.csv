@@ -3,8 +3,10 @@ L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-10
 L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.4373,True,14.9,0,124475,1000000,8,1,e1
 L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.1142,True,14.9,0,143671,1048576,21,0,e1
 L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.411,True,1.6,,,,,,e1
+L2 task #103,070e50f0e33a,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0568,True,0.8,0,13482,1000000,2,0,e1
 L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,1,first,qwen4-35b-a3b,Qwen Cloud,think-4k,FAIL,0.3564,True,52.2,0,337299,1000000,57,0,e1
 L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,2.884,True,19.9,,,,,,e1
+L2 task #104,0aaae0493d94,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0162,True,1.5,0,17933,1000000,4,0,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,1,first,qwen3.8-flash,Qwen Cloud,default,FAIL,0.1983,True,35.7,0,181333,1000000,18,9,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,2,rescue,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.3396,True,11.9,0,178739,1000000,5,5,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,3,backstop,backstop agent,Claude Code,default,FAIL,0.405,True,1.6,,,,,,e1
@@ -138,7 +140,7 @@ L2 task #65,bf4bf55c483f,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,de
 L2 task #68,bfa94b3d1777,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0267,True,0.6,0,7674,1048576,1,0,e1
 L2 task #36,c2dbfaa46ce2,2,2026-12-11,SOLVED,1,first,gpt-6.1-terra,GitHub Copilot,high,PASS,0.0504,True,1.7,0,22543,1000000,3,0,e1
 Reading task,c6f02b6055ff,,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,2.5,,,,,,e1
-L2 task #97,c87469d57317,2,,OPEN,2,rescue,qwen3.8-flash,Qwen Cloud,default,PASS,0.1252,True,22.2,0,131043,1000000,5,0,e1
+L2 task #97,c87469d57317,2,2026-12-11,RESCUED,2,rescue,qwen3.8-flash,Qwen Cloud,default,PASS,0.1252,True,22.2,0,131043,1000000,5,0,e1
 L2 task #56,ca7121335f0f,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0357,True,0.7,0,8366,1048576,1,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,1,first,qwen3.8-flash,Qwen Cloud,default,HOLD-CUT,0.1914,True,33.1,0,138548,1000000,45,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.5678,True,14.9,0,138729,1000000,8,1,e1
