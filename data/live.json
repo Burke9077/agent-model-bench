@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T12:54:21Z",
+ "generated": "2026-12-11T12:56:39Z",
  "empty": false,
  "counters": {
   "finished": 42,
   "solved_first": 21,
   "bailouts": 18,
-  "running": 5,
-  "waiting": 0,
+  "running": 3,
+  "waiting": 2,
   "rescued": 2,
   "by_opus": 0,
   "backstop": 4,
@@ -200,8 +200,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      1.0095,
-      4.8909
+      1.1779,
+      4.8971
      ],
      "eligible": false
     },
@@ -216,8 +216,8 @@
      "cost_to_finish": 3.4657,
      "n": 1,
      "ci": [
-      1.2533,
-      4.9821
+      1.0666,
+      5.0258
      ],
      "eligible": false
     },
@@ -229,11 +229,11 @@
      "match": "claude-haiku-5.5|max|GitHub Copilot",
      "setting_pill": "effort: max",
      "setting_tip": "effort",
-     "cost_to_finish": 3.9837,
-     "n": 1,
+     "cost_to_finish": 4.2647,
+     "n": 2,
      "ci": [
-      1.6067,
-      5.9701
+      2.3439,
+      5.4382
      ],
      "eligible": false
     },
@@ -853,8 +853,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      1.2054,
-      4.9078
+      1.178,
+      4.8773
      ],
      "eligible": false
     },
@@ -869,8 +869,8 @@
      "cost_to_finish": 3.4657,
      "n": 1,
      "ci": [
-      1.4004,
-      5.0499
+      1.2928,
+      5.0455
      ],
      "eligible": false
     },
@@ -882,11 +882,11 @@
      "match": "claude-haiku-5.5|max|GitHub Copilot",
      "setting_pill": "effort: max",
      "setting_tip": "effort",
-     "cost_to_finish": 3.9837,
-     "n": 1,
+     "cost_to_finish": 4.2647,
+     "n": 2,
      "ci": [
-      1.6667,
-      5.9423
+      2.4646,
+      5.4731
      ],
      "eligible": false
     },
@@ -1238,9 +1238,9 @@
     }
    ],
    "stage": {
-    "at": 2,
-    "since": "2026-12-11T12:53:45Z",
-    "note": "independent re-check of the proof"
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -1383,15 +1383,22 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0214,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 4.4,
      "start": "2026-12-11T12:50:03Z",
-     "end": null,
+     "end": "2026-12-11T12:54:26Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 33539,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 2,
+     "nudges": 0,
+     "load1_mean": 3.2,
      "activity": {
-      "steps": 13,
+      "steps": 14,
       "edits": 6,
       "reads": 5,
       "shell": 5,
@@ -1399,14 +1406,12 @@
       "judge_pass": 1,
       "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 33115
-     },
-     "cost_so_far": 0.0206,
-     "last_event": "2026-12-11T12:54:19Z"
+      "ctx_now": 33539
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0214,
+   "total_min": 4.4,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -1416,9 +1421,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T12:50:03Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -1662,18 +1667,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 27,
-      "edits": 8,
+      "steps": 38,
+      "edits": 14,
       "reads": 8,
       "shell": 10,
-      "judge_calls": 7,
+      "judge_calls": 12,
       "judge_pass": 0,
-      "judge_fail": 7,
+      "judge_fail": 12,
       "nudges": 0,
-      "ctx_now": 66160
+      "ctx_now": 76397
      },
-     "cost_so_far": 0.047,
-     "last_event": "2026-12-11T12:53:50Z"
+     "cost_so_far": 0.0658,
+     "last_event": "2026-12-11T12:56:33Z"
     }
    ],
    "total_cost": 0,
@@ -2532,42 +2537,66 @@
      "setting_tip": "effort",
      "rung": 3,
      "role": "bailout",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "FAIL",
+     "cost_usd": 0.3791,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 12.1,
      "start": "2026-12-11T12:43:56Z",
-     "end": null,
+     "end": "2026-12-11T12:56:03Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 188297,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 5,
+     "nudges": 5,
+     "load1_mean": 3.2,
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 15,
+      "steps": 20,
       "edits": 3,
       "reads": 10,
-      "shell": 3,
-      "judge_calls": 4,
+      "shell": 5,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 4,
-      "nudges": 2,
-      "ctx_now": 173584
-     },
-     "cost_so_far": 0.2938,
-     "last_event": "2026-12-11T12:54:20Z"
+      "judge_fail": 5,
+      "nudges": 5,
+      "ctx_now": 188297
+     }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": false,
+     "wall_min": null,
+     "start": "2026-12-11T12:56:32Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "cost_so_far": null
     }
    ],
-   "total_cost": 0.9263,
-   "total_min": 41.3,
+   "total_cost": 1.3054,
+   "total_min": 53.4,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.6387,
    "bailout": true,
-   "bailout_cost": 0,
-   "backstop": false,
+   "bailout_cost": 0.3791,
+   "backstop": true,
    "feedback": [],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T12:43:56Z",
+    "since": "2026-12-11T12:56:32Z",
     "note": null
    },
    "plan": [

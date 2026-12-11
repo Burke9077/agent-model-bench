@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:54:21Z",
+ "generated": "2026-12-11T12:56:39Z",
  "npass": 105,
- "nqueued": 10,
+ "nqueued": 6,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -2034,13 +2034,17 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T4",
@@ -2681,9 +2685,7 @@
       {
        "task": "T3",
        "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "o": "–"
       },
       {
        "task": "T4",
@@ -5270,13 +5272,17 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T4",
