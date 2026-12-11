@@ -132,8 +132,8 @@
   function renderBanner() {
     var b = document.getElementById('pausebanner'); if (!b || !S || !S.flags) return;
     var t = [];
-    if (S.flags['first-tries-paused']) t.push('First tries are paused: the Qwen + Copilot budget is nearly used up.');
-    if (S.flags['bailouts-paused']) t.push('Bailouts are paused: this month\'s Anthropic credit is nearly used up; failed first tries go straight to the backstop.');
+    if (S.flags['first-tries-paused']) t.push("Qwen + Copilot budget paused: it is nearly used up, so no new runs start on Qwen Cloud or GitHub Copilot models (first tries, or a rescue or bailout by one of them).");
+    if (S.flags['bailouts-paused']) t.push("Anthropic budget paused: this month's Anthropic credit is nearly used up, so no new runs start on Anthropic API models; a task that would go to one goes on to the next step instead.");
     if (t.length) { b.textContent = t.join(' '); b.hidden = false; }
   }
   function renderStrip() {

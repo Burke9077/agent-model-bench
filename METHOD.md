@@ -182,7 +182,10 @@ compaction.
   withdrawn); until then the task log shows only its label, such as "L1 task #12". No proof text, reviewer feedback text
   or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
 - **Budget.** The Live page shows the Qwen + Copilot spend against its cap and the Anthropic credit for the month.
-  When a budget is close to its cap, first tries or bailouts pause and a banner says so.
+  The pauses follow the budgets, not the ladder roles: when the Qwen + Copilot budget nears its cap, no new run starts on
+  a Qwen Cloud or GitHub Copilot model (including a cheap model acting as the bailout model); when the Anthropic credit
+  nears its cap, no new run starts on an Anthropic API model. A banner says which budget is paused. Runs skipped this way
+  are not counted as tries.
 
 ## Live updates {#live}
 
