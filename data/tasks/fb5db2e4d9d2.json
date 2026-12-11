@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:45:14Z",
+ "generated": "2026-12-11T18:46:04Z",
  "id": "fb5db2e4d9d2",
  "url": "https://opengoat.com/pnp/lemmas/og-fb5db2e4d9d2",
  "label": "L2 task #106",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (G : SimpleGraph ℕ) (w : ℕ → ℕ) (A : Finset ℕ), ∃ t : ℕ, (∃ S : Finset ℕ, S ⊆ A ∧ (∀ x ∈ S, ∀ y ∈ S, x ≠ y → G.Adj x y) ∧ t ≤ ∑ i ∈ S, w i) ∧ ¬ (∃ S : Finset ℕ, S ⊆ A ∧ (∀ x ∈ S, ∀ y ∈ S, x ≠ y → G.Adj x y) ∧ (t+1) ≤ ∑ i ∈ S, w i)",
  "taken": "2026-12-11T18:07:58Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T18:10:24Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:45:14Z",
+ "generated": "2026-12-11T18:46:04Z",
  "id": "5b8a83efd1e5",
  "url": "https://opengoat.com/pnp/lemmas/og-5b8a83efd1e5",
  "label": "L2 task #112",
@@ -13,10 +13,97 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T18:45:12Z",
-  "note": "starting"
+  "since": "2026-12-11T18:45:17Z",
+  "note": null
  },
- "plan": null,
- "attempts": [],
- "feeds": []
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T18:45:17Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 2,
+    "edits": 0,
+    "reads": 4,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 7564
+   },
+   "cost_so_far": 0.0017,
+   "last_event": "2026-12-11T18:45:25Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1797014717.7,
+     "k": "start"
+    },
+    {
+     "t": 1797014722.6,
+     "k": "step",
+     "n": 1,
+     "ctx": 6581,
+     "usd": 0.0014,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797014725.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 7564,
+     "usd": 0.0017,
+     "tools": {
+      "read": 3
+     }
+    }
+   ]
+  }
+ ]
 }
