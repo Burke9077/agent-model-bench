@@ -82,6 +82,7 @@ gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,11
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,135373,254976,0,8319,0.4481,500000,340000,0,18747,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,5.2,116573,1495168,0,13726,1.0631,500000,340000,0,35778,0
 grok-4.7,low,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.1,149825,174720,0,7987,0.4349,500000,340000,0,20887,0
+grok-4.7,low,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.6,234149,1133824,0,16248,1.1327,500000,340000,0,39860,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,FAIL,15.0,331059,5980160,0,32456,0.0546,1050000,890000,0,76654,9
 mai-code-2-flash,low,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.0,156788,1426944,0,12910,0.0182,1050000,890000,0,31184,1

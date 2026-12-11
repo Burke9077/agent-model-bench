@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T13:16:51Z",
+ "generated": "2026-12-11T13:17:20Z",
  "empty": false,
  "counters": {
   "finished": 48,
@@ -285,10 +285,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 77,
+    "n": 78,
     "live_finished": 0,
-    "great_max": 0.0374,
-    "fine_max": 0.1865
+    "great_max": 0.0375,
+    "fine_max": 0.1949
    }
   },
   {
@@ -3048,35 +3048,46 @@
      "setting_tip": null,
      "rung": 4,
      "role": "backstop",
-     "outcome": "RUNNING",
-     "cost_usd": 0.0,
+     "outcome": "FAIL",
+     "cost_usd": 0.3198,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 5.2,
      "start": "2026-12-11T13:12:02Z",
-     "end": null,
+     "end": "2026-12-11T13:17:16Z",
      "harness_epoch": "e1",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T13:12:44Z",
+       "end": "2026-12-11T13:17:16Z",
+       "cost_usd": 0.3198,
+       "judge": null
+      }
+     ],
      "activity": {
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0
-     },
-     "cost_so_far": null
+     }
     }
    ],
-   "total_cost": 1.6454,
-   "total_min": 57.5,
+   "total_cost": 1.9652,
+   "total_min": 62.7,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.7238,
    "bailout": true,
    "bailout_cost": 0.4539,
    "backstop": true,
-   "feedback": [],
+   "feedback": [
+    "missing_lemma",
+    "statement"
+   ],
    "skipped": [],
    "stage": {
     "at": 1,
     "since": "2026-12-11T13:12:02Z",
-    "note": null
+    "note": "the backstop agent took over"
    },
    "plan": [
     {
