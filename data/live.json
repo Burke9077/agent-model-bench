@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:22:39Z",
+ "generated": "2026-12-11T09:22:52Z",
  "empty": false,
  "counters": {
   "finished": 19,
@@ -1815,12 +1815,17 @@
      "rung": 4,
      "role": "backstop",
      "outcome": "RUNNING",
-     "cost_usd": null,
-     "metered": false,
+     "cost_usd": 0.0,
+     "metered": true,
      "wall_min": null,
      "start": "2026-12-11T09:22:38Z",
      "end": null,
      "harness_epoch": "e1",
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     },
      "cost_so_far": null
     }
    ],
@@ -1998,12 +2003,17 @@
      "rung": 4,
      "role": "backstop",
      "outcome": "RUNNING",
-     "cost_usd": null,
-     "metered": false,
+     "cost_usd": 0.0,
+     "metered": true,
      "wall_min": null,
      "start": "2026-12-11T09:22:31Z",
      "end": null,
      "harness_epoch": "e1",
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     },
      "cost_so_far": null
     }
    ],
