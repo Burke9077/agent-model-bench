@@ -28,6 +28,7 @@ grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,135373,
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,FAIL,15.0,331059,5980160,0,32456,0.0546,1050000,890000,0,76654,9
 mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.6,25681,93184,0,1968,0.0201,1050000,890000,0,10860,0
+mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,6.1,65407,1083392,0,10440,0.0859,1050000,890000,0,31179,0
 glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,262144,196608,0,118849,1
 kimi-k2.7-code,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,14.3,192,2260593,84447,65720,0.7728,262144,197376,0,84451,0
 kimi-k3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,9.6,198,521682,40526,28085,0.7,1048576,1016576,0,40537,0
