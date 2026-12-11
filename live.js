@@ -53,7 +53,8 @@
   // ---- results table (same markup as the static render in sitegen.py) ----
   function cellHtml(c, tips) {
     var o;
-    if (c.tip && tips[c.tip]) o = tt(esc(c.o), tips[c.tip], 'tt o');
+    if (c.tiptext) o = tt(esc(c.o), c.tiptext, 'tt o');
+    else if (c.tip && tips[c.tip]) o = tt(esc(c.o), tips[c.tip], 'tt o');
     else if ((c.state === 'pass' || c.state === 'fail' || c.state === 'dq') && tips[c.o]) o = tt(esc(c.o), tips[c.o], 'tt o');
     else if (c.state === 'gated') o = tt(esc(c.o), tips.gated, 'tt o');
     else o = '<span class="o">' + esc(c.o) + '</span>';
