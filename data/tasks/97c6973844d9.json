@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:46:37Z",
+ "generated": "2026-12-11T07:49:05Z",
  "id": "97c6973844d9",
  "url": "https://opengoat.com/pnp/lemmas/og-97c6973844d9",
  "label": "L2 task #8",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T07:38:21Z",
-  "note": "waiting for a model slot"
+  "since": "2026-12-11T07:47:24Z",
+  "note": null
  },
  "plan": [
   {
@@ -33,6 +33,104 @@
    "setting": "high"
   }
  ],
- "attempts": [],
- "feeds": []
+ "attempts": [
+  {
+   "model": "claude-haiku-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-haiku-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": null,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T07:47:24Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 6,
+    "edits": 0,
+    "reads": 7,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 50226
+   },
+   "cost_so_far": 0.0148,
+   "last_event": "2026-12-11T07:48:53Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": null,
+   "role": "first",
+   "model": "claude-haiku-5-5",
+   "events": [
+    {
+     "t": 1796975244.6,
+     "k": "start"
+    },
+    {
+     "t": 1796975250.2,
+     "k": "step",
+     "n": 1,
+     "ctx": 10337,
+     "usd": 0.0005,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796975251.7,
+     "k": "step",
+     "n": 2,
+     "ctx": 10960,
+     "usd": 0.0008,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796975314.9,
+     "k": "step",
+     "n": 3,
+     "ctx": 34722,
+     "usd": 0.0106
+    },
+    {
+     "t": 1796975324.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 48256,
+     "usd": 0.0127
+    },
+    {
+     "t": 1796975332.9,
+     "k": "step",
+     "n": 5,
+     "ctx": 48434,
+     "usd": 0.0141,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796975333.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 50226,
+     "usd": 0.0148,
+     "tools": {
+      "read": 2
+     }
+    }
+   ]
+  }
+ ]
 }

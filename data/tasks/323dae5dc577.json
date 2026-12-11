@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:46:37Z",
+ "generated": "2026-12-11T07:49:05Z",
  "id": "323dae5dc577",
  "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
  "label": "L2 task #12",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T07:45:13Z",
+  "since": "2026-12-11T07:47:36Z",
   "note": null
  },
  "plan": [
@@ -33,6 +33,102 @@
    "setting": "high"
   }
  ],
- "attempts": [],
- "feeds": []
+ "attempts": [
+  {
+   "model": "claude-haiku-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-haiku-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": null,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T07:47:36Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 5,
+    "edits": 1,
+    "reads": 4,
+    "shell": 2,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 34710
+   },
+   "cost_so_far": 0.0076,
+   "last_event": "2026-12-11T07:48:35Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": null,
+   "role": "first",
+   "model": "claude-haiku-5-5",
+   "events": [
+    {
+     "t": 1796975256.2,
+     "k": "start"
+    },
+    {
+     "t": 1796975261.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 9178,
+     "usd": 0.0003,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796975263.3,
+     "k": "step",
+     "n": 2,
+     "ctx": 9858,
+     "usd": 0.0007,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796975310.8,
+     "k": "step",
+     "n": 3,
+     "ctx": 28627,
+     "usd": 0.0059,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796975310.8,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796975313.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 34449,
+     "usd": 0.007,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796975315.1,
+     "k": "step",
+     "n": 5,
+     "ctx": 34710,
+     "usd": 0.0076
+    }
+   ]
+  }
+ ]
 }
