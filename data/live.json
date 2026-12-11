@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:24:40Z",
+ "generated": "2026-12-11T03:25:19Z",
  "empty": true,
  "counters": {
   "finished": 0,
@@ -21,7 +21,7 @@
    "reserved": 8.0
   },
   "an": {
-   "spent_month": 0.0,
+   "spent_month": 0.09,
    "live_month": 0.0,
    "cap": 200.0,
    "resets_day": 18,
@@ -34,7 +34,11 @@
    "level": 1,
    "tasks": 0,
    "rows": [],
-   "B": null,
+   "B": {
+    "usd": 0.0899,
+    "n": 1,
+    "source": "prior"
+   },
    "W": null,
    "policy": null,
    "pool": [],

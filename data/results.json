@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:24:40Z",
+ "generated": "2026-12-11T03:25:19Z",
  "spend_usd": 8.37,
- "npass": 15,
- "nqueued": 88,
+ "npass": 16,
+ "nqueued": 87,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1532,22 +1532,43 @@
     },
     {
      "round": "replay",
-     "model": "claude-haiku-4.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "claude-haiku-4.5|high|GitHub Copilot",
+     "match": "claude-opus-5-5|high|Anthropic API",
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 0.6,
+       "cost_usd": 0.0899,
+       "compactions": 0,
+       "peak": 12993,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "s": "0.6 min · $0.09",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 13k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T2",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       },
       {
@@ -1559,13 +1580,13 @@
     },
     {
      "round": "replay",
-     "model": "claude-opus-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
+     "model": "claude-haiku-4.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "claude-opus-5-5|high|Anthropic API",
+     "match": "claude-haiku-4.5|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
