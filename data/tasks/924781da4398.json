@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:32:35Z",
+ "generated": "2026-12-11T08:33:58Z",
  "id": "924781da4398",
  "url": "https://opengoat.com/pnp/lemmas/og-924781da4398",
  "label": "L2 task #18",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {K : Type} [CommRing K] [IsDomain K] {n m B : ℕ} (H G : Fin m → K → (Fin n → K) → K), (∀ t x, (∑ i : Fin m, G i t x * H i t x) = t ^ B) → (∀ x : Fin n → K, (∑ i : Fin m, G i 1 x * H i 1 x) = 1) ∧ (∀ (t : K) (x : Fin n → K), (∀ i : Fin m, H i t x = 0) → t = 0)",
  "taken": "2026-12-11T08:27:04Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 3.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T08:29:52Z"
+   },
    "activity": {
     "steps": 11,
     "edits": 4,
