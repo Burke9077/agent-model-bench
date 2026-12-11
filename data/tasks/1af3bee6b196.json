@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T21:26:37Z",
+ "generated": "2026-12-11T21:34:39Z",
  "id": "1af3bee6b196",
  "url": "https://opengoat.com/pnp/lemmas/og-1af3bee6b196",
  "label": "L2 task #130",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let c : Fin 6 → Fin 8 := ![0, 1, 3, 4, 5, 7]; (∑ σ : Equiv.Perm (Fin 6), ∏ i : Fin 6, A (Fin.ofNat 8 (2 + i.val)) (c (σ i))) = ∑ j : Fin 6, A 2 (c j) * ∑ τ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A (Fin.ofNat 8 (3 + i.val)) (c (j.succAbove (τ i)))",
  "taken": "2026-12-11T21:06:57Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T21:07:01Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,26 +49,35 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.1492,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 21.2,
    "start": "2026-12-11T21:07:01Z",
-   "end": null,
+   "end": "2026-12-11T21:28:14Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 147579,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 17,
+   "nudges": 0,
+   "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T21:29:31Z"
+   },
    "activity": {
-    "steps": 44,
-    "edits": 23,
+    "steps": 51,
+    "edits": 26,
     "reads": 6,
-    "shell": 1,
-    "judge_calls": 16,
-    "judge_pass": 0,
+    "shell": 3,
+    "judge_calls": 17,
+    "judge_pass": 1,
     "judge_fail": 16,
     "nudges": 0,
-    "ctx_now": 124749
-   },
-   "cost_so_far": 0.124,
-   "last_event": "2026-12-11T21:26:11Z"
+    "ctx_now": 147579
+   }
   }
  ],
  "feeds": [
@@ -187,7 +195,7 @@
      "k": "step",
      "n": 10,
      "ctx": 42932,
-     "usd": 0.0271
+     "usd": 0.027
     },
     {
      "t": 1797023567.4,
@@ -210,7 +218,7 @@
      "k": "step",
      "n": 12,
      "ctx": 52624,
-     "usd": 0.0337
+     "usd": 0.0336
     },
     {
      "t": 1797023645.1,
@@ -285,7 +293,7 @@
      "k": "step",
      "n": 18,
      "ctx": 69051,
-     "usd": 0.0486
+     "usd": 0.0485
     },
     {
      "t": 1797023806.7,
@@ -471,7 +479,7 @@
      "k": "step",
      "n": 36,
      "ctx": 95133,
-     "usd": 0.0885,
+     "usd": 0.0884,
      "tools": {
       "edit": 1
      }
@@ -514,12 +522,13 @@
      "k": "step",
      "n": 40,
      "ctx": 117104,
-     "usd": 0.1075
+     "usd": 0.1074
     },
     {
      "t": 1797024230.4,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 0
     },
     {
      "t": 1797024276.7,
@@ -558,10 +567,84 @@
      "k": "step",
      "n": 44,
      "ctx": 124749,
-     "usd": 0.124,
+     "usd": 0.1239,
      "tools": {
       "read": 1
      }
+    },
+    {
+     "t": 1797024415.8,
+     "k": "step",
+     "n": 45,
+     "ctx": 136797,
+     "usd": 0.1307,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797024436.2,
+     "k": "step",
+     "n": 46,
+     "ctx": 141930,
+     "usd": 0.1353,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797024441.7,
+     "k": "step",
+     "n": 47,
+     "ctx": 144888,
+     "usd": 0.1383,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797024473.5,
+     "k": "step",
+     "n": 48,
+     "ctx": 145233,
+     "usd": 0.1412
+    },
+    {
+     "t": 1797024473.5,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797024478.0,
+     "k": "step",
+     "n": 49,
+     "ctx": 146803,
+     "usd": 0.1439,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797024485.3,
+     "k": "step",
+     "n": 50,
+     "ctx": 147003,
+     "usd": 0.1466,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797024491.6,
+     "k": "step",
+     "n": 51,
+     "ctx": 147579,
+     "usd": 0.1492
+    },
+    {
+     "t": 1797024495.0,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
