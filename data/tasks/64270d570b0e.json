@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T17:25:46Z",
+ "generated": "2026-12-11T17:41:36Z",
  "id": "64270d570b0e",
  "url": "https://opengoat.com/pnp/lemmas/og-64270d570b0e",
  "label": "L2 task #91",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T16:51:54Z",
+  "since": "2026-12-11T17:41:32Z",
   "note": null
  },
  "plan": [
@@ -50,27 +50,64 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
+   "outcome": "FAIL",
+   "cost_usd": 0.3212,
+   "metered": true,
+   "wall_min": 49.2,
+   "start": "2026-12-11T16:51:54Z",
+   "end": "2026-12-11T17:41:09Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 253596,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 26,
+   "nudges": 8,
+   "load1_mean": 2.6,
+   "why": "learned",
+   "activity": {
+    "steps": 80,
+    "edits": 27,
+    "reads": 8,
+    "shell": 20,
+    "judge_calls": 26,
+    "judge_pass": 0,
+    "judge_fail": 26,
+    "nudges": 8,
+    "ctx_now": 253596
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T16:51:54Z",
+   "start": "2026-12-11T17:41:32Z",
    "end": null,
    "harness_epoch": "e1",
-   "why": "learned",
+   "why": "strongest-in-cap",
    "activity": {
-    "steps": 56,
-    "edits": 21,
-    "reads": 8,
-    "shell": 14,
-    "judge_calls": 17,
+    "steps": 1,
+    "edits": 0,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 0,
     "judge_pass": 0,
-    "judge_fail": 17,
-    "nudges": 1,
-    "ctx_now": 180669
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.1898,
-   "last_event": "2026-12-11T17:24:08Z"
+   "cost_so_far": 0.024,
+   "last_event": "2026-12-11T17:41:36Z"
   }
  ],
  "feeds": [
@@ -476,7 +513,7 @@
      "k": "step",
      "n": 37,
      "ctx": 137506,
-     "usd": 0.1117
+     "usd": 0.1118
     },
     {
      "t": 1797009248.1,
@@ -638,7 +675,8 @@
     {
      "t": 1797009774.1,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 0
     },
     {
      "t": 1797009791.6,
@@ -680,7 +718,8 @@
     {
      "t": 1797009833.1,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 0
     },
     {
      "t": 1797009848.9,
@@ -688,6 +727,318 @@
      "n": 56,
      "ctx": 180669,
      "usd": 0.1898
+    },
+    {
+     "t": 1797009851.9,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1797009997.4,
+     "k": "step",
+     "n": 57,
+     "ctx": 181592,
+     "usd": 0.1995,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010014.6,
+     "k": "step",
+     "n": 58,
+     "ctx": 195560,
+     "usd": 0.2057,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010042.3,
+     "k": "step",
+     "n": 59,
+     "ctx": 196778,
+     "usd": 0.2093
+    },
+    {
+     "t": 1797010042.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010079.0,
+     "k": "step",
+     "n": 60,
+     "ctx": 197302,
+     "usd": 0.2141,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010084.3,
+     "k": "step",
+     "n": 61,
+     "ctx": 200573,
+     "usd": 0.218,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797010108.3,
+     "k": "step",
+     "n": 62,
+     "ctx": 200694,
+     "usd": 0.2212
+    },
+    {
+     "t": 1797010108.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010120.5,
+     "k": "step",
+     "n": 63,
+     "ctx": 200844,
+     "usd": 0.225
+    },
+    {
+     "t": 1797010124.1,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1797010182.1,
+     "k": "step",
+     "n": 64,
+     "ctx": 202099,
+     "usd": 0.2309,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797010217.5,
+     "k": "step",
+     "n": 65,
+     "ctx": 207173,
+     "usd": 0.2367,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010243.4,
+     "k": "step",
+     "n": 66,
+     "ctx": 210475,
+     "usd": 0.2408
+    },
+    {
+     "t": 1797010243.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010252.4,
+     "k": "step",
+     "n": 67,
+     "ctx": 210770,
+     "usd": 0.2445,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010263.1,
+     "k": "step",
+     "n": 68,
+     "ctx": 211387,
+     "usd": 0.2483,
+     "tools": {
+      "shell": 2
+     }
+    },
+    {
+     "t": 1797010286.5,
+     "k": "step",
+     "n": 69,
+     "ctx": 212116,
+     "usd": 0.2519
+    },
+    {
+     "t": 1797010286.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010301.5,
+     "k": "step",
+     "n": 70,
+     "ctx": 212236,
+     "usd": 0.2559
+    },
+    {
+     "t": 1797010304.3,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797010380.1,
+     "k": "step",
+     "n": 71,
+     "ctx": 213519,
+     "usd": 0.2626
+    },
+    {
+     "t": 1797010382.4,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797010507.4,
+     "k": "step",
+     "n": 72,
+     "ctx": 220066,
+     "usd": 0.2733,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010558.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010558.2,
+     "k": "step",
+     "n": 73,
+     "ctx": 232868,
+     "usd": 0.2812
+    },
+    {
+     "t": 1797010585.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010585.2,
+     "k": "step",
+     "n": 74,
+     "ctx": 236880,
+     "usd": 0.2859
+    },
+    {
+     "t": 1797010599.8,
+     "k": "step",
+     "n": 75,
+     "ctx": 237204,
+     "usd": 0.2903
+    },
+    {
+     "t": 1797010602.6,
+     "k": "nudge",
+     "n": 6
+    },
+    {
+     "t": 1797010671.8,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797010671.9,
+     "k": "step",
+     "n": 76,
+     "ctx": 238441,
+     "usd": 0.2963,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797010751.8,
+     "k": "step",
+     "n": 77,
+     "ctx": 242738,
+     "usd": 0.3046
+    },
+    {
+     "t": 1797010754.8,
+     "k": "nudge",
+     "n": 7
+    },
+    {
+     "t": 1797010800.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797010800.4,
+     "k": "step",
+     "n": 78,
+     "ctx": 250403,
+     "usd": 0.3109,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797010815.8,
+     "k": "step",
+     "n": 79,
+     "ctx": 252414,
+     "usd": 0.3159
+    },
+    {
+     "t": 1797010818.8,
+     "k": "nudge",
+     "n": 8
+    },
+    {
+     "t": 1797010868.6,
+     "k": "step",
+     "n": 80,
+     "ctx": 253596,
+     "usd": 0.3212
+    },
+    {
+     "t": 1797010868.6,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797010869.0,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1797010892.8,
+     "k": "start"
+    },
+    {
+     "t": 1797010896.9,
+     "k": "step",
+     "n": 1,
+     "usd": 0.024,
+     "tools": {
+      "shell": 1
+     }
     }
    ]
   }
