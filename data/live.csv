@@ -99,6 +99,7 @@ L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,2,rescue,claude-sonnet-5-5,Anthro
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.2697,True,14.9,0,178622,1048576,19,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,1.4007,True,13.0,,,,,,e1
 L2 task #53,ccdfed0dd137,2,2026-12-11,SOLVED,1,first,gpt-6.1-terra,GitHub Copilot,high,PASS,0.0346,True,0.9,0,22023,1000000,1,0,e1
+L2 task #58,cf2c4e118928,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,medium,PASS,0.004,True,0.9,0,15744,1000000,3,0,e1
 L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,1,first,gpt-6-luna,GitHub Copilot,xhigh,FAIL,0.0425,True,23.9,0,41816,1000000,8,5,e1
 L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,1.0185,True,10.8,0,86832,1000000,1,4,e1
 L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.6502,True,21.2,0,267416,1000000,1,4,e1

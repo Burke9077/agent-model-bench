@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:35:22Z",
- "npass": 108,
- "nqueued": 11,
+ "generated": "2026-12-11T13:40:12Z",
+ "npass": 109,
+ "nqueued": 14,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -4231,6 +4231,66 @@
       "kind": "pool",
       "text": "in live pool L1 · L2",
       "tip": "pool"
+     }
+    },
+    {
+     "round": "replay",
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "match": "claude-opus-5-5|default|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 24.6,
+       "cost_usd": 4.5482,
+       "compactions": 0,
+       "peak": 196144,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 0,
+       "s": "24.6 min · $4.55",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 196k",
+         "tip": "peak"
+        }
+       ]
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
      }
     },
     {
