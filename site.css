@@ -3,7 +3,7 @@
   --q:#e8effc; --qi:#2c4f99; --gate:#f4f7fd; --gatei:#7d8fb8; --dq:#ece9f3; --dqi:#5b4a86; --run:#fff6dc; --runi:#7a5200; }
 * { box-sizing:border-box; }
 html { background:var(--bg); }
-body { margin:0; color:var(--ink); font:14px/1.4 "Noto Sans","Liberation Sans","DejaVu Sans",system-ui,sans-serif; min-width:1100px; }
+body { margin:0; color:var(--ink); font:14px/1.4 "Noto Sans","Liberation Sans","DejaVu Sans",system-ui,sans-serif; }
 a { color:var(--qi); }
 .bar, .wrap { max-width:1400px; margin:0 auto; padding-left:36px; padding-right:36px; }
 /* header / nav, shared by every page */
@@ -209,3 +209,27 @@ table.live-t td, table.live-t th { padding-left:8px; padding-right:8px; }
 /* nudges: per-run marker after the outcome, per-row summary in the model cell */
 .cell .s .nd { font-size:12px; font-weight:600; color:#5b6372; }
 td.model .nsum { font-size:11px; color:#6b7385; white-space:nowrap; margin-left:2px; }
+/* narrow windows and phones: no page minimum width; wide tables scroll inside their own box (desktop unchanged) */
+@media (max-width:1099px) {
+  html { overflow-x:clip; }
+  .tscroll { overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:10px; }
+  .tscroll > table.res { min-width:760px; }
+  .tscroll > table.live-t { min-width:1000px; }
+  .tscroll > table.qual th.mh { width:180px; }
+  .tscroll > table.qual td.model, .tscroll > table.qual th.mh { position:sticky; left:0; z-index:2; background:var(--card); }
+  .tscroll > table.qual th.mh { background:#fafbfc; z-index:3; }
+  .tscroll > table.qual td.model { box-shadow:1px 0 0 var(--line); }
+  .doc table.md { display:block; overflow-x:auto; }
+  .tt .tip { max-width:min(340px, calc(100vw - 32px)); }
+}
+@media (max-width:720px) {
+  .bar, .wrap { padding-left:14px; padding-right:14px; }
+  .top .bar { flex-wrap:wrap; height:auto; gap:2px 10px; padding-top:7px; padding-bottom:7px; }
+  .top .live { margin-left:0; flex-basis:100%; }
+  nav a { padding:5px 8px; }
+  h1 { font-size:20px; }
+  .doc { padding:6px 14px 16px; }
+  /* tooltips open as a card at the bottom of the screen: never off-screen, never clipped by a table scroller */
+  .tt .tip, td.cell:nth-last-child(-n+1) .tt .tip, .legend > :nth-last-child(-n+2) .tip {
+    position:fixed; left:12px; right:12px; top:auto; bottom:12px; width:auto; max-width:none; }
+}

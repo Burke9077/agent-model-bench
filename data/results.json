@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T04:50:55Z",
- "spend_usd": 14.94,
- "npass": 47,
- "nqueued": 59,
+ "generated": "2026-12-11T04:56:33Z",
+ "spend_usd": 15.47,
+ "npass": 48,
+ "nqueued": 58,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -216,20 +216,42 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 32.5,
+       "cost_usd": 0.5375,
+       "compactions": 0,
+       "peak": 134780,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 0,
+       "s": "32.5 min · $0.54",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 135k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T3",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       }
      ],
      "nudge_sum": {
-      "runs": 1,
+      "runs": 2,
       "total": 0,
-      "passes": 1,
-      "unprompted": 1
+      "passes": 2,
+      "unprompted": 2
      }
     },
     {
@@ -1839,6 +1861,11 @@
       "total": 0,
       "passes": 2,
       "unprompted": 2
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -1978,6 +2005,11 @@
       "total": 0,
       "passes": 2,
       "unprompted": 2
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     }
    ]
@@ -2199,6 +2231,11 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1 · L2",
+      "tip": "pool"
      }
     },
     {
@@ -2298,6 +2335,11 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1 · L2",
+      "tip": "pool"
      }
     },
     {
