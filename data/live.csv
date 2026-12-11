@@ -101,4 +101,4 @@ L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude 
 L2 task #26,fc5be863afd0,2,2026-12-11,WITHDRAWN,1,first,gpt-6.1-terra,GitHub Copilot,high,HOLD-CUT,0.6899,True,33.9,0,80883,1000000,48,2,e1
 L2 task #26,fc5be863afd0,2,2026-12-11,WITHDRAWN,2,rescue,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.1219,True,14.5,0,36163,1048576,0,2,e1
 L2 task #26,fc5be863afd0,2,2026-12-11,WITHDRAWN,3,bailout,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.3524,True,14.9,0,115069,1000000,1,5,e1
-L2 task #42,fd3a2cdaf12e,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.0251,True,0.6,0,12312,1000000,1,0,e1
+L2 task #42,fd3a2cdaf12e,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.0251,True,0.6,0,12312,1000000,1,0,e1

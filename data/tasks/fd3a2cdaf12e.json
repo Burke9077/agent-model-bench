@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:43:59Z",
+ "generated": "2026-12-11T12:44:19Z",
  "id": "fd3a2cdaf12e",
  "url": "https://opengoat.com/pnp/lemmas/og-fd3a2cdaf12e",
  "label": "L2 task #42",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d e : Bool), ((a && !b && !c && !d && !e) || (!a && b && !c && !d && !e) || (!a && !b && c && !d && !e) || (!a && !b && !c && d && !e) || (!a && !b && !c && !d && e)) = (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor ((a)) (b)) (c)) (a && b && c)) (d)) (a && b && d)) (a && c && d)) (b && c && d)) (e)) (a && b && e)) (a && c && e)) (b && c && e)) (a && d && e)) (b && d && e)) (c && d && e)) (a && b && c && d && e))",
  "taken": "2026-12-11T12:38:29Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "RESCUED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.5,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T12:40:11Z"
+   },
    "why": "stronger",
    "activity": {
     "steps": 5,
