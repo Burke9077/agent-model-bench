@@ -209,7 +209,7 @@
     else if (e.k === 'end') { w = 'run ended: <b>' + esc(e.o || '') + '</b>'; e.c = 'en'; }
     else return null;
     var t = new Date((+e.t || 0) * 1000).toISOString().slice(11, 19);
-    return '<tr class="f-' + e.c + ' f-new" data-t="' + esc(e.t) + e.k + '"><td class="ft">' + t + '</td><td class="fw">' + w +
+    return '<tr class="f-' + e.c + ' f-new" data-t="' + Math.floor(+e.t || 0) + '"><td class="ft">' + t + '</td><td class="fw">' + w +
       '</td><td class="fc">' + (e.ctx ? kt(+e.ctx) : '') + '</td><td class="fu">' + (e.usd != null ? money(+e.usd) : '') + '</td></tr>';
   }
   function feedAppend(r) {
@@ -218,13 +218,8 @@
     var sec = document.getElementById(r.id); if (!sec) return;
     var tb = sec.querySelector('tbody.feed-live'); if (!tb) return;
     var last = 0;
-    tb.querySelectorAll('tr').forEach(function (tr) {
-      var m = /^(\d\d):(\d\d):(\d\d)$/.exec((tr.querySelector('.ft') || {}).textContent || '');
-      if (tr.getAttribute('data-t')) last = Math.max(last, parseFloat(tr.getAttribute('data-t')));
-      else if (m) { var d = new Date(Date.parse(r.start)); d.setUTCHours(+m[1], +m[2], +m[3]);
-        var v = d.getTime() / 1000; if (v < Date.parse(r.start) / 1000 - 60) v += 86400; last = Math.max(last, v); }
-    });
-    var add = r.feed_tail.filter(function (e) { return +e.t > last; }).map(feedRow).filter(Boolean);
+    tb.querySelectorAll('tr[data-t]').forEach(function (tr) { last = Math.max(last, +tr.getAttribute('data-t') || 0); });
+    var add = r.feed_tail.filter(function (e) { return Math.floor(+e.t || 0) > last; }).map(feedRow).filter(Boolean);
     if (!add.length) return;
     var empty = tb.querySelector('td[colspan]'); if (empty) empty.parentNode.remove();
     tb.insertAdjacentHTML('beforeend', add.join(''));
