@@ -4,6 +4,7 @@ L2 task #2,1d23da95905b,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic A
 L2 task,2478c3b5c63d,2,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,,,,,,,e1
 L2 task #12,323dae5dc577,2,,OPEN,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0076,True,1.0,0,34710,1000000,1,0,e1
 L2 task #7,3eec1bfb0428,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.0021,True,0.6,0,13327,1000000,1,0,e1
+L2 task #6,4c856fa998e9,2,,OPEN,1,first,claude-haiku-5-5,Anthropic API,high,DQ-OTHER,0.7822,True,49.2,0,122811,1000000,74,147,e1
 L2 task #9,5d11c319bc30,2,,OPEN,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0159,True,2.0,0,50694,1000000,1,0,e1
 L2 task #5,6bc2d5b23564,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.249,True,8.4,0,154708,1000000,2,1,e1
 L2 task #10,905c378edac3,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0037,True,0.7,0,8890,1000000,1,0,e1

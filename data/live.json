@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:53:28Z",
+ "generated": "2026-12-11T07:54:15Z",
  "empty": false,
  "counters": {
   "finished": 7,
@@ -528,18 +528,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 14,
-      "edits": 5,
+      "steps": 18,
+      "edits": 7,
       "reads": 8,
       "shell": 0,
-      "judge_calls": 5,
+      "judge_calls": 7,
       "judge_pass": 0,
-      "judge_fail": 5,
+      "judge_fail": 7,
       "nudges": 0,
-      "ctx_now": 32741
+      "ctx_now": 36513
      },
-     "cost_so_far": 0.0788,
-     "last_event": "2026-12-11T07:53:22Z"
+     "cost_so_far": 0.1007,
+     "last_event": "2026-12-11T07:54:12Z"
     }
    ],
    "total_cost": 0,
@@ -861,18 +861,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 14,
-      "edits": 4,
+      "steps": 15,
+      "edits": 5,
       "reads": 3,
       "shell": 2,
-      "judge_calls": 4,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 4,
+      "judge_fail": 5,
       "nudges": 4,
-      "ctx_now": 84603
+      "ctx_now": 87114
      },
-     "cost_so_far": 0.0455,
-     "last_event": "2026-12-11T07:51:13Z"
+     "cost_so_far": 0.0656,
+     "last_event": "2026-12-11T07:54:10Z"
     }
    ],
    "total_cost": 0,
@@ -1291,11 +1291,11 @@
    "final_text": "in progress",
    "attempts": [
     {
-     "model": "claude-haiku-5-5",
+     "model": "claude-opus-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
      "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
+     "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
      "rung": null,
@@ -1304,26 +1304,62 @@
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T07:04:36Z",
+     "start": "2026-12-11T07:54:12Z",
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 223,
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
+     },
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T07:54:12Z"
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "DQ-OTHER",
+     "cost_usd": 0.7822,
+     "metered": true,
+     "wall_min": 49.2,
+     "start": "2026-12-11T07:04:36Z",
+     "end": "2026-12-11T07:53:48Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 122811,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 74,
+     "nudges": 147,
+     "load1_mean": 8.5,
+     "activity": {
+      "steps": 225,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 73,
+      "judge_calls": 74,
       "judge_pass": 0,
-      "judge_fail": 73,
-      "nudges": 146,
-      "ctx_now": 122408
-     },
-     "cost_so_far": 0.2626,
-     "last_event": "2026-12-11T07:53:17Z"
+      "judge_fail": 74,
+      "nudges": 147,
+      "ctx_now": 122811
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.7822,
+   "total_min": 49.2,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -1333,7 +1369,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T07:04:36Z",
+    "since": "2026-12-11T07:54:10Z",
     "note": null
    },
    "plan": [
