@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T04:40:38Z",
- "spend_usd": 13.51,
- "npass": 44,
- "nqueued": 62,
+ "generated": "2026-12-11T04:40:47Z",
+ "spend_usd": 14.02,
+ "npass": 45,
+ "nqueued": 61,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -741,20 +741,42 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 9.9,
+       "cost_usd": 0.5158,
+       "compactions": 0,
+       "peak": 67297,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "nudges": 0,
+       "s": "9.9 min · $0.52",
+       "k": [
+        {
+         "text": "compacts at 952k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 67k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T3",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       }
      ],
      "nudge_sum": {
-      "runs": 1,
+      "runs": 2,
       "total": 0,
-      "passes": 1,
-      "unprompted": 1
+      "passes": 2,
+      "unprompted": 2
      }
     },
     {
@@ -2894,7 +2916,7 @@
        "context_limit": 262144,
        "trigger": 196608,
        "nudges": 0,
-       "s": "over 120 min · 54.0 min · $0.000",
+       "s": "stopped at 54 min (too slow) · 54.0 min · $0.000",
        "k": [
         {
          "text": "compacts at 197k",
