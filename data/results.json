@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:18:42Z",
- "npass": 55,
- "nqueued": 59,
+ "generated": "2026-12-11T06:23:18Z",
+ "npass": 57,
+ "nqueued": 57,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1847,21 +1847,43 @@
       },
       {
        "task": "T3",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 45.8,
+       "cost_usd": 0.8927,
+       "compactions": 0,
+       "peak": 200387,
+       "context_limit": 1050000,
+       "trigger": 890000,
+       "nudges": 0,
+       "s": "45.8 min · $0.89",
+       "k": [
+        {
+         "text": "compacts at 890k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 200k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
-       "state": "gated",
+       "state": "queued",
        "o": "queued",
-       "s": "if T3 passes"
+       "s": "cap $6"
       }
      ],
      "nudge_sum": {
-      "runs": 2,
+      "runs": 3,
       "total": 0,
-      "passes": 2,
-      "unprompted": 2
+      "passes": 3,
+      "unprompted": 3
      }
     },
     {
@@ -3034,13 +3056,38 @@
       },
       {
        "task": "T4",
-       "state": "running",
-       "o": "running",
-       "s": "L3 run",
-       "tip": "t4run"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 17.4,
+       "cost_usd": 3.2778,
+       "compactions": 0,
+       "peak": 137323,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 0,
+       "s": "17.4 min · $3.28",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 137k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
-     "nudge_sum": null,
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     },
      "role": "setting"
     },
     {

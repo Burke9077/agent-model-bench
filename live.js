@@ -4,8 +4,9 @@
 // and again only when status.json says a newer copy is live on Pages (its "results" stamp). Between fetches the page
 // overlays status onto the table: running / re-running cells with a local clock, finished runs at once (before the
 // results rebuild lands), temporary rows for runs that have no row yet, stale runs (no update for 10 min).
-// The Live page (live.html) shows live-task entries (round "live": level, role and the masked task label) and swaps
-// in a fresh copy of its main block when the same stamp moves on; the other pages show replay entries only, plus one
+// The Live page (live.html) shows live-task entries (round "live": level, role, the label and the public 12-hex board
+// id, allow-listed counts and a short sanitized feed tail), patches its server-rendered cards in place on every poll,
+// opens a task's detail drawer from live.html#<id12>, and swaps in a fresh copy of its main block when the stamp moves on; the other pages show replay entries only, plus one
 // pointer line to the Live page. No server, no websockets, no third-party service.
 (function () {
   'use strict';
@@ -149,28 +150,135 @@
     if (S.flags['bailouts-paused']) t.push("New runs on Anthropic API models are paused for now; a task that would go to one goes on to the next step instead.");
     if (t.length) { b.textContent = t.join(' '); b.hidden = false; }
   }
-  // Live page: running tasks as small cards (level, role, clock, spend, context); other pages keep the old strip.
+  // Live page: the running cards are rendered on the server (live.html); each poll patches them in place from the
+  // status entries (match by board id, else by label): who works on it, $ so far, step/judge/nudge/compaction counts,
+  // the context bar and staleness. A running entry with no card yet gets a small card until the next page build.
+  // Only allow-listed status fields are used; the feed rows hold counts and fixed event types only.
+  var STEPS = ['taken', 'model working', 'passed our judge', 'handed in', 'board verdict'];
+  function plural(n, w) { n = +n || 0; return n + ' ' + w + (n === 1 ? '' : 's'); }
+  function workHtml(r) {
+    var st = staleText(r.updated), run = !r.end;
+    var cost = r.metered === false ? 'not metered' : money(Number(r.spend_usd || 0)) + (run ? ' so far' : '');
+    var bits = ['<span class="sp">' + cost + '</span>'];
+    if (r.steps != null) bits.push(plural(r.steps, 'step'));
+    if (r.judge_calls != null) bits.push(plural(r.judge_calls, 'judge run') + (r.judge_calls ?
+      ' (<b class="ok">' + (+r.judge_pass || 0) + ' ✓</b> <b class="no">' + (+r.judge_fail || 0) + ' ✕</b>)' : ''));
+    if (r.nudges != null) bits.push(plural(r.nudges, 'nudge'));
+    bits.push(plural(r.compactions, 'compaction'));
+    return '<div class="work" data-upd="' + esc(r.updated) + '"><div class="wh"><span class="role ro-' + esc(r.role) + '">' +
+      esc(ROLE[r.role] || '') + '</span> <span class="mn">' + esc(r.model) + '</span>' +
+      (r.setting && r.setting !== 'default' ? ' <span class="set">' + esc(r.setting) + '</span>' : '') +
+      ' <span class="muted">via ' + esc(r.route) + '</span> <span class="wst">' + (run ? '<span class="clock" data-start="' +
+      esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>' : '<b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
+      '">' + esc(r.outcome) + '</b>') + '</span></div><div class="wf">' + bits.join(' · ') + '</div>' +
+      ctxBar(r).replace(/^ · /, '') + '<span class="stl">' + esc(st) + '</span></div>';
+  }
+  function setStep(ol, at) {
+    if (!ol || +ol.getAttribute('data-at') === at) return;
+    ol.setAttribute('data-at', at);
+    Array.prototype.forEach.call(ol.children, function (li, i) { li.className = i < at ? 'dn' : i === at ? 'cur' : 'td'; });
+  }
+  function cardFor(r) {
+    var box = document.querySelector('#running .rcs'); if (!box) return null;
+    var c = (r.id && box.querySelector('.rc[data-id="' + cssq(r.id) + '"]')) || box.querySelector('.rc[data-label="' + cssq(r.task) + '"]');
+    if (c) return c;
+    c = document.createElement('article'); c.className = 'rc tmp';
+    c.setAttribute('data-id', r.id || ''); c.setAttribute('data-label', r.task);
+    var id = /^[0-9a-f]{12}$/.test(r.id || '') ? r.id : '';
+    c.innerHTML = '<div class="rct"><span class="tid">' + esc(r.task) + '</span>' + (id ? ' <a class="og" href="https://opengoat.com/pnp/lemmas/og-' +
+      id + '" rel="noopener">og-' + id + ' <span aria-hidden="true">↗</span></a>' : '') + '</div><div class="rtl">level ' + esc(r.level) +
+      ' · new task: title, goal and feed appear with the next page update</div><ol class="stp" data-at="1">' +
+      STEPS.map(function (s, i) { return '<li class="' + (i < 1 ? 'dn' : i === 1 ? 'cur' : 'td') + '">' + esc(s) + '</li>'; }).join('') +
+      '</ol><div class="work"></div>';
+    box.appendChild(c);
+    return c;
+  }
+  function feedRow(e) {
+    var w;
+    if (e.k === 'step') {
+      var tl = [], T = e.tools || {}, W = [['edit', 'edit', 'edits'], ['read', 'read', 'reads'], ['shell', 'shell command', 'shell commands'],
+                                       ['other', 'other tool call', 'other tool calls']];
+      W.forEach(function (x) { if (T[x[0]]) tl.push(T[x[0]] + ' ' + (T[x[0]] === 1 ? x[1] : x[2])); });
+      w = esc('step ' + (+e.n || 0) + ': ' + (tl.length ? tl.join(', ') : 'thinking, no tool call')); e.c = 'st';
+    } else if (e.k === 'judge') {
+      w = 'judge run: <b class="' + (e.v === 'PASS' ? 'ok' : 'no') + '">' + (e.v === 'PASS' ? 'PASS' : 'FAIL') + '</b>' +
+        (e.v !== 'PASS' && e.err != null ? ' (' + esc(plural(e.err, 'Lean error')) + ')' : ''); e.c = 'jd';
+    } else if (e.k === 'nudge') { w = esc('nudge sent: round ' + (+e.n || 0) + ' starts'); e.c = 'nd'; }
+    else if (e.k === 'compact') { w = 'context compacted'; e.c = 'cp'; }
+    else if (e.k === 'start') { w = 'run started'; e.c = 'ss'; }
+    else if (e.k === 'end') { w = 'run ended: <b>' + esc(e.o || '') + '</b>'; e.c = 'en'; }
+    else return null;
+    var t = new Date((+e.t || 0) * 1000).toISOString().slice(11, 19);
+    return '<tr class="f-' + e.c + ' f-new" data-t="' + esc(e.t) + e.k + '"><td class="ft">' + t + '</td><td class="fw">' + w +
+      '</td><td class="fc">' + (e.ctx ? kt(+e.ctx) : '') + '</td><td class="fu">' + (e.usd != null ? money(+e.usd) : '') + '</td></tr>';
+  }
+  function feedAppend(r) {
+    // the open detail of a running task: new events from the status tail go under the server-rendered rows
+    if (!r.id || !r.feed_tail || !r.feed_tail.length) return;
+    var sec = document.getElementById(r.id); if (!sec) return;
+    var tb = sec.querySelector('tbody.feed-live'); if (!tb) return;
+    var last = 0;
+    tb.querySelectorAll('tr').forEach(function (tr) {
+      var m = /^(\d\d):(\d\d):(\d\d)$/.exec((tr.querySelector('.ft') || {}).textContent || '');
+      if (tr.getAttribute('data-t')) last = Math.max(last, parseFloat(tr.getAttribute('data-t')));
+      else if (m) { var d = new Date(Date.parse(r.start)); d.setUTCHours(+m[1], +m[2], +m[3]);
+        var v = d.getTime() / 1000; if (v < Date.parse(r.start) / 1000 - 60) v += 86400; last = Math.max(last, v); }
+    });
+    var add = r.feed_tail.filter(function (e) { return +e.t > last; }).map(feedRow).filter(Boolean);
+    if (!add.length) return;
+    var empty = tb.querySelector('td[colspan]'); if (empty) empty.parentNode.remove();
+    tb.insertAdjacentHTML('beforeend', add.join(''));
+    setTimeout(function () { tb.querySelectorAll('tr.f-new').forEach(function (tr) { tr.classList.remove('f-new'); }); }, 4000);
+  }
   function renderStrip() {
     if (page !== 'live') return renderStripOld();
-    var el = document.getElementById('running'); if (!el) return;
-    if (!S) { el.hidden = true; return; }
+    var el = document.getElementById('running'); if (!el || !S) return;
     var run = mine(S.running), now = Date.now();
+    run.forEach(function (r) {
+      var c = cardFor(r); if (!c) return;
+      var w = c.querySelector('.work'); if (w) w.outerHTML = workHtml(r);
+      setStep(c.querySelector('ol.stp'), 1);
+      feedAppend(r);
+    });
+    var n = el.querySelector('.rnn');
+    var open = el.querySelectorAll('.rcs .rc').length;
+    if (n && run.length) n.textContent = plural(Math.max(open, run.length), 'task') + ' open · ' + run.length + ' model' +
+      (run.length === 1 ? '' : 's') + ' working · updates about once a minute';
     var recent = mine(S.recent).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 3);
-    var h = '<div class="rnh"><h2>Running now</h2><span class="muted">' + (run.length ? run.length + ' task' + (run.length === 1 ? '' : 's') : 'nothing running') + '</span></div>';
-    if (run.length) h += '<div class="rcs">' + run.map(function (r) {
-      var st = staleText(r.updated), sp = r.metered === false ? 'not metered' : '$' + Number(r.spend_usd || 0).toFixed(2);
-      return '<div class="rc' + (st ? ' stale' : '') + '" data-upd="' + esc(r.updated) + '">' +
-        '<div class="rct"><span class="role ro-' + esc(r.role) + '">L' + esc(r.level) + ' ' + esc(ROLE[r.role] || '') + '</span>' +
-        '<span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span></div>' +
-        '<div class="rcm"><span class="mn">' + esc(r.model) + '</span>' + (r.setting && r.setting !== 'default' ? ' <span class="set">' + esc(r.setting) + '</span>' : '') + '</div>' +
-        '<div class="rcs2 muted">' + esc(r.task) + ' · via ' + esc(r.route) + '</div>' +
-        '<div class="rcf"><span class="sp">' + sp + ' so far</span><span class="muted">' + (r.compactions || 0) + ' compaction' + (r.compactions === 1 ? '' : 's') + '</span></div>' +
-        ctxBar(r).replace(/^ · /, '') + '<span class="stl">' + esc(st) + '</span></div>';
-    }).join('') + '</div>';
-    if (recent.length) h += '<div class="done">Just finished: ' + recent.map(function (r) {
-      return esc(r.task) + ' ' + esc(ROLE[r.role] || '') + ' by ' + esc(r.model) + ' <b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') + '">' + esc(r.outcome) + '</b> ' + ago(now - Date.parse(r.end));
-    }).join(' · ') + '</div>';
-    el.innerHTML = h; el.hidden = false;
+    var d = el.querySelector('.rcdone');
+    if (d) d.innerHTML = recent.length ? 'Just finished: ' + recent.map(function (r) {
+      return esc(r.task) + ' · ' + esc(ROLE[r.role] || '') + ' by ' + esc(r.model) + ' <b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
+        '">' + esc(r.outcome) + '</b> ' + ago(now - Date.parse(r.end));
+    }).join(' · ') : '';
+  }
+  // the per-task detail (live.html#<id12>): a drawer over the page; Escape, ✕ or a click outside closes it
+  var lastFocus = null;
+  function drawer() {
+    var id = decodeURIComponent(location.hash.slice(1)), want = /^[0-9a-f]{12}$/.test(id) ? document.getElementById(id) : null;
+    document.querySelectorAll('section.tdet.open').forEach(function (s) { if (s !== want) s.classList.remove('open'); });
+    if (want && want.classList.contains('tdet')) {
+      if (!want.classList.contains('open')) {
+        lastFocus = document.activeElement; want.classList.add('open');
+        var x = want.querySelector('.x'); if (x) x.focus({preventScroll: true});
+      }
+      document.body.classList.add('drawer');
+    } else {
+      document.body.classList.remove('drawer');
+      if (lastFocus && lastFocus.focus) { lastFocus.focus({preventScroll: true}); lastFocus = null; }
+    }
+  }
+  function closeDrawer() {
+    if (!document.querySelector('section.tdet.open')) return;
+    history.replaceState(null, '', location.pathname + location.search); drawer();
+  }
+  if (page === 'live') {
+    window.addEventListener('hashchange', drawer);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      if (t.closest && t.closest('section.tdet.open .x')) { e.preventDefault(); closeDrawer(); return; }
+      if (t.classList && t.classList.contains('tdet') && t.classList.contains('open')) closeDrawer();
+    });
   }
   function renderStripOld() {
     var el = document.getElementById('running'); if (!el) return;
@@ -299,7 +407,7 @@
   }
 
   // ---- Live page: swapping in a newer copy of the page's main block (rows open with <details>; no script needed) ----
-  function liveBind() { renderBanner(); renderStrip(); }
+  function liveBind() { renderBanner(); renderStrip(); drawer(); }
   function liveStamp() { var m = document.getElementById('livemain'); return m ? m.getAttribute('data-generated') : ''; }
   function refreshLive() {
     return get('live', 'live.html', {etag: true, raw: true}).then(function (h) {

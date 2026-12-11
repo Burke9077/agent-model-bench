@@ -7,6 +7,7 @@ claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PAS
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,24.2,108,5655577,197919,127328,4.6677,1000000,934464,0,176541,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215,0
+claude-opus-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,17.4,84,3503057,137321,94513,3.2778,1000000,934464,0,137323,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
@@ -43,6 +44,7 @@ grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,5.2,1165
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328,0
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,FAIL,15.0,331059,5980160,0,32456,0.0546,1050000,890000,0,76654,9
 mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.6,25681,93184,0,1968,0.0201,1050000,890000,0,10860,0
+mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,45.8,559613,20960768,0,35541,0.8927,1050000,890000,0,200387,0
 mai-code-2,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,6.1,65407,1083392,0,10440,0.0859,1050000,890000,0,31179,0
 glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,262144,196608,0,118849,1
 kimi-k2.7-code,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,14.3,192,2260593,84447,65720,0.7728,262144,197376,0,84451,0
