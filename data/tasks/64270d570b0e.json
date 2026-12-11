@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T17:47:08Z",
+ "generated": "2026-12-11T17:48:01Z",
  "id": "64270d570b0e",
  "url": "https://opengoat.com/pnp/lemmas/og-64270d570b0e",
  "label": "L2 task #91",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a c p q r : ℤ), 0 < p → 0 < q → 0 < r → ((∃ b : ℤ, (b < a ∧ (a + p) < (b + q)) ∧ (b < c ∧ c < (b + q) ∧ (b + q) < (c + r))) ↔ (((p - q) + 1) ≤ (-1) ∧ (1) ≤ (min (q - 1) ((q - r) - 1)) ∧ ((p - q) + 1) + (1) ≤ c - a ∧ c - a ≤ (-1) + (min (q - 1) ((q - r) - 1))))",
  "taken": "2026-12-11T16:51:48Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T17:43:45Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
