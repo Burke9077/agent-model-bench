@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:58:53Z",
+ "generated": "2026-12-11T20:59:50Z",
  "id": "c7dfced563e4",
  "url": "https://opengoat.com/pnp/lemmas/og-c7dfced563e4",
  "label": "L2 task #125",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (A : Matrix (Fin 4) (Fin 4) ℚ), (A + (Matrix.single 1 0 1 : Matrix (Fin 4) (Fin 4) ℚ) + (Matrix.single 3 3 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 1 0 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 3 3 1 : Matrix (Fin 4) (Fin 4) ℚ)).det + A.det = -(A.submatrix (![0, 2] : Fin 2 → Fin 4) (![1, 2] : Fin 2 → Fin 4)).det",
  "taken": "2026-12-11T20:49:27Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 5,
    "nudges": 0,
    "load1_mean": 2.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T20:54:38Z"
+   },
    "activity": {
     "steps": 10,
     "edits": 0,
