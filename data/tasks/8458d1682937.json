@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:19:03Z",
+ "generated": "2026-12-11T12:20:01Z",
  "id": "8458d1682937",
  "url": "https://opengoat.com/pnp/lemmas/og-8458d1682937",
  "label": "L2 task #35",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let M := fun (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ r ∉ L ∧ ¬ O L (0,0) r; let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let aligned := fun (axis : P → ℕ) (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ r ∉ L ∧ ¬ O L (0,0) q ∧ ¬ O L (0,0) r ∧ axis q = axis r; ∃ d, T d ∧ ∀ w, M w → (d w = [true] ↔ aligned Prod.fst w)",
  "taken": "2026-12-11T11:12:59Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T12:16:46Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
