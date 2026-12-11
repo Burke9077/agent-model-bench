@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:54:23Z",
+ "generated": "2026-12-11T14:56:52Z",
  "id": "16f5e3886339",
  "url": "https://opengoat.com/pnp/lemmas/og-16f5e3886339",
  "label": "L2 task #63",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T13:52:03Z",
+  "since": "2026-12-11T14:56:50Z",
   "note": null
  },
  "plan": [
@@ -43,13 +43,20 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "FAIL",
+   "cost_usd": 0.4258,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 64.7,
    "start": "2026-12-11T13:52:03Z",
-   "end": null,
+   "end": "2026-12-11T14:56:44Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 320445,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 31,
+   "nudges": 2,
+   "load1_mean": 3.4,
    "activity": {
     "steps": 72,
     "edits": 11,
@@ -58,11 +65,41 @@
     "judge_calls": 31,
     "judge_pass": 0,
     "judge_fail": 31,
-    "nudges": 1,
+    "nudges": 2,
     "ctx_now": 320445
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "max",
+   "match": "claude-haiku-5.5|max|GitHub Copilot",
+   "setting_pill": "effort: max",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T14:56:50Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "learned",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.4258,
-   "last_event": "2026-12-11T14:52:19Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T14:56:50Z"
   }
  ],
  "feeds": [
@@ -308,7 +345,7 @@
      "k": "step",
      "n": 21,
      "ctx": 74830,
-     "usd": 0.0425,
+     "usd": 0.0426,
      "tools": {
       "read": 1
      }
@@ -518,7 +555,7 @@
      "k": "step",
      "n": 39,
      "ctx": 104655,
-     "usd": 0.0841
+     "usd": 0.0842
     },
     {
      "t": 1796998077.6,
@@ -576,7 +613,7 @@
      "k": "step",
      "n": 44,
      "ctx": 166023,
-     "usd": 0.15
+     "usd": 0.1501
     },
     {
      "t": 1796998805.1,
@@ -872,6 +909,27 @@
      "n": 72,
      "ctx": 320445,
      "usd": 0.4258
+    },
+    {
+     "t": 1797000742.3,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1797001004.6,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1797001010.1,
+     "k": "start"
     }
    ]
   }
