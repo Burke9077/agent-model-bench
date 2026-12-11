@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:21:40Z",
+ "generated": "2026-12-11T14:27:21Z",
  "id": "d12c44d0f1b8",
  "url": "https://opengoat.com/pnp/lemmas/og-d12c44d0f1b8",
  "label": "L2 task #67",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {V : Type} (R : V → V → Prop) (P : V → Prop) (x : V), (¬ (∀ y, (x = y ∨ R x y) → (P y))) ↔ (∃ y, (x = y ∨ R x y) ∧ (¬ P y))",
  "taken": "2026-12-11T14:18:53Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T14:20:47Z",
-  "note": "independent re-check of the proof"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 2.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T14:21:50Z"
+   },
    "activity": {
     "steps": 13,
     "edits": 5,
