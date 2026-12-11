@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "cc87ebe03582",
  "url": "https://opengoat.com/pnp/lemmas/og-cc87ebe03582",
  "label": "L2 task #101",
@@ -10,25 +10,18 @@
  "goal": "∀ (v : ℕ → ℤ) (w : ℕ → ℕ) (A B : Finset ℕ) (t u : ℕ), ¬ (∃ S : Finset ℕ, S ⊆ A ∧ (∀ x ∈ S, ∀ y ∈ S, v x = v y → x = y) ∧ (t+1) ≤ ∑ i ∈ S, w i) → ¬ (∃ S : Finset ℕ, S ⊆ B ∧ (∀ x ∈ S, ∀ y ∈ S, v x = v y → x = y) ∧ (u+1) ≤ ∑ i ∈ S, w i) → ¬ (∃ S : Finset ℕ, S ⊆ (A ∪ B) ∧ (∀ x ∈ S, ∀ y ∈ S, v x = v y → x = y) ∧ (t+u+1) ≤ ∑ i ∈ S, w i)",
  "taken": "2026-12-11T17:54:13Z",
  "settled": "2026-12-11",
- "final": "RESCUED",
+ "final": "SOLVED",
  "stage": {
   "at": 5,
   "verdict": "accepted"
  },
  "plan": [
   {
-   "model": "gemini-3.8-flash",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
    "model": "kimi-k3.1-pro",
    "setting": "default",
    "setting_pill": "effort: default",
    "route_name": "Qwen Cloud",
-   "role": "rescue"
+   "role": "first"
   },
   {
    "model": "claude-sonnet-5-5",
@@ -48,7 +41,7 @@
    "setting_pill": "effort: default",
    "setting_tip": "effort",
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.1256,
    "metered": true,
@@ -84,7 +77,7 @@
  "feeds": [
   {
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "model": "kimi-k3.1-pro",
    "events": [
     {

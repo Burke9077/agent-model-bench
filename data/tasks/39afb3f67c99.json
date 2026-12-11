@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "39afb3f67c99",
  "url": "https://opengoat.com/pnp/lemmas/og-39afb3f67c99",
  "label": "L2 task #86",
@@ -10,32 +10,18 @@
  "goal": "∀ (a b c d L : ℤ), a < b → c < d → 0 < L → ((∃ t : ℤ, t < a ∧ b < (t + L) ∧ d < t) ↔ ((b - L + 1) ≤ (a - 1) ∧ (d + 1) ≤ (a - 1)))",
  "taken": "2026-12-11T16:38:08Z",
  "settled": "2026-12-11",
- "final": "BAILED-OUT",
+ "final": "SOLVED",
  "stage": {
   "at": 5,
   "verdict": "accepted"
  },
  "plan": [
   {
-   "model": "gemini-3.8-flash",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
-   "model": "gpt-6.1-terra",
-   "setting": "high",
-   "setting_pill": "effort: high",
-   "route_name": "GitHub Copilot",
-   "role": "rescue"
-  },
-  {
    "model": "claude-sonnet-5-5",
    "setting": "high",
    "setting_pill": "effort: high",
    "route_name": "Anthropic API",
-   "role": "bailout"
+   "role": "first"
   }
  ],
  "attempts": [
@@ -48,7 +34,7 @@
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": 3,
-   "role": "bailout",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.0169,
    "metered": true,
@@ -84,7 +70,7 @@
  "feeds": [
   {
    "rung": 3,
-   "role": "bailout",
+   "role": "first",
    "model": "claude-sonnet-5-5",
    "events": [
     {

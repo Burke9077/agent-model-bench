@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "496faa3b206f",
  "url": "https://opengoat.com/pnp/lemmas/og-496faa3b206f",
  "label": "L2 task #88",
@@ -17,13 +17,6 @@
   "since": null
  },
  "plan": [
-  {
-   "model": "gemini-3.8-flash",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
   {
    "model": "qwen3.8-flash",
    "setting": "default",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "c87469d57317",
  "url": "https://opengoat.com/pnp/lemmas/og-c87469d57317",
  "label": "L2 task #97",
@@ -10,25 +10,18 @@
  "goal": "∀ c : Fin 4 → Fin 4 → Fin 4 → ℚ, let f := fun (x y z : ℚ) => ∑ a : Fin 4, ∑ b : Fin 4, ∑ d : Fin 4, c a b d * x ^ a.val * y ^ b.val * z ^ d.val; (∑ u : Fin 4, ∑ v : Fin 4, ∑ t : Fin 4, (![6, 0, 0, 0] : Fin 4 → ℚ) u * (![-1, 3, -3, 1] : Fin 4 → ℚ) v * (![-1, 3, -3, 1] : Fin 4 → ℚ) t * f (u.val : ℚ) (v.val : ℚ) (t.val : ℚ)) = 216 * c 0 3 3",
  "taken": "2026-12-11T17:16:28Z",
  "settled": "2026-12-11",
- "final": "RESCUED",
+ "final": "SOLVED",
  "stage": {
   "at": 5,
   "verdict": "accepted"
  },
  "plan": [
   {
-   "model": "gemini-4-hydrogen",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
    "model": "qwen3.8-flash",
    "setting": "default",
    "setting_pill": "effort: default",
    "route_name": "Qwen Cloud",
-   "role": "rescue"
+   "role": "first"
   },
   {
    "model": "claude-sonnet-5-5",
@@ -48,7 +41,7 @@
    "setting_pill": "effort: default",
    "setting_tip": "effort",
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.1252,
    "metered": true,
@@ -84,7 +77,7 @@
  "feeds": [
   {
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "model": "qwen3.8-flash",
    "events": [
     {

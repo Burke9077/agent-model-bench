@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "4234e256592b",
  "url": "https://opengoat.com/pnp/lemmas/og-4234e256592b",
  "label": "L2 task #113",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T18:50:25Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -43,15 +43,22 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.097,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 14.9,
    "start": "2026-12-11T18:50:25Z",
-   "end": null,
+   "end": "2026-12-11T19:05:20Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 104708,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 11,
+   "nudges": 0,
+   "load1_mean": 3.0,
    "activity": {
-    "steps": 33,
+    "steps": 34,
     "edits": 23,
     "reads": 6,
     "shell": 7,
@@ -59,10 +66,8 @@
     "judge_pass": 1,
     "judge_fail": 10,
     "nudges": 0,
-    "ctx_now": 104128
-   },
-   "cost_so_far": 0.095,
-   "last_event": "2026-12-11T19:05:10Z"
+    "ctx_now": 104708
+   }
   }
  ],
  "feeds": [
@@ -224,7 +229,7 @@
      "k": "step",
      "n": 14,
      "ctx": 68910,
-     "usd": 0.047,
+     "usd": 0.0471,
      "tools": {
       "edit": 3
      }
@@ -270,7 +275,7 @@
      "k": "step",
      "n": 18,
      "ctx": 80908,
-     "usd": 0.0601,
+     "usd": 0.0602,
      "tools": {
       "edit": 3
      }
@@ -336,7 +341,7 @@
      "k": "step",
      "n": 24,
      "ctx": 97566,
-     "usd": 0.0765,
+     "usd": 0.0766,
      "tools": {
       "shell": 1
      }
@@ -346,7 +351,7 @@
      "k": "step",
      "n": 25,
      "ctx": 97979,
-     "usd": 0.0782,
+     "usd": 0.0783,
      "tools": {
       "shell": 1
      }
@@ -392,7 +397,7 @@
      "k": "step",
      "n": 29,
      "ctx": 100096,
-     "usd": 0.0862,
+     "usd": 0.0863,
      "tools": {
       "shell": 1
      }
@@ -402,7 +407,7 @@
      "k": "step",
      "n": 30,
      "ctx": 101492,
-     "usd": 0.0886,
+     "usd": 0.0887,
      "tools": {
       "edit": 5
      }
@@ -417,14 +422,14 @@
      "k": "step",
      "n": 31,
      "ctx": 102676,
-     "usd": 0.0906
+     "usd": 0.0907
     },
     {
      "t": 1797015902.2,
      "k": "step",
      "n": 32,
      "ctx": 103052,
-     "usd": 0.0928,
+     "usd": 0.0929,
      "tools": {
       "edit": 1,
       "shell": 1
@@ -439,6 +444,18 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1797015917.2,
+     "k": "step",
+     "n": 34,
+     "ctx": 104708,
+     "usd": 0.097
+    },
+    {
+     "t": 1797015920.3,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }

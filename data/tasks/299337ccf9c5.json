@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "299337ccf9c5",
  "url": "https://opengoat.com/pnp/lemmas/og-299337ccf9c5",
  "label": "L2 task #110",
@@ -15,22 +15,7 @@
   "at": 5,
   "verdict": "accepted"
  },
- "plan": [
-  {
-   "model": "gpt-6.1-terra",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
-   "model": "claude-haiku-5.5",
-   "setting": "max",
-   "setting_pill": "effort: max",
-   "route_name": "GitHub Copilot",
-   "role": "rescue"
-  }
- ],
+ "plan": null,
  "attempts": [
   {
    "model": "backstop agent",

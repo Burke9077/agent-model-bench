@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "07366d536451",
  "url": "https://opengoat.com/pnp/lemmas/og-07366d536451",
  "label": "L2 task #73",
@@ -22,13 +22,6 @@
    "setting_pill": "thinking: 4k tokens",
    "route_name": "Qwen Cloud",
    "role": "first"
-  },
-  {
-   "model": "gemini-4-hydrogen",
-   "setting": "high",
-   "setting_pill": "effort: high",
-   "route_name": "GitHub Copilot",
-   "role": "rescue"
   }
  ],
  "attempts": [

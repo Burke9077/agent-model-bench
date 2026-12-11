@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "110516e5157d",
  "url": "https://opengoat.com/pnp/lemmas/og-110516e5157d",
  "label": "L2 task #80",
@@ -17,20 +17,6 @@
   "since": null
  },
  "plan": [
-  {
-   "model": "gemini-4-hydrogen",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
-   "model": "gpt-5.6-luna",
-   "setting": "high",
-   "setting_pill": "effort: high",
-   "route_name": "GitHub Copilot",
-   "role": "rescue"
-  },
   {
    "model": "claude-sonnet-5-5",
    "setting": "high",

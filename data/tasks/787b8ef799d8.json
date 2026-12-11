@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:05:13Z",
+ "generated": "2026-12-11T19:08:14Z",
  "id": "787b8ef799d8",
  "url": "https://opengoat.com/pnp/lemmas/og-787b8ef799d8",
  "label": "L2 task #111",
@@ -9,34 +9,19 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d e : ℚ), let f := fun x : ℚ => a + b*x + c*x^2 + d*x^3 + e*x^4; (14 : ℚ) * f 2 + (-35 : ℚ) * f 3 + (35 : ℚ) * f 4 + (-14 : ℚ) * f 5 + (1 : ℚ) * f 7 = 1 * a",
  "taken": "2026-12-11T18:38:00Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
-  {
-   "model": "gemini-4-hydrogen",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "first"
-  },
-  {
-   "model": "gpt-6.1-terra",
-   "setting": "medium",
-   "setting_pill": "effort: medium",
-   "route_name": "GitHub Copilot",
-   "role": "rescue"
-  },
   {
    "model": "claude-sonnet-5-5",
    "setting": "high",
    "setting_pill": "effort: high",
    "route_name": "Anthropic API",
-   "role": "bailout"
+   "role": "first"
   }
  ],
  "attempts": [
@@ -49,7 +34,7 @@
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": 3,
-   "role": "bailout",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.0336,
    "metered": true,
@@ -64,6 +49,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 1.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T18:39:51Z"
+   },
    "why": "strongest-in-cap",
    "activity": {
     "steps": 3,
@@ -81,7 +70,7 @@
  "feeds": [
   {
    "rung": 3,
-   "role": "bailout",
+   "role": "first",
    "model": "claude-sonnet-5-5",
    "events": [
     {
