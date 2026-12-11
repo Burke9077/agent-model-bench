@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:24:50Z",
+ "generated": "2026-12-11T18:25:44Z",
  "id": "0aaae0493d94",
  "url": "https://opengoat.com/pnp/lemmas/og-0aaae0493d94",
  "label": "L2 task #104",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (A B : Finset ℤ) (t d : ℤ), (((A).product (B)).filter (fun z : ℤ × ℤ => |(z.1 + z.2) - t| ≤ d)).card = A.card * B.card ↔ ∀ x ∈ A, ∀ y ∈ B, |(x + y) - t| ≤ d",
  "taken": "2026-12-11T18:02:42Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 4,
    "nudges": 0,
    "load1_mean": 3.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T18:05:29Z"
+   },
    "activity": {
     "steps": 10,
     "edits": 4,
