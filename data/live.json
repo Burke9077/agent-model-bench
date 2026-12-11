@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:06:40Z",
+ "generated": "2026-12-11T09:06:59Z",
  "empty": false,
  "counters": {
   "finished": 19,
@@ -253,10 +253,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 76,
+    "n": 77,
     "live_finished": 0,
     "great_max": 0.0374,
-    "fine_max": 0.1892
+    "fine_max": 0.1865
    }
   },
   {
@@ -1712,18 +1712,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 1,
+      "steps": 2,
       "edits": 0,
       "reads": 0,
-      "shell": 1,
+      "shell": 2,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 13721
      },
-     "cost_so_far": 0.0279,
-     "last_event": "2026-12-11T09:06:40Z"
+     "cost_so_far": 0.037,
+     "last_event": "2026-12-11T09:06:42Z"
     }
    ],
    "total_cost": 2.2152,
