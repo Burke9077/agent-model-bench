@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:53:12Z",
+ "generated": "2026-12-11T06:53:48Z",
  "id": "b16d39ce9a18",
  "url": "https://opengoat.com/pnp/lemmas/og-b16d39ce9a18",
  "label": "L2 task #1",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (k d : ℕ) (p : Finset (Fin k) → ℚ), (∀ S : Finset (Fin k), d < S.card → p S = 0) → (∃ S : Finset (Fin k), p S ≠ 0) → 2 ^ (k - d) ≤ ((Finset.univ : Finset (Fin k → Bool)).filter (fun x => (Finset.univ : Finset (Finset (Fin k))).sum (fun S => if ∀ i ∈ S, x i = true then p S else 0) ≠ 0)).card",
  "taken": "2026-12-11T05:35:50Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 4.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T05:39:45Z"
+   },
    "activity": {
     "steps": 6,
     "edits": 2,
