@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:57:22Z",
- "spend_usd": 10.65,
- "npass": 34,
+ "generated": "2026-12-11T04:08:43Z",
+ "spend_usd": 11.11,
+ "npass": 35,
  "nqueued": 74,
  "tasks": [
   {
@@ -1780,6 +1780,61 @@
    "rows": [
     {
      "round": "replay",
+     "model": "claude-haiku-4.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-haiku-4.5|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 11.2,
+       "cost_usd": 0.4568,
+       "compactions": 0,
+       "peak": 53177,
+       "context_limit": 144000,
+       "trigger": 96000,
+       "nudges": 1,
+       "s": "11.2 min · $0.46",
+       "k": [
+        {
+         "text": "compacts at 96k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 53k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 1,
+      "passes": 1,
+      "unprompted": 0
+     }
+    },
+    {
+     "round": "replay",
      "model": "claude-haiku-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
@@ -2421,34 +2476,6 @@
       "passes": 3,
       "unprompted": 3
      }
-    },
-    {
-     "round": "replay",
-     "model": "claude-haiku-4.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "match": "claude-haiku-4.5|high|GitHub Copilot",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ],
-     "nudge_sum": null
     }
    ]
   },
@@ -2597,6 +2624,37 @@
       "passes": 1,
       "unprompted": 1
      }
+    },
+    {
+     "round": "replay",
+     "model": "grok-4.7",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "match": "grok-4.7|low|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     }
    ]
   },
