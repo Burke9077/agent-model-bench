@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T14:43:51Z",
+ "generated": "2026-12-11T14:45:42Z",
  "empty": false,
  "counters": {
   "finished": 67,
@@ -300,10 +300,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 84,
+    "n": 85,
     "live_finished": 0,
     "great_max": 0.0375,
-    "fine_max": 0.1784
+    "fine_max": 0.1771
    }
   },
   {
@@ -1525,30 +1525,35 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0121,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 3.3,
      "start": "2026-12-11T14:41:40Z",
-     "end": null,
+     "end": "2026-12-11T14:44:56Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 21570,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 4,
+     "nudges": 0,
+     "load1_mean": 4.6,
      "activity": {
-      "steps": 6,
-      "edits": 2,
+      "steps": 13,
+      "edits": 5,
       "reads": 4,
-      "shell": 1,
-      "judge_calls": 2,
-      "judge_pass": 0,
-      "judge_fail": 2,
+      "shell": 2,
+      "judge_calls": 4,
+      "judge_pass": 1,
+      "judge_fail": 3,
       "nudges": 0,
-      "ctx_now": 15288
-     },
-     "cost_so_far": 0.0059,
-     "last_event": "2026-12-11T14:43:11Z"
+      "ctx_now": 21570
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0121,
+   "total_min": 3.3,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -1558,9 +1563,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T14:41:40Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T14:44:56Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
@@ -2496,7 +2501,7 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 70,
+      "steps": 71,
       "edits": 11,
       "reads": 11,
       "shell": 21,
@@ -2504,10 +2509,10 @@
       "judge_pass": 0,
       "judge_fail": 31,
       "nudges": 0,
-      "ctx_now": 254173
+      "ctx_now": 254843
      },
-     "cost_so_far": 0.297,
-     "last_event": "2026-12-11T14:36:49Z"
+     "cost_so_far": 0.332,
+     "last_event": "2026-12-11T14:44:44Z"
     }
    ],
    "total_cost": 0,
