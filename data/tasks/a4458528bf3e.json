@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:04:36Z",
+ "generated": "2026-12-11T13:05:40Z",
  "id": "a4458528bf3e",
  "url": "https://opengoat.com/pnp/lemmas/og-a4458528bf3e",
  "label": "L2 task #49",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d : Bool), ((a && !b && !c && !d) || (a && b && !c && !d) || (!a && !b && c && !d) || (!a && b && c && !d) || (a && !b && !c && d) || (!a && b && !c && d) || (!a && !b && c && d) || (a && b && c && d)) = (xor (xor ((a)) (c)) (b && d))",
  "taken": "2026-12-11T12:57:14Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 6.8,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:00:07Z"
+   },
    "activity": {
     "steps": 8,
     "edits": 1,

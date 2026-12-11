@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:04:36Z",
+ "generated": "2026-12-11T13:05:40Z",
  "id": "77b0f98ab6fc",
  "url": "https://opengoat.com/pnp/lemmas/og-77b0f98ab6fc",
  "label": "L2 task #52",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:04:32Z",
-  "note": null
+  "at": 2,
+  "since": "2026-12-11T13:05:04Z",
+  "note": "independent re-check of the proof"
  },
  "plan": [
   {
@@ -50,27 +50,32 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0116,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 0.5,
    "start": "2026-12-11T13:04:32Z",
-   "end": null,
+   "end": "2026-12-11T13:05:04Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 10360,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 4.3,
    "why": "stronger",
    "activity": {
-    "steps": 0,
+    "steps": 3,
     "edits": 0,
     "reads": 0,
-    "shell": 0,
-    "judge_calls": 0,
-    "judge_pass": 0,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
     "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": null
-   },
-   "cost_so_far": 0.0,
-   "last_event": "2026-12-11T13:04:32Z"
+    "ctx_now": 10360
+   }
   }
  ],
  "feeds": [
@@ -82,6 +87,40 @@
     {
      "t": 1796994272.9,
      "k": "start"
+    },
+    {
+     "t": 1796994277.6,
+     "k": "step",
+     "n": 1,
+     "ctx": 9150,
+     "usd": 0.0036,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796994299.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 10111,
+     "usd": 0.0088
+    },
+    {
+     "t": 1796994299.8,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796994302.0,
+     "k": "step",
+     "n": 3,
+     "ctx": 10360,
+     "usd": 0.0116
+    },
+    {
+     "t": 1796994304.9,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
