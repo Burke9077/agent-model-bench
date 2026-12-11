@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T09:34:05Z",
+ "id": "f3e79a8616e7",
+ "url": "https://opengoat.com/pnp/lemmas/og-f3e79a8616e7",
+ "label": "L2 task #25",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (F : Type) [Field F] (m n k : ℕ) (S : Fin m → Finset (Fin n)) (R : Finset (Fin n)) (y : Fin m → Bool) (lt : Finset (Fin n) → Finset (Fin n) → Prop) (I₁ I₂ : Finset (Fin m)) (V₁ M : Finset (Fin n)) (q : Finset (Fin n) → F), Odd k → (∀ j : Fin m, (S j).card = k) → (∀ A, ¬ lt A A) → (∀ A B C, lt A B → lt B C → lt A C) → (∀ A B : Finset (Fin n), A.card < B.card → lt A B) → I₁ ⊆ I₂ → let S' : Fin m → Finset (Fin n) := fun j => S j \\ R; I₁.biUnion S' ⊆ V₁ → M ⊆ V₁ → (∀ J : Finset (Fin m), J.Nonempty → J ⊆ I₂ \\ I₁ → (12 * k + 4) * J.card ≤ 16 * ((J.biUnion S') \\ V₁).card) → let evalB (p : Finset (Fin n) → F) (x : Fin n → Bool) : F := ∑ T : Finset (Fin n), p T * ∏ i ∈ T, (if x i = true then (1 : F) else 0); let Sat (j : Fin m) (x : Fin n → Bool) : Prop := if y j then k / 2 + 1 ≤ ((S' j).filter (fun i => x i = true)).card else ((S' j).filter (fun i => x i = true)).card ≤ k / 2; q M ≠ 0 → (∀ T : Finset (Fin n), q T ≠ 0 → T = M ∨ lt T M) → (∀ x : Fin n → Bool, (∀ j ∈ I₂, Sat j x) → evalB q x = 0) → ∃ q' : Finset (Fin n) → F, q' M ≠ 0 ∧ (∀ T : Finset (Fin n), q' T ≠ 0 → T = M ∨ lt T M) ∧ ∀ x : Fin n → Bool, (∀ j ∈ I₁, Sat j x) → evalB q' x = 0",
+ "taken": "2026-12-11T09:31:53Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T09:31:56Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T09:31:56Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 4,
+    "edits": 0,
+    "reads": 8,
+    "shell": 2,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 32523
+   },
+   "cost_so_far": 0.0184,
+   "last_event": "2026-12-11T09:32:45Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1796981516.3,
+     "k": "start"
+    },
+    {
+     "t": 1796981521.1,
+     "k": "step",
+     "n": 1,
+     "ctx": 6930,
+     "usd": 0.0007,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796981560.5,
+     "k": "step",
+     "n": 2,
+     "ctx": 25376,
+     "usd": 0.0143,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796981562.9,
+     "k": "step",
+     "n": 3,
+     "ctx": 32131,
+     "usd": 0.0172,
+     "tools": {
+      "read": 1,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796981565.4,
+     "k": "step",
+     "n": 4,
+     "ctx": 32523,
+     "usd": 0.0184,
+     "tools": {
+      "read": 3
+     }
+    }
+   ]
+  }
+ ]
+}

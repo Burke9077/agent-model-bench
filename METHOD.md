@@ -74,7 +74,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 09:29 UTC:
+Limits as of 11 Dec 2026, 09:34 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -275,6 +275,9 @@ we take has its own section, with an honest empty state until its first task arr
   bailout was often that same model in the bench harness, which then ran a second time as the backstop. The bailout is
   now the strongest other model that fits the cap; if none is left, the task goes from the rescue straight to the
   backstop, which receives the earlier attempts. This is a cost choice: the backstop is the step that can hand a proof in or hand the task back.
+  *Changed 11 Dec 2026, about 09:30 UTC:* qwen4-max (every setting: medium and xhigh) is **no longer used**, to save
+  cost. It is never a first try, rescue or bailout at any level, and it gets no further Qualifier runs. Its results so
+  far stay on the Qualifier and Live pages and in the data files.
   The Live page shows one table per level: each model's first-try record, cost to finish and chance of next try. Wherever a model is named, its setting (effort) and route (API,
   Copilot or Qwen, which is also its price basis) are named with it: the same model at another setting or on another
   route is a different row.

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:29:50Z",
+ "generated": "2026-12-11T09:34:05Z",
  "npass": 103,
- "nqueued": 13,
+ "nqueued": 14,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -2234,9 +2234,10 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
@@ -3917,9 +3918,10 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
