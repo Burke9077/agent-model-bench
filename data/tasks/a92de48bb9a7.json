@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:54:13Z",
+ "generated": "2026-12-11T08:55:05Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (T t : ℕ → ℕ), PEqualNP.Library.Constructible T → Monotone t → (∀ n : ℕ, n ≤ t n) → PEqualNP.Library.NLIN 1 ⊆ PEqualNP.Library.DTIMEO t → PEqualNP.Library.SigmaV 1 T ⊆ PEqualNP.Library.DTIMEO (fun n => t (2 * T n + 1))",
  "taken": "2026-12-11T07:43:12Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "BACKSTOP",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T08:49:34Z",
-  "note": "awaiting verdict"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
