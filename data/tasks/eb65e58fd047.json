@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:58:00Z",
+ "generated": "2026-12-11T09:59:05Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let N := fun (L : List P) (q : P) => (q.1+1,q.2) ∈ L ∧ (q.1,q.2+1) ∈ L ∧ (q.1-1,q.2) ∈ L ∧ (q.1,q.2-1) ∈ L; let A := fun (s : List ℕ) => 0 :: s.flatMap (fun i => [i-1,i,i+1]); let V := fun (L : List P) (q : P) => q.1 ∈ A (L.map Prod.fst) ∧ q.2 ∈ A (L.map Prod.snd); let J := fun (s : List ℕ) (a b : ℕ) => a ≠ b ∧ ∀ z ∈ s, ¬ (min a b < z ∧ z < max a b); let G := fun (L : List P) => Relation.ReflTransGen (fun a b : P => V L a ∧ V L b ∧ a ∉ L ∧ b ∉ L ∧ ((a.1=b.1 ∧ J (A (L.map Prod.snd)) a.2 b.2) ∨ (a.2=b.2 ∧ J (A (L.map Prod.fst)) a.1 b.1))); PEqualNP.Library.DecidableInPolyTime (fun x : List Bool => x) {w : List Bool | ∃ (k : ℕ) (L : List P), w = E k L ∧ ∀ q : P, V L q → q ∉ L → ¬ G L (0,0) q → N L q}",
  "taken": "2026-12-11T08:35:23Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "BACKSTOP",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": "2026-12-11T09:52:00Z"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -168,7 +167,7 @@
    "end": "2026-12-11T09:52:00Z",
    "harness_epoch": "e1",
    "handin": {
-    "result": "handed-in",
+    "result": "accepted",
     "at": "2026-12-11T09:52:00Z"
    },
    "passes": [

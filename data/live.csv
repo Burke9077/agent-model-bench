@@ -45,10 +45,10 @@ L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,2,rescue,gemini-4-hydrogen,Git
 L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,3,bailout,claude-sonnet-5-5,Anthropic API,high,FAIL,1.399,True,16.0,0,84574,1000000,0,3,e1
 L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.5887,True,6.7,,,,,,e1
 L1 task,dddd350d15e6,1,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,6.5,,,,,,e1
-L2 task #21,eb65e58fd047,2,,OPEN,1,first,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0205,True,3.0,0,55026,1000000,3,5,e1
-L2 task #21,eb65e58fd047,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,2.0461,True,17.7,0,152269,1000000,18,1,e1
-L2 task #21,eb65e58fd047,2,,OPEN,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.0735,True,22.9,0,214105,1048576,24,0,e1
-L2 task #21,eb65e58fd047,2,,OPEN,4,backstop,backstop agent,Claude Code,default,PASS,5.423,True,29.5,,,,,,e1
+L2 task #21,eb65e58fd047,2,2026-12-11,BACKSTOP,1,first,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0205,True,3.0,0,55026,1000000,3,5,e1
+L2 task #21,eb65e58fd047,2,2026-12-11,BACKSTOP,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,2.0461,True,17.7,0,152269,1000000,18,1,e1
+L2 task #21,eb65e58fd047,2,2026-12-11,BACKSTOP,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.0735,True,22.9,0,214105,1048576,24,0,e1
+L2 task #21,eb65e58fd047,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,5.423,True,29.5,,,,,,e1
 L2 task #20,f16cde2ff4e2,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,high,PASS,0.0277,True,0.6,0,7817,1048576,1,0,e1
 L2 task #25,f3e79a8616e7,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.404,True,14.6,0,206202,1000000,15,0,e1
 L2 task #19,f61e6709f261,2,2026-12-11,BACKSTOP,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-TIME,0.2302,True,20.3,0,130412,1000000,9,0,e1
