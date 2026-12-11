@@ -457,3 +457,10 @@ span[title]:not(.rb):not(.sg):not(.fb), th[title], code[title], b[title] { text-
 /* a model is never named bare: small setting + route tags next to every name (task table, ladder text, candidates) */
 .lv2 .sv, .lv2 .best .rt, .lv2 .bo .rt, .lv2 .bo1 .rt, .lv2 .tdet .rt { font-size:10.5px; color:var(--mute); border:1px solid var(--line); border-radius:3px; padding:0 3px; margin-left:3px; white-space:nowrap; font-weight:400; }
 .cell .pre.pre-no::before { content:none; }   /* old-harness result that will not be re-run: no re-run arrow */
+/* Qualifier table: the model column has a set width, every test column (T1..Tn) gets the same share of the rest
+   (fixed layout, so a long cell wraps instead of widening its column); phones keep the card layout below 640px */
+table.qual { table-layout:fixed; }
+table.qual col.cm { width:300px; }
+table.qual td.cell { width:auto; max-width:none; }
+table.qual th.task { overflow-wrap:anywhere; }
+@media (max-width:1099px) { table.qual col.cm { width:200px; } }
