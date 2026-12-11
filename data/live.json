@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T10:38:01Z",
+ "generated": "2026-12-11T10:40:10Z",
  "empty": false,
  "counters": {
   "finished": 25,
@@ -480,6 +480,40 @@
      "rank": null
     },
     {
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "xhigh",
+     "match": "gpt-6-luna|xhigh|GitHub Copilot",
+     "setting_pill": "effort: xhigh",
+     "setting_tip": "effort",
+     "n": 1,
+     "s": 0,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.7935
+     ],
+     "mean_cost": 0.0506,
+     "spend_per_solved": null,
+     "median_min_solved": null,
+     "mean_min": 32.6,
+     "cost_to_finish": 3.8904,
+     "ctf_ci": null,
+     "time_to_finish": 68.1,
+     "ttf_ci": null,
+     "ttf_prior": false,
+     "spent_as_run": 0.0506,
+     "spent_now": 0.0506,
+     "compacted": {
+      "k": 0,
+      "n": 1,
+      "median_peak_pct": 6
+     },
+     "badge": "provisional",
+     "rank": null
+    },
+    {
      "model": "gpt-6.1-terra",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -931,32 +965,69 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
+     "outcome": "FAIL",
+     "cost_usd": 0.0506,
+     "metered": true,
+     "wall_min": 32.6,
+     "start": "2026-12-11T10:07:11Z",
+     "end": "2026-12-11T10:39:44Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 58215,
+     "context_limit": 1000000,
+     "compaction_trigger": 840000,
+     "judge_calls": 14,
+     "nudges": 8,
+     "load1_mean": 2.9,
+     "activity": {
+      "steps": 53,
+      "edits": 16,
+      "reads": 14,
+      "shell": 1,
+      "judge_calls": 14,
+      "judge_pass": 0,
+      "judge_fail": 14,
+      "nudges": 8,
+      "ctx_now": 58215
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
      "outcome": "RUNNING",
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T10:07:11Z",
+     "start": "2026-12-11T10:40:07Z",
      "end": null,
      "harness_epoch": "e1",
+     "why": "stronger",
      "activity": {
-      "steps": 47,
-      "edits": 16,
-      "reads": 14,
-      "shell": 1,
-      "judge_calls": 12,
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
       "judge_pass": 0,
-      "judge_fail": 12,
-      "nudges": 4,
-      "ctx_now": 53180
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
      },
-     "cost_so_far": 0.0446,
-     "last_event": "2026-12-11T10:37:59Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T10:40:07Z"
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
+   "total_cost": 0.0506,
+   "total_min": 32.6,
+   "after_first": true,
+   "rescue": true,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
@@ -965,7 +1036,7 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T10:07:11Z",
+    "since": "2026-12-11T10:40:07Z",
     "note": null
    },
    "plan": [
@@ -1439,18 +1510,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 5,
+      "steps": 9,
       "edits": 0,
       "reads": 0,
       "shell": 3,
-      "judge_calls": 2,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 2,
+      "judge_fail": 5,
       "nudges": 0,
-      "ctx_now": 33375
+      "ctx_now": 119592
      },
-     "cost_so_far": 0.2342,
-     "last_event": "2026-12-11T10:30:24Z"
+     "cost_so_far": 1.2568,
+     "last_event": "2026-12-11T10:40:06Z"
     }
    ],
    "total_cost": 0.1914,
@@ -1879,18 +1950,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 12,
-      "edits": 9,
+      "steps": 14,
+      "edits": 11,
       "reads": 8,
       "shell": 0,
-      "judge_calls": 9,
+      "judge_calls": 11,
       "judge_pass": 0,
-      "judge_fail": 9,
+      "judge_fail": 11,
       "nudges": 0,
-      "ctx_now": 49069
+      "ctx_now": 69103
      },
-     "cost_so_far": 0.192,
-     "last_event": "2026-12-11T10:37:13Z"
+     "cost_so_far": 0.4065,
+     "last_event": "2026-12-11T10:39:15Z"
     }
    ],
    "total_cost": 2.2571,
@@ -2438,18 +2509,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 6,
-      "edits": 0,
+      "steps": 9,
+      "edits": 1,
       "reads": 1,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 1,
-      "ctx_now": 92604
+      "judge_fail": 1,
+      "nudges": 2,
+      "ctx_now": 108163
      },
-     "cost_so_far": 1.0137,
-     "last_event": "2026-12-11T10:36:45Z"
+     "cost_so_far": 1.2875,
+     "last_event": "2026-12-11T10:40:08Z"
     }
    ],
    "total_cost": 1.8118,
