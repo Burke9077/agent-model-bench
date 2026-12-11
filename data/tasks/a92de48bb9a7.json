@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:39:14Z",
+ "generated": "2026-12-11T08:39:39Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:27:03Z",
-  "note": null
+  "since": "2026-12-11T08:39:33Z",
+  "note": "the backstop agent took over"
  },
  "plan": [
   {
@@ -122,16 +122,23 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0388,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 12.0,
    "start": "2026-12-11T08:27:03Z",
-   "end": null,
+   "end": "2026-12-11T08:39:04Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 95034,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 12,
+   "nudges": 0,
+   "load1_mean": 3.7,
    "activity": {
-    "steps": 23,
-    "edits": 17,
+    "steps": 25,
+    "edits": 18,
     "reads": 1,
     "shell": 4,
     "judge_calls": 12,
@@ -139,9 +146,7 @@
     "judge_fail": 12,
     "nudges": 0,
     "ctx_now": 95034
-   },
-   "cost_so_far": 2.0388,
-   "last_event": "2026-12-11T08:38:46Z"
+   }
   }
  ],
  "feeds": [
@@ -1451,7 +1456,7 @@
      "k": "step",
      "n": 1,
      "ctx": 9404,
-     "usd": 0.0097,
+     "usd": 0.0092,
      "tools": {
       "shell": 1
      }
@@ -1461,7 +1466,7 @@
      "k": "step",
      "n": 2,
      "ctx": 12878,
-     "usd": 0.0309,
+     "usd": 0.0295,
      "tools": {
       "shell": 1
      }
@@ -1471,14 +1476,14 @@
      "k": "step",
      "n": 3,
      "ctx": 18688,
-     "usd": 0.5092
+     "usd": 0.4858
     },
     {
      "t": 1796977844.1,
      "k": "step",
      "n": 4,
      "ctx": 41265,
-     "usd": 0.633,
+     "usd": 0.6039,
      "tools": {
       "edit": 1
      }
@@ -1488,7 +1493,7 @@
      "k": "step",
      "n": 5,
      "ctx": 41635,
-     "usd": 0.6444
+     "usd": 0.6147
     },
     {
      "t": 1796977855.1,
@@ -1507,7 +1512,7 @@
      "k": "step",
      "n": 6,
      "ctx": 45578,
-     "usd": 0.6814,
+     "usd": 0.65,
      "tools": {
       "edit": 1
      }
@@ -1517,7 +1522,7 @@
      "k": "step",
      "n": 7,
      "ctx": 47100,
-     "usd": 1.1107,
+     "usd": 1.0596,
      "tools": {
       "edit": 1
      }
@@ -1533,7 +1538,7 @@
      "k": "step",
      "n": 8,
      "ctx": 68349,
-     "usd": 1.2959,
+     "usd": 1.2363,
      "tools": {
       "edit": 1
      }
@@ -1549,14 +1554,14 @@
      "k": "step",
      "n": 9,
      "ctx": 72180,
-     "usd": 1.3353
+     "usd": 1.2739
     },
     {
      "t": 1796978105.3,
      "k": "step",
      "n": 10,
      "ctx": 72900,
-     "usd": 1.3578,
+     "usd": 1.2953,
      "tools": {
       "edit": 1
      }
@@ -1572,7 +1577,7 @@
      "k": "step",
      "n": 11,
      "ctx": 73215,
-     "usd": 1.3775,
+     "usd": 1.3141,
      "tools": {
       "shell": 1
      }
@@ -1582,7 +1587,7 @@
      "k": "step",
      "n": 12,
      "ctx": 73424,
-     "usd": 1.4507,
+     "usd": 1.384,
      "tools": {
       "edit": 1
      }
@@ -1598,7 +1603,7 @@
      "k": "step",
      "n": 13,
      "ctx": 77784,
-     "usd": 1.4952,
+     "usd": 1.4264,
      "tools": {
       "shell": 1
      }
@@ -1608,7 +1613,7 @@
      "k": "step",
      "n": 14,
      "ctx": 78307,
-     "usd": 1.5155,
+     "usd": 1.4458,
      "tools": {
       "read": 1
      }
@@ -1618,7 +1623,7 @@
      "k": "step",
      "n": 15,
      "ctx": 78594,
-     "usd": 1.5462,
+     "usd": 1.4751,
      "tools": {
       "edit": 3
      }
@@ -1634,14 +1639,14 @@
      "k": "step",
      "n": 16,
      "ctx": 79379,
-     "usd": 1.6282
+     "usd": 1.5533
     },
     {
      "t": 1796978201.9,
      "k": "step",
      "n": 17,
      "ctx": 82535,
-     "usd": 1.702,
+     "usd": 1.6237,
      "tools": {
       "edit": 1
      }
@@ -1651,7 +1656,7 @@
      "k": "step",
      "n": 18,
      "ctx": 84655,
-     "usd": 1.7371,
+     "usd": 1.6572,
      "tools": {
       "edit": 1
      }
@@ -1667,7 +1672,7 @@
      "k": "step",
      "n": 19,
      "ctx": 86949,
-     "usd": 1.7796
+     "usd": 1.6977
     },
     {
      "t": 1796978236.5,
@@ -1679,7 +1684,7 @@
      "k": "step",
      "n": 20,
      "ctx": 87898,
-     "usd": 1.8268,
+     "usd": 1.7427,
      "tools": {
       "edit": 1
      }
@@ -1694,7 +1699,7 @@
      "k": "step",
      "n": 21,
      "ctx": 89285,
-     "usd": 1.9242,
+     "usd": 1.8356,
      "tools": {
       "edit": 2
      }
@@ -1709,7 +1714,7 @@
      "k": "step",
      "n": 22,
      "ctx": 93001,
-     "usd": 1.9918,
+     "usd": 1.9002,
      "tools": {
       "edit": 1
      }
@@ -1719,7 +1724,7 @@
      "k": "step",
      "n": 23,
      "ctx": 95034,
-     "usd": 2.0388,
+     "usd": 1.9451,
      "tools": {
       "edit": 2
      }
@@ -1728,6 +1733,26 @@
      "t": 1796978326.5,
      "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796978344.9,
+     "k": "end",
+     "o": "DQ-COST"
+    },
+    {
+     "t": 1796978364.9,
+     "k": "step",
+     "n": 24,
+     "usd": 2.0037,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796978369.2,
+     "k": "step",
+     "n": 25,
+     "usd": 2.0388
     }
    ]
   }

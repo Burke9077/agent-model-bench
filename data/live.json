@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:39:14Z",
+ "generated": "2026-12-11T08:39:39Z",
  "empty": false,
  "counters": {
   "finished": 16,
@@ -42,10 +42,10 @@
      "weight": 0.264,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 1.1307,
+     "cost_to_finish": 1.2146,
      "ci": [
-      0.0797,
-      2.86
+      0.0851,
+      3.0729
      ],
      "source": "prior",
      "explore": true,
@@ -59,13 +59,13 @@
      "match": "claude-haiku-5-5|low|Anthropic API",
      "setting_pill": "effort: low",
      "setting_tip": "effort",
-     "weight": 0.2575,
+     "weight": 0.257,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 1.1304,
+     "cost_to_finish": 1.2143,
      "ci": [
-      0.0786,
-      2.874
+      0.0832,
+      3.0887
      ],
      "source": "prior",
      "explore": true,
@@ -79,13 +79,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2402,
+     "weight": 0.2405,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 1.1511,
+     "cost_to_finish": 1.235,
      "ci": [
-      0.1068,
-      2.8575
+      0.1123,
+      3.0697
      ],
      "source": "prior",
      "explore": true,
@@ -99,13 +99,13 @@
      "match": "gpt-6-luna|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2382,
+     "weight": 0.2385,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 1.1397,
+     "cost_to_finish": 1.2236,
      "ci": [
-      0.0907,
-      2.8603
+      0.0959,
+      3.0713
      ],
      "source": "prior",
      "explore": true,
@@ -121,11 +121,11 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "initial",
-    "cost_to_finish": 4.4909,
-    "n": 3,
+    "cost_to_finish": 4.8264,
+    "n": 4,
     "ci": [
-     2.8314,
-     6.2621
+     3.2967,
+     6.3361
     ]
    },
    "bailout_candidates": [
@@ -157,7 +157,7 @@
      "n": 1,
      "ci": [
       1.1578,
-      4.9047
+      4.9046
      ],
      "eligible": false
     },
@@ -169,11 +169,11 @@
      "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 4.4909,
-     "n": 3,
+     "cost_to_finish": 4.8264,
+     "n": 4,
      "ci": [
-      2.8314,
-      6.2621
+      3.2967,
+      6.3361
      ],
      "eligible": true
     }
@@ -456,13 +456,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.4253,
+     "weight": 0.4208,
      "n": 2,
      "s": 2,
-     "cost_to_finish": 0.6318,
+     "cost_to_finish": 0.6839,
      "ci": [
-      0.1029,
-      1.6531
+      0.1073,
+      1.7987
      ],
      "source": "live",
      "explore": true,
@@ -476,13 +476,13 @@
      "match": "gemini-4-hydrogen|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2968,
+     "weight": 0.2985,
      "n": 1,
      "s": 1,
-     "cost_to_finish": 0.7703,
+     "cost_to_finish": 0.8311,
      "ci": [
-      0.1564,
-      1.9027
+      0.1605,
+      2.0682
      ],
      "source": "live",
      "explore": true,
@@ -496,13 +496,13 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.1893,
+     "weight": 0.194,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.9589,
+     "cost_to_finish": 1.0318,
      "ci": [
-      0.2063,
-      2.2684
+      0.2131,
+      2.4592
      ],
      "source": "prior",
      "explore": true,
@@ -516,13 +516,13 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.0887,
+     "weight": 0.0867,
      "n": 8,
      "s": 6,
-     "cost_to_finish": 0.98,
+     "cost_to_finish": 1.0641,
      "ci": [
-      0.355,
-      1.7863
+      0.3793,
+      1.9448
      ],
      "source": "live",
      "explore": true,
@@ -538,11 +538,11 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "initial",
-    "cost_to_finish": 3.9323,
-    "n": 3,
+    "cost_to_finish": 4.297,
+    "n": 4,
     "ci": [
-     2.3045,
-     5.4899
+     2.7367,
+     5.7001
     ]
    },
    "bailout_candidates": [
@@ -557,7 +557,7 @@
      "cost_to_finish": 3.3649,
      "n": 1,
      "ci": [
-      1.2268,
+      1.2229,
       4.8866
      ],
      "eligible": false
@@ -586,11 +586,11 @@
      "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 3.9323,
-     "n": 3,
+     "cost_to_finish": 4.297,
+     "n": 4,
      "ci": [
-      2.3045,
-      5.4899
+      2.7367,
+      5.7001
      ],
      "eligible": true
     }
@@ -972,18 +972,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 2,
+      "steps": 3,
       "edits": 0,
       "reads": 0,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 11729
+      "ctx_now": 17046
      },
-     "cost_so_far": 0.0324,
-     "last_event": "2026-12-11T08:39:00Z"
+     "cost_so_far": 0.0684,
+     "last_event": "2026-12-11T08:39:26Z"
     }
    ],
    "total_cost": 0.0205,
@@ -2706,16 +2706,23 @@
      "setting_tip": "effort",
      "rung": 3,
      "role": "bailout",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-COST",
+     "cost_usd": 2.0388,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 12.0,
      "start": "2026-12-11T08:27:03Z",
-     "end": null,
+     "end": "2026-12-11T08:39:04Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 95034,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 12,
+     "nudges": 0,
+     "load1_mean": 3.7,
      "activity": {
-      "steps": 23,
-      "edits": 17,
+      "steps": 25,
+      "edits": 18,
       "reads": 1,
       "shell": 4,
       "judge_calls": 12,
@@ -2723,25 +2730,27 @@
       "judge_fail": 12,
       "nudges": 0,
       "ctx_now": 95034
-     },
-     "cost_so_far": 2.0388,
-     "last_event": "2026-12-11T08:38:46Z"
+     }
     }
    ],
-   "total_cost": 2.0647,
-   "total_min": 41.5,
+   "total_cost": 4.1035,
+   "total_min": 53.5,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.0314,
    "bailout": true,
-   "bailout_cost": 0,
+   "bailout_cost": 2.0388,
    "backstop": false,
-   "feedback": [],
+   "feedback": [
+    "docs",
+    "missing_lemma",
+    "tooling"
+   ],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:27:03Z",
-    "note": null
+    "since": "2026-12-11T08:39:33Z",
+    "note": "the backstop agent took over"
    },
    "plan": [
     {
