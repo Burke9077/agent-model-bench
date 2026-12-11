@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:51:06Z",
+ "generated": "2026-12-11T08:52:37Z",
  "id": "97c6973844d9",
  "url": "https://opengoat.com/pnp/lemmas/og-97c6973844d9",
  "label": "L2 task #8",
@@ -128,7 +128,23 @@
    "start": "2026-12-11T08:22:04Z",
    "end": "2026-12-11T08:25:03Z",
    "harness_epoch": "e1",
-   "outcome_txt": "HANDED BACK"
+   "outcome_txt": "HANDED BACK",
+   "passes": [
+    {
+     "n": 1,
+     "start": "2026-12-11T08:23:01Z",
+     "end": "2026-12-11T08:24:02Z",
+     "cost_usd": 0.2197,
+     "judge": null
+    },
+    {
+     "n": 2,
+     "start": "2026-12-11T08:24:02Z",
+     "end": "2026-12-11T08:25:00Z",
+     "cost_usd": 0.2296,
+     "judge": null
+    }
+   ]
   }
  ],
  "feeds": [

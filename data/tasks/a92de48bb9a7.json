@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:51:06Z",
+ "generated": "2026-12-11T08:52:37Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T08:39:33Z",
-  "note": "the backstop agent took over"
+  "at": 2,
+  "since": "2026-12-11T08:49:34Z",
+  "note": "awaiting verdict"
  },
  "plan": [
   {
@@ -147,6 +147,35 @@
     "nudges": 0,
     "ctx_now": 95034
    }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "PASS",
+   "cost_usd": 1.7043,
+   "metered": true,
+   "wall_min": 10.0,
+   "start": "2026-12-11T08:39:33Z",
+   "end": "2026-12-11T08:49:34Z",
+   "harness_epoch": "e1",
+   "passes": [
+    {
+     "n": 1,
+     "start": "2026-12-11T08:39:36Z",
+     "end": "2026-12-11T08:49:34Z",
+     "cost_usd": 1.7043,
+     "judge": "PASS"
+    }
+   ],
+   "judged": true,
+   "outcome_txt": "judge PASS"
   }
  ],
  "feeds": [

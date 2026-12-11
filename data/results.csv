@@ -83,6 +83,7 @@ kimi-k2.7-code,think-off,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,DQ
 kimi-k3.1-pro,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.4,165,177640,15151,2658,0.0927,1048576,1016576,0,15162,0
 kimi-k3.1-pro,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,12.9,616,1455727,37672,16346,0.5312,1048576,1016576,0,43066,0
 kimi-k3.1-pro,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,6.2,319,585539,33764,9849,0.2838,1048576,1016576,0,33775,0
+kimi-k3.1-pro,think-off,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.1,220,214315,14812,3196,0.1049,1048576,1016576,0,14823,0
 kimi-k3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,9.6,198,521682,40526,28085,0.7,1048576,1016576,0,40537,0
 kimi-k3,think-off,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.3,198,200785,15556,4908,0.1811,1048576,1016576,0,15567,0
 qwen3.8-27b-awq,default,local vLLM,OpenCode 1.18.30 (bench cfg),2876cea80f3f,DQ-TIME,54.0,1633603,0,0,94482,0.0,262144,196608,0,110876,0

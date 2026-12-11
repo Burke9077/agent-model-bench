@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:51:06Z",
+ "generated": "2026-12-11T08:52:37Z",
  "empty": false,
  "counters": {
   "finished": 17,
@@ -237,10 +237,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 71,
+    "n": 72,
     "live_finished": 0,
-    "great_max": 0.0315,
-    "fine_max": 0.2005
+    "great_max": 0.0331,
+    "fine_max": 0.1949
    }
   },
   {
@@ -1251,18 +1251,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 12,
-      "edits": 1,
+      "steps": 17,
+      "edits": 3,
       "reads": 0,
       "shell": 2,
-      "judge_calls": 6,
+      "judge_calls": 7,
       "judge_pass": 0,
-      "judge_fail": 6,
+      "judge_fail": 7,
       "nudges": 0,
-      "ctx_now": 108179
+      "ctx_now": 122733
      },
-     "cost_so_far": 1.1951,
-     "last_event": "2026-12-11T08:50:59Z"
+     "cost_so_far": 1.4352,
+     "last_event": "2026-12-11T08:52:35Z"
     }
    ],
    "total_cost": 0.0205,
@@ -1429,18 +1429,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 32,
-      "edits": 11,
-      "reads": 7,
-      "shell": 9,
+      "steps": 35,
+      "edits": 13,
+      "reads": 8,
+      "shell": 10,
       "judge_calls": 9,
       "judge_pass": 0,
       "judge_fail": 9,
       "nudges": 0,
-      "ctx_now": 124251
+      "ctx_now": 130412
      },
-     "cost_so_far": 0.2117,
-     "last_event": "2026-12-11T08:50:44Z"
+     "cost_so_far": 0.2302,
+     "last_event": "2026-12-11T08:51:26Z"
     }
    ],
    "total_cost": 0,
@@ -1621,7 +1621,23 @@
      "start": "2026-12-11T08:27:40Z",
      "end": "2026-12-11T08:31:12Z",
      "harness_epoch": "e1",
-     "outcome_txt": "HANDED BACK"
+     "outcome_txt": "HANDED BACK",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T08:28:08Z",
+       "end": "2026-12-11T08:29:31Z",
+       "cost_usd": 0.2693,
+       "judge": null
+      },
+      {
+       "n": 2,
+       "start": "2026-12-11T08:29:31Z",
+       "end": "2026-12-11T08:30:42Z",
+       "cost_usd": 0.2745,
+       "judge": null
+      }
+     ]
     }
    ],
    "total_cost": 3.1514,
@@ -1771,7 +1787,23 @@
      "start": "2026-12-11T08:22:04Z",
      "end": "2026-12-11T08:25:03Z",
      "harness_epoch": "e1",
-     "outcome_txt": "HANDED BACK"
+     "outcome_txt": "HANDED BACK",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T08:23:01Z",
+       "end": "2026-12-11T08:24:02Z",
+       "cost_usd": 0.2197,
+       "judge": null
+      },
+      {
+       "n": 2,
+       "start": "2026-12-11T08:24:02Z",
+       "end": "2026-12-11T08:25:00Z",
+       "cost_usd": 0.2296,
+       "judge": null
+      }
+     ]
     }
    ],
    "total_cost": 3.8803,
@@ -2026,18 +2058,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 6,
+      "edits": 2,
       "reads": 1,
       "shell": 3,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 14448
+      "judge_fail": 1,
+      "nudges": 1,
+      "ctx_now": 105421
      },
-     "cost_so_far": 0.0443,
-     "last_event": "2026-12-11T08:41:21Z"
+     "cost_so_far": 2.0711,
+     "last_event": "2026-12-11T08:52:37Z"
     }
    ],
    "total_cost": 0.1608,
@@ -2275,7 +2307,23 @@
      "start": "2026-12-11T08:07:50Z",
      "end": "2026-12-11T08:13:43Z",
      "harness_epoch": "e1",
-     "outcome_txt": "HANDED BACK"
+     "outcome_txt": "HANDED BACK",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T08:08:34Z",
+       "end": "2026-12-11T08:10:21Z",
+       "cost_usd": 0.3436,
+       "judge": null
+      },
+      {
+       "n": 2,
+       "start": "2026-12-11T08:10:21Z",
+       "end": "2026-12-11T08:12:40Z",
+       "cost_usd": 0.4076,
+       "judge": null
+      }
+     ]
     }
    ],
    "total_cost": 3.8675,
@@ -2920,16 +2968,45 @@
       "nudges": 0,
       "ctx_now": 95034
      }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "PASS",
+     "cost_usd": 1.7043,
+     "metered": true,
+     "wall_min": 10.0,
+     "start": "2026-12-11T08:39:33Z",
+     "end": "2026-12-11T08:49:34Z",
+     "harness_epoch": "e1",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T08:39:36Z",
+       "end": "2026-12-11T08:49:34Z",
+       "cost_usd": 1.7043,
+       "judge": "PASS"
+      }
+     ],
+     "judged": true,
+     "outcome_txt": "judge PASS"
     }
    ],
-   "total_cost": 4.1035,
-   "total_min": 53.5,
+   "total_cost": 5.8078,
+   "total_min": 63.5,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.0314,
    "bailout": true,
    "bailout_cost": 2.0388,
-   "backstop": false,
+   "backstop": true,
    "feedback": [
     "docs",
     "missing_lemma",
@@ -2937,9 +3014,9 @@
    ],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T08:39:33Z",
-    "note": "the backstop agent took over"
+    "at": 2,
+    "since": "2026-12-11T08:49:34Z",
+    "note": "awaiting verdict"
    },
    "plan": [
     {

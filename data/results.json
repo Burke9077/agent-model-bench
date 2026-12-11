@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:51:06Z",
- "npass": 93,
- "nqueued": 16,
+ "generated": "2026-12-11T08:52:37Z",
+ "npass": 94,
+ "nqueued": 15,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -2153,20 +2153,44 @@
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 3.1,
+       "cost_usd": 0.1049,
+       "compactions": 0,
+       "peak": 14823,
+       "context_limit": 1048576,
+       "trigger": 1016576,
+       "nudges": 0,
+       "s": "3.1 min · $0.10",
+       "k": [
+        {
+         "text": "compacts at 1017k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 15k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T2",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T3",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
+       "state": "none",
+       "o": "not needed",
+       "s": "setting comparison",
+       "tip": "notneeded"
       },
       {
        "task": "T4",
@@ -2175,7 +2199,12 @@
        "tip": "deferred"
       }
      ],
-     "nudge_sum": null,
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     },
      "role": "setting"
     }
    ]
