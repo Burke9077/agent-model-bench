@@ -81,6 +81,8 @@ gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,11
 gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,FAIL,21.2,82971,6475640,0,32603,0.5698,1000000,968000,0,87298,9
 gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,2.9,16062,197489,0,4720,0.0495,1000000,968000,0,16017,0
 gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,11569,161601,0,2983,0.0346,1000000,968000,0,16163,0
+gpt-6.1-terra,medium,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.0,11427,81391,0,1254,0.0218,1000000,968000,0,11400,0
+gpt-6.1-terra,xhigh,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,11480,81671,0,1204,0.0216,1000000,968000,0,11453,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,135373,254976,0,8319,0.4481,500000,340000,0,18747,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,5.2,116573,1495168,0,13726,1.0631,500000,340000,0,35778,0
 grok-4.7,low,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.1,149825,174720,0,7987,0.4349,500000,340000,0,20887,0

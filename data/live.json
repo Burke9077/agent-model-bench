@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T14:38:09Z",
+ "generated": "2026-12-11T14:39:39Z",
  "empty": false,
  "counters": {
   "finished": 67,
   "solved_first": 40,
   "bailouts": 20,
-  "running": 2,
-  "waiting": 0,
+  "running": 1,
+  "waiting": 1,
   "rescued": 5,
   "by_opus": 0,
   "backstop": 4,
@@ -761,10 +761,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 79,
+    "n": 81,
     "live_finished": 0,
-    "great_max": 0.0375,
-    "fine_max": 0.1892
+    "great_max": 0.0365,
+    "fine_max": 0.1838
    }
   },
   {
@@ -2615,13 +2615,20 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0054,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 1.5,
      "start": "2026-12-11T14:36:32Z",
-     "end": null,
+     "end": "2026-12-11T14:38:04Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 14202,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 2.7,
      "activity": {
       "steps": 9,
       "edits": 2,
@@ -2632,13 +2639,11 @@
       "judge_fail": 0,
       "nudges": 0,
       "ctx_now": 14202
-     },
-     "cost_so_far": 0.0054,
-     "last_event": "2026-12-11T14:38:02Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0054,
+   "total_min": 1.5,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -2648,9 +2653,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T14:36:32Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
