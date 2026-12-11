@@ -15,6 +15,12 @@ of a model (another thinking effort, thinking off, a small thinking budget, a 64
 shown under the model's main row: they run T1, and go on to T2 and T3 (with the same pass rule) only if they pass T1
 at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the Qualifier table has `"round": "replay"`.
 
+**T4, the L3 qualifier (from 11 Dec 2026).** T4 (level L3) is run selectively, one run at a time: first a reference row
+(claude-opus-5-5 via the Anthropic API, effort high), then only rows that passed T1 to T3 and are in the L2 live pool.
+Every other row shows "deferred / not run" for T4, which is not a FAIL and does not hold the Qualifier open. T4 has
+its own cap of $6.00 per run, and the value cutoff does not apply to it; a T4 run that reaches the cap is DQ-COST
+"over cap $6".
+
 **Value cutoff (from 11 Dec 2026).** The $2.00 per-task cap stays the hard budget guard. In addition, a row that is
 clearly not cost-competitive leaves the Qualifier as DQ-COST, never as FAIL: (a) a main-setting row that passes T1
 but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does not run T2 or T3; those cells show
@@ -68,6 +74,16 @@ Strassen-style bound: for n ≤ 2^k, the n×n matrix multiplication tensor has r
 
 Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp/lemmas/og-7927d19f4de5), [statement record (JSON) ↗](https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json).
 
+### T4 NP-BOUNDED-WITNESS (level L3) {#t4}
+
+NP is the same class when witnesses are bounded by n^k + k instead of an arbitrary polynomial (folklore). Needs a polynomial-time Turing-machine decider built from the definitions.
+
+```
+∀ L : Language Bool, L ∈ PEqualNP.Library.NP ↔ ∃ (R : Set (List Bool × List Bool)) (k : ℕ), PEqualNP.Library.DecidableInPolyTime PEqualNP.Library.encodePair R ∧ ∀ x : List Bool, x ∈ L ↔ ∃ w : List Bool, w.length ≤ x.length ^ k + k ∧ (x, w) ∈ R
+```
+
+Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp/lemmas/og-5e542b0ced27).
+
 
 ## Harness
 
@@ -99,11 +115,12 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 |---|---|
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
-| **DQ-COST** | Out on cost: spend reached the $2.00 per-task cap, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
+| **DQ-COST** | Out on cost: spend reached the per-task cap ($2.00; $6.00 on T4), or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
 | **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
+| **deferred / not run** | T4 (L3) only: the row is not selected for T4 (see Rounds). Not run is not a fail. |
 | **if cheaper** | Setting comparison: runs only if this setting passes T1 at a lower cost than the model's main setting (and the task before passes). |
 | **not needed** | Setting comparison that did not qualify for T2 and T3 (it did not pass T1 more cheaply than the main setting). |
 
@@ -125,7 +142,7 @@ Every run is held to these measures:
 4. **Pinned inputs.** The task template and the task pack are pinned by sha256 checksums; every run starts from the
    same files.
 5. **Same conditions for every row.** Same brief, tools, judge, nudge rule and clock for every model.
-6. **Caps.** $2.00 per task and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a
+6. **Caps.** $2.00 per task ($6.00 on T4) and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a
    cap is a DQ, never a FAIL.
 7. **Public statements, unseen live tasks.** Round 1 statements are public, and the accepted proofs are public on the
    source site too. Round 2 tasks have no public answer when the run starts.
@@ -196,7 +213,7 @@ compaction.
   or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
 - **Budget.** The Live page shows the Qwen + Copilot spend against its cap and the Anthropic credit for the month.
   The Qwen + Copilot cap is $60 for the Qualifier and Live rounds together (raised on 11 Dec 2026); a new run
-  on those routes starts only if spend so far, plus what running jobs have reserved, plus $2 stays within $58.
+  on those routes starts only if spend so far, plus what running jobs have reserved, plus $2 ($6 for a T4 run) stays within $58.
   The pauses follow the budgets, not the ladder roles: when the Qwen + Copilot budget nears its cap, no new run starts on
   a Qwen Cloud or GitHub Copilot model (including a cheap model acting as the bailout model); when the Anthropic credit
   nears its cap, no new run starts on an Anthropic API model. A banner says which budget is paused. Runs skipped this way

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:39:38Z",
+ "generated": "2026-12-11T05:41:58Z",
  "empty": false,
  "counters": {
   "finished": 0,
@@ -14,14 +14,14 @@
  },
  "budget": {
   "qc": {
-   "spent": 21.07,
+   "spent": 21.1,
    "cap": 60.0,
    "qualifier": 21.07,
-   "live": 0.0,
-   "reserved": 12.0
+   "live": 0.04,
+   "reserved": 16.0
   },
   "an": {
-   "spent_month": 5.79,
+   "spent_month": 5.81,
    "live_month": 0.0,
    "cap": 200.0,
    "resets_day": 18,
@@ -182,32 +182,13 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.3802,
+     "weight": 0.481,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.2742,
      "ci": [
-      0.037,
-      0.7006
-     ],
-     "source": "prior",
-     "explore": true
-    },
-    {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "weight": 0.378,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 0.2724,
-     "ci": [
-      0.0382,
-      0.6796
+      0.0409,
+      0.6932
      ],
      "source": "prior",
      "explore": true
@@ -220,15 +201,34 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.1593,
+     "weight": 0.2415,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.3617,
      "ci": [
-      0.0941,
-      0.7855
+      0.0936,
+      0.7874
      ],
      "source": "prior",
+     "explore": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "weight": 0.1445,
+     "n": 1,
+     "s": 0,
+     "cost_to_finish": 0.4349,
+     "ci": [
+      0.1104,
+      0.848
+     ],
+     "source": "live",
      "explore": true
     },
     {
@@ -239,13 +239,13 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.0825,
+     "weight": 0.133,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.4235,
      "ci": [
-      0.1435,
-      0.8572
+      0.1413,
+      0.8527
      ],
      "source": "prior",
      "explore": true
@@ -297,14 +297,38 @@
  ],
  "tasks": [
   {
-   "label": "LNone task",
-   "level": null,
+   "label": "L2 task #2",
+   "level": 2,
    "settled": null,
    "final": "OPEN",
    "final_text": "in progress",
-   "attempts": [],
-   "total_cost": 0,
-   "total_min": 0,
+   "attempts": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "REFUSED",
+     "cost_usd": 0.0019,
+     "metered": true,
+     "wall_min": 0.6,
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 15911,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 5.8
+    }
+   ],
+   "total_cost": 0.0019,
+   "total_min": 0.6,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,

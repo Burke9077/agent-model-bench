@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:39:38Z",
- "spend_usd": 21.07,
- "npass": 50,
- "nqueued": 47,
+ "generated": "2026-12-11T05:41:58Z",
+ "spend_usd": 21.1,
+ "npass": 51,
+ "nqueued": 49,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -64,6 +64,22 @@
      "url": "https://data.pequalnp.com/data/lemma/og-7927d19f4de5.397703.json"
     }
    ]
+  },
+  {
+   "id": "5e542b0ced27",
+   "label": "T4",
+   "name": "NP-BOUNDED-WITNESS",
+   "level": "L3",
+   "desc": "NP is the same class when witnesses are bounded by n^k + k instead of an arbitrary polynomial (folklore). Needs a polynomial-time Turing-machine decider built from the definitions.",
+   "statement": "∀ L : Language Bool, L ∈ PEqualNP.Library.NP ↔ ∃ (R : Set (List Bool × List Bool)) (k : ℕ), PEqualNP.Library.DecidableInPolyTime PEqualNP.Library.encodePair R ∧ ∀ x : List Bool, x ∈ L ↔ ∃ w : List Bool, w.length ≤ x.length ^ k + k ∧ (x, w) ∈ R",
+   "public_since": "2026-12-11",
+   "url": "https://opengoat.com/pnp/lemmas/og-5e542b0ced27",
+   "links": [
+    {
+     "text": "statement page",
+     "url": "https://opengoat.com/pnp/lemmas/og-5e542b0ced27"
+    }
+   ]
   }
  ],
  "routes": {
@@ -95,10 +111,12 @@
   "PASS": "The independent judge accepted a proof of the exact statement.",
   "FAIL": "The model gave up: three nudges in a row with no edit and no judge call.",
   "DQ": "Disqualified: stopped by a standing rule. Not a FAIL.",
-  "DQ-COST": "Disqualified on cost: spend reached the $2 per-task cap, or the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run). Not a FAIL.",
+  "DQ-COST": "Disqualified on cost: spend reached the per-task cap ($2; $6 on T4), or the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run; never on T4). Not a FAIL.",
   "DQ-TIME": "Disqualified: over 120 min, or 30 min with no edit and no judge call. Not a FAIL.",
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
+  "deferred": "T4 (L3) is run selectively: first the reference row, then only rows that passed T1-T3 and are in the L2 live pool. Not run is not a fail.",
+  "t4run": "Running T4 (L3) now. This run does not send live status updates; the result appears when it ends.",
   "gated": "Runs only if the task before it passes.",
   "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
   "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",
@@ -166,6 +184,11 @@
       },
       {
        "task": "T3",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T4",
        "state": "none",
        "o": "–"
       }
@@ -245,6 +268,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -323,6 +352,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -382,6 +416,12 @@
        "o": "DQ-COST",
        "tip": "valuet1",
        "s": "T1 $0.52 > $0.50"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -481,6 +521,12 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -521,6 +567,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -617,6 +669,12 @@
         }
        ],
        "pre": true
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -652,6 +710,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -683,6 +747,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -714,6 +784,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -787,6 +863,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -864,6 +946,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -897,6 +985,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -925,6 +1019,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -953,6 +1053,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -981,6 +1087,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -1058,6 +1170,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -1093,6 +1211,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -1188,6 +1312,12 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1228,6 +1358,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -1288,6 +1424,12 @@
        "o": "DQ-COST",
        "tip": "valuet1",
        "s": "T1 $0.77 > $0.50"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1323,6 +1465,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -1378,6 +1526,12 @@
        "o": "DQ-COST",
        "tip": "valuet1",
        "s": "T1 $0.70 > $0.50"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1413,6 +1567,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -1442,6 +1602,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -1499,6 +1665,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -1532,6 +1703,12 @@
        "task": "T3",
        "state": "gated",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null
@@ -1609,6 +1786,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1686,6 +1869,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -1721,6 +1909,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -1800,6 +1994,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -1877,6 +2076,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1976,6 +2181,11 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -2016,6 +2226,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2047,6 +2263,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2120,6 +2342,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -2208,6 +2436,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -2243,6 +2476,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2274,6 +2513,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2369,11 +2614,38 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "fail",
+       "o": "FAIL",
+       "wall_min": 3.1,
+       "cost_usd": 0.0241,
+       "compactions": 0,
+       "peak": 51108,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 3,
+       "s": "3.1 min · $0.02",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 51k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
-      "total": 0,
+      "runs": 4,
+      "total": 3,
       "passes": 3,
       "unprompted": 3
      },
@@ -2473,6 +2745,13 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
@@ -2513,6 +2792,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2544,6 +2829,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2575,6 +2866,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2606,6 +2903,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2701,13 +3004,40 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 24.2,
+       "cost_usd": 4.6677,
+       "compactions": 0,
+       "peak": 176541,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 0,
+       "s": "24.2 min · $4.67",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 177k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
+      "runs": 4,
       "total": 0,
-      "passes": 3,
-      "unprompted": 3
+      "passes": 4,
+      "unprompted": 4
      }
     },
     {
@@ -2736,6 +3066,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2767,6 +3103,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -2862,6 +3204,12 @@
          "tip": "peak"
         }
        ]
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -2944,6 +3292,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -3021,6 +3375,12 @@
        "task": "T3",
        "state": "queued",
        "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -3104,6 +3464,11 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      },
+      {
+       "task": "T4",
+       "state": "none",
+       "o": "–"
       }
      ],
      "nudge_sum": {
@@ -3139,6 +3504,12 @@
        "state": "cond",
        "o": "if cheaper",
        "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": null,
@@ -3193,6 +3564,11 @@
       },
       {
        "task": "T3",
+       "state": "none",
+       "o": "–"
+      },
+      {
+       "task": "T4",
        "state": "none",
        "o": "–"
       }
