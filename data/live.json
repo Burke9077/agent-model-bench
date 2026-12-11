@@ -1,23 +1,19 @@
 {
  "schema": 2,
- "generated": "2026-12-11T12:38:35Z",
+ "generated": "2026-12-11T12:42:21Z",
  "empty": false,
  "counters": {
-  "finished": 36,
-  "solved_first": 16,
+  "finished": 37,
+  "solved_first": 17,
   "bailouts": 18,
-  "running": 5,
-  "waiting": 0,
+  "running": 4,
+  "waiting": 1,
   "rescued": 1,
   "by_opus": 0,
   "backstop": 4,
   "handed_back": 15
  },
- "paused": {
-  "first_tries": {
-   "since": "2026-12-11T12:38:30Z"
-  }
- },
+ "paused": {},
  "levels": [
   {
    "level": 1,
@@ -297,7 +293,7 @@
   },
   {
    "level": 2,
-   "tasks": 41,
+   "tasks": 42,
    "rows": [
     {
      "model": "claude-haiku-5.5",
@@ -341,34 +337,34 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "n": 4,
-     "s": 3,
-     "p": 0.75,
+     "n": 5,
+     "s": 4,
+     "p": 0.8,
      "wilson": [
-      0.3006,
-      0.9544
+      0.3755,
+      0.9638
      ],
-     "mean_cost": 0.163,
-     "spend_per_solved": 0.2173,
-     "median_min_solved": 1.6,
-     "mean_min": 9.3,
-     "cost_to_finish": 1.0206,
+     "mean_cost": 0.1338,
+     "spend_per_solved": 0.1672,
+     "median_min_solved": 1.4,
+     "mean_min": 7.7,
+     "cost_to_finish": 0.8199,
      "ctf_ci": [
-      0.0089,
-      2.7491
+      0.0105,
+      2.278
      ],
-     "time_to_finish": 17.6,
+     "time_to_finish": 14.3,
      "ttf_ci": [
-      1.1675,
-      40.4979
+      1.067,
+      35.1463
      ],
      "ttf_prior": false,
-     "spent_as_run": 0.6519,
-     "spent_now": 0.6519,
+     "spent_as_run": 0.6689,
+     "spent_now": 0.6689,
      "compacted": {
       "k": 0,
-      "n": 4,
-      "median_peak_pct": 7
+      "n": 5,
+      "median_peak_pct": 3
      },
      "badge": "provisional",
      "rank": null
@@ -653,13 +649,13 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.4392,
+     "weight": 0.4258,
      "n": 0,
      "s": 0,
      "cost_to_finish": 1.136,
      "ci": [
-      0.2269,
-      2.7233
+      0.217,
+      2.6777
      ],
      "source": "prior",
      "explore": true,
@@ -673,13 +669,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.318,
-     "n": 4,
-     "s": 3,
-     "cost_to_finish": 1.2111,
+     "weight": 0.366,
+     "n": 5,
+     "s": 4,
+     "cost_to_finish": 1.0887,
      "ci": [
-      0.3503,
-      2.3883
+      0.3161,
+      2.1819
      ],
      "source": "live",
      "explore": true,
@@ -693,13 +689,13 @@
      "match": "claude-haiku-5.5|default|GitHub Copilot",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.0877,
+     "weight": 0.078,
      "n": 1,
      "s": 1,
      "cost_to_finish": 1.6214,
      "ci": [
-      0.7384,
-      2.5672
+      0.767,
+      2.6128
      ],
      "source": "live",
      "explore": true,
@@ -713,13 +709,13 @@
      "match": "claude-haiku-5-5|medium|Anthropic API",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.07,
+     "weight": 0.062,
      "n": 0,
      "s": 0,
      "cost_to_finish": 1.6771,
      "ci": [
-      0.7736,
-      2.7063
+      0.7741,
+      2.702
      ],
      "source": "prior",
      "explore": true,
@@ -733,13 +729,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.0673,
+     "weight": 0.049,
      "n": 3,
      "s": 1,
      "cost_to_finish": 1.9381,
      "ci": [
-      0.7523,
-      3.2677
+      0.7679,
+      3.3576
      ],
      "source": "live",
      "explore": true,
@@ -753,13 +749,13 @@
      "match": "gpt-6-luna|xhigh|GitHub Copilot",
      "setting_pill": "effort: xhigh",
      "setting_tip": "effort",
-     "weight": 0.0177,
+     "weight": 0.0192,
      "n": 3,
      "s": 0,
      "cost_to_finish": 2.4556,
      "ci": [
-      1.1349,
-      3.7882
+      1.1191,
+      3.761
      ],
      "source": "live",
      "explore": true,
@@ -899,10 +895,10 @@
    "method": "thompson",
    "bands": {
     "source": "live",
-    "n": 36,
-    "live_finished": 36,
-    "great_max": 0.0462,
-    "fine_max": 3.6191
+    "n": 37,
+    "live_finished": 37,
+    "great_max": 0.0379,
+    "fine_max": 3.5537
    }
   },
   {
@@ -1028,6 +1024,184 @@
  ],
  "tasks": [
   {
+   "id": "2a659bce4942",
+   "url": "https://opengoat.com/pnp/lemmas/og-2a659bce4942",
+   "label": "L2 task #41",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ x y z : ℤ, (x = 0 ∨ x = 1) → (y = 0 ∨ y = 1) → (z = 0 ∨ z = 1) → let E : ℤ → ℤ := fun w : ℤ => (1 : ℤ)*1 + (-1 : ℤ)*x + (-1 : ℤ)*y + (2 : ℤ)*w + (-1 : ℤ)*z + (2 : ℤ)*(x*z) + (2 : ℤ)*(y*z) + (-3 : ℤ)*(w*z) + 8*(x*y-2*x*w-2*y*w+3*w); ∀ w : ℤ, (w = 0 ∨ w = 1) → w ≠ x*y → E (x*y) + 4 ≤ E w",
+   "taken": "2026-12-11T12:37:25Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T12:42:18Z",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
+   "attempts": [
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.017,
+     "metered": true,
+     "wall_min": 1.1,
+     "start": "2026-12-11T12:37:28Z",
+     "end": "2026-12-11T12:38:36Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 27858,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 2.3,
+     "handin": {
+      "result": "accepted",
+      "at": "2026-12-11T12:39:45Z"
+     },
+     "activity": {
+      "steps": 5,
+      "edits": 1,
+      "reads": 4,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 27858
+     }
+    }
+   ],
+   "total_cost": 0.017,
+   "total_min": 1.1,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "max",
+     "setting_pill": "effort: max",
+     "route_name": "GitHub Copilot",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
+   "id": "22dc1842b348",
+   "url": "https://opengoat.com/pnp/lemmas/og-22dc1842b348",
+   "label": "L2 task #43",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ x y z : ℤ, (x = 0 ∨ x = 1) → (y = 0 ∨ y = 1) → (z = 0 ∨ z = 1) → let E : ℤ → ℤ := fun w : ℤ => (1 : ℤ)*w + (-1 : ℤ)*(w*z) + 8*(x*y-2*x*w-2*y*w+3*w); min (E 0) (E 1) = if (x = 0 ∧ y = 0 ∧ z = 0) ∨ (x = 1 ∧ y = 0 ∧ z = 0) ∨ (x = 0 ∧ y = 1 ∧ z = 0) ∨ (x = 0 ∧ y = 0 ∧ z = 1) ∨ (x = 1 ∧ y = 0 ∧ z = 1) ∨ (x = 0 ∧ y = 1 ∧ z = 1) ∨ (x = 1 ∧ y = 1 ∧ z = 1) then 0 else 1",
+   "taken": "2026-12-11T12:41:36Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T12:41:38Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 5,
+      "edits": 1,
+      "reads": 4,
+      "shell": 3,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 12942
+     },
+     "cost_so_far": 0.0048,
+     "last_event": "2026-12-11T12:42:20Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T12:41:38Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "qwen3.8-flash",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "max",
+     "setting_pill": "effort: max",
+     "route_name": "GitHub Copilot",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "fd3a2cdaf12e",
    "url": "https://opengoat.com/pnp/lemmas/og-fd3a2cdaf12e",
    "label": "L2 task #42",
@@ -1051,34 +1225,39 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0251,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 0.6,
      "start": "2026-12-11T12:38:32Z",
-     "end": null,
+     "end": "2026-12-11T12:39:06Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 12312,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 3.5,
      "why": "stronger",
      "activity": {
-      "steps": 1,
-      "edits": 0,
+      "steps": 5,
+      "edits": 1,
       "reads": 0,
-      "shell": 1,
-      "judge_calls": 0,
-      "judge_pass": 0,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 1,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
-     },
-     "cost_so_far": 0.0042,
-     "last_event": "2026-12-11T12:38:35Z"
+      "ctx_now": 12312
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0251,
+   "total_min": 0.6,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 0.0251,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
@@ -1097,9 +1276,9 @@
     }
    ],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T12:38:32Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -1107,91 +1286,6 @@
      "setting": "xhigh",
      "setting_pill": "effort: xhigh",
      "route_name": "GitHub Copilot",
-     "role": "first"
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "rescue"
-    },
-    {
-     "model": "claude-haiku-5.5",
-     "setting": "max",
-     "setting_pill": "effort: max",
-     "route_name": "GitHub Copilot",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
-   "id": "2a659bce4942",
-   "url": "https://opengoat.com/pnp/lemmas/og-2a659bce4942",
-   "label": "L2 task #41",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ x y z : ℤ, (x = 0 ∨ x = 1) → (y = 0 ∨ y = 1) → (z = 0 ∨ z = 1) → let E : ℤ → ℤ := fun w : ℤ => (1 : ℤ)*1 + (-1 : ℤ)*x + (-1 : ℤ)*y + (2 : ℤ)*w + (-1 : ℤ)*z + (2 : ℤ)*(x*z) + (2 : ℤ)*(y*z) + (-3 : ℤ)*(w*z) + 8*(x*y-2*x*w-2*y*w+3*w); ∀ w : ℤ, (w = 0 ∨ w = 1) → w ≠ x*y → E (x*y) + 4 ≤ E w",
-   "taken": "2026-12-11T12:37:25Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "deepseek-v4.1-flash-1017",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "default",
-     "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
-     "setting_pill": "effort: default",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
-     "metered": true,
-     "wall_min": null,
-     "start": "2026-12-11T12:37:28Z",
-     "end": null,
-     "harness_epoch": "e1",
-     "activity": {
-      "steps": 5,
-      "edits": 1,
-      "reads": 4,
-      "shell": 2,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 27858
-     },
-     "cost_so_far": 0.017,
-     "last_event": "2026-12-11T12:38:34Z"
-    }
-   ],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [],
-   "skipped": [],
-   "stage": {
-    "at": 1,
-    "since": "2026-12-11T12:37:28Z",
-    "note": null
-   },
-   "plan": [
-    {
-     "model": "deepseek-v4.1-flash-1017",
-     "setting": "default",
-     "setting_pill": "effort: default",
-     "route_name": "Qwen Cloud",
      "role": "first"
     },
     {
@@ -1234,30 +1328,35 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.1836,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 5.6,
      "start": "2026-12-11T12:35:25Z",
-     "end": null,
+     "end": "2026-12-11T12:40:59Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 51897,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 18,
+     "nudges": 0,
+     "load1_mean": 2.7,
      "activity": {
-      "steps": 25,
-      "edits": 11,
-      "reads": 5,
-      "shell": 1,
-      "judge_calls": 10,
-      "judge_pass": 0,
-      "judge_fail": 10,
+      "steps": 46,
+      "edits": 19,
+      "reads": 7,
+      "shell": 2,
+      "judge_calls": 18,
+      "judge_pass": 1,
+      "judge_fail": 17,
       "nudges": 0,
-      "ctx_now": 36613
-     },
-     "cost_so_far": 0.1126,
-     "last_event": "2026-12-11T12:38:35Z"
+      "ctx_now": 51897
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.1836,
+   "total_min": 5.6,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -1267,9 +1366,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T12:35:25Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T12:40:59Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
@@ -1726,18 +1825,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 40,
-      "edits": 16,
+      "steps": 51,
+      "edits": 22,
       "reads": 11,
       "shell": 4,
-      "judge_calls": 16,
+      "judge_calls": 21,
       "judge_pass": 0,
-      "judge_fail": 16,
+      "judge_fail": 21,
       "nudges": 0,
-      "ctx_now": 211589
+      "ctx_now": 237815
      },
-     "cost_so_far": 0.3355,
-     "last_event": "2026-12-11T12:37:48Z"
+     "cost_so_far": 0.4452,
+     "last_event": "2026-12-11T12:41:15Z"
     }
    ],
    "total_cost": 0,
@@ -1848,7 +1947,7 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 5,
+      "steps": 6,
       "edits": 0,
       "reads": 0,
       "shell": 3,
@@ -1856,10 +1955,10 @@
       "judge_pass": 0,
       "judge_fail": 3,
       "nudges": 0,
-      "ctx_now": 42470
+      "ctx_now": 44230
      },
-     "cost_so_far": 0.1949,
-     "last_event": "2026-12-11T12:38:17Z"
+     "cost_so_far": 0.4003,
+     "last_event": "2026-12-11T12:41:17Z"
     }
    ],
    "total_cost": 0.2876,

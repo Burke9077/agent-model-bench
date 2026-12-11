@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T12:42:21Z",
+ "id": "22dc1842b348",
+ "url": "https://opengoat.com/pnp/lemmas/og-22dc1842b348",
+ "label": "L2 task #43",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ x y z : ℤ, (x = 0 ∨ x = 1) → (y = 0 ∨ y = 1) → (z = 0 ∨ z = 1) → let E : ℤ → ℤ := fun w : ℤ => (1 : ℤ)*w + (-1 : ℤ)*(w*z) + 8*(x*y-2*x*w-2*y*w+3*w); min (E 0) (E 1) = if (x = 0 ∧ y = 0 ∧ z = 0) ∨ (x = 1 ∧ y = 0 ∧ z = 0) ∨ (x = 0 ∧ y = 1 ∧ z = 0) ∨ (x = 0 ∧ y = 0 ∧ z = 1) ∨ (x = 1 ∧ y = 0 ∧ z = 1) ∨ (x = 0 ∧ y = 1 ∧ z = 1) ∨ (x = 1 ∧ y = 1 ∧ z = 1) then 0 else 1",
+ "taken": "2026-12-11T12:41:36Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T12:41:38Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T12:41:38Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 5,
+    "edits": 1,
+    "reads": 4,
+    "shell": 3,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 12942
+   },
+   "cost_so_far": 0.0048,
+   "last_event": "2026-12-11T12:42:20Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1796992899.0,
+     "k": "start"
+    },
+    {
+     "t": 1796992904.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 6704,
+     "usd": 0.0014,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1796992908.4,
+     "k": "step",
+     "n": 2,
+     "ctx": 7701,
+     "usd": 0.0017,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796992924.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 9378,
+     "usd": 0.0031,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796992937.0,
+     "k": "step",
+     "n": 4,
+     "ctx": 11402,
+     "usd": 0.0043,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796992940.7,
+     "k": "step",
+     "n": 5,
+     "ctx": 12942,
+     "usd": 0.0048,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
+  }
+ ]
+}
