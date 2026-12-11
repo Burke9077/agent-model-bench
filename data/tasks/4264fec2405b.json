@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:59:06Z",
+ "generated": "2026-12-11T14:07:24Z",
  "id": "4264fec2405b",
  "url": "https://opengoat.com/pnp/lemmas/og-4264fec2405b",
  "label": "L2 task #64",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let g : Bool → Bool → Bool := fun a b => xor a b ∀ a b : Bool, (if g a b then (1 : ℤ) else 0) = (0 : ℤ) + (1) * (if a then (1 : ℤ) else 0) + (1) * (if b then (1 : ℤ) else 0) + (-2) * (if a then (1 : ℤ) else 0) * (if b then (1 : ℤ) else 0)",
  "taken": "2026-12-11T13:56:13Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:58:51Z"
+   },
    "activity": {
     "steps": 13,
     "edits": 2,
