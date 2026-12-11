@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:42:59Z",
+ "generated": "2026-12-11T07:43:12Z",
  "id": "3eec1bfb0428",
  "url": "https://opengoat.com/pnp/lemmas/og-3eec1bfb0428",
  "label": "L2 task #7",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n : ℕ) (E : Finset (Fin n × Fin n)) (s : Fin n → Bool), (∀ e ∈ E, ¬(s e.1 = true ∧ s e.2 = true)) → (∏ e ∈ E, (1 - (if s e.1 then (1 : ℤ) else 0) * (if s e.2 then 1 else 0))) = 1",
  "taken": "2026-12-11T07:14:42Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 5.0,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
