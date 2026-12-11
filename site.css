@@ -264,10 +264,6 @@ body[data-page="live"] .wrap { max-width:1080px; }
 .lv2 details.more > summary, .lv2 details.about > summary { cursor:pointer; color:var(--qi); font-size:13px; padding:4px 0; }
 .lv2 details.more .log { margin-top:6px; }
 .lv2 details.about { margin:22px 0 0; font-size:13px; color:var(--mute); max-width:760px; }
-.lv2 .budg { display:flex; flex-wrap:wrap; gap:6px 28px; font-size:12px; color:var(--mute); margin:16px 0 0; padding-top:12px; border-top:1px solid var(--line); }
-.lv2 .budg b { color:var(--ink); }
-.lv2 .mt { display:inline-block; width:60px; height:5px; background:#e6e8ee; border-radius:3px; overflow:hidden; vertical-align:middle; margin-right:6px; }
-.lv2 .mt span { display:block; height:100%; background:#8a92a3; }
 @media (max-width:720px) {
   .lv2 .hero h1 { font-size:22px; }
   .lv2 .kps { grid-template-columns:1fr 1fr; gap:8px; } .lv2 .kp { padding:9px 10px; } .lv2 .kp:last-child { grid-column:1 / -1; }

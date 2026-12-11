@@ -145,8 +145,8 @@
   function renderBanner() {
     var b = document.getElementById('pausebanner'); if (!b || !S || !S.flags) return;
     var t = [];
-    if (S.flags['first-tries-paused']) t.push("Qwen + Copilot budget paused: it is nearly used up, so no new runs start on Qwen Cloud or GitHub Copilot models (first tries, or a rescue or bailout by one of them).");
-    if (S.flags['bailouts-paused']) t.push("Anthropic budget paused: this month's Anthropic credit is nearly used up, so no new runs start on Anthropic API models; a task that would go to one goes on to the next step instead.");
+    if (S.flags['first-tries-paused']) t.push("New runs on Qwen Cloud and GitHub Copilot models are paused for now (first tries, or a rescue or bailout by one of them).");
+    if (S.flags['bailouts-paused']) t.push("New runs on Anthropic API models are paused for now; a task that would go to one goes on to the next step instead.");
     if (t.length) { b.textContent = t.join(' '); b.hidden = false; }
   }
   // Live page: running tasks as small cards (level, role, clock, spend, context); other pages keep the old strip.
@@ -290,7 +290,7 @@
     if (J) setSt('r1st', J.nqueued || r1run ? 'in progress' : 'finished', J.nqueued || r1run ? 'st-run' : 'st-on');
     if (!S) return;
     if (r2run) setSt('r2st', 'active · ' + r2run + ' running', 'st-run');
-    else if (fl['first-tries-paused'] && fl['bailouts-paused']) setSt('r2st', 'paused (budget)', 'st-plan');
+    else if (fl['first-tries-paused'] && fl['bailouts-paused']) setSt('r2st', 'paused', 'st-plan');
     else setSt('r2st', 'idle · no task running', 'st-plan');
   }
   function render(table) {

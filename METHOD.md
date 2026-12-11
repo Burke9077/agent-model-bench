@@ -172,7 +172,7 @@ compaction.
 - **Cost**: tokens × the route's published price (input, cache read, cache write and output priced separately). It is
   an estimate, not a bill.
 - Routes: **via Qwen Cloud** uses Alibaba Model Studio list prices (Singapore region, 10 Dec 2026). **via GitHub
-  Copilot** uses GitHub's published per-token prices, with credits counted at face value. **via Anthropic API** uses
+  Copilot** uses GitHub's published per-token prices, counted at face value. **via Anthropic API** uses
   Anthropic's list price. **via local GPU** is an open-weights model on our own 2× RTX 3090 (4-bit AWQ, vLLM) and costs
   $0 in API fees.
 
@@ -211,13 +211,10 @@ compaction.
 - **Privacy of open work.** A task's id and link appear only once it is settled (solved and accepted, handed back or
   withdrawn); until then the task log shows only its label, such as "L1 task #12". No proof text, reviewer feedback text
   or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
-- **Budget.** The Live page shows the Qwen + Copilot spend against its cap and the Anthropic credit for the month.
-  The Qwen + Copilot cap is $60 for the Qualifier and Live rounds together (raised on 11 Dec 2026); a new run
-  on those routes starts only if spend so far, plus what running jobs have reserved, plus $2 ($6 for a T4 run) stays within $58.
-  The pauses follow the budgets, not the ladder roles: when the Qwen + Copilot budget nears its cap, no new run starts on
-  a Qwen Cloud or GitHub Copilot model (including a cheap model acting as the bailout model); when the Anthropic credit
-  nears its cap, no new run starts on an Anthropic API model. A banner says which budget is paused. Runs skipped this way
-  are not counted as tries.
+- **Pauses.** New runs on some routes can be paused for a while: on Qwen Cloud and GitHub Copilot models (including a
+  cheap model acting as the bailout model), or on Anthropic API models. A banner on the Live page says which routes are
+  paused; a task that would go to a paused model goes on to the next step instead. Runs skipped this way are not
+  counted as tries. The per-task caps ($2, $6 on T4) and the value cutoff above are unchanged by a pause.
 
 ### Cost bands {#cost-bands}
 
@@ -267,7 +264,7 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
   current bailout model, `reason` "initial" or "earned", its numbers) and `rows[]` (scored first tries: `n`, `s`, `p`,
   `wilson`, `mean_cost`, `cost_to_finish`, `ctf_ci`, `time_to_finish`, `ttf_ci`, `badge`, `rank`, `tied_with`), plus `B`
   and the best `policy`. `tasks[]` is the task log, newest first (`id` and `url` only once settled; `attempts[]` with
-  role, model, outcome, `cost_usd` (null when not metered), `wall_min`, and `nudges` when the run recorded it). `budget` and `paused` describe the spend meters.
+  role, model, outcome, `cost_usd` (null when not metered), `wall_min`, and `nudges` when the run recorded it). `paused` says which routes have new runs paused.
 - [data/live.csv](data/live.csv): one line per live attempt.
 - [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,
   outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit,
@@ -281,7 +278,7 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
 - Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.
 - The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a
   model trained on data from after that date could have seen them.
-- Costs are list-price estimates; GitHub Copilot credits are counted at face value.
+- Costs are list-price estimates; GitHub Copilot usage is counted at GitHub's published prices.
 - Since 11 Dec 2026 runs overlap (see Harness). A run that shared a provider with other runs may have a longer wall
   time than it would alone; cost and outcome are not affected by this.
 - Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.
