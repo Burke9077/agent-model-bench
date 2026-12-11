@@ -7,6 +7,7 @@ claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PAS
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,24.2,108,5655577,197919,127328,4.6677,1000000,934464,0,176541,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775,0
 claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215,0
+claude-opus-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,33768,12806,1051,0.0918,1000000,934464,0,12808,0
 claude-opus-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,17.4,84,3503057,137321,94513,3.2778,1000000,934464,0,137323,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,32.3,146,11536935,290439,219831,4.0784,1000000,934464,0,290441,0
@@ -21,6 +22,7 @@ deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.6,56962,672128,0,38596,0.0836,1000000,968000,0,56719,0
 claude-haiku-4.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.2,676,1708837,95156,33263,0.4568,144000,96000,0,53177,1
 claude-haiku-4.5,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,21.3,1743,6061449,84478,61569,1.0213,144000,96000,0,84491,0
+claude-haiku-5.5,default,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.8,10,32173,16554,3710,0.0042,1000000,904000,0,16556,0
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,38610,17040,4661,0.0048,1000000,904000,0,17042,0
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,FAIL,3.8,26,305534,52373,40589,0.0299,1000000,904000,0,60682,3
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,6.7,28,825611,79039,61875,0.0491,1000000,904000,0,87346,0

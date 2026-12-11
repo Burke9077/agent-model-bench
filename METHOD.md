@@ -69,19 +69,20 @@ are the current result of each row (not results it replaced) that passed in the 
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:27 UTC:
+Limits as of 11 Dec 2026, 07:29 UTC:
 
 | task | level | passes counted | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
-| T1 | L1 | 28 | 3.0 min, $0.106 | $3.38 (the $2.00 cap is lower) | 35 min | 121 min (spend up to $0.003) |
-| T2 | L1 | 18 | 6.2 min, $0.241 | $2.98 (the $2.00 cap is lower) | 61 min | 192 min (spend up to $0.019) |
-| T3 | L2 | 14 | 12.6 min, $0.313 | $3.53 (the $2.00 cap is lower) | 110 min | 324 min (spend up to $0.028) |
+| T1 | L1 | 30 | 2.8 min, $0.092 | $3.11 (the $2.00 cap is lower) | 35 min | 123 min (spend up to $0.003) |
+| T2 | L1 | 18 | 6.2 min, $0.241 | $3.01 (the $2.00 cap is lower) | 61 min | 193 min (spend up to $0.019) |
+| T3 | L2 | 14 | 12.6 min, $0.313 | $3.57 (the $2.00 cap is lower) | 110 min | 327 min (spend up to $0.027) |
 | T4 | L3 | 4 | fewer than 8 passes: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
 transcript. We did this in two ways: against all other passes, and against only the passes that had finished before
 the run started. No pass would have been cut either way. One run would have stopped earlier: a T3 run that stopped
-at the 120-minute cap would have stopped at 114.6 minutes. A lower minimum than 8 passes would have cut
+at the 120-minute cap would have stopped 5 to 10 minutes sooner (110 to 115 minutes, depending on how many
+passes the task had). A lower minimum than 8 passes would have cut
 real passes, because the first passes on a task are the fast ones. That is why dynamic limits wait for
 8 passes. A ceiling of 8 hours on any dynamic time limit guards against faults only; with current data the
 highest limit is far below it.
