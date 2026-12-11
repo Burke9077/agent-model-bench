@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T18:38:07Z",
+ "id": "787b8ef799d8",
+ "url": "https://opengoat.com/pnp/lemmas/og-787b8ef799d8",
+ "label": "L2 task #111",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c d e : ℚ), let f := fun x : ℚ => a + b*x + c*x^2 + d*x^3 + e*x^4; (14 : ℚ) * f 2 + (-35 : ℚ) * f 3 + (35 : ℚ) * f 4 + (-14 : ℚ) * f 5 + (1 : ℚ) * f 7 = 1 * a",
+ "taken": "2026-12-11T18:38:00Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T18:38:07Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T18:38:07Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "strongest-in-cap",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T18:38:07Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1797014287.4,
+     "k": "start"
+    }
+   ]
+  }
+ ]
+}
