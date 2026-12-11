@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T17:57:16Z",
+ "generated": "2026-12-11T17:59:45Z",
  "empty": false,
  "counters": {
   "finished": 90,
   "solved_first": 49,
   "bailouts": 30,
   "running": 2,
-  "waiting": 9,
+  "waiting": 10,
   "rescued": 6,
   "by_opus": 9,
   "backstop": 5,
@@ -315,8 +315,8 @@
       "c_mean": 0.0756,
       "cost_to_finish": 1.7324,
       "ci": [
-       0.9351,
-       2.5312
+       0.8734,
+       2.5435
       ],
       "source": "prior"
      },
@@ -335,8 +335,8 @@
       "c_mean": 0.1096,
       "cost_to_finish": 1.7664,
       "ci": [
-       0.9095,
-       2.5755
+       0.8909,
+       2.5714
       ],
       "source": "prior"
      },
@@ -355,8 +355,8 @@
       "c_mean": 0.0251,
       "cost_to_finish": 1.6819,
       "ci": [
-       0.823,
-       2.4938
+       0.7589,
+       2.5439
       ],
       "source": "prior"
      },
@@ -375,8 +375,8 @@
       "c_mean": 0.0284,
       "cost_to_finish": 1.6852,
       "ci": [
-       0.8682,
-       2.4853
+       0.8066,
+       2.4877
       ],
       "source": "prior"
      },
@@ -395,8 +395,8 @@
       "c_mean": 0.0343,
       "cost_to_finish": 1.6911,
       "ci": [
-       0.8491,
-       2.5313
+       0.8515,
+       2.5187
       ],
       "source": "prior"
      },
@@ -415,8 +415,8 @@
       "c_mean": 0.0555,
       "cost_to_finish": 1.7123,
       "ci": [
-       0.8743,
-       2.5399
+       0.7877,
+       2.5502
       ],
       "source": "prior"
      },
@@ -435,8 +435,8 @@
       "c_mean": 0.0449,
       "cost_to_finish": 1.7017,
       "ci": [
-       0.8304,
-       2.493
+       0.8849,
+       2.5033
       ],
       "source": "prior"
      },
@@ -455,8 +455,8 @@
       "c_mean": 0.053,
       "cost_to_finish": 1.7098,
       "ci": [
-       0.8113,
-       2.5254
+       0.8395,
+       2.5786
       ],
       "source": "prior"
      },
@@ -475,8 +475,8 @@
       "c_mean": 0.0505,
       "cost_to_finish": 1.7073,
       "ci": [
-       0.837,
-       2.5297
+       0.8164,
+       2.5139
       ],
       "source": "prior"
      },
@@ -495,8 +495,8 @@
       "c_mean": 0.0998,
       "cost_to_finish": 1.7566,
       "ci": [
-       0.8926,
-       2.6035
+       0.8559,
+       2.6136
       ],
       "source": "prior"
      },
@@ -515,8 +515,8 @@
       "c_mean": 0.0363,
       "cost_to_finish": 1.6931,
       "ci": [
-       0.797,
-       2.4969
+       0.8332,
+       2.5044
       ],
       "source": "prior"
      },
@@ -535,8 +535,8 @@
       "c_mean": 0.0285,
       "cost_to_finish": 1.6853,
       "ci": [
-       0.7622,
-       2.487
+       0.8453,
+       2.53
       ],
       "source": "prior"
      },
@@ -555,8 +555,8 @@
       "c_mean": 0.0943,
       "cost_to_finish": 1.7511,
       "ci": [
-       0.829,
-       2.5559
+       0.9519,
+       2.5509
       ],
       "source": "prior"
      },
@@ -575,8 +575,8 @@
       "c_mean": 0.0077,
       "cost_to_finish": 1.6645,
       "ci": [
-       0.7865,
-       2.4665
+       0.7466,
+       2.4649
       ],
       "source": "prior"
      },
@@ -595,8 +595,8 @@
       "c_mean": 0.008,
       "cost_to_finish": 1.6648,
       "ci": [
-       0.7972,
-       2.473
+       0.8215,
+       2.5269
       ],
       "source": "prior"
      },
@@ -615,8 +615,8 @@
       "c_mean": 0.1662,
       "cost_to_finish": 1.823,
       "ci": [
-       0.9206,
-       2.6702
+       0.9052,
+       2.7061
       ],
       "source": "prior"
      },
@@ -635,8 +635,8 @@
       "c_mean": 0.1499,
       "cost_to_finish": 1.8067,
       "ci": [
-       0.9274,
-       2.6883
+       0.8812,
+       2.6516
       ],
       "source": "prior"
      },
@@ -655,8 +655,8 @@
       "c_mean": 0.0101,
       "cost_to_finish": 1.6669,
       "ci": [
-       0.7555,
-       2.5319
+       0.8124,
+       2.4906
       ],
       "source": "prior"
      },
@@ -675,8 +675,8 @@
       "c_mean": 0.0135,
       "cost_to_finish": 1.6703,
       "ci": [
-       0.7981,
-       2.4775
+       0.8074,
+       2.4991
       ],
       "source": "prior"
      },
@@ -695,8 +695,8 @@
       "c_mean": 0.1883,
       "cost_to_finish": 1.8451,
       "ci": [
-       0.9697,
-       2.7335
+       0.9141,
+       2.6634
       ],
       "source": "prior"
      },
@@ -715,8 +715,8 @@
       "c_mean": 0.0082,
       "cost_to_finish": 1.665,
       "ci": [
-       0.781,
-       2.5402
+       0.7926,
+       2.4573
       ],
       "source": "prior"
      },
@@ -735,8 +735,8 @@
       "c_mean": 0.2192,
       "cost_to_finish": 1.876,
       "ci": [
-       0.9452,
-       2.7446
+       0.9935,
+       2.7423
       ],
       "source": "prior"
      },
@@ -755,8 +755,8 @@
       "c_mean": 0.3322,
       "cost_to_finish": 1.989,
       "ci": [
-       1.0446,
-       3.0219
+       1.0284,
+       2.9668
       ],
       "source": "prior"
      },
@@ -775,8 +775,8 @@
       "c_mean": 0.2471,
       "cost_to_finish": 1.9039,
       "ci": [
-       1.0421,
-       2.7766
+       1.0135,
+       2.7864
       ],
       "source": "prior"
      },
@@ -795,8 +795,8 @@
       "c_mean": 0.1759,
       "cost_to_finish": 1.8327,
       "ci": [
-       0.9366,
-       2.637
+       0.9749,
+       2.6928
       ],
       "source": "prior"
      }
@@ -825,7 +825,7 @@
   },
   {
    "level": 2,
-   "tasks": 101,
+   "tasks": 102,
    "rows": [
     {
      "model": "qwen3.8-flash",
@@ -1621,8 +1621,8 @@
       "c_mean": 0.1431,
       "cost_to_finish": 2.1325,
       "ci": [
-       1.3498,
-       2.8256
+       1.3809,
+       2.811
       ],
       "source": "live"
      },
@@ -1641,8 +1641,8 @@
       "c_mean": 0.053,
       "cost_to_finish": 1.5064,
       "ci": [
-       0.6241,
-       2.3501
+       0.7025,
+       2.3219
       ],
       "source": "prior"
      },
@@ -1661,8 +1661,8 @@
       "c_mean": 0.3329,
       "cost_to_finish": 1.9203,
       "ci": [
-       0.9753,
-       2.8689
+       0.982,
+       2.8707
       ],
       "source": "prior"
      },
@@ -1681,8 +1681,8 @@
       "c_mean": 0.2401,
       "cost_to_finish": 1.8275,
       "ci": [
-       0.9604,
-       2.7161
+       0.9218,
+       2.6576
       ],
       "source": "prior"
      },
@@ -1701,8 +1701,8 @@
       "c_mean": 0.3026,
       "cost_to_finish": 1.89,
       "ci": [
-       1.0408,
-       2.7584
+       1.0329,
+       2.7232
       ],
       "source": "prior"
      },
@@ -1721,8 +1721,8 @@
       "c_mean": 0.0863,
       "cost_to_finish": 1.7576,
       "ci": [
-       0.9513,
-       2.5542
+       0.8932,
+       2.5692
       ],
       "source": "live"
      },
@@ -1741,8 +1741,8 @@
       "c_mean": 0.2979,
       "cost_to_finish": 1.8853,
       "ci": [
-       0.9891,
-       2.767
+       1.0049,
+       2.7027
       ],
       "source": "prior"
      },
@@ -1761,8 +1761,8 @@
       "c_mean": 0.0849,
       "cost_to_finish": 1.8231,
       "ci": [
-       0.9977,
-       2.6021
+       1.0655,
+       2.5994
       ],
       "source": "prior"
      },
@@ -1781,8 +1781,8 @@
       "c_mean": 0.0386,
       "cost_to_finish": 1.7185,
       "ci": [
-       0.8483,
-       2.5078
+       0.884,
+       2.5515
       ],
       "source": "prior"
      },
@@ -1801,8 +1801,8 @@
       "c_mean": 0.037,
       "cost_to_finish": 1.7169,
       "ci": [
-       0.8658,
-       2.5415
+       0.8671,
+       2.5407
       ],
       "source": "prior"
      },
@@ -1821,8 +1821,8 @@
       "c_mean": 0.1664,
       "cost_to_finish": 1.9375,
       "ci": [
-       1.0544,
-       2.7083
+       1.0653,
+       2.6828
       ],
       "source": "prior"
      },
@@ -1841,8 +1841,8 @@
       "c_mean": 0.4722,
       "cost_to_finish": 2.0596,
       "ci": [
-       1.13,
-       2.9632
+       1.1367,
+       2.9521
       ],
       "source": "prior"
      },
@@ -1861,8 +1861,8 @@
       "c_mean": 0.4486,
       "cost_to_finish": 2.036,
       "ci": [
-       1.0732,
-       3.0593
+       1.1935,
+       2.9516
       ],
       "source": "prior"
      },
@@ -1881,8 +1881,8 @@
       "c_mean": 0.962,
       "cost_to_finish": 2.9039,
       "ci": [
-       1.9259,
-       3.8722
+       1.9049,
+       3.8659
       ],
       "source": "live"
      },
@@ -1901,8 +1901,8 @@
       "c_mean": 0.1258,
       "cost_to_finish": 1.8519,
       "ci": [
-       0.9255,
-       2.6413
+       1.0005,
+       2.649
       ],
       "source": "prior"
      },
@@ -1921,8 +1921,8 @@
       "c_mean": 0.229,
       "cost_to_finish": 2.0014,
       "ci": [
-       1.1513,
-       2.8216
+       1.0724,
+       2.8178
       ],
       "source": "prior"
      },
@@ -1941,8 +1941,8 @@
       "c_mean": 0.0852,
       "cost_to_finish": 2.2475,
       "ci": [
-       1.5704,
-       2.8191
+       1.562,
+       2.7945
       ],
       "source": "prior"
      },
@@ -1961,8 +1961,8 @@
       "c_mean": 0.0129,
       "cost_to_finish": 1.9391,
       "ci": [
-       1.1865,
-       2.5933
+       1.1426,
+       2.5926
       ],
       "source": "prior"
      },
@@ -1982,7 +1982,7 @@
       "cost_to_finish": 1.9417,
       "ci": [
        1.1625,
-       2.6287
+       2.6235
       ],
       "source": "prior"
      },
@@ -2001,8 +2001,8 @@
       "c_mean": 0.2701,
       "cost_to_finish": 2.278,
       "ci": [
-       1.4974,
-       2.9873
+       1.4491,
+       3.02
       ],
       "source": "live"
      },
@@ -2021,8 +2021,8 @@
       "c_mean": 0.0718,
       "cost_to_finish": 2.0239,
       "ci": [
-       1.3247,
-       2.6825
+       1.2776,
+       2.6873
       ],
       "source": "live"
      },
@@ -2041,8 +2041,8 @@
       "c_mean": 0.0142,
       "cost_to_finish": 1.9959,
       "ci": [
-       1.25,
-       2.649
+       1.2761,
+       2.6532
       ],
       "source": "prior"
      },
@@ -2061,8 +2061,8 @@
       "c_mean": 0.0465,
       "cost_to_finish": 2.0501,
       "ci": [
-       1.223,
-       2.7998
+       1.1622,
+       2.8175
       ],
       "source": "prior"
      },
@@ -2081,8 +2081,8 @@
       "c_mean": 0.888,
       "cost_to_finish": 3.3058,
       "ci": [
-       2.6975,
-       3.8453
+       2.6575,
+       3.863
       ],
       "source": "live"
      }
@@ -2129,8 +2129,8 @@
       "c_mean": 0.7394,
       "cost_to_finish": 2.6258,
       "ci": [
-       1.6089,
-       3.5613
+       1.5869,
+       3.6065
       ],
       "source": "live"
      },
@@ -2149,8 +2149,8 @@
       "c_mean": 0.9754,
       "cost_to_finish": 2.9173,
       "ci": [
-       1.8432,
-       3.8958
+       1.8793,
+       3.8278
       ],
       "source": "live"
      },
@@ -2668,8 +2668,8 @@
       "c_mean": 4.7665,
       "cost_to_finish": 8.4087,
       "ci": [
-       2.9961,
-       16.6454
+       2.8607,
+       16.8484
       ],
       "source": "prior"
      },
@@ -2688,8 +2688,8 @@
       "c_mean": 3.8305,
       "cost_to_finish": 7.4727,
       "ci": [
-       2.8105,
-       14.1668
+       2.9634,
+       14.2306
       ],
       "source": "prior"
      },
@@ -2708,8 +2708,8 @@
       "c_mean": 4.0784,
       "cost_to_finish": 7.7206,
       "ci": [
-       2.9253,
-       14.5391
+       2.9178,
+       14.8516
       ],
       "source": "prior"
      },
@@ -2728,8 +2728,8 @@
       "c_mean": 4.3779,
       "cost_to_finish": 8.0201,
       "ci": [
-       2.8496,
-       15.8657
+       2.9253,
+       15.2285
       ],
       "source": "prior"
      },
@@ -2748,8 +2748,8 @@
       "c_mean": 4.5549,
       "cost_to_finish": 8.1971,
       "ci": [
-       2.9265,
-       16.1246
+       2.8105,
+       16.1499
       ],
       "source": "prior"
      }
@@ -2779,6 +2779,92 @@
  ],
  "tasks": [
   {
+   "id": "070e50f0e33a",
+   "url": "https://opengoat.com/pnp/lemmas/og-070e50f0e33a",
+   "label": "L2 task #103",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (a b c d : Bool), (∃ w : Bool, ((!a) ≠ w ∨ (b) ≠ w) ∧ ((!a) ≠ w ∨ (c) ≠ w) ∧ ((a) ≠ w ∨ (d) ≠ w)) ↔ (¬ (a = false ∧ b = true ∧ c = false ∧ d = false) ∧ ¬ (a = false ∧ b = false ∧ c = true ∧ d = false) ∧ ¬ (a = false ∧ b = true ∧ c = true ∧ d = false) ∧ ¬ (a = true ∧ b = false ∧ c = false ∧ d = true) ∧ ¬ (a = true ∧ b = true ∧ c = false ∧ d = true) ∧ ¬ (a = true ∧ b = false ∧ c = true ∧ d = true))",
+   "taken": "2026-12-11T17:59:37Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T17:59:44Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
+     },
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T17:59:44Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": true,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": true,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T17:59:44Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "gemini-4-hydrogen",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "route_name": "GitHub Copilot",
+     "role": "first"
+    },
+    {
+     "model": "gpt-6.1-terra",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "27c2bf2c8862",
    "url": "https://opengoat.com/pnp/lemmas/og-27c2bf2c8862",
    "label": "L2 task #102",
@@ -2802,43 +2888,48 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0136,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 2.6,
      "start": "2026-12-11T17:56:28Z",
-     "end": null,
+     "end": "2026-12-11T17:59:06Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 30491,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 2,
+     "nudges": 0,
+     "load1_mean": 3.2,
      "why": "learned",
      "activity": {
-      "steps": 3,
-      "edits": 1,
-      "reads": 3,
-      "shell": 1,
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0,
+      "steps": 13,
+      "edits": 4,
+      "reads": 6,
+      "shell": 4,
+      "judge_calls": 2,
+      "judge_pass": 1,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 10212
-     },
-     "cost_so_far": 0.0027,
-     "last_event": "2026-12-11T17:57:05Z"
+      "ctx_now": 30491
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0136,
+   "total_min": 2.6,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 0.0136,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T17:56:28Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T17:59:06Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
@@ -2927,9 +3018,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 2,
-    "since": "2026-12-11T17:56:29Z",
-    "note": "independent re-check of the proof"
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
