@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:53:57Z",
+ "generated": "2026-12-11T11:54:16Z",
  "id": "21ced3213472",
  "url": "https://opengoat.com/pnp/lemmas/og-21ced3213472",
  "label": "L2 task #33",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:39:24Z",
+  "since": "2026-12-11T11:54:03Z",
   "note": null
  },
  "plan": [
@@ -123,13 +123,20 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.3934,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 14.6,
    "start": "2026-12-11T11:39:24Z",
-   "end": null,
+   "end": "2026-12-11T11:53:58Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 169118,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 10,
+   "nudges": 0,
+   "load1_mean": 2.3,
    "why": "strongest-in-cap",
    "activity": {
     "steps": 13,
@@ -141,9 +148,31 @@
     "judge_fail": 10,
     "nudges": 0,
     "ctx_now": 169118
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": 0.0,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T11:54:03Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0
    },
-   "cost_so_far": 1.3934,
-   "last_event": "2026-12-11T11:53:28Z"
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -453,7 +482,7 @@
      "k": "step",
      "n": 6,
      "ctx": 86190,
-     "usd": 0.6774,
+     "usd": 0.6773,
      "tools": {
       "edit": 1
      }
@@ -574,6 +603,11 @@
      "tools": {
       "edit": 3
      }
+    },
+    {
+     "t": 1796990038.9,
+     "k": "end",
+     "o": "HOLD-CUT"
     }
    ]
   }
