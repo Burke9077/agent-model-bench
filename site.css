@@ -88,6 +88,23 @@ tr.grp td { background:#f0f2f6; font-weight:700; font-size:12.5px; letter-spacin
 .running .clock { font-variant-numeric:tabular-nums; font-weight:600; }
 .running .done { color:var(--mute); font-size:12px; margin-top:4px; }
 .running .idle { color:var(--mute); }
+.running li.stale { color:var(--mute); }
+/* live cell states: re-running, stale, just finished, pre-sandbox, temporary rows */
+.cell .pre { display:block; font-size:10.5px; color:#8a7a52; margin-top:1px; border-bottom:0; width:max-content; }
+.cell .pre::before { content:"\21BB  "; }
+.legend .pre-l .pre { color:#8a7a52; }
+.cell .was { display:block; font-size:11px; color:var(--mute); margin-top:1px; }
+.cell .was b { font-weight:600; }
+.c-running .clock { font-variant-numeric:tabular-nums; font-weight:600; color:var(--runi); }
+.c-running { box-shadow:inset 3px 0 0 #e0b440; }
+.cell.stale, .running li.stale .clock { background-color:#f2f2f2; color:var(--mute); box-shadow:inset 3px 0 0 #b8bfcc; }
+.cell.stale .o, .cell.stale .clock { color:var(--mute); }
+.stl { display:block; font-size:11px; color:#9a4a00; }
+.stl:empty { display:none; }
+.running .stl { display:inline; margin-left:4px; }
+.cell .fresh { display:block; font-size:10.5px; color:var(--mute); font-style:italic; }
+tr.tmp .mname::after { content:"new row"; font:600 10px/1 inherit; color:var(--runi); background:var(--run); border:1px solid #f0dca5;
+  border-radius:3px; padding:1px 4px; margin-left:6px; vertical-align:2px; }
 /* rounds */
 table.rtab { border-collapse:collapse; width:100%; max-width:1150px; background:var(--card); border:1px solid var(--line); font-size:13px; }
 table.rtab th { text-align:left; white-space:nowrap; vertical-align:top; padding:7px 12px; width:190px; border-bottom:1px solid var(--line); }

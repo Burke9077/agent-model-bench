@@ -1,7 +1,7 @@
 model,setting,route,harness,task,outcome,wall_min,input_tokens,cache_read_tokens,cache_write_tokens,output_tokens,cost_usd,context_limit,compaction_trigger,compactions,peak_prompt_tokens
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,17.7,66224,918272,0,51497,0.4126,262144,196608,0,63677
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316
-claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.3,16,101128,21705,7374,0.0074,1000000,904000,0,21707
+claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,38610,17040,4661,0.0048,1000000,904000,0,17042
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.1,9346,69749,0,4645,0.004,1000000,840000,0,9319
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328
 glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,262144,196608,0,118849
