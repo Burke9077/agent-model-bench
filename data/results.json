@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:47:03Z",
- "spend_usd": 9.03,
- "npass": 28,
- "nqueued": 82,
+ "generated": "2026-12-11T03:48:10Z",
+ "spend_usd": 9.04,
+ "npass": 29,
+ "nqueued": 81,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1441,6 +1441,61 @@
    "rows": [
     {
      "round": "replay",
+     "model": "gpt-5.6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-5.6-luna|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 2.0,
+       "cost_usd": 0.0121,
+       "compactions": 0,
+       "peak": 12877,
+       "context_limit": 1050000,
+       "trigger": 890000,
+       "nudges": 0,
+       "s": "2.0 min · $0.01",
+       "k": [
+        {
+         "text": "compacts at 890k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 13k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
+    },
+    {
+     "round": "replay",
      "model": "gpt-6-luna",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -1587,34 +1642,6 @@
      "setting_pill": "effort: high",
      "setting_tip": "effort",
      "match": "gpt-5.3-codex|high|GitHub Copilot",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ],
-     "nudge_sum": null
-    },
-    {
-     "round": "replay",
-     "model": "gpt-5.6-luna",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "match": "gpt-5.6-luna|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
