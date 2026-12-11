@@ -66,7 +66,9 @@ table.res td { padding:5px 12px; height:33px; border-bottom:1px solid var(--line
 table.res tr:last-child td { border-bottom:0; }
 tr.grp td { background:#f0f2f6; font-weight:700; font-size:12.5px; letter-spacing:.3px; text-transform:uppercase; color:#3b4456; padding:5px 12px; }
 .mname { font-weight:600; font-size:14px; }
-.cell { width:20%; white-space:nowrap; border-left:1px solid var(--line); }
+/* task cells: capped width, text wraps (a long line must never stretch a column) */
+.cell { width:20%; max-width:15rem; white-space:normal; overflow-wrap:anywhere; border-left:1px solid var(--line); }
+.cell .o { white-space:nowrap; }
 .cell .o { font-weight:700; font-size:13.5px; display:inline-block; min-width:56px; }
 .cell .s { font-size:12px; color:var(--mute); margin-left:6px; }
 .cell .k { display:block; font-size:11px; color:#6b7385; margin-top:1px; }

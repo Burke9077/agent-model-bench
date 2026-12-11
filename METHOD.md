@@ -18,7 +18,7 @@ at a lower T1 cost than the model's main setting; otherwise they stay at T1. Eve
 **Value cutoff (from 11 Dec 2026).** The $2.00 per-task cap stays the hard budget guard. In addition, a row that is
 clearly not cost-competitive leaves the Qualifier as DQ-COST, never as FAIL: (a) a main-setting row that passes T1
 but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does not run T2 or T3; those cells show
-DQ-COST "value cutoff: T1 cost $X > $0.50" (a cheaper thinking or effort setting of the same model may run T1 instead,
+DQ-COST "T1 $X > $0.50" (value cutoff; a cheaper thinking or effort setting of the same model may run T1 instead,
 and goes on under the setting-comparison rule if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00
 of spend is stopped and shown as DQ-COST "over value cutoff ($1.00)" (earlier runs labelled this DQ-OTHER; they are
 shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only

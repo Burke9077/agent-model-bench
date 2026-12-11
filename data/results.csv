@@ -27,7 +27,7 @@ kimi-k3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,9.6,19
 qwen3-coder-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,FAIL,26.1,640,4768307,551428,37588,0.7301,1000000,965952,0,57587,47
 qwen3.7-plus,think-8k,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,22.3,156,1332066,88492,67903,0.2062,1000000,951616,0,88498,0
 qwen3.8-2.4t-a95b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,11.9,108,494066,37902,26308,0.4504,1000000,951616,0,37908,0
-qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,28.8,144,1928807,194195,98655,0.6103,262144,196608,0,119665,0
+qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,28.3,120,1348500,144931,98694,0.5216,1000000,951616,0,115656,0
 qwen3.8-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,6.9,66,276913,39147,28555,0.0257,1000000,951616,0,39153,0
 qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,21.8,216,3222479,204335,187495,0.1215,1000000,951000,0,204342,0
 qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,65.2,235,2517288,1223960,605646,0.3401,262144,196608,2,258770,5

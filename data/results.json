@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:53:29Z",
- "spend_usd": 9.68,
+ "generated": "2026-12-11T03:56:54Z",
+ "spend_usd": 10.2,
  "npass": 33,
- "nqueued": 77,
+ "nqueued": 75,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -103,7 +103,7 @@
   "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
   "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",
   "setrow": "Setting comparison: the same model with another setting, measured on T1 against its main row. It runs T2 and T3 only if it passes T1 for less than the main setting.",
-  "valuet1": "DQ-COST by the value cutoff: this row passed T1 but spent more than $0.50 on it, so T2 and T3 are not run and the model is out of the Qualifier. The T1 PASS stands. A cheaper setting of the same model may be tried on T1 instead.",
+  "valuet1": "DQ-COST by the value cutoff (T1 cost > $0.50): this row passed T1 but spent more than $0.50 on it, so T2 and T3 are not run and the model is out of the Qualifier. The T1 PASS stands. A cheaper setting of the same model may be tried on T1 instead.",
   "valuecut": "DQ-COST by the value cutoff: the run reached $1.00 of spend (twice the $0.50 value line) and was stopped early. Not a FAIL; the $2 cap stays the hard limit. The Opus row is exempt (bailout baseline).",
   "nudges": "A nudge is the harness's fixed, automatic \"Continue...\" prompt, sent when the model ends its turn without a passing proof. It is not human help. Nudged rounds are already in the run's cost and time; three nudges in a row with no edit and no judge call end the run as FAIL (gave up).",
   "wall": "Minutes from the first prompt to the end of the agent loop, judge calls included.",
@@ -301,17 +301,17 @@
        "task": "T1",
        "state": "pass",
        "o": "PASS",
-       "wall_min": 28.8,
-       "cost_usd": 0.6103,
+       "wall_min": 28.3,
+       "cost_usd": 0.5216,
        "compactions": 0,
-       "peak": 119665,
-       "context_limit": 262144,
-       "trigger": 196608,
+       "peak": 115656,
+       "context_limit": 1000000,
+       "trigger": 951616,
        "nudges": 0,
-       "s": "28.8 min · $0.61",
+       "s": "28.3 min · $0.52",
        "k": [
         {
-         "text": "compacts at 197k",
+         "text": "compacts at 952k",
          "tip": "trigger"
         },
         {
@@ -319,21 +319,24 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 120k",
+         "text": "peak 116k",
          "tip": "peak"
         }
-       ],
-       "pre": true
+       ]
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "T1 $0.52 > $0.50"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "T1 $0.52 > $0.50"
       }
      ],
      "nudge_sum": {
@@ -1091,14 +1094,14 @@
        "state": "dq",
        "o": "DQ-COST",
        "tip": "valuet1",
-       "s": "value cutoff: T1 cost $0.77 > $0.50"
+       "s": "T1 $0.77 > $0.50"
       },
       {
        "task": "T3",
        "state": "dq",
        "o": "DQ-COST",
        "tip": "valuet1",
-       "s": "value cutoff: T1 cost $0.77 > $0.50"
+       "s": "T1 $0.77 > $0.50"
       }
      ],
      "nudge_sum": {
@@ -1181,14 +1184,14 @@
        "state": "dq",
        "o": "DQ-COST",
        "tip": "valuet1",
-       "s": "value cutoff: T1 cost $0.70 > $0.50"
+       "s": "T1 $0.70 > $0.50"
       },
       {
        "task": "T3",
        "state": "dq",
        "o": "DQ-COST",
        "tip": "valuet1",
-       "s": "value cutoff: T1 cost $0.70 > $0.50"
+       "s": "T1 $0.70 > $0.50"
       }
      ],
      "nudge_sum": {

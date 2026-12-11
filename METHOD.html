@@ -8,15 +8,15 @@
 <meta property="og:image" content="https://burke9077.github.io/agent-model-bench/results.png">
 <meta property="og:url" content="https://burke9077.github.io/agent-model-bench/METHOD.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=88c0e1ee04">
+<link rel="stylesheet" href="site.css?v=561ca2d092">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T03:53:29Z">
+<body data-page="method" data-generated="2026-12-11T03:56:54Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Qualifier</a><a href="live.html">Live</a><a href="METHOD.html" class="cur" aria-current="page">Method</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T03:53:29Z">2026-12-11 03:53Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T03:56:54Z">2026-12-11 03:56Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -26,7 +26,7 @@
 <p>The site has three tabs: <b>Qualifier</b> (can the model do the job? Round 1), <b>Live</b> (real, open tasks from the board, Round 2) and <b>Method</b> (this page).</p>
 <h2 id="rounds">Rounds</h2>
 <p><b>Round 1: Qualifier, replay (in progress).</b> Every model gets the same already-solved tasks, gated in order: T1 (level L1), then T2 (L1) if T1 passed, then T3 (L2) if T2 passed. All runs stay inside the cost and time caps below. Some extra settings of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) are setting comparisons, shown under the model's main row: they run T1, and go on to T2 and T3 (with the same pass rule) only if they pass T1 at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the Qualifier table has <code>&quot;round&quot;: &quot;replay&quot;</code>.</p>
-<p><b>Value cutoff (from 11 Dec 2026).</b> The $2.00 per-task cap stays the hard budget guard. In addition, a row that is clearly not cost-competitive leaves the Qualifier as DQ-COST, never as FAIL: (a) a main-setting row that passes T1 but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does not run T2 or T3; those cells show DQ-COST "value cutoff: T1 cost $X &gt; $0.50" (a cheaper thinking or effort setting of the same model may run T1 instead, and goes on under the setting-comparison rule if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00 of spend is stopped and shown as DQ-COST "over value cutoff ($1.00)" (earlier runs labelled this DQ-OTHER; they are shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.</p>
+<p><b>Value cutoff (from 11 Dec 2026).</b> The $2.00 per-task cap stays the hard budget guard. In addition, a row that is clearly not cost-competitive leaves the Qualifier as DQ-COST, never as FAIL: (a) a main-setting row that passes T1 but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does not run T2 or T3; those cells show DQ-COST "T1 $X &gt; $0.50" (value cutoff; a cheaper thinking or effort setting of the same model may run T1 instead, and goes on under the setting-comparison rule if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00 of spend is stopped and shown as DQ-COST "over value cutoff ($1.00)" (earlier runs labelled this DQ-OTHER; they are shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.</p>
 <p><b>Round 2: Live (ongoing, from 11 Dec 2026).</b> Models that pass the Qualifier at a level can be picked for real, open tasks from the board at that level (L1 and L2). Each task gets one first try under the same harness, brief, judge and caps; a failed first try goes to a rescue model or the bailout model and, last, to the backstop agent, so every task is finished or handed back. Live tasks are unseen: no public answer exists when the run starts. See <a href="#live-tasks">Live tasks</a> for how models are picked and scored.</p>
 <p><b>Later.</b> More rounds may follow, for example more tasks per level or repeated runs per cell.</p>
 <h2 id="tasks">Tasks</h2>
@@ -74,7 +74,7 @@
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T03:53:29Z">2026-12-11 03:53Z</time></span>
+<span>Generated <time datetime="2026-12-11T03:56:54Z">2026-12-11 03:56Z</time></span>
 </div></footer>
-<script src="live.js?v=88c0e1ee04" defer></script>
+<script src="live.js?v=561ca2d092" defer></script>
 </body></html>

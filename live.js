@@ -243,6 +243,7 @@
       var m = /c-(pass|fail|dq)/.exec(td.className), was = '';
       if (m) {
         var o = td.querySelector('.o'), s = td.querySelector('.s');
+        if (s) { s = s.cloneNode(true); s.querySelectorAll('.tip').forEach(function (t) { t.remove(); }); }   // visible text only
         was = '<span class="was">was <b>' + esc(o && o.firstChild ? o.firstChild.textContent : '') + '</b>' + (s ? ' · ' + esc(s.textContent) : '') + '</span>';
       }
       var stl = staleText(r.updated);
