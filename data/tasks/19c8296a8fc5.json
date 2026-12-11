@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:48:05Z",
+ "generated": "2026-12-11T20:49:16Z",
  "id": "19c8296a8fc5",
  "url": "https://opengoat.com/pnp/lemmas/og-19c8296a8fc5",
  "label": "L2 task #123",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ a2 a1 a0 b2 b1 b0 : Bool, let a := 4*a2.toNat + 2*a1.toNat + a0.toNat; let b := 4*b2.toNat + 2*b1.toNat + b0.toNat; let lt := decide (a < b); let eq := decide (a = b); let gt := decide (b < a); (a2 = false ∨ b1 = true ∨ b0 = true ∨ eq = true ∨ gt = true)",
  "taken": "2026-12-11T20:43:08Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T20:45:08Z"
+   },
    "activity": {
     "steps": 6,
     "edits": 1,
