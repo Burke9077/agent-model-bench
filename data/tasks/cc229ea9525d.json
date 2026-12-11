@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T20:45:39Z",
+ "generated": "2026-12-11T20:48:05Z",
  "id": "cc229ea9525d",
  "url": "https://opengoat.com/pnp/lemmas/og-cc229ea9525d",
  "label": "L2 task #122",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {R : Type} [Ring R] (a b c d l k : R), let s := a-b*l*c; let w := k; let x := -(k*b*l); let y := -(l*c*k); let z := l+l*c*k*b*l; d*l=1 → s*k=1 → a*w+b*y=1",
  "taken": "2026-12-11T20:41:03Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 3.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T20:45:27Z"
+   },
    "activity": {
     "steps": 15,
     "edits": 4,
