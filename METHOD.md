@@ -173,7 +173,8 @@ compaction.
   their results and move to a collapsed group.
 - **Bailout model.** Each level also has one bailout model, chosen by the same measure among models with enough live
   tries at that level or higher. It starts as claude-opus-5-5 via the Anthropic API until another model earns the place.
-  The Live page shows per level the current pool with each model's weight and numbers, the current bailout model and why.
+  The Live page shows one table per level: each model's first-try record, cost to finish and next-pick chance, with the
+  current bailout model and why in its footer.
 - **Scoring.** Only first tries are scored, per level (no cross-level total). For a model m at level L: p = solved
   first tries / first tries, with a Wilson 95% interval; c = mean metered cost of its first tries; B = mean metered cost
   of finishing a task at that level after a failed first try (rescue, bailout and backstop rungs, pooled over all
@@ -181,12 +182,13 @@ compaction.
   prior). **Cost to finish a task = c + (1 − p) × B**, the headline number; time to finish is the same formula in
   minutes. Intervals for both come from a bootstrap over the model's tasks (2,000 resamples, fixed seed, B held fixed).
   Costs are re-priced at today's list prices for ranking; the task log shows the cost as run.
-- **Small samples.** A model is provisional (unranked, listed below the ranked rows) until it has 10 first tries at
-  that level. Ranks whose intervals overlap are ties in practice, and the page says so. With 10 tries, 7 solved gives a
+- **Small samples.** A model's numbers are provisional until it has 10 first tries at that level; such models are
+  listed below the ones that have 10. Models whose ranges overlap are ties in practice. With 10 tries, 7 solved gives a
   Wilson interval of about 40% to 89%.
 - **Best ladder.** The page also shows the cheapest measured ladder per level, E = c1 + (1 − p1) × (c2 + (1 − p2) × B)
   over first-try models and rescue models with data, and marks it provisional while any rung has fewer than 10 tries.
-- **After a failed first try.** Rescues, bailouts and backstop finishes are shown apart from the first-try ranking:
+- **After a failed first try.** Rescues, bailouts and backstop finishes are shown apart from the first-try ranking (in
+  each level's ladder bar and the task list):
   they work on harder leftovers and are not comparable with first tries. The backstop agent is not metered per token,
   so its cost is shown as "not metered", never as $0.
 - **Privacy of open work.** A task's id and link appear only once it is settled (solved and accepted, handed back or
@@ -199,6 +201,17 @@ compaction.
   a Qwen Cloud or GitHub Copilot model (including a cheap model acting as the bailout model); when the Anthropic credit
   nears its cap, no new run starts on an Anthropic API model. A banner says which budget is paused. Runs skipped this way
   are not counted as tries.
+
+### Cost bands {#cost-bands}
+
+Costs on the Live page carry a band: **great** (up to the 33rd percentile), **fine** (up to the 67th) or **costly**
+(above), always next to the dollar figure. The thresholds are set per level and move with the data. Until a level has
+20 finished live tasks, they are the tertiles of the cost of every Qualifier pass on that level's tasks.
+From 20 finished live tasks on, they come from live tasks only: the whole-ladder cost to finish each
+task (first try plus any rescue and bailout; the backstop is not metered). Above 50 they use the
+50 most recent. A finished task is one that was settled and scored: solved at any step or handed back
+(withdrawn tasks do not count). The page shows each level's current thresholds and their basis, and live.json carries
+them (`levels[].bands`).
 
 ## Live updates {#live}
 

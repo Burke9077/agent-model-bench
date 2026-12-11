@@ -166,7 +166,7 @@ body[data-page="live"] .wrap { max-width:1080px; }
 .lv2 .cp-great { background:var(--gb); color:var(--g); } .lv2 .cp-fine { background:var(--fb); color:var(--f); }
 .lv2 .cp-costly { background:var(--cb); color:var(--c); } .lv2 .cp-none { background:#f2f3f6; color:var(--ink); }
 .lv2 .bk { font-size:12.5px; color:var(--mute); margin:2px 0 10px; } .lv2 .bk .cp { margin-left:8px; font-weight:500; }
-.lv2 .bkt { color:var(--ink); } .lv2 .bsrc { margin-left:6px; white-space:nowrap; }
+.lv2 .bkt { color:var(--ink); } .lv2 .bsrc { margin-left:6px; white-space:nowrap; } .lv2 .bsrc::before { content:"· "; }
 /* headline numbers */
 .lv2 .kps { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:14px 0 4px; }
 .lv2 .kp { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; }
@@ -256,7 +256,7 @@ body[data-page="live"] .wrap { max-width:1080px; }
 .lv2 .st { display:inline; font-size:inherit; font-weight:400; padding:0; margin:0; border-radius:0; background:none; white-space:nowrap; }
 .lv2 .st i { font-style:normal; font-weight:700; margin-left:2px; }
 .lv2 .st-ok i { color:var(--g); } .lv2 .st-no i { color:var(--faili); } .lv2 .st-no { color:var(--mute); }
-.lv2 .ar { color:#b0b6c2; margin:0 6px; }
+.lv2 .ar { color:#b0b6c2; margin:0 2px; } .lv2 .trs > * { min-width:0; }
 .lv2 .fbk { font-size:11px; color:var(--mute); border:1px dashed var(--line); border-radius:3px; padding:0 4px; margin-left:8px; }
 .lv2 .tc { text-align:right; white-space:nowrap; } .lv2 .tm { display:inline-block; min-width:52px; color:var(--mute); font-size:12px; margin-left:6px; }
 .lv2 details.more { margin-top:8px; }
@@ -271,7 +271,7 @@ body[data-page="live"] .wrap { max-width:1080px; }
   .lv2 .hero h1 { font-size:22px; }
   .lv2 .kps { grid-template-columns:1fr 1fr; gap:8px; } .lv2 .kp { padding:9px 10px; } .lv2 .kp:last-child { grid-column:1 / -1; }
   .lv2 .kb { font-size:22px; } .lv2 .kb .cp { font-size:18px; padding:0 5px; } .lv2 .ks { font-size:11.5px; }
-  .lv2 .bk .cp { margin-left:4px; } .lv2 .bsrc { white-space:normal; display:block; margin:2px 0 0; }
+  .lv2 .bk .cp { margin-left:4px; } .lv2 .bsrc { white-space:normal; display:block; margin:2px 0 0; } .lv2 .bsrc::before { content:none; }
   .lv2 .lt thead { display:none; }
   .lv2 .lt, .lv2 .lt tbody, .lv2 .lt tfoot { display:block; }
   .lv2 .lt tbody tr { display:grid; grid-template-columns:1fr auto; grid-template-areas:"m m" "c c" "s p"; gap:4px 10px; padding:10px 12px; border-bottom:1px solid #eef0f4; }
