@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:58:26Z",
+ "generated": "2026-12-11T07:59:09Z",
  "empty": false,
  "counters": {
-  "finished": 8,
-  "solved_first": 8,
+  "finished": 9,
+  "solved_first": 9,
   "bailouts": 0,
   "running": 5,
-  "waiting": 1,
+  "waiting": 0,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -149,7 +149,7 @@
   },
   {
    "level": 2,
-   "tasks": 8,
+   "tasks": 9,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -192,29 +192,29 @@
      "match": "claude-haiku-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "n": 3,
-     "s": 3,
+     "n": 4,
+     "s": 4,
      "p": 1.0,
      "wilson": [
-      0.4385,
+      0.5101,
       1.0
      ],
-     "mean_cost": 0.0082,
-     "spend_per_solved": 0.0082,
-     "median_min_solved": 0.8,
+     "mean_cost": 0.008,
+     "spend_per_solved": 0.008,
+     "median_min_solved": 0.9,
      "mean_min": 1.1,
-     "cost_to_finish": 0.0082,
+     "cost_to_finish": 0.008,
      "ctf_ci": [
-      0.0019,
-      0.0159
+      0.0033,
+      0.0136
      ],
      "time_to_finish": null,
      "ttf_ci": null,
-     "spent_as_run": 0.0245,
-     "spent_now": 0.0245,
+     "spent_as_run": 0.0321,
+     "spent_now": 0.0321,
      "compacted": {
       "k": 0,
-      "n": 3,
+      "n": 4,
       "median_peak_pct": 3
      },
      "badge": "provisional",
@@ -399,7 +399,7 @@
    "bands": {
     "source": "qualifier",
     "n": 17,
-    "live_finished": 8,
+    "live_finished": 9,
     "great_max": 0.1673,
     "fine_max": 0.4957
    }
@@ -519,6 +519,92 @@
   }
  ],
  "tasks": [
+  {
+   "id": "323dae5dc577",
+   "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
+   "label": "L2 task #12",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (t l : Nat), 1 ≤ l → l < t → 2 ^ l < Nat.choose (t + l) l ∧ 2 ^ l ≤ Nat.choose (2 * l) l",
+   "taken": "2026-12-11T07:45:12Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:59:05Z",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
+   "attempts": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.0076,
+     "metered": true,
+     "wall_min": 1.0,
+     "start": "2026-12-11T07:47:36Z",
+     "end": "2026-12-11T07:48:38Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 34710,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 11.7,
+     "handin": {
+      "result": "accepted",
+      "at": null
+     },
+     "activity": {
+      "steps": 5,
+      "edits": 1,
+      "reads": 4,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 34710
+     }
+    }
+   ],
+   "total_cost": 0.0076,
+   "total_min": 1.0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
   {
    "id": "5d11c319bc30",
    "url": "https://opengoat.com/pnp/lemmas/og-5d11c319bc30",
@@ -801,18 +887,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 46,
-      "edits": 21,
-      "reads": 8,
+      "steps": 51,
+      "edits": 23,
+      "reads": 9,
       "shell": 0,
-      "judge_calls": 17,
+      "judge_calls": 19,
       "judge_pass": 0,
-      "judge_fail": 17,
+      "judge_fail": 19,
       "nudges": 2,
-      "ctx_now": 48767
+      "ctx_now": 52084
      },
-     "cost_so_far": 0.217,
-     "last_event": "2026-12-11T07:58:25Z"
+     "cost_so_far": 0.239,
+     "last_event": "2026-12-11T07:59:00Z"
     }
    ],
    "total_cost": 0,
@@ -914,89 +1000,6 @@
    "stage": {
     "at": 5,
     "verdict": "accepted"
-   },
-   "plan": [
-    {
-     "role": "first",
-     "model": "claude-haiku-5-5",
-     "setting": "high"
-    },
-    {
-     "role": "rescue",
-     "model": "claude-haiku-5.5",
-     "setting": "high"
-    },
-    {
-     "role": "bailout",
-     "model": "claude-opus-5-5",
-     "setting": "high"
-    }
-   ]
-  },
-  {
-   "id": "323dae5dc577",
-   "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
-   "label": "L2 task #12",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (t l : Nat), 1 ≤ l → l < t → 2 ^ l < Nat.choose (t + l) l ∧ 2 ^ l ≤ Nat.choose (2 * l) l",
-   "taken": "2026-12-11T07:45:12Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "PASS",
-     "cost_usd": 0.0076,
-     "metered": true,
-     "wall_min": 1.0,
-     "start": "2026-12-11T07:47:36Z",
-     "end": "2026-12-11T07:48:38Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 34710,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 1,
-     "nudges": 0,
-     "load1_mean": 11.7,
-     "activity": {
-      "steps": 5,
-      "edits": 1,
-      "reads": 4,
-      "shell": 2,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 34710
-     }
-    }
-   ],
-   "total_cost": 0.0076,
-   "total_min": 1.0,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [],
-   "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": null
    },
    "plan": [
     {

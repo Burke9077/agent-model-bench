@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:58:26Z",
+ "generated": "2026-12-11T07:59:09Z",
  "id": "323dae5dc577",
  "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
  "label": "L2 task #12",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (t l : Nat), 1 ≤ l → l < t → 2 ^ l < Nat.choose (t + l) l ∧ 2 ^ l ≤ Nat.choose (2 * l) l",
  "taken": "2026-12-11T07:45:12Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 11.7,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
