@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:26:38Z",
+ "generated": "2026-12-11T13:27:30Z",
  "id": "ccdfed0dd137",
  "url": "https://opengoat.com/pnp/lemmas/og-ccdfed0dd137",
  "label": "L2 task #53",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ a b c : Bool, (a = b ∧ a = c) → (∀ x y : Bool, (if a = x then 0 else 1 : Nat) + (if b = x then 0 else 1 : Nat) + (if b = y then 0 else 1 : Nat) + (if c = y then 0 else 1 : Nat) + (if x = y then 0 else 1 : Nat) + (if a = y then 0 else 1 : Nat) + (if c = x then 0 else 1 : Nat) + (if a = c then 0 else 1 : Nat) ≤ 6) ∧ (∃ x y : Bool, (if a = x then 0 else 1 : Nat) + (if b = x then 0 else 1 : Nat) + (if b = y then 0 else 1 : Nat) + (if c = y then 0 else 1 : Nat) + (if x = y then 0 else 1 : Nat) + (if a = y then 0 else 1 : Nat) + (if c = x then 0 else 1 : Nat) + (if a = c then 0 else 1 : Nat) = 6)",
  "taken": "2026-12-11T13:19:54Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 6.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:22:00Z"
+   },
    "activity": {
     "steps": 8,
     "edits": 1,
