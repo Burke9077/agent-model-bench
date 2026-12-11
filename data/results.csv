@@ -19,6 +19,7 @@ claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,P
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
 claude-sonnet-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,8,29574,3369,978,0.0212,1000000,934464,0,12442,0
+claude-sonnet-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,2.0,14,98591,15516,9599,0.1447,1000000,934464,0,23824,0
 claude-sonnet-5-5,low,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,24,161265,10681,4696,0.0898,1000000,934464,0,18989,0
 claude-sonnet-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,14,62229,14191,1667,0.0584,1000000,934464,0,14193,0
 claude-sonnet-5-5,medium,Anthropic API,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,34.5,166,13482653,307120,226149,4.3779,1000000,934464,0,292297,0
