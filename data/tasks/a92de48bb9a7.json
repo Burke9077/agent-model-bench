@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:25:07Z",
+ "generated": "2026-12-11T08:27:06Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:23:12Z",
+  "since": "2026-12-11T08:27:01Z",
   "note": null
  },
  "plan": [
@@ -41,11 +41,11 @@
  ],
  "attempts": [
   {
-   "model": "claude-haiku-5.5",
-   "route": "copilot",
-   "route_name": "GitHub Copilot",
+   "model": "claude-opus-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
    "setting": "high",
-   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "match": "claude-opus-5-5|high|Anthropic API",
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": null,
@@ -54,22 +54,22 @@
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T08:21:29Z",
+   "start": "2026-12-11T08:27:03Z",
    "end": null,
    "harness_epoch": "e1",
    "activity": {
-    "steps": 11,
-    "edits": 3,
-    "reads": 3,
-    "shell": 2,
-    "judge_calls": 3,
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
     "judge_pass": 0,
-    "judge_fail": 3,
-    "nudges": 1,
-    "ctx_now": 48954
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.0232,
-   "last_event": "2026-12-11T08:24:48Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:27:03Z"
   },
   {
    "model": "claude-haiku-5-5",
@@ -106,135 +106,53 @@
     "nudges": 30,
     "ctx_now": 432356
    }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "FAIL",
+   "cost_usd": 0.0314,
+   "metered": true,
+   "wall_min": 5.1,
+   "start": "2026-12-11T08:21:29Z",
+   "end": "2026-12-11T08:26:37Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 59835,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 5,
+   "nudges": 5,
+   "load1_mean": 4.2,
+   "activity": {
+    "steps": 17,
+    "edits": 3,
+    "reads": 3,
+    "shell": 2,
+    "judge_calls": 5,
+    "judge_pass": 0,
+    "judge_fail": 5,
+    "nudges": 5,
+    "ctx_now": 59835
+   }
   }
  ],
  "feeds": [
   {
    "rung": null,
    "role": "first",
-   "model": "claude-haiku-5.5",
+   "model": "claude-opus-5-5",
    "events": [
     {
-     "t": 1796977289.7,
+     "t": 1796977623.5,
      "k": "start"
-    },
-    {
-     "t": 1796977294.8,
-     "k": "step",
-     "n": 1,
-     "ctx": 9407,
-     "usd": 0.0003,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796977331.9,
-     "k": "step",
-     "n": 2,
-     "ctx": 15151,
-     "usd": 0.0053,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796977333.4,
-     "k": "step",
-     "n": 3,
-     "ctx": 23763,
-     "usd": 0.0066,
-     "tools": {
-      "read": 3
-     }
-    },
-    {
-     "t": 1796977335.5,
-     "k": "step",
-     "n": 4,
-     "ctx": 26242,
-     "usd": 0.0073
-    },
-    {
-     "t": 1796977337.3,
-     "k": "step",
-     "n": 5,
-     "ctx": 26834,
-     "usd": 0.0078
-    },
-    {
-     "t": 1796977347.0,
-     "k": "judge",
-     "v": "FAIL",
-     "err": 1
-    },
-    {
-     "t": 1796977347.1,
-     "k": "step",
-     "n": 6,
-     "ctx": 27533,
-     "usd": 0.0083,
-     "tools": {
-      "edit": 1
-     }
-    },
-    {
-     "t": 1796977387.9,
-     "k": "step",
-     "n": 7,
-     "ctx": 28976,
-     "usd": 0.0129
-    },
-    {
-     "t": 1796977391.8,
-     "k": "nudge",
-     "n": 1
-    },
-    {
-     "t": 1796977434.9,
-     "k": "step",
-     "n": 8,
-     "ctx": 37239,
-     "usd": 0.0183
-    },
-    {
-     "t": 1796977459.6,
-     "k": "step",
-     "n": 9,
-     "ctx": 45493,
-     "usd": 0.0199,
-     "tools": {
-      "edit": 1
-     }
-    },
-    {
-     "t": 1796977459.6,
-     "k": "judge",
-     "v": "FAIL",
-     "err": 0
-    },
-    {
-     "t": 1796977469.7,
-     "k": "step",
-     "n": 10,
-     "ctx": 46011,
-     "usd": 0.0206,
-     "tools": {
-      "edit": 1
-     }
-    },
-    {
-     "t": 1796977469.7,
-     "k": "judge",
-     "v": "FAIL",
-     "err": 0
-    },
-    {
-     "t": 1796977488.4,
-     "k": "step",
-     "n": 11,
-     "ctx": 48954,
-     "usd": 0.0232
     }
    ]
   },
@@ -1319,6 +1237,214 @@
      "t": 1796977261.1,
      "k": "end",
      "o": "DQ-COST"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796977289.7,
+     "k": "start"
+    },
+    {
+     "t": 1796977294.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 9407,
+     "usd": 0.0003,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796977331.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 15151,
+     "usd": 0.0053,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796977333.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 23763,
+     "usd": 0.0066,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796977335.5,
+     "k": "step",
+     "n": 4,
+     "ctx": 26242,
+     "usd": 0.0074
+    },
+    {
+     "t": 1796977337.3,
+     "k": "step",
+     "n": 5,
+     "ctx": 26834,
+     "usd": 0.0078
+    },
+    {
+     "t": 1796977347.0,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796977347.1,
+     "k": "step",
+     "n": 6,
+     "ctx": 27533,
+     "usd": 0.0083,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977387.9,
+     "k": "step",
+     "n": 7,
+     "ctx": 28976,
+     "usd": 0.0129
+    },
+    {
+     "t": 1796977391.8,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796977434.9,
+     "k": "step",
+     "n": 8,
+     "ctx": 37239,
+     "usd": 0.0183
+    },
+    {
+     "t": 1796977459.6,
+     "k": "step",
+     "n": 9,
+     "ctx": 45493,
+     "usd": 0.02,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977459.6,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977469.7,
+     "k": "step",
+     "n": 10,
+     "ctx": 46011,
+     "usd": 0.0207,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977469.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977488.4,
+     "k": "step",
+     "n": 11,
+     "ctx": 48954,
+     "usd": 0.0232
+    },
+    {
+     "t": 1796977491.8,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796977511.0,
+     "k": "step",
+     "n": 12,
+     "ctx": 52496,
+     "usd": 0.0257
+    },
+    {
+     "t": 1796977513.8,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796977545.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977545.8,
+     "k": "step",
+     "n": 13,
+     "ctx": 55898,
+     "usd": 0.0275
+    },
+    {
+     "t": 1796977548.1,
+     "k": "step",
+     "n": 14,
+     "ctx": 57479,
+     "usd": 0.0284
+    },
+    {
+     "t": 1796977551.9,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796977560.7,
+     "k": "step",
+     "n": 15,
+     "ctx": 57899,
+     "usd": 0.0295
+    },
+    {
+     "t": 1796977563.9,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1796977592.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796977592.2,
+     "k": "step",
+     "n": 16,
+     "ctx": 59116,
+     "usd": 0.0306
+    },
+    {
+     "t": 1796977594.3,
+     "k": "step",
+     "n": 17,
+     "ctx": 59835,
+     "usd": 0.0314
+    },
+    {
+     "t": 1796977597.9,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
