@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:08:14Z",
+ "generated": "2026-12-11T19:13:39Z",
  "id": "aa103bcf9352",
  "url": "https://opengoat.com/pnp/lemmas/og-aa103bcf9352",
  "label": "L2 task #76",
@@ -10,7 +10,7 @@
  "goal": "∀ (a b c d : ℚ), a < b → c < d → ((∃ x y : ℚ, x < y ∧ (x < a ∧ a < y ∧ y < b) ∧ (x = c ∧ d < y)) ↔ ((c < a ∧ a < d ∧ d < b) ∨ (a = d) ∨ (d < a)))",
  "taken": "2026-12-11T15:51:38Z",
  "settled": "2026-12-11",
- "final": "SOLVED",
+ "final": "BAILED-OUT",
  "stage": {
   "at": 5,
   "verdict": "accepted"
@@ -21,7 +21,7 @@
    "setting": "high",
    "setting_pill": "effort: high",
    "route_name": "Anthropic API",
-   "role": "first"
+   "role": "bailout"
   }
  ],
  "attempts": [
@@ -34,7 +34,7 @@
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "outcome": "PASS",
    "cost_usd": 0.0422,
    "metered": true,
@@ -70,7 +70,7 @@
  "feeds": [
   {
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "model": "claude-sonnet-5-5",
    "events": [
     {

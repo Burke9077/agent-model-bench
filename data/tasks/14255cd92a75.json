@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:08:14Z",
+ "generated": "2026-12-11T19:13:39Z",
  "id": "14255cd92a75",
  "url": "https://opengoat.com/pnp/lemmas/og-14255cd92a75",
  "label": "L2 task #84",
@@ -10,7 +10,7 @@
  "goal": "∀ (a b c d L : ℤ), a < b → c < d → 0 < L → ((∃ u : ℤ, b = u ∧ (u + L) = c) ↔ ((b ≤ b) ∧ (b ≤ c - L) ∧ (c - L ≤ b) ∧ (c - L ≤ c - L)))",
  "taken": "2026-12-11T16:28:17Z",
  "settled": "2026-12-11",
- "final": "SOLVED",
+ "final": "BAILED-OUT",
  "stage": {
   "at": 5,
   "verdict": "accepted"
@@ -21,7 +21,7 @@
    "setting": "high",
    "setting_pill": "effort: high",
    "route_name": "Anthropic API",
-   "role": "first"
+   "role": "bailout"
   }
  ],
  "attempts": [
@@ -34,7 +34,7 @@
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "outcome": "PASS",
    "cost_usd": 0.0344,
    "metered": true,
@@ -70,7 +70,7 @@
  "feeds": [
   {
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "model": "claude-sonnet-5-5",
    "events": [
     {

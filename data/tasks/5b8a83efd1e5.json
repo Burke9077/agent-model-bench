@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:08:14Z",
+ "generated": "2026-12-11T19:13:39Z",
  "id": "5b8a83efd1e5",
  "url": "https://opengoat.com/pnp/lemmas/og-5b8a83efd1e5",
  "label": "L2 task #112",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ p : ℚ, (∑ S ∈ (Finset.univ : Finset (Fin 6)).powerset.filter (fun S => (0 ∈ S ∧ 2 ∈ S) ∨ (0 ∈ S ∧ 3 ∈ S) ∨ (0 ∈ S ∧ 5 ∈ S) ∨ (1 ∈ S ∧ 2 ∈ S) ∨ (1 ∈ S ∧ 4 ∈ S) ∨ (2 ∈ S ∧ 3 ∈ S)), p ^ S.card * (1-p) ^ (6-S.card)) = 6 * p ^ 2 * (1-p) ^ 4 + 17 * p ^ 3 * (1-p) ^ 3 + 15 * p ^ 4 * (1-p) ^ 2 + 6 * p ^ 5 * (1-p) ^ 1 + 1 * p ^ 6 * (1-p) ^ 0",
  "taken": "2026-12-11T18:45:12Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 7,
    "nudges": 0,
    "load1_mean": 2.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T19:01:52Z"
+   },
    "activity": {
     "steps": 25,
     "edits": 8,

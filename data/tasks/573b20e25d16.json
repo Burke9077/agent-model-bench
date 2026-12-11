@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T19:08:14Z",
+ "generated": "2026-12-11T19:13:39Z",
  "id": "573b20e25d16",
  "url": "https://opengoat.com/pnp/lemmas/og-573b20e25d16",
  "label": "L2 task #93",
@@ -10,7 +10,7 @@
  "goal": "∀ (a b c d k : ℤ), a < b → c < d → 0 < k → ((∃ x : ℤ, x < a ∧ b < (x + k) ∧ c = x ∧ d < (x + k)) ↔ (max (max ((b - k) + 1) c) ((d - k) + 1)) ≤ (min (a - 1) c))",
  "taken": "2026-12-11T16:58:16Z",
  "settled": "2026-12-11",
- "final": "SOLVED",
+ "final": "BAILED-OUT",
  "stage": {
   "at": 5,
   "verdict": "accepted"
@@ -21,7 +21,7 @@
    "setting": "high",
    "setting_pill": "effort: high",
    "route_name": "Anthropic API",
-   "role": "first"
+   "role": "bailout"
   }
  ],
  "attempts": [
@@ -34,7 +34,7 @@
    "setting_pill": "effort: high",
    "setting_tip": "effort",
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "outcome": "PASS",
    "cost_usd": 0.038,
    "metered": true,
@@ -70,7 +70,7 @@
  "feeds": [
   {
    "rung": 3,
-   "role": "first",
+   "role": "bailout",
    "model": "claude-sonnet-5-5",
    "events": [
     {
