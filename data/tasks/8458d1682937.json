@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:39:26Z",
+ "generated": "2026-12-11T11:49:10Z",
  "id": "8458d1682937",
  "url": "https://opengoat.com/pnp/lemmas/og-8458d1682937",
  "label": "L2 task #35",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:31:27Z",
-  "note": null
+  "since": "2026-12-11T11:49:05Z",
+  "note": "waiting for a model slot"
  },
  "plan": [
   {
@@ -86,27 +86,32 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0015,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 17.6,
    "start": "2026-12-11T11:31:27Z",
-   "end": null,
+   "end": "2026-12-11T11:49:02Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 156964,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 3,
+   "nudges": 1,
+   "load1_mean": 2.1,
    "why": "stronger",
    "activity": {
-    "steps": 8,
-    "edits": 2,
+    "steps": 11,
+    "edits": 3,
     "reads": 0,
     "shell": 4,
-    "judge_calls": 2,
+    "judge_calls": 3,
     "judge_pass": 0,
-    "judge_fail": 2,
-    "nudges": 0,
-    "ctx_now": 42561
-   },
-   "cost_so_far": 0.2457,
-   "last_event": "2026-12-11T11:33:59Z"
+    "judge_fail": 3,
+    "nudges": 1,
+    "ctx_now": 156964
+   }
   }
  ],
  "feeds": [
@@ -904,6 +909,45 @@
      "tools": {
       "shell": 1
      }
+    },
+    {
+     "t": 1796989408.9,
+     "k": "step",
+     "n": 9,
+     "ctx": 51340,
+     "usd": 0.9272
+    },
+    {
+     "t": 1796989412.1,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796989735.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796989735.3,
+     "k": "step",
+     "n": 10,
+     "ctx": 116975,
+     "usd": 1.6047,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796989741.4,
+     "k": "step",
+     "n": 11,
+     "ctx": 156964,
+     "usd": 2.0015
+    },
+    {
+     "t": 1796989742.4,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }

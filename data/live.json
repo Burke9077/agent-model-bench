@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T11:39:26Z",
+ "generated": "2026-12-11T11:49:10Z",
  "empty": false,
  "counters": {
   "finished": 31,
@@ -1116,18 +1116,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 56,
-      "edits": 24,
+      "steps": 70,
+      "edits": 32,
       "reads": 7,
       "shell": 6,
-      "judge_calls": 23,
+      "judge_calls": 28,
       "judge_pass": 0,
-      "judge_fail": 23,
+      "judge_fail": 28,
       "nudges": 0,
-      "ctx_now": 157022
+      "ctx_now": 184232
      },
-     "cost_so_far": 0.3068,
-     "last_event": "2026-12-11T11:39:07Z"
+     "cost_so_far": 0.4152,
+     "last_event": "2026-12-11T11:49:09Z"
     }
    ],
    "total_cost": 0,
@@ -1630,34 +1630,39 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-COST",
+     "cost_usd": 2.0015,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 17.6,
      "start": "2026-12-11T11:31:27Z",
-     "end": null,
+     "end": "2026-12-11T11:49:02Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 156964,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 3,
+     "nudges": 1,
+     "load1_mean": 2.1,
      "why": "stronger",
      "activity": {
-      "steps": 8,
-      "edits": 2,
+      "steps": 11,
+      "edits": 3,
       "reads": 0,
       "shell": 4,
-      "judge_calls": 2,
+      "judge_calls": 3,
       "judge_pass": 0,
-      "judge_fail": 2,
-      "nudges": 0,
-      "ctx_now": 42561
-     },
-     "cost_so_far": 0.2457,
-     "last_event": "2026-12-11T11:33:59Z"
+      "judge_fail": 3,
+      "nudges": 1,
+      "ctx_now": 156964
+     }
     }
    ],
-   "total_cost": 0.0535,
-   "total_min": 18.0,
+   "total_cost": 2.055,
+   "total_min": 35.6,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 2.0015,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
@@ -1665,8 +1670,8 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T11:31:27Z",
-    "note": null
+    "since": "2026-12-11T11:49:05Z",
+    "note": "waiting for a model slot"
    },
    "plan": [
     {
@@ -1891,18 +1896,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 6,
+      "steps": 11,
       "edits": 0,
       "reads": 7,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 82819
+      "judge_fail": 1,
+      "nudges": 3,
+      "ctx_now": 242573
      },
-     "cost_so_far": 0.0707,
-     "last_event": "2026-12-11T11:38:22Z"
+     "cost_so_far": 0.5562,
+     "last_event": "2026-12-11T11:48:07Z"
     }
    ],
    "total_cost": 1.061,
@@ -2249,18 +2254,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 0,
-      "edits": 0,
-      "reads": 0,
+      "steps": 7,
+      "edits": 4,
+      "reads": 8,
       "shell": 0,
-      "judge_calls": 0,
+      "judge_calls": 4,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 4,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 111490
      },
-     "cost_so_far": 0.0,
-     "last_event": "2026-12-11T11:39:24Z"
+     "cost_so_far": 0.7992,
+     "last_event": "2026-12-11T11:48:03Z"
     }
    ],
    "total_cost": 1.2466,
@@ -2408,18 +2413,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 3,
-      "edits": 1,
-      "reads": 6,
+      "steps": 20,
+      "edits": 19,
+      "reads": 7,
       "shell": 0,
-      "judge_calls": 1,
+      "judge_calls": 11,
       "judge_pass": 0,
-      "judge_fail": 1,
+      "judge_fail": 11,
       "nudges": 0,
-      "ctx_now": 31088
+      "ctx_now": 188617
      },
-     "cost_so_far": 0.4297,
-     "last_event": "2026-12-11T11:38:59Z"
+     "cost_so_far": 1.574,
+     "last_event": "2026-12-11T11:48:49Z"
     }
    ],
    "total_cost": 1.7551,
