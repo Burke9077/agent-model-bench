@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T10:05:12Z",
+ "generated": "2026-12-11T10:06:44Z",
  "empty": false,
  "counters": {
   "finished": 25,
@@ -13,11 +13,7 @@
   "backstop": 3,
   "handed_back": 7
  },
- "paused": {
-  "first_tries": {
-   "since": "2026-12-11T09:57:10Z"
-  }
- },
+ "paused": {},
  "levels": [
   {
    "level": 1,
@@ -1341,18 +1337,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 47,
-      "edits": 19,
+      "steps": 54,
+      "edits": 22,
       "reads": 4,
-      "shell": 8,
-      "judge_calls": 19,
+      "shell": 9,
+      "judge_calls": 22,
       "judge_pass": 0,
-      "judge_fail": 19,
+      "judge_fail": 22,
       "nudges": 0,
-      "ctx_now": 56194
+      "ctx_now": 61060
      },
-     "cost_so_far": 0.0522,
-     "last_event": "2026-12-11T10:04:57Z"
+     "cost_so_far": 0.0616,
+     "last_event": "2026-12-11T10:06:24Z"
     }
    ],
    "total_cost": 0,
@@ -1547,42 +1543,79 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "FAIL",
+     "cost_usd": 0.7379,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 8.3,
      "start": "2026-12-11T09:57:52Z",
-     "end": null,
+     "end": "2026-12-11T10:06:12Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 71165,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 6,
+     "load1_mean": 4.3,
      "why": "stronger",
      "activity": {
-      "steps": 13,
+      "steps": 16,
       "edits": 0,
       "reads": 2,
       "shell": 7,
       "judge_calls": 1,
       "judge_pass": 0,
       "judge_fail": 1,
-      "nudges": 3,
-      "ctx_now": 65307
+      "nudges": 6,
+      "ctx_now": 71165
+     }
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T10:06:39Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
      },
-     "cost_so_far": 0.6475,
-     "last_event": "2026-12-11T10:05:04Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T10:06:39Z"
     }
    ],
-   "total_cost": 0.1458,
-   "total_min": 6.9,
+   "total_cost": 0.8837,
+   "total_min": 15.2,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
-   "bailout": false,
+   "rescue_cost": 0.7379,
+   "bailout": true,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T09:57:52Z",
+    "since": "2026-12-11T10:06:39Z",
     "note": null
    },
    "plan": [
@@ -1641,18 +1674,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 91,
-      "edits": 32,
+      "steps": 96,
+      "edits": 34,
       "reads": 2,
       "shell": 25,
-      "judge_calls": 35,
+      "judge_calls": 38,
       "judge_pass": 0,
-      "judge_fail": 35,
+      "judge_fail": 38,
       "nudges": 0,
-      "ctx_now": 212070
+      "ctx_now": 219252
      },
-     "cost_so_far": 0.4836,
-     "last_event": "2026-12-11T10:04:58Z"
+     "cost_so_far": 0.5227,
+     "last_event": "2026-12-11T10:06:27Z"
     }
    ],
    "total_cost": 0,
@@ -2126,18 +2159,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 87,
-      "edits": 41,
+      "steps": 95,
+      "edits": 45,
       "reads": 6,
       "shell": 2,
-      "judge_calls": 38,
+      "judge_calls": 42,
       "judge_pass": 0,
-      "judge_fail": 38,
+      "judge_fail": 42,
       "nudges": 0,
-      "ctx_now": 62806
+      "ctx_now": 67597
      },
-     "cost_so_far": 0.5646,
-     "last_event": "2026-12-11T10:04:52Z"
+     "cost_so_far": 0.6066,
+     "last_event": "2026-12-11T10:06:39Z"
     }
    ],
    "total_cost": 0,
