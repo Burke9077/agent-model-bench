@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T13:53:52Z",
+ "id": "16f5e3886339",
+ "url": "https://opengoat.com/pnp/lemmas/og-16f5e3886339",
+ "label": "L2 task #63",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (k : ℕ) (L₁ L₂ : Language Bool), PEqualNP.Library.PolyTimeReducible L₁ L₂ → L₂ ∈ PEqualNP.Library.SigmaLevel k → L₁ ∈ PEqualNP.Library.SigmaLevel k",
+ "taken": "2026-12-11T13:51:59Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T13:52:03Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T13:52:03Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 3,
+    "edits": 0,
+    "reads": 6,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 10676
+   },
+   "cost_so_far": 0.0015,
+   "last_event": "2026-12-11T13:52:17Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1796997123.4,
+     "k": "start"
+    },
+    {
+     "t": 1796997130.7,
+     "k": "step",
+     "n": 1,
+     "ctx": 6578,
+     "usd": 0.0004,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1796997134.5,
+     "k": "step",
+     "n": 2,
+     "ctx": 7776,
+     "usd": 0.0008,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796997137.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 10676,
+     "usd": 0.0015,
+     "tools": {
+      "read": 1
+     }
+    }
+   ]
+  }
+ ]
+}

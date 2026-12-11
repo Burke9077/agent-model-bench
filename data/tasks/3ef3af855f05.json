@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:47:34Z",
+ "generated": "2026-12-11T13:53:52Z",
  "id": "3ef3af855f05",
  "url": "https://opengoat.com/pnp/lemmas/og-3ef3af855f05",
  "label": "L2 task #61",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let M := fun (x y : List ℕ) => ∃ a b c : List ℕ, x = a ++ b ++ c ∧ y = a ++ b.reverse ++ c; let D := fun (k : ℕ) (x y : List ℕ) => ∃ f : ℕ → List ℕ, f 0 = x ∧ f k = y ∧ ∀ i < k, M (f i) (f (i+1)); ∀ k j x y, D (k+j) x y → ∃ z, D k x z ∧ D j z y",
  "taken": "2026-12-11T13:45:48Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:45:52Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,13 +49,24 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0122,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.3,
    "start": "2026-12-11T13:45:52Z",
-   "end": null,
+   "end": "2026-12-11T13:47:10Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 15210,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 2,
+   "nudges": 0,
+   "load1_mean": 2.8,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:48:21Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,
@@ -67,9 +77,7 @@
     "judge_fail": 1,
     "nudges": 0,
     "ctx_now": 15210
-   },
-   "cost_so_far": 0.0122,
-   "last_event": "2026-12-11T13:47:07Z"
+   }
   }
  ],
  "feeds": [
@@ -124,7 +132,7 @@
      "k": "step",
      "n": 4,
      "ctx": 12053,
-     "usd": 0.0073
+     "usd": 0.0072
     },
     {
      "t": 1796996803.8,
@@ -146,7 +154,7 @@
      "k": "step",
      "n": 6,
      "ctx": 15096,
-     "usd": 0.0116
+     "usd": 0.0115
     },
     {
      "t": 1796996827.5,
@@ -154,6 +162,11 @@
      "n": 7,
      "ctx": 15210,
      "usd": 0.0122
+    },
+    {
+     "t": 1796996830.4,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
