@@ -79,9 +79,10 @@ L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthr
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,other,0.7512,True,5.9,,,,,,e1
 L2 task #95,4f055a9e29c1,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0039,True,0.8,0,9219,1000000,1,0,e1
 L2 task #93,573b20e25d16,2,2026-12-11,BAILED-OUT,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.038,True,0.6,0,11042,1000000,1,0,e1
-L2 task #98,58bb258b3ea3,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0157,True,3.4,0,26371,1000000,2,0,e1
+L2 task #98,58bb258b3ea3,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0157,True,3.4,0,26371,1000000,2,0,e1
 L2 task #51,59cd7ede1066,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0431,True,10.3,0,59482,1000000,2,0,e1
 L2 task #9,5d11c319bc30,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0159,True,2.0,0,50694,1000000,1,0,e1
+L2 task #108,5e75d0b1945d,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0084,True,0.7,0,21541,1000000,1,0,e1
 L2 task #91,64270d570b0e,2,2026-12-11,HANDED-BACK,2,rescue,qwen3.8-flash,Qwen Cloud,default,FAIL,0.3212,True,49.2,0,253596,1000000,26,8,e1
 L2 task #91,64270d570b0e,2,2026-12-11,HANDED-BACK,3,bailout,claude-sonnet-5-5,Anthropic API,high,FAIL,0.1159,True,1.8,0,18716,1000000,2,6,e1
 L2 task #91,64270d570b0e,2,2026-12-11,HANDED-BACK,5,backstop,backstop agent,Claude Code,default,FAIL,0.3945,True,3.3,,,,,,e1
@@ -121,6 +122,7 @@ L2 task #54,9b062a57cdcd,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,de
 L2 task #3,a33a20f71418,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0067,True,0.8,0,32552,1000000,2,0,e1
 L2 task #49,a4458528bf3e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0056,True,1.8,0,14070,1000000,1,0,e1
 L2 task #66,a658ef55e6aa,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0048,True,1.2,0,13442,1000000,1,0,e1
+L2 task #105,a8243bc1ebda,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0765,True,13.4,0,92340,1000000,6,0,e1
 L2 task #11,a92de48bb9a7,2,2026-12-11,BACKSTOP,1,first,claude-haiku-5-5,Anthropic API,high,DQ-COST,2.0333,True,36.4,0,432356,1000000,43,30,e1
 L2 task #11,a92de48bb9a7,2,2026-12-11,BACKSTOP,2,rescue,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0314,True,5.1,0,59835,1000000,5,5,e1
 L2 task #11,a92de48bb9a7,2,2026-12-11,BACKSTOP,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0388,True,12.0,0,95034,1000000,12,0,e1
