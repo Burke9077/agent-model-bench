@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:30:55Z",
+ "generated": "2026-12-11T18:31:43Z",
  "id": "27c2bf2c8862",
  "url": "https://opengoat.com/pnp/lemmas/og-27c2bf2c8862",
  "label": "L2 task #102",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ a b c d t : ZMod 2, (∃ u : ZMod 2, u + a * b = 0 ∧ t + u * c + d + a * b + a * c = 0) ↔ t = a * b * c + d + a * b + a * c",
  "taken": "2026-12-11T17:56:22Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "RESCUED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T18:00:26Z"
+   },
    "why": "learned",
    "activity": {
     "steps": 13,
