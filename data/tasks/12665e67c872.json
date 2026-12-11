@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:51:27Z",
+ "generated": "2026-12-11T07:52:26Z",
  "id": "12665e67c872",
  "url": "https://opengoat.com/pnp/lemmas/og-12665e67c872",
  "label": "L2 task #4",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (a b : Fin n → Bool), 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => a i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => b i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → a = b",
  "taken": "2026-12-11T06:58:45Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T07:48:59Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -44,7 +43,7 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "REJECTED",
+   "outcome": "PASS",
    "cost_usd": 0.0226,
    "metered": true,
    "wall_min": 2.5,
@@ -59,10 +58,9 @@
    "nudges": 0,
    "load1_mean": 6.7,
    "handin": {
-    "result": "rejected",
-    "at": null
+    "result": "accepted",
+    "at": "2026-12-11T07:01:17Z"
    },
-   "board": "rejected",
    "activity": {
     "steps": 5,
     "edits": 1,

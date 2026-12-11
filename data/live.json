@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:51:27Z",
+ "generated": "2026-12-11T07:52:26Z",
  "empty": false,
  "counters": {
-  "finished": 6,
-  "solved_first": 6,
+  "finished": 7,
+  "solved_first": 7,
   "bailouts": 0,
-  "running": 5,
+  "running": 4,
   "waiting": 2,
   "rescued": 0,
   "by_opus": 0,
@@ -153,7 +153,7 @@
   },
   {
    "level": 2,
-   "tasks": 6,
+   "tasks": 7,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -232,30 +232,30 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "n": 3,
-     "s": 3,
+     "n": 4,
+     "s": 4,
      "p": 1.0,
      "wilson": [
-      0.4385,
+      0.5101,
       1.0
      ],
-     "mean_cost": 0.0963,
-     "spend_per_solved": 0.0963,
-     "median_min_solved": 3.9,
-     "mean_min": 4.3,
-     "cost_to_finish": 0.0963,
+     "mean_cost": 0.0779,
+     "spend_per_solved": 0.0779,
+     "median_min_solved": 3.2,
+     "mean_min": 3.8,
+     "cost_to_finish": 0.0779,
      "ctf_ci": [
-      0.0021,
-      0.249
+      0.0111,
+      0.1924
      ],
      "time_to_finish": null,
      "ttf_ci": null,
-     "spent_as_run": 0.289,
-     "spent_now": 0.289,
+     "spent_as_run": 0.3116,
+     "spent_now": 0.3116,
      "compacted": {
       "k": 0,
-      "n": 3,
-      "median_peak_pct": 8
+      "n": 4,
+      "median_peak_pct": 7
      },
      "badge": "provisional",
      "rank": null
@@ -403,13 +403,99 @@
    "bands": {
     "source": "qualifier",
     "n": 17,
-    "live_finished": 6,
+    "live_finished": 7,
     "great_max": 0.1673,
     "fine_max": 0.4957
    }
   }
  ],
  "tasks": [
+  {
+   "id": "12665e67c872",
+   "url": "https://opengoat.com/pnp/lemmas/og-12665e67c872",
+   "label": "L2 task #4",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (a b : Fin n → Bool), 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => a i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => b i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → a = b",
+   "taken": "2026-12-11T06:58:45Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:52:20Z",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.0226,
+     "metered": true,
+     "wall_min": 2.5,
+     "start": "2026-12-11T06:58:49Z",
+     "end": "2026-12-11T07:01:17Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 57984,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 6.7,
+     "handin": {
+      "result": "accepted",
+      "at": "2026-12-11T07:01:17Z"
+     },
+     "activity": {
+      "steps": 5,
+      "edits": 1,
+      "reads": 4,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 57984
+     }
+    }
+   ],
+   "total_cost": 0.0226,
+   "total_min": 2.5,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
   {
    "id": "6bda75021798",
    "url": "https://opengoat.com/pnp/lemmas/og-6bda75021798",
@@ -420,6 +506,7 @@
    "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n → Plan n G → (∀ D : Finset (Fin n), D.card ≤ 2 → (G.induce {x : Fin n | x ∉ D}).Connected) → ∀ a b c : Fin n, (G.Adj a b ∧ G.Adj b c ∧ G.Adj c a ∧ (G.induce {x : Fin n | x ≠ a ∧ x ≠ b ∧ x ≠ c}).Connected) → ∀ x y : Fin n, ¬ (x = a ∨ x = b ∨ x = c) → ¬ (y = a ∨ y = b ∨ y = c) → x ≠ y → ¬ G.Adj x y → (G.Adj x a ∧ G.Adj y a) → (G.Adj x b ∧ G.Adj y b) → ¬ (G.Adj x c ∧ G.Adj y c) → (∃ U : Set (Fin n), y ∈ U ∧ a ∉ U ∧ b ∉ U ∧ c ∉ U ∧ x ∉ U ∧ ∀ z ∈ U, ∀ w, G.Adj z w → w ∈ U ∨ w = a ∨ w = b ∨ w = x) ∨ (∃ U : Set (Fin n), x ∈ U ∧ a ∉ U ∧ b ∉ U ∧ c ∉ U ∧ y ∉ U ∧ ∀ z ∈ U, ∀ w, G.Adj z w → w ∈ U ∨ w = a ∨ w = b ∨ w = y)",
    "taken": "2026-12-11T07:51:15Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -441,18 +528,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 2,
-      "edits": 0,
-      "reads": 5,
+      "steps": 8,
+      "edits": 2,
+      "reads": 8,
       "shell": 0,
-      "judge_calls": 0,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 2,
       "nudges": 0,
-      "ctx_now": 5943
+      "ctx_now": 26682
      },
-     "cost_so_far": 0.0091,
-     "last_event": "2026-12-11T07:51:28Z"
+     "cost_so_far": 0.0478,
+     "last_event": "2026-12-11T07:52:17Z"
     }
    ],
    "total_cost": 0,
@@ -497,6 +584,7 @@
    "goal": "∀ (a b c : ℚ × ℚ), let orient := fun (v w p : ℚ × ℚ) => (w.1-v.1)*(p.2-v.2)-(w.2-v.2)*(p.1-v.1); let q : ℚ × ℚ := ((a.1+b.1+c.1)/3,(a.2+b.2+c.2)/3); ∀ t : ℚ, let p : ℚ × ℚ := ((1-t)*q.1+t*a.1,(1-t)*q.2+t*a.2); orient a b p = (1-t)/3 * orient a b c",
    "taken": "2026-12-11T06:58:45Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:49:47Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -582,6 +670,7 @@
    "goal": "∀ (t l : Nat), 1 ≤ l → l < t → 2 ^ l < Nat.choose (t + l) l ∧ 2 ^ l ≤ Nat.choose (2 * l) l",
    "taken": "2026-12-11T07:45:12Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -664,6 +753,7 @@
    "goal": "∀ a b c d e f g h i : ℚ, a+b+c=1 → d+e+f=1 → g+h+i=1 → (e-b)*(i-c)-(f-c)*(h-b) = a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g)",
    "taken": "2026-12-11T07:37:11Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:44:58Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -749,6 +839,7 @@
    "goal": "∀ (T t : ℕ → ℕ), PEqualNP.Library.Constructible T → Monotone t → (∀ n : ℕ, n ≤ t n) → PEqualNP.Library.NLIN 1 ⊆ PEqualNP.Library.DTIMEO t → PEqualNP.Library.SigmaV 1 T ⊆ PEqualNP.Library.DTIMEO (fun n => t (2 * T n + 1))",
    "taken": "2026-12-11T07:43:12Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -826,6 +917,7 @@
    "goal": "∀ (n : ℕ) (E : Finset (Fin n × Fin n)) (s : Fin n → Bool), (∀ e ∈ E, ¬(s e.1 = true ∧ s e.2 = true)) → (∏ e ∈ E, (1 - (if s e.1 then (1 : ℤ) else 0) * (if s e.2 then 1 else 0))) = 1",
    "taken": "2026-12-11T07:14:42Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:43:08Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -911,6 +1003,7 @@
    "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let Shape := fun (L : List P) => (L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q)) ∧ (∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)); let Isol := fun (L : List P) => ∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q; let Gate := fun (L : List P) (q : P) => Shape L ∧ Isol L ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ O L (0,0) (q.1,q.2+2) ∧ ∀ r : P, r ∉ L → ¬ O L (0,0) r → r = q; let Cut := fun (L : List P) (q : P) => (L.flatMap (fun p => [(3*p.1,p.2),(3*p.1+1,p.2),(3*p.1+2,p.2)])).filter (fun p => decide (p ≠ (3*q.1+1,q.2+1))); let Cover := fun (k : ℕ) (L : List P) => ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2; ∀ k L q, Gate L q → Cover (k+1) (Cut L q) → Cover k L",
    "taken": "2026-12-11T07:02:41Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T07:23:53Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -996,6 +1089,7 @@
    "goal": "let cross2 : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → ℤ := fun a b c => (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1); let onSeg : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → Prop := fun a b p => cross2 a b p = 0 ∧ min a.1 b.1 ≤ p.1 ∧ p.1 ≤ max a.1 b.1 ∧ min a.2 b.2 ≤ p.2 ∧ p.2 ≤ max a.2 b.2; ∀ (n m : ℕ), let vPos : Fin n → ℤ × ℤ := fun i => ((i.val : ℤ), 0); let cPos : Fin m → ℤ × ℤ := fun j => let x : ℤ := ((2 * n + 1 + j.val : ℕ) : ℤ); (x, x * x); Function.Injective vPos ∧ Function.Injective cPos ∧ (∀ i j, vPos i ≠ cPos j) ∧ (∀ i : Fin n, (vPos i).2 = 0) ∧ (∀ j : Fin m, 0 < (cPos j).2) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ i' : Fin n, i' ≠ i → ¬ onSeg (vPos i) (cPos j) (vPos i')) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ j' : Fin m, j' ≠ j → ¬ onSeg (vPos i) (cPos j) (cPos j'))",
    "taken": "2026-12-11T07:21:59Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -1078,6 +1172,7 @@
    "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n m : ℕ) (G : SimpleGraph (Fin n)) (H : SimpleGraph (Fin m)) (a b : Fin n) (f : Fin n → Fin m), Plan n G → G.Adj a b → Function.Surjective f → (∀ x y, f x = f y ↔ (x = y ∨ ((x = a ∨ x = b) ∧ (y = a ∨ y = b)))) → (∀ x y, H.Adj x y ↔ (x ≠ y ∧ ∃ u v, f u = x ∧ f v = y ∧ G.Adj u v)) → (∃ x y, H.Adj x y) → (∃ c, G.Adj a c ∧ G.Adj b c) → (∃ y, G.Adj b y ∧ y ≠ a ∧ ¬G.Adj a y) → (∃ y, G.Adj a y ∧ y ≠ b ∧ ¬G.Adj b y) → 4 < m → (H.Connected) → (¬ (∃ x : Fin m, ¬ (H.induce {z : Fin m | z ≠ x}).Connected)) → (¬ (∃ x y : Fin m, x ≠ y ∧ ¬ (H.induce {z : Fin m | z ≠ x ∧ z ≠ y}).Connected)) → ∀ (w i j k : Fin m), (∀ x, H.Adj w x ↔ x = i ∨ x = j ∨ x = k) → H.Adj i j → H.Adj i k → H.Adj j k → f a ≠ w → ¬ H.Adj w (f  …",
    "taken": "2026-12-11T07:18:21Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -1099,18 +1194,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 0,
+      "steps": 4,
       "edits": 0,
-      "reads": 0,
-      "shell": 0,
+      "reads": 4,
+      "shell": 2,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 23601
      },
-     "cost_so_far": 0.0,
-     "last_event": "2026-12-11T07:51:22Z"
+     "cost_so_far": 0.184,
+     "last_event": "2026-12-11T07:51:52Z"
     },
     {
      "model": "claude-haiku-5-5",
@@ -1191,6 +1286,7 @@
    "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin (n+1))) [DecidableRel G.Adj] (v : Fin (n+1)), 6 ≤ n+1 → G.Connected → Plan (n+1) G → G.degree v ≤ 3 → ∀ a b : Fin n, G.Adj v (v.succAbove a) → G.Adj v (v.succAbove b) → ¬ (G.comap v.succAbove).Reachable a b → ¬ (G.degree (v.succAbove a) = 1 ∨ G.degree (v.succAbove b) = 1) → G.degree v = 3 → ¬ (∃ c : Fin n, c ≠ a ∧ c ≠ b ∧ G.Adj v (v.succAbove c) ∧ ((G.comap v.succAbove).Reachable a c ∨ (G.comap v.succAbove).Reachable b c)) → ∃ H : SimpleGraph (Fin (n+1)), G < H ∧ Plan (n+1) H",
    "taken": "2026-12-11T07:04:34Z",
    "settled": null,
+   "settled_at": null,
    "final": "OPEN",
    "final_text": "in progress",
    "attempts": [
@@ -1212,18 +1308,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 213,
+      "steps": 217,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 70,
+      "judge_calls": 71,
       "judge_pass": 0,
-      "judge_fail": 70,
-      "nudges": 138,
-      "ctx_now": 120186
+      "judge_fail": 71,
+      "nudges": 142,
+      "ctx_now": 121158
      },
-     "cost_so_far": 0.2497,
-     "last_event": "2026-12-11T07:51:26Z"
+     "cost_so_far": 0.2548,
+     "last_event": "2026-12-11T07:52:08Z"
     }
    ],
    "total_cost": 0,
@@ -1259,93 +1355,6 @@
    ]
   },
   {
-   "id": "12665e67c872",
-   "url": "https://opengoat.com/pnp/lemmas/og-12665e67c872",
-   "label": "L2 task #4",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (a b : Fin n → Bool), 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => a i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → 4 * (Finset.univ.filter (fun x : Fin n → Bool => f x ≠ ((Finset.univ.filter (fun i : Fin n => b i = true ∧ x i = true)).card % 2 == 1))).card < 2 ^ n → a = b",
-   "taken": "2026-12-11T06:58:45Z",
-   "settled": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "claude-haiku-5.5|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "REJECTED",
-     "cost_usd": 0.0226,
-     "metered": true,
-     "wall_min": 2.5,
-     "start": "2026-12-11T06:58:49Z",
-     "end": "2026-12-11T07:01:17Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 57984,
-     "context_limit": 1000000,
-     "compaction_trigger": 904000,
-     "judge_calls": 1,
-     "nudges": 0,
-     "load1_mean": 6.7,
-     "handin": {
-      "result": "rejected",
-      "at": null
-     },
-     "board": "rejected",
-     "activity": {
-      "steps": 5,
-      "edits": 1,
-      "reads": 4,
-      "shell": 2,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 57984
-     }
-    }
-   ],
-   "total_cost": 0.0226,
-   "total_min": 2.5,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [],
-   "stage": {
-    "at": 1,
-    "since": "2026-12-11T07:48:59Z",
-    "note": "the backstop agent took over"
-   },
-   "plan": [
-    {
-     "role": "first",
-     "model": "claude-haiku-5.5",
-     "setting": "high"
-    },
-    {
-     "role": "rescue",
-     "model": "claude-haiku-5-5",
-     "setting": "high"
-    },
-    {
-     "role": "bailout",
-     "model": "claude-opus-5-5",
-     "setting": "high"
-    }
-   ]
-  },
-  {
    "id": "b16d39ce9a18",
    "url": "https://opengoat.com/pnp/lemmas/og-b16d39ce9a18",
    "label": "L2 task #1",
@@ -1355,6 +1364,7 @@
    "goal": "∀ (k d : ℕ) (p : Finset (Fin k) → ℚ), (∀ S : Finset (Fin k), d < S.card → p S = 0) → (∃ S : Finset (Fin k), p S ≠ 0) → 2 ^ (k - d) ≤ ((Finset.univ : Finset (Fin k → Bool)).filter (fun x => (Finset.univ : Finset (Finset (Fin k))).sum (fun S => if ∀ i ∈ S, x i = true then p S else 0) ≠ 0)).card",
    "taken": "2026-12-11T05:35:50Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T06:53:44Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -1440,6 +1450,7 @@
    "goal": null,
    "taken": "2026-12-11T06:46:55Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T06:53:04Z",
    "final": "OUT-OF-SCOPE",
    "final_text": "handled by Opus, not scored",
    "attempts": [
@@ -1490,6 +1501,7 @@
    "goal": null,
    "taken": "2026-12-11T06:48:46Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T06:52:57Z",
    "final": "OUT-OF-SCOPE",
    "final_text": "handled by Opus, not scored",
    "attempts": [
@@ -1540,6 +1552,7 @@
    "goal": "∀ {α β αΓ βΓ : Type} (ea : α → List αΓ) (eb : β → List βΓ) (f : α → β) (T T' : ℕ → ℕ), PEqualNP.Library.ComputableInTime ea eb f T → (∀ l, T l ≤ T' l) → PEqualNP.Library.ComputableInTime ea eb f T'",
    "taken": "2026-12-11T05:39:35Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T06:35:42Z",
    "final": "SOLVED",
    "final_text": "solved on the first try",
    "attempts": [
@@ -1625,6 +1638,7 @@
    "goal": null,
    "taken": "2026-12-11T05:32:15Z",
    "settled": "2026-12-11",
+   "settled_at": "2026-12-11T05:34:59Z",
    "final": "OUT-OF-SCOPE",
    "final_text": "handled by Opus, not scored",
    "attempts": [
