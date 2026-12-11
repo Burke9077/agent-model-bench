@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:30:16Z",
+ "generated": "2026-12-11T13:34:57Z",
  "id": "ca7121335f0f",
  "url": "https://opengoat.com/pnp/lemmas/og-ca7121335f0f",
  "label": "L2 task #56",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:30:16Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -32,6 +32,109 @@
    "role": "rescue"
   }
  ],
- "attempts": [],
- "feeds": []
+ "attempts": [
+  {
+   "model": "gemini-4-hydrogen",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "medium",
+   "match": "gemini-4-hydrogen|medium|GitHub Copilot",
+   "setting_pill": "effort: medium",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0357,
+   "metered": true,
+   "wall_min": 0.7,
+   "start": "2026-12-11T13:30:19Z",
+   "end": "2026-12-11T13:30:59Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 8366,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 3.6,
+   "activity": {
+    "steps": 5,
+    "edits": 1,
+    "reads": 2,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 8366
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "gemini-4-hydrogen",
+   "events": [
+    {
+     "t": 1796995819.9,
+     "k": "start"
+    },
+    {
+     "t": 1796995825.2,
+     "k": "step",
+     "n": 1,
+     "ctx": 6106,
+     "usd": 0.0098,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1796995831.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 7164,
+     "usd": 0.0222,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796995853.6,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796995853.7,
+     "k": "step",
+     "n": 3,
+     "ctx": 8186,
+     "usd": 0.0271
+    },
+    {
+     "t": 1796995855.0,
+     "k": "step",
+     "n": 4,
+     "ctx": 8287,
+     "usd": 0.0312,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796995857.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 8366,
+     "usd": 0.0357
+    },
+    {
+     "t": 1796995859.9,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
 }
