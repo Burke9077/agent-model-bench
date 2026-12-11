@@ -74,13 +74,13 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 14:57 UTC:
+Limits as of 11 Dec 2026, 15:02 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
 | T1 | L1 | 27 (52) | 3.8 min, $0.078 | $2.14 (the $2.00 cap is lower) | 39 min | 125 min (spend up to $0.003) |
 | T2 | L1 | 18 (34) | 6.5 min, $0.175 | $2.22 (the $2.00 cap is lower) | 58 min | 172 min (spend up to $0.014) |
-| T3 | L2 | 15 (27) | 12.4 min, $0.231 | $2.37 (the $2.00 cap is lower) | 123 min | 387 min (spend up to $0.022) |
+| T3 | L2 | 15 (28) | 12.3 min, $0.231 | $2.25 (the $2.00 cap is lower) | 121 min | 381 min (spend up to $0.024) |
 | T4 | L3 | 4 (7) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the

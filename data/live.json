@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T14:57:48Z",
+ "generated": "2026-12-11T15:02:06Z",
  "empty": false,
  "counters": {
   "finished": 68,
@@ -788,37 +788,17 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.7795,
-     "n": 17,
+     "weight": 0.499,
+     "n": 18,
      "s": 17,
-     "cost_to_finish": 0.245,
+     "cost_to_finish": 0.4517,
      "ci": [
-      0.0479,
-      0.6355
+      0.1341,
+      0.9742
      ],
      "source": "live",
      "explore": false,
      "time_prior": 31.3
-    },
-    {
-     "model": "qwen4-35b-a3b",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "think-4k",
-     "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
-     "setting_pill": "thinking: 4k tokens",
-     "setting_tip": "think",
-     "weight": 0.068,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 1.0936,
-     "ci": [
-      0.2057,
-      2.6351
-     ],
-     "source": "prior",
-     "explore": true,
-     "time_prior": 71.8
     },
     {
      "model": "gemini-4-hydrogen",
@@ -828,17 +808,37 @@
      "match": "gemini-4-hydrogen|medium|GitHub Copilot",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.0658,
+     "weight": 0.1575,
      "n": 2,
      "s": 2,
      "cost_to_finish": 0.9352,
      "ci": [
-      0.2052,
-      2.0865
+      0.2024,
+      2.0939
      ],
      "source": "live",
      "explore": true,
      "time_prior": 4.1
+    },
+    {
+     "model": "qwen4-35b-a3b",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-4k",
+     "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
+     "setting_pill": "thinking: 4k tokens",
+     "setting_tip": "think",
+     "weight": 0.1365,
+     "n": 0,
+     "s": 0,
+     "cost_to_finish": 1.0936,
+     "ci": [
+      0.1957,
+      2.5105
+     ],
+     "source": "prior",
+     "explore": true,
+     "time_prior": 71.8
     },
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -848,13 +848,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.052,
+     "weight": 0.1288,
      "n": 7,
      "s": 6,
      "cost_to_finish": 0.8587,
      "ci": [
-      0.2572,
-      1.7279
+      0.2542,
+      1.7635
      ],
      "source": "live",
      "explore": true,
@@ -864,21 +864,21 @@
      "model": "gpt-6.1-terra",
      "route": "copilot",
      "route_name": "GitHub Copilot",
-     "setting": "xhigh",
-     "match": "gpt-6.1-terra|xhigh|GitHub Copilot",
-     "setting_pill": "effort: xhigh",
+     "setting": "medium",
+     "match": "gpt-6.1-terra|medium|GitHub Copilot",
+     "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.032,
+     "weight": 0.074,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 1.2481,
+     "cost_to_finish": 1.2465,
      "ci": [
-      0.2919,
-      2.5661
+      0.288,
+      2.5109
      ],
      "source": "prior",
      "explore": true,
-     "time_prior": 2.7
+     "time_prior": 3.4
     },
     {
      "model": "claude-haiku-5-5",
@@ -888,13 +888,13 @@
      "match": "claude-haiku-5-5|medium|Anthropic API",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.0027,
+     "weight": 0.0043,
      "n": 1,
      "s": 1,
      "cost_to_finish": 1.4759,
      "ci": [
-      0.6841,
-      2.3968
+      0.6771,
+      2.3976
      ],
      "source": "live",
      "explore": true,
@@ -1626,18 +1626,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 16,
-      "edits": 4,
+      "steps": 20,
+      "edits": 6,
       "reads": 9,
       "shell": 5,
-      "judge_calls": 3,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 3,
+      "judge_fail": 5,
       "nudges": 0,
-      "ctx_now": 81178
+      "ctx_now": 98991
      },
-     "cost_so_far": 0.0433,
-     "last_event": "2026-12-11T14:57:12Z"
+     "cost_so_far": 0.0601,
+     "last_event": "2026-12-11T15:01:21Z"
     }
    ],
    "total_cost": 0,
@@ -2626,18 +2626,18 @@
      "harness_epoch": "e1",
      "why": "learned",
      "activity": {
-      "steps": 2,
-      "edits": 0,
-      "reads": 8,
-      "shell": 1,
-      "judge_calls": 0,
+      "steps": 6,
+      "edits": 2,
+      "reads": 9,
+      "shell": 2,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 2,
       "nudges": 0,
-      "ctx_now": 12047
+      "ctx_now": 72149
      },
-     "cost_so_far": 0.0022,
-     "last_event": "2026-12-11T14:56:59Z"
+     "cost_so_far": 0.0373,
+     "last_event": "2026-12-11T15:01:11Z"
     }
    ],
    "total_cost": 0.4258,
