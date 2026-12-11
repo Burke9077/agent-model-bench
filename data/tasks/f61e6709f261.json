@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:34:05Z",
+ "generated": "2026-12-11T09:35:22Z",
  "id": "f61e6709f261",
  "url": "https://opengoat.com/pnp/lemmas/og-f61e6709f261",
  "label": "L2 task #19",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T09:10:01Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": "2026-12-11T09:35:18Z"
  },
  "plan": [
   {
@@ -158,28 +158,31 @@
    "setting_tip": null,
    "rung": 4,
    "role": "backstop",
-   "outcome": "RUNNING",
+   "outcome": "PASS",
    "cost_usd": 2.9857,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 25.3,
    "start": "2026-12-11T09:10:01Z",
-   "end": null,
+   "end": "2026-12-11T09:35:18Z",
    "harness_epoch": "e1",
+   "handin": {
+    "result": "handed-in",
+    "at": "2026-12-11T09:35:18Z"
+   },
    "passes": [
     {
      "n": 1,
      "start": "2026-12-11T09:10:21Z",
      "end": "2026-12-11T09:33:50Z",
      "cost_usd": 2.9857,
-     "judge": null
+     "judge": "PASS"
     }
    ],
    "activity": {
-    "judge_calls": 0,
-    "judge_pass": 0,
+    "judge_calls": 1,
+    "judge_pass": 1,
     "judge_fail": 0
-   },
-   "cost_so_far": 2.9857
+   }
   }
  ],
  "feeds": [
