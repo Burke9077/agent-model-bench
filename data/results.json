@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:49:02Z",
- "spend_usd": 9.38,
- "npass": 30,
- "nqueued": 80,
+ "generated": "2026-12-11T03:50:18Z",
+ "spend_usd": 9.4,
+ "npass": 31,
+ "nqueued": 79,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1327,6 +1327,61 @@
    "rows": [
     {
      "round": "replay",
+     "model": "mai-code-2",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "mai-code-2|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 1.6,
+       "cost_usd": 0.0201,
+       "compactions": 0,
+       "peak": 10860,
+       "context_limit": 1050000,
+       "trigger": 890000,
+       "nudges": 0,
+       "s": "1.6 min · $0.02",
+       "k": [
+        {
+         "text": "compacts at 890k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 11k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
+    },
+    {
+     "round": "replay",
      "model": "mai-code-2-flash",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -1432,34 +1487,6 @@
      ],
      "nudge_sum": null,
      "role": "setting"
-    },
-    {
-     "round": "replay",
-     "model": "mai-code-2",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "match": "mai-code-2|high|GitHub Copilot",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
-      }
-     ],
-     "nudge_sum": null
     }
    ]
   },
