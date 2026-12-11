@@ -79,8 +79,8 @@ Limits as of 11 Dec 2026, 13:24 UTC:
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
 | T1 | L1 | 27 (48) | 3.8 min, $0.080 | $2.19 (the $2.00 cap is lower) | 39 min | 124 min (spend up to $0.003) |
-| T2 | L1 | 18 (29) | 6.5 min, $0.218 | $2.87 (the $2.00 cap is lower) | 64 min | 200 min (spend up to $0.017) |
-| T3 | L2 | 14 (23) | 12.3 min, $0.224 | $2.39 (the $2.00 cap is lower) | 106 min | 313 min (spend up to $0.021) |
+| T2 | L1 | 18 (30) | 6.5 min, $0.173 | $2.28 (the $2.00 cap is lower) | 60 min | 183 min (spend up to $0.013) |
+| T3 | L2 | 14 (23) | 12.3 min, $0.224 | $2.39 (the $2.00 cap is lower) | 106 min | 311 min (spend up to $0.021) |
 | T4 | L3 | 4 (6) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
