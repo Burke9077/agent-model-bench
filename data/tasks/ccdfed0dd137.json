@@ -1,0 +1,180 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T13:22:04Z",
+ "id": "ccdfed0dd137",
+ "url": "https://opengoat.com/pnp/lemmas/og-ccdfed0dd137",
+ "label": "L2 task #53",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ a b c : Bool, (a = b ∧ a = c) → (∀ x y : Bool, (if a = x then 0 else 1 : Nat) + (if b = x then 0 else 1 : Nat) + (if b = y then 0 else 1 : Nat) + (if c = y then 0 else 1 : Nat) + (if x = y then 0 else 1 : Nat) + (if a = y then 0 else 1 : Nat) + (if c = x then 0 else 1 : Nat) + (if a = c then 0 else 1 : Nat) ≤ 6) ∧ (∃ x y : Bool, (if a = x then 0 else 1 : Nat) + (if b = x then 0 else 1 : Nat) + (if b = y then 0 else 1 : Nat) + (if c = y then 0 else 1 : Nat) + (if x = y then 0 else 1 : Nat) + (if a = y then 0 else 1 : Nat) + (if c = x then 0 else 1 : Nat) + (if a = c then 0 else 1 : Nat) = 6)",
+ "taken": "2026-12-11T13:19:54Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "gpt-6.1-terra",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gpt-6.1-terra|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0346,
+   "metered": true,
+   "wall_min": 0.9,
+   "start": "2026-12-11T13:19:59Z",
+   "end": "2026-12-11T13:20:53Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 22023,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 6.3,
+   "activity": {
+    "steps": 8,
+    "edits": 1,
+    "reads": 4,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 22023
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "gpt-6.1-terra",
+   "events": [
+    {
+     "t": 1796995199.8,
+     "k": "start"
+    },
+    {
+     "t": 1796995204.7,
+     "k": "step",
+     "n": 1,
+     "ctx": 5438,
+     "usd": 0.0062,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796995207.1,
+     "k": "step",
+     "n": 2,
+     "ctx": 5614,
+     "usd": 0.0071,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796995209.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 20873,
+     "usd": 0.0243,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796995219.5,
+     "k": "step",
+     "n": 4,
+     "ctx": 21049,
+     "usd": 0.0287,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796995222.1,
+     "k": "step",
+     "n": 5,
+     "ctx": 21509,
+     "usd": 0.0304,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796995246.1,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796995246.2,
+     "k": "step",
+     "n": 6,
+     "ctx": 21685,
+     "usd": 0.0319,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796995248.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 21849,
+     "usd": 0.0333,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796995250.0,
+     "k": "step",
+     "n": 8,
+     "ctx": 22023,
+     "usd": 0.0346
+    },
+    {
+     "t": 1796995253.8,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}

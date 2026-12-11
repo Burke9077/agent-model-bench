@@ -464,3 +464,8 @@ table.qual col.cm { width:300px; }
 table.qual td.cell { width:auto; max-width:none; }
 table.qual th.task { overflow-wrap:anywhere; }
 @media (max-width:1099px) { table.qual col.cm { width:200px; } }
+
+/* A28 rescue section */
+.lv2 .rq { margin-top:14px; } .lv2 .rq h3 { font-size:14px; margin:0 0 6px; } .lv2 .rq .tw { margin-bottom:10px; overflow-x:auto; }
+.lv2 .rqt .c-n { white-space:nowrap; font-variant-numeric:tabular-nums; width:110px; }
+@media (max-width: 720px) { .lv2 .rqt thead { display:table-header-group; } .lv2 .rqt, .lv2 .rqt tbody { display:table; } .lv2 .rqt tbody tr { display:table-row; } .lv2 .rqt td { display:table-cell; padding:6px 8px; } .lv2 .rqt td.c-t { display:table-cell; } }
