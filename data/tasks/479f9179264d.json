@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:54:56Z",
+ "generated": "2026-12-11T13:59:06Z",
  "id": "479f9179264d",
  "url": "https://opengoat.com/pnp/lemmas/og-479f9179264d",
  "label": "L2 task #62",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (P : Bool → Prop), (∃ b : Bool, P (b && true)) ↔ (∃ b : Bool, P b)",
  "taken": "2026-12-11T13:50:54Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:53:35Z"
+   },
    "activity": {
     "steps": 10,
     "edits": 1,
