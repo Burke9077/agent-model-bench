@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:29:23Z",
+ "generated": "2026-12-11T09:29:50Z",
  "empty": false,
  "counters": {
-  "finished": 19,
+  "finished": 20,
   "solved_first": 13,
-  "bailouts": 5,
-  "running": 5,
+  "bailouts": 6,
+  "running": 4,
   "waiting": 0,
   "rescued": 1,
   "by_opus": 0,
   "backstop": 1,
-  "handed_back": 4
+  "handed_back": 5
  },
  "paused": {},
  "levels": [
@@ -332,15 +332,15 @@
      "spend_per_solved": 0.1239,
      "median_min_solved": 1.2,
      "mean_min": 7.5,
-     "cost_to_finish": 0.9865,
+     "cost_to_finish": 1.0564,
      "ctf_ci": [
       0.0037,
-      2.9419
+      3.1514
      ],
-     "time_to_finish": 16.2,
+     "time_to_finish": 17.2,
      "ttf_ci": [
       0.7333,
-      46.1633
+      49.3633
      ],
      "ttf_prior": false,
      "spent_as_run": 0.2479,
@@ -372,15 +372,15 @@
      "spend_per_solved": 0.1253,
      "median_min_solved": 3.2,
      "mean_min": 4.1,
-     "cost_to_finish": 0.9874,
+     "cost_to_finish": 1.0573,
      "ctf_ci": [
       0.1934,
-      1.8577
+      1.9974
      ],
-     "time_to_finish": 12.7,
+     "time_to_finish": 13.8,
      "ttf_ci": [
-      5.319,
-      20.9279
+      5.6376,
+      23.0612
      ],
      "ttf_prior": false,
      "spent_as_run": 0.7518,
@@ -412,15 +412,15 @@
      "spend_per_solved": 0.7182,
      "median_min_solved": 0.9,
      "mean_min": 13.4,
-     "cost_to_finish": 1.5726,
+     "cost_to_finish": 1.6623,
      "ctf_ci": [
-      0.3961,
-      3.0331
+      0.426,
+      3.2084
      ],
-     "time_to_finish": 24.5,
+     "time_to_finish": 25.8,
      "ttf_ci": [
-      4.9193,
-      45.7248
+      5.3764,
+      48.0219
      ],
      "ttf_prior": false,
      "spent_as_run": 2.8728,
@@ -452,15 +452,15 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 2.4,
-     "cost_to_finish": 2.7246,
+     "cost_to_finish": 2.9341,
      "ctf_ci": [
-      2.7227,
-      2.7265
+      2.9322,
+      2.936
      ],
-     "time_to_finish": 28.3,
+     "time_to_finish": 31.5,
      "ttf_ci": [
-      28.2683,
-      28.335
+      31.4683,
+      31.535
      ],
      "ttf_prior": false,
      "spent_as_run": 0.0258,
@@ -492,9 +492,9 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 16.0,
-     "cost_to_finish": 3.1971,
+     "cost_to_finish": 3.4066,
      "ctf_ci": null,
-     "time_to_finish": 41.9,
+     "time_to_finish": 45.1,
      "ttf_ci": null,
      "ttf_prior": false,
      "spent_as_run": 0.4854,
@@ -509,13 +509,13 @@
     }
    ],
    "B": {
-    "usd": 2.7117,
-    "n": 6,
+    "usd": 2.9212,
+    "n": 7,
     "source": "measured"
    },
    "W": {
-    "min": 25.9,
-    "n": 6,
+    "min": 29.1,
+    "n": 7,
     "source": "measured"
    },
    "policy": {
@@ -776,11 +776,11 @@
    ],
    "method": "thompson",
    "bands": {
-    "source": "qualifier",
-    "n": 21,
-    "live_finished": 19,
-    "great_max": 0.1428,
-    "fine_max": 0.4078
+    "source": "live",
+    "n": 20,
+    "live_finished": 20,
+    "great_max": 0.0146,
+    "fine_max": 0.3233
    }
   },
   {
@@ -906,6 +906,206 @@
  ],
  "tasks": [
   {
+   "id": "d4310f7e46a3",
+   "url": "https://opengoat.com/pnp/lemmas/og-d4310f7e46a3",
+   "label": "L2 task #22",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (v : ℕ) (edge : Fin v → Fin v → Prop), 4 ≤ v → (∀ i j, edge i j → (i : ℕ) < (j : ℕ)) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (edge a b ∨ edge b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, edge a b ∨ edge b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → (∀ (F : Fin v → Fin v → Prop), (∀ i j, F i j → (i : ℕ) < (j : ℕ)) → (∀ i j, edge i j → F i j) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (F a b ∨ F b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, F a b ∨ F b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → ∀ i j, F i j → edge i j) → ∀ (X : Finset (Fin v)), X.card = 2 → ∀ a b : Fin v, a ∉ X → b ∉ X → a ≠ b → ¬ Relation.ReflTransGen (fun x y : Fin v => (edge x y ∨ edge y x) ∧ x ∉ X ∧ y ∉ X) a b → ¬ (∃ u w : Fin v, ¬ Relation.ReflTransGen (fun p q : Fin v => edge p q ∨ edge q p) u w) → ¬ (∃ z ∈ X, ∃ u w : Fin v, u ≠ z ∧ w ≠ z ∧ ¬ Relation.ReflTransGen (fun p q : Fin v => (edge p q ∨ edge q p) ∧ p ≠ z ∧ q ≠ z) u w) → (∃ p ∈ X, ∃ q ∈ X, edge p q) → ∀ z ∈ X, (∀ w ∈ X, z ≤ w) → let F := fun i j : Fin v => …",
+   "taken": "2026-12-11T08:37:27Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T09:29:46Z",
+   "final": "HANDED-BACK",
+   "final_text": "handed back to the board",
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "FAIL",
+     "cost_usd": 0.0247,
+     "metered": true,
+     "wall_min": 3.2,
+     "start": "2026-12-11T08:37:31Z",
+     "end": "2026-12-11T08:40:41Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 50637,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 1,
+     "nudges": 4,
+     "load1_mean": 6.0,
+     "activity": {
+      "steps": 11,
+      "edits": 0,
+      "reads": 3,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 0,
+      "judge_fail": 1,
+      "nudges": 4,
+      "ctx_now": 50637
+     }
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "FAIL",
+     "cost_usd": 2.1905,
+     "metered": true,
+     "wall_min": 25.7,
+     "start": "2026-12-11T08:40:47Z",
+     "end": "2026-12-11T09:06:30Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 35982,
+     "context_limit": 1048576,
+     "compaction_trigger": 951040,
+     "judge_calls": 0,
+     "nudges": 3,
+     "load1_mean": 5.0,
+     "why": "stronger",
+     "activity": {
+      "steps": 8,
+      "edits": 0,
+      "reads": 7,
+      "shell": 2,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 3,
+      "ctx_now": 35982
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "FAIL",
+     "cost_usd": 1.399,
+     "metered": true,
+     "wall_min": 16.0,
+     "start": "2026-12-11T09:06:36Z",
+     "end": "2026-12-11T09:22:34Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 84574,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 0,
+     "nudges": 3,
+     "load1_mean": 3.7,
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 7,
+      "edits": 0,
+      "reads": 0,
+      "shell": 2,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 3,
+      "ctx_now": 84574
+     }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "FAIL",
+     "cost_usd": 0.5887,
+     "metered": true,
+     "wall_min": 6.7,
+     "start": "2026-12-11T09:22:38Z",
+     "end": "2026-12-11T09:29:18Z",
+     "harness_epoch": "e1",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T09:22:40Z",
+       "end": "2026-12-11T09:29:18Z",
+       "cost_usd": 0.5887,
+       "judge": null
+      }
+     ],
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     }
+    }
+   ],
+   "total_cost": 4.2029,
+   "total_min": 51.6,
+   "after_first": true,
+   "rescue": true,
+   "rescue_cost": 2.1905,
+   "bailout": true,
+   "bailout_cost": 1.399,
+   "backstop": true,
+   "feedback": [
+    "missing_lemma",
+    "statement",
+    "tooling"
+   ],
+   "skipped": [],
+   "handback": "missing lemma",
+   "stage": {
+    "at": 5,
+    "verdict": "handed back"
+   },
+   "plan": [
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "first"
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "0c0d1b615e71",
    "url": "https://opengoat.com/pnp/lemmas/og-0c0d1b615e71",
    "label": "L2 task #24",
@@ -937,18 +1137,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 20,
-      "edits": 25,
+      "steps": 21,
+      "edits": 26,
       "reads": 9,
       "shell": 0,
-      "judge_calls": 13,
+      "judge_calls": 14,
       "judge_pass": 0,
-      "judge_fail": 13,
+      "judge_fail": 14,
       "nudges": 0,
-      "ctx_now": 137900
+      "ctx_now": 161471
      },
-     "cost_so_far": 1.2948,
-     "last_event": "2026-12-11T09:28:34Z"
+     "cost_so_far": 1.4013,
+     "last_event": "2026-12-11T09:29:42Z"
     }
    ],
    "total_cost": 0,
@@ -1753,206 +1953,6 @@
     },
     {
      "model": "claude-opus-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
-   "id": "d4310f7e46a3",
-   "url": "https://opengoat.com/pnp/lemmas/og-d4310f7e46a3",
-   "label": "L2 task #22",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (v : ℕ) (edge : Fin v → Fin v → Prop), 4 ≤ v → (∀ i j, edge i j → (i : ℕ) < (j : ℕ)) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (edge a b ∨ edge b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, edge a b ∨ edge b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → (∀ (F : Fin v → Fin v → Prop), (∀ i j, F i j → (i : ℕ) < (j : ℕ)) → (∀ i j, edge i j → F i j) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (F a b ∨ F b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, F a b ∨ F b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → ∀ i j, F i j → edge i j) → ∀ (X : Finset (Fin v)), X.card = 2 → ∀ a b : Fin v, a ∉ X → b ∉ X → a ≠ b → ¬ Relation.ReflTransGen (fun x y : Fin v => (edge x y ∨ edge y x) ∧ x ∉ X ∧ y ∉ X) a b → ¬ (∃ u w : Fin v, ¬ Relation.ReflTransGen (fun p q : Fin v => edge p q ∨ edge q p) u w) → ¬ (∃ z ∈ X, ∃ u w : Fin v, u ≠ z ∧ w ≠ z ∧ ¬ Relation.ReflTransGen (fun p q : Fin v => (edge p q ∨ edge q p) ∧ p ≠ z ∧ q ≠ z) u w) → (∃ p ∈ X, ∃ q ∈ X, edge p q) → ∀ z ∈ X, (∀ w ∈ X, z ≤ w) → let F := fun i j : Fin v => …",
-   "taken": "2026-12-11T08:37:27Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "claude-haiku-5.5|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "FAIL",
-     "cost_usd": 0.0247,
-     "metered": true,
-     "wall_min": 3.2,
-     "start": "2026-12-11T08:37:31Z",
-     "end": "2026-12-11T08:40:41Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 50637,
-     "context_limit": 1000000,
-     "compaction_trigger": 904000,
-     "judge_calls": 1,
-     "nudges": 4,
-     "load1_mean": 6.0,
-     "activity": {
-      "steps": 11,
-      "edits": 0,
-      "reads": 3,
-      "shell": 2,
-      "judge_calls": 1,
-      "judge_pass": 0,
-      "judge_fail": 1,
-      "nudges": 4,
-      "ctx_now": 50637
-     }
-    },
-    {
-     "model": "gemini-4-hydrogen",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "gemini-4-hydrogen|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "outcome": "FAIL",
-     "cost_usd": 2.1905,
-     "metered": true,
-     "wall_min": 25.7,
-     "start": "2026-12-11T08:40:47Z",
-     "end": "2026-12-11T09:06:30Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 35982,
-     "context_limit": 1048576,
-     "compaction_trigger": 951040,
-     "judge_calls": 0,
-     "nudges": 3,
-     "load1_mean": 5.0,
-     "why": "stronger",
-     "activity": {
-      "steps": 8,
-      "edits": 0,
-      "reads": 7,
-      "shell": 2,
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 3,
-      "ctx_now": 35982
-     }
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 3,
-     "role": "bailout",
-     "outcome": "FAIL",
-     "cost_usd": 1.399,
-     "metered": true,
-     "wall_min": 16.0,
-     "start": "2026-12-11T09:06:36Z",
-     "end": "2026-12-11T09:22:34Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 84574,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 0,
-     "nudges": 3,
-     "load1_mean": 3.7,
-     "why": "strongest-in-cap",
-     "activity": {
-      "steps": 7,
-      "edits": 0,
-      "reads": 0,
-      "shell": 2,
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 3,
-      "ctx_now": 84574
-     }
-    },
-    {
-     "model": "backstop agent",
-     "route": "claude-code",
-     "route_name": "Claude Code",
-     "setting": "default",
-     "match": null,
-     "setting_pill": null,
-     "setting_tip": null,
-     "rung": 4,
-     "role": "backstop",
-     "outcome": "FAIL",
-     "cost_usd": 0.5887,
-     "metered": true,
-     "wall_min": 6.7,
-     "start": "2026-12-11T09:22:38Z",
-     "end": "2026-12-11T09:29:18Z",
-     "harness_epoch": "e1",
-     "passes": [
-      {
-       "n": 1,
-       "start": "2026-12-11T09:22:40Z",
-       "end": "2026-12-11T09:29:18Z",
-       "cost_usd": 0.5887,
-       "judge": null
-      }
-     ],
-     "activity": {
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0
-     }
-    }
-   ],
-   "total_cost": 4.2029,
-   "total_min": 51.6,
-   "after_first": true,
-   "rescue": true,
-   "rescue_cost": 2.1905,
-   "bailout": true,
-   "bailout_cost": 1.399,
-   "backstop": true,
-   "feedback": [
-    "missing_lemma",
-    "statement",
-    "tooling"
-   ],
-   "skipped": [],
-   "stage": {
-    "at": 1,
-    "since": "2026-12-11T09:22:38Z",
-    "note": "the backstop agent took over"
-   },
-   "plan": [
-    {
-     "model": "claude-haiku-5.5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "GitHub Copilot",
-     "role": "first"
-    },
-    {
-     "model": "gemini-4-hydrogen",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "GitHub Copilot",
-     "role": "rescue"
-    },
-    {
-     "model": "claude-sonnet-5-5",
      "setting": "high",
      "setting_pill": "effort: high",
      "route_name": "Anthropic API",
