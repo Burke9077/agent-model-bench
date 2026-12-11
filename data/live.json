@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:40:49Z",
+ "generated": "2026-12-11T08:41:15Z",
  "empty": false,
  "counters": {
   "finished": 16,
@@ -888,18 +888,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 0,
+      "steps": 4,
       "edits": 0,
-      "reads": 0,
-      "shell": 0,
+      "reads": 7,
+      "shell": 2,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 34510
      },
-     "cost_so_far": 0.0,
-     "last_event": "2026-12-11T08:40:47Z"
+     "cost_so_far": 0.0633,
+     "last_event": "2026-12-11T08:41:03Z"
     }
    ],
    "total_cost": 0.0247,
@@ -1741,13 +1741,20 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-TIME",
+     "cost_usd": 0.1322,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 20.3,
      "start": "2026-12-11T08:20:52Z",
-     "end": null,
+     "end": "2026-12-11T08:41:07Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 99521,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 8,
+     "nudges": 0,
+     "load1_mean": 4.1,
      "activity": {
       "steps": 17,
       "edits": 0,
@@ -1758,24 +1765,53 @@
       "judge_fail": 8,
       "nudges": 0,
       "ctx_now": 99521
+     }
+    },
+    {
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-opus-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T08:41:12Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
      },
-     "cost_so_far": 0.1322,
-     "last_event": "2026-12-11T08:39:05Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T08:41:12Z"
     }
    ],
-   "total_cost": 0.0286,
-   "total_min": 3.6,
+   "total_cost": 0.1608,
+   "total_min": 23.9,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
-   "bailout": false,
+   "rescue_cost": 0.1322,
+   "bailout": true,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:20:52Z",
+    "since": "2026-12-11T08:41:12Z",
     "note": null
    },
    "plan": [

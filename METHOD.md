@@ -73,7 +73,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:40 UTC:
+Limits as of 11 Dec 2026, 08:41 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -294,7 +294,9 @@ live attempt never gives the task up: the task moves to the next step of the lad
 
 - **Going in circles.** An attempt ends after 4 judge calls in a row with no new proof-file content and no new judge
   result, or after 4 nudges in a row with no new content and no new judge result. Checking an unchanged file again is
-  not progress; a reply that is still arriving from the model is never counted against it. The final file is then
+  not progress; a reply that is still arriving from the model is never counted against it (for attempts started from
+  about 09:00 UTC on 11 Dec 2026; before then a fault kept the harness from seeing those bytes, so a reply still
+  arriving after 30 minutes without a file change or judge call could end the attempt as a stall). The final file is then
   judged as usual, so the outcome is PASS or FAIL, with the reason "stalled". On every earlier run that reached a pass,
   the most it ever did before passing was 1 repeated check and 1 nudge without progress.
 - **Cost and time, per model.** Each attempt gets limits from earlier passes at the same level (Qualifier and Live):
