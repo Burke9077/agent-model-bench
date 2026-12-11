@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:49:28Z",
+ "generated": "2026-12-11T11:50:05Z",
  "id": "3058c8e4a927",
  "url": "https://opengoat.com/pnp/lemmas/og-3058c8e4a927",
  "label": "L2 task #32",
@@ -161,12 +161,17 @@
    "rung": 4,
    "role": "backstop",
    "outcome": "RUNNING",
-   "cost_usd": null,
-   "metered": false,
+   "cost_usd": 0.0,
+   "metered": true,
    "wall_min": null,
    "start": "2026-12-11T11:49:17Z",
    "end": null,
    "harness_epoch": "e1",
+   "activity": {
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0
+   },
    "cost_so_far": null
   }
  ],
