@@ -74,7 +74,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 13:22 UTC:
+Limits as of 11 Dec 2026, 13:23 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -275,6 +275,22 @@ we take has its own section, with an honest empty state until its first task arr
   bailout was often that same model in the bench harness, which then ran a second time as the backstop. The bailout is
   now the strongest other model that fits the cap; if none is left, the task goes from the rescue straight to the
   backstop, which receives the earlier attempts. This is a cost choice: the backstop is the step that can hand a proof in or hand the task back.
+  *Changed 11 Dec 2026, about 13:30 UTC:* the **rescue** is now learned from rescue results. It is drawn the way the first
+  try is (one Thompson draw over each model's chance and cost, lowest expected cost to finish wins), but the chance is
+  the chance to pass **as a rescue**: after a first try that ran and did not pass at that level. Before live rescue data
+  that chance starts from the model's first-try record, scaled down (a rescue works on a task another model failed),
+  and halved for a model not measured stronger than the one that failed, so the start is close to the step-up rule
+  above; each live rescue moves it. Only models measured at least as strong as the failed one can be drawn (never a
+  model measured weaker), never the same model on another route or setting, and never the backstop agent's model.
+  A rescue stopped at the hold cut does not count; nor does a rescue after a first try that was skipped and never ran.
+  The **bailout** now runs only if a model not yet tried on the task is measured at least as strong as the rescue that
+  failed (same strength rule; a model the data cannot tell apart from the rescue counts as at least as strong);
+  otherwise the task goes from the rescue straight to the backstop agent, and the task records why. The earlier rule
+  could pick a weaker bailout when nothing as strong was left. Each level on the Live page has a **Rescue** section: each
+  rescue model's chance of being the rescue (share of 4,000 simulated ladders), its live rescues (passed out of tries,
+  with a Wilson 95% interval) and its estimated cost to finish with a 90% interval; for each first-try model, how often
+  it needed a rescue and how often the rescue and the bailout then passed, and how often the bailout was skipped; and
+  each bailout model's passes and mean cost per try.
   *Changed 11 Dec 2026, about 09:30 UTC:* qwen4-max (every setting: medium and xhigh) is **no longer used**, to save
   cost. It is never a first try, rescue or bailout at any level, and it gets no further Qualifier runs. Its results so
   far stay on the Qualifier and Live pages and in the data files.
@@ -321,11 +337,19 @@ live attempt never gives the task up: the task moves to the next step of the lad
   none would have been cut. There is no time limit per model: we optimize cost, and time is plentiful. (From about
   08:00 to 09:15 UTC on 11 Dec 2026 attempts also had a time limit worked out the same way; it cut at least one cheap
   attempt early, so it was removed. Attempts started in that window are marked by the reason "escalation".)
-- **Time left on the task.** The board holds a task for us for a limited time (about 90 minutes from the take). An
-  attempt may run until the latest moment that still leaves the later steps of the ladder and the backstop room inside
-  that time, and is never stopped earlier for time. An attempt stopped there is a **hold cut**: its final file is still
-  judged (PASS if it passes), and otherwise it is shown as HOLD-CUT, which is not a result for the model and does not
-  count toward its record. (Before about 09:15 UTC on 11 Dec 2026 this showed as DQ-TIME with the reason "hold
+- **Time left on the task.** The board holds a task for us for a limited time (about 89 minutes from the take; the
+  board's renewal cap, not our choice). Each attempt has a planned share of that time: the point that still leaves the
+  later steps of the ladder and the backstop room inside the hold, measured from the take, so time an earlier step
+  does not use passes to the next. From about 12:50 UTC on 11 Dec 2026 that share is soft: an attempt still making
+  progress (new proof file content or a new judge result) runs past it, up to about 6 minutes before the hold ends
+  (the time a hand-in needs to reach the board). Past its share, an attempt is stopped only when it has made no
+  progress for 20 minutes (in our earlier runs that later reached a pass, the longest such quiet spell before the pass
+  was 18 minutes); its file is then judged as usual, so the outcome is PASS or FAIL, with the reason "stalled". An
+  attempt stopped at the end of the hold is a **hold cut**: its final file is still judged (PASS if it passes), and
+  otherwise it is shown as HOLD-CUT, which is not a result for the model and does not count toward its record. An
+  attempt that uses the hold to its end leaves no time for later steps or the backstop, and the backstop is not
+  started with under 5 minutes left. (Before about 12:50 UTC on 11 Dec 2026 an attempt was cut at its share even
+  while it was still making progress; before about 09:15 UTC a hold cut showed as DQ-TIME with the reason "hold
   deadline".) A 120-minute limit remains only as a guard against faults; the hold always ends an attempt first.
 - **The board settles the task first.** If the board marks a task moot (settled by others), cancelled, withdrawn or
   paused while we hold it, the ladder stops, no backstop runs, and the task is released and shown as "moot, not
@@ -391,7 +415,10 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
   tasks with their public statements and links.
 - [data/live.json](data/live.json): what the Live tab shows. `levels[]` has per level `pool[]` (model, route_name,
   setting, `weight`, `n`, `s`, `cost_to_finish` and its `ci`, `source` "live" or "prior", `explore`), `bailout` (the
-  current bailout model, `reason` "initial" or "earned", its numbers) and `rows[]` (scored first tries: `n`, `s`, `p`,
+  current bailout model, `reason` "initial" or "earned", its numbers), `rescue_sel` (the rescue `pool[]`: `weight`, `n`,
+  `s`, `p_mean`, `c_mean`, `cost_to_finish` and its 90% `ci`; `rule`, `floor`, `gate`), `bailout_sel` (bailout models' live
+  posterior), `ladder_stats` (`by_first[]`: `n` first tries that ran, `failed`, `rescue_ran`, `rescued`, `bailout_ran`,
+  `bailed`, `gate_skip`; `rescue[]` and `bailout[]`: `n`, `s`, `p`, `wilson`, `mean_cost`) and `rows[]` (scored first tries: `n`, `s`, `p`,
   `wilson`, `mean_cost`, `cost_to_finish`, `ctf_ci`, `time_to_finish`, `ttf_ci`, `badge`, `rank`, `tied_with`), plus `B`
   and the best `policy`. `tasks[]` is the task log, newest first (`id`, `url`, `title`, `goal`, `stage` (the stepper:
   `at` 0 to 4, 5 when done, `verdict`, `since`); `attempts[]` with role, model, outcome, `cost_usd` (null when not
