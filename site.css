@@ -204,3 +204,6 @@ table.live-t td.small { white-space:normal; min-width:110px; }
 .bailout-now .ci { display:inline; margin-left:3px; }
 table.live-t th { white-space:normal; vertical-align:bottom; }
 table.live-t td, table.live-t th { padding-left:8px; padding-right:8px; }
+/* nudges: per-run marker after the outcome, per-row summary in the model cell */
+.cell .s .nd { font-size:12px; font-weight:600; color:#5b6372; }
+td.model .nsum { font-size:11px; color:#6b7385; white-space:nowrap; margin-left:2px; }

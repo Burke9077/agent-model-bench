@@ -57,11 +57,24 @@
     else if ((c.state === 'pass' || c.state === 'fail' || c.state === 'dq') && tips[c.o]) o = tt(esc(c.o), tips[c.o], 'tt o');
     else if (c.state === 'gated') o = tt(esc(c.o), tips.gated, 'tt o');
     else o = '<span class="o">' + esc(c.o) + '</span>';
-    var s = c.s ? '<span class="s">' + esc(c.s) + '</span>' : '';
+    var s = (c.s || c.nudges) ? '<span class="s">' + esc(c.s || '') + nudgeHtml(c.nudges, tips) + '</span>' : '';
     var k = '';
     if (c.k && c.k.length) k = '<span class="k">' + c.k.map(function (p) { return tt(esc(p.text), tips[p.tip], 'tt'); }).join(' · ') + '</span>';
     if (c.pre) k += tt('pre-sandbox · re-run queued', tips.pre, 'tt pre');
     return '<td class="cell c-' + esc(c.state) + '" data-task="' + esc(c.task) + '">' + o + s + k + '</td>';
+  }
+  // mirror sitegen.nudge_html / nsum_html
+  function nudgeHtml(n, tips) {
+    if (!n) return '';
+    var w = n + ' nudge' + (n === 1 ? '' : 's');
+    return ' ' + tt('· ' + w, w + ' in this run. ' + (tips.nudges || ''), 'tt nd');
+  }
+  function nsumHtml(ns, tips) {
+    if (!ns) return '';
+    var txt = ns.passes ? 'unprompted ' + ns.unprompted + '/' + ns.passes : ns.total + ' nudge' + (ns.total === 1 ? '' : 's');
+    var tip = 'Passes with no nudge: ' + ns.unprompted + ' of ' + ns.passes + '. Nudges over this row\'s ' + ns.runs + ' run' +
+      (ns.runs === 1 ? '' : 's') + ': ' + ns.total + ' in total. ' + (tips.nudges || '');
+    return ' ' + tt(esc(txt), tip, 'tt nsum');
   }
   function rowHtml(r) {
     var pill = '';
@@ -72,7 +85,7 @@
     var rt = J.routes[r.route];
     var via = tt('<span class="via">via</span> ' + esc(rt.name), rt.tip, 'tt pill r-' + esc(r.route));
     return '<tr data-match="' + esc(r.match) + '"' + (r.role === 'setting' ? ' class="setrow"' : '') + '><td class="model"><span class="mname">' + esc(r.model) + '</span> ' +
-      pill + ' ' + via + '</td>' + r.cells.map(function (c) { return cellHtml(c, J.tips); }).join('') + '</tr>';
+      pill + ' ' + via + nsumHtml(r.nudge_sum, J.tips) + '</td>' + r.cells.map(function (c) { return cellHtml(c, J.tips); }).join('') + '</tr>';
   }
   function renderTable() {
     var tb = document.getElementById('tb'); if (!tb || !J) return;

@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:45:38Z",
+ "generated": "2026-12-11T03:47:03Z",
  "spend_usd": 9.03,
  "npass": 28,
- "nqueued": 73,
+ "nqueued": 82,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -105,6 +105,7 @@
   "setrow": "Setting comparison: the same model with another setting, measured on T1 against its main row. It runs T2 and T3 only if it passes T1 for less than the main setting.",
   "valuet1": "DQ-COST by the value cutoff: this row passed T1 but spent more than $0.50 on it, so T2 and T3 are not run and the model is out of the Qualifier. The T1 PASS stands. A cheaper setting of the same model may be tried on T1 instead.",
   "valuecut": "DQ-COST by the value cutoff: the run reached $1.00 of spend (twice the $0.50 value line) and was stopped early. Not a FAIL; the $2 cap stays the hard limit. The Opus row is exempt (bailout baseline).",
+  "nudges": "A nudge is the harness's fixed, automatic \"Continue...\" prompt, sent when the model ends its turn without a passing proof. It is not human help. Nudged rounds are already in the run's cost and time; three nudges in a row with no edit and no judge call end the run as FAIL (gave up).",
   "wall": "Minutes from the first prompt to the end of the agent loop, judge calls included.",
   "cost": "Tokens × the route's published price. An estimate, not a bill.",
   "trigger": "Prompt size (tokens) at which the harness compacts the conversation: the input limit minus 32k, or the context limit minus the output limit.",
@@ -141,6 +142,7 @@
        "peak": 57587,
        "context_limit": 1000000,
        "trigger": 965952,
+       "nudges": 47,
        "s": "26.1 min · $0.73",
        "k": [
         {
@@ -167,7 +169,13 @@
        "state": "none",
        "o": "–"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 47,
+      "passes": 0,
+      "unprompted": 0
+     }
     },
     {
      "round": "replay",
@@ -189,6 +197,7 @@
        "peak": 37908,
        "context_limit": 1000000,
        "trigger": 951616,
+       "nudges": 0,
        "s": "11.9 min · $0.45",
        "k": [
         {
@@ -215,7 +224,13 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -237,6 +252,7 @@
        "peak": 119665,
        "context_limit": 262144,
        "trigger": 196608,
+       "nudges": 0,
        "s": "28.8 min · $0.61",
        "k": [
         {
@@ -264,7 +280,13 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -286,6 +308,7 @@
        "peak": 39153,
        "context_limit": 1000000,
        "trigger": 951616,
+       "nudges": 0,
        "s": "6.9 min · $0.03",
        "k": [
         {
@@ -312,7 +335,13 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -342,6 +371,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -364,6 +394,7 @@
        "peak": 204342,
        "context_limit": 1000000,
        "trigger": 951000,
+       "nudges": 0,
        "s": "21.8 min · $0.12",
        "k": [
         {
@@ -390,6 +421,7 @@
        "peak": 207249,
        "context_limit": 262144,
        "trigger": 196608,
+       "nudges": 2,
        "s": "53.7 min · $0.27",
        "k": [
         {
@@ -417,6 +449,7 @@
        "peak": 258770,
        "context_limit": 262144,
        "trigger": 196608,
+       "nudges": 5,
        "s": "65.2 min · $0.34",
        "k": [
         {
@@ -434,7 +467,13 @@
        ],
        "pre": true
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 3,
+      "total": 7,
+      "passes": 3,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -464,6 +503,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -494,6 +534,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -524,6 +565,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -551,7 +593,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -573,6 +616,7 @@
        "peak": 35667,
        "context_limit": 1000000,
        "trigger": 951616,
+       "nudges": 0,
        "s": "6.5 min · $0.25",
        "k": [
         {
@@ -599,7 +643,13 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -626,7 +676,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -653,7 +704,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -680,7 +732,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -707,7 +760,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -734,7 +788,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -761,6 +816,7 @@
        "peak": 33548,
        "context_limit": 1000000,
        "trigger": 968000,
+       "nudges": 0,
        "s": "10.3 min · $0.18",
        "k": [
         {
@@ -787,7 +843,44 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
+    },
+    {
+     "round": "replay",
+     "model": "deepseek-v4-pro-0813",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "deepseek-v4-pro-0813|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -809,6 +902,7 @@
        "peak": 19316,
        "context_limit": 1000000,
        "trigger": 968000,
+       "nudges": 0,
        "s": "1.4 min · $0.02",
        "k": [
         {
@@ -835,6 +929,7 @@
        "peak": 56719,
        "context_limit": 1000000,
        "trigger": 968000,
+       "nudges": 0,
        "s": "4.6 min · $0.08",
        "k": [
         {
@@ -856,7 +951,13 @@
        "state": "queued",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 2,
+      "total": 0,
+      "passes": 2,
+      "unprompted": 2
+     }
     },
     {
      "round": "replay",
@@ -886,6 +987,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     }
    ]
@@ -913,6 +1015,7 @@
        "peak": 84451,
        "context_limit": 262144,
        "trigger": 197376,
+       "nudges": 0,
        "s": "14.3 min · $0.77",
        "k": [
         {
@@ -943,7 +1046,44 @@
        "tip": "valuet1",
        "s": "value cutoff: T1 cost $0.77 > $0.50"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
+    },
+    {
+     "round": "replay",
+     "model": "kimi-k2.7-code",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "kimi-k2.7-code|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -965,6 +1105,7 @@
        "peak": 40537,
        "context_limit": 1048576,
        "trigger": 1016576,
+       "nudges": 0,
        "s": "9.6 min · $0.70",
        "k": [
         {
@@ -995,7 +1136,44 @@
        "tip": "valuet1",
        "s": "value cutoff: T1 cost $0.70 > $0.50"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     }
+    },
+    {
+     "round": "replay",
+     "model": "kimi-k3",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "kimi-k3|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -1022,7 +1200,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -1049,6 +1228,7 @@
        "peak": 118849,
        "context_limit": 262144,
        "trigger": 196608,
+       "nudges": 1,
        "s": "20.1 min · $0.99",
        "k": [
         {
@@ -1077,7 +1257,13 @@
        "state": "none",
        "o": "–"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 1,
+      "passes": 1,
+      "unprompted": 0
+     }
     },
     {
      "round": "replay",
@@ -1104,7 +1290,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -1131,6 +1318,7 @@
        "peak": 14328,
        "context_limit": 1050000,
        "trigger": 890000,
+       "nudges": 0,
        "s": "2.2 min · $0.004",
        "k": [
         {
@@ -1157,6 +1345,7 @@
        "peak": 76654,
        "context_limit": 1050000,
        "trigger": 890000,
+       "nudges": 9,
        "s": "15.0 min · $0.05",
        "k": [
         {
@@ -1178,7 +1367,13 @@
        "state": "none",
        "o": "–"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 2,
+      "total": 9,
+      "passes": 1,
+      "unprompted": 1
+     }
     },
     {
      "round": "replay",
@@ -1208,6 +1403,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -1235,7 +1431,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -1262,6 +1459,7 @@
        "peak": 9319,
        "context_limit": 1000000,
        "trigger": 840000,
+       "nudges": 0,
        "s": "1.1 min · $0.004",
        "k": [
         {
@@ -1288,6 +1486,7 @@
        "peak": 47263,
        "context_limit": 1000000,
        "trigger": 840000,
+       "nudges": 0,
        "s": "4.9 min · $0.03",
        "k": [
         {
@@ -1309,7 +1508,13 @@
        "state": "queued",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 2,
+      "total": 0,
+      "passes": 2,
+      "unprompted": 2
+     }
     },
     {
      "round": "replay",
@@ -1339,6 +1544,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -1369,6 +1575,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -1396,7 +1603,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -1423,7 +1631,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -1450,13 +1659,76 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
   {
    "name": "Anthropic",
    "rows": [
+    {
+     "round": "replay",
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5-5|low|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
+    },
+    {
+     "round": "replay",
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "claude-haiku-5-5|medium|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
+    },
     {
      "round": "replay",
      "model": "claude-haiku-5-5",
@@ -1477,6 +1749,7 @@
        "peak": 15266,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "0.7 min · $0.004",
        "k": [
         {
@@ -1503,6 +1776,7 @@
        "peak": 51502,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "2.7 min · $0.02",
        "k": [
         {
@@ -1529,6 +1803,7 @@
        "peak": 72258,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "4.1 min · $0.04",
        "k": [
         {
@@ -1545,7 +1820,13 @@
         }
        ]
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 3,
+      "total": 0,
+      "passes": 3,
+      "unprompted": 3
+     }
     },
     {
      "round": "replay",
@@ -1567,6 +1848,7 @@
        "peak": 17042,
        "context_limit": 1000000,
        "trigger": 904000,
+       "nudges": 0,
        "s": "0.7 min · $0.005",
        "k": [
         {
@@ -1593,6 +1875,7 @@
        "peak": 37110,
        "context_limit": 1000000,
        "trigger": 904000,
+       "nudges": 0,
        "s": "2.0 min · $0.02",
        "k": [
         {
@@ -1619,6 +1902,7 @@
        "peak": 87346,
        "context_limit": 1000000,
        "trigger": 904000,
+       "nudges": 0,
        "s": "6.7 min · $0.05",
        "k": [
         {
@@ -1635,7 +1919,13 @@
         }
        ]
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 3,
+      "total": 0,
+      "passes": 3,
+      "unprompted": 3
+     }
     },
     {
      "round": "replay",
@@ -1665,6 +1955,7 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -1695,6 +1986,69 @@
        "tip": "cheaper"
       }
      ],
+     "nudge_sum": null,
+     "role": "setting"
+    },
+    {
+     "round": "replay",
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "match": "claude-opus-5-5|low|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
+    },
+    {
+     "round": "replay",
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "claude-opus-5-5|medium|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
      "role": "setting"
     },
     {
@@ -1717,6 +2071,7 @@
        "peak": 12993,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "0.6 min · $0.09",
        "k": [
         {
@@ -1743,6 +2098,7 @@
        "peak": 23215,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "1.8 min · $0.25",
        "k": [
         {
@@ -1769,6 +2125,7 @@
        "peak": 32775,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "3.1 min · $0.42",
        "k": [
         {
@@ -1785,7 +2142,75 @@
         }
        ]
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 3,
+      "total": 0,
+      "passes": 3,
+      "unprompted": 3
+     }
+    },
+    {
+     "round": "replay",
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "low",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "match": "claude-sonnet-5-5|low|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
+    },
+    {
+     "round": "replay",
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "claude-sonnet-5-5|medium|Anthropic API",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -1807,6 +2232,7 @@
        "peak": 13461,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "0.6 min · $0.05",
        "k": [
         {
@@ -1833,6 +2259,7 @@
        "peak": 19621,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "1.4 min · $0.10",
        "k": [
         {
@@ -1859,6 +2286,7 @@
        "peak": 21234,
        "context_limit": 1000000,
        "trigger": 934464,
+       "nudges": 0,
        "s": "1.4 min · $0.14",
        "k": [
         {
@@ -1875,7 +2303,13 @@
         }
        ]
       }
-     ]
+     ],
+     "nudge_sum": {
+      "runs": 3,
+      "total": 0,
+      "passes": 3,
+      "unprompted": 3
+     }
     },
     {
      "round": "replay",
@@ -1902,7 +2336,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -1934,7 +2369,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     },
     {
      "round": "replay",
@@ -1961,7 +2397,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -1993,7 +2430,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   },
@@ -2025,7 +2463,8 @@
        "state": "gated",
        "o": "queued"
       }
-     ]
+     ],
+     "nudge_sum": null
     }
    ]
   }

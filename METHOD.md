@@ -80,7 +80,14 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 - Compaction is on (32k tokens kept free for the reply, no pruning). Output per step is capped at 65,536 tokens.
 - Nudge: when the session ends without a passing proof, the driver sends one fixed message:
   `Continue. Your goal is unchanged: keep working until ./judge Main.lean prints JUDGE: PASS.`
-  Three nudged rounds in a row with no edit and no judge call means the model gave up (FAIL).
+  The text is fixed and sent automatically; no person reads the session or adds anything, so a nudge is not human
+  help. Nudged rounds are part of the run, so their tokens and minutes are already in its cost and time. Three nudged
+  rounds in a row with no edit and no judge call means the model gave up (FAIL); a round with an edit or a judge call
+  resets that count, so a run can take many nudges before it passes or gives up.
+- Nudges shown: a Qualifier cell whose run needed nudges carries a small "· N nudges" marker after its outcome, and the
+  model cell gives a per-row summary, "unprompted x/y" (passes that needed no nudge, out of all passes; a row with no
+  pass shows its total nudges). On the Live tab each attempt's details list its nudge count. Fewer nudges means the
+  model runs further on its own.
 - Several runs at once (from 11 Dec 2026; earlier Qualifier runs went one at a time): a scheduler starts the next
   queued run whenever a slot is free, with 5 to 8 runs in flight and at most 3 on Qwen Cloud, 2 on GitHub Copilot, 2 on
   the Anthropic API and 1 on the local GPU box at the same time. Each run still has its own sandbox, work folder and
@@ -220,18 +227,19 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
 
 - [data/results.json](data/results.json): what the table shows. `groups[].rows[]` has `round` ("replay" or "live"),
   `model`, `route_name`, `setting`, `role` ("setting" on setting-comparison rows), `lifecycle` (in the live pool, or archived) and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, cond, none),
-  `o` (outcome), `wall_min`, `cost_usd`, `compactions`, `peak`, `context_limit` and `trigger`. `tasks` lists the
+  `o` (outcome), `wall_min`, `cost_usd`, `compactions`, `peak`, `context_limit`, `trigger` and `nudges` (null when not
+  a run). Each row also has `nudge_sum` (`runs`, `total` nudges, `passes`, `unprompted` passes) once it has runs. `tasks` lists the
   tasks with their public statements and links.
 - [data/live.json](data/live.json): what the Live tab shows. `levels[]` has per level `pool[]` (model, route_name,
   setting, `weight`, `n`, `s`, `cost_to_finish` and its `ci`, `source` "live" or "prior", `explore`), `bailout` (the
   current bailout model, `reason` "initial" or "earned", its numbers) and `rows[]` (scored first tries: `n`, `s`, `p`,
   `wilson`, `mean_cost`, `cost_to_finish`, `ctf_ci`, `time_to_finish`, `ttf_ci`, `badge`, `rank`, `tied_with`), plus `B`
   and the best `policy`. `tasks[]` is the task log, newest first (`id` and `url` only once settled; `attempts[]` with
-  role, model, outcome, `cost_usd` (null when not metered), `wall_min`). `budget` and `paused` describe the spend meters.
+  role, model, outcome, `cost_usd` (null when not metered), `wall_min`, and `nudges` when the run recorded it). `budget` and `paused` describe the spend meters.
 - [data/live.csv](data/live.csv): one line per live attempt.
 - [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,
   outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit,
-  compaction_trigger, compactions and peak_prompt_tokens.
+  compaction_trigger, compactions, peak_prompt_tokens and nudges.
 - `data/status.json` on the repository's `status` branch: the running-now record (`running[]` and `recent[]`).
 
 ## Caveats
