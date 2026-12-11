@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:57:44Z",
+ "generated": "2026-12-11T09:58:00Z",
  "empty": false,
  "counters": {
   "finished": 23,
@@ -491,28 +491,34 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "n": 1,
+     "n": 2,
      "s": 0,
      "p": 0.0,
      "wilson": [
       0.0,
-      0.7935
+      0.6576
      ],
-     "mean_cost": 0.4854,
+     "mean_cost": 0.3156,
      "spend_per_solved": null,
      "median_min_solved": null,
-     "mean_min": 16.0,
-     "cost_to_finish": 3.8173,
-     "ctf_ci": null,
-     "time_to_finish": 48.5,
-     "ttf_ci": null,
+     "mean_min": 11.5,
+     "cost_to_finish": 3.6475,
+     "ctf_ci": [
+      3.4777,
+      3.8173
+     ],
+     "time_to_finish": 44.0,
+     "ttf_ci": [
+      39.4033,
+      48.5417
+     ],
      "ttf_prior": false,
-     "spent_as_run": 0.4854,
-     "spent_now": 0.4854,
+     "spent_as_run": 0.6312,
+     "spent_now": 0.6312,
      "compacted": {
       "k": 0,
-      "n": 1,
-      "median_peak_pct": 7
+      "n": 2,
+      "median_peak_pct": 6
      },
      "badge": "provisional",
      "rank": null
@@ -957,18 +963,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 17,
-      "edits": 4,
+      "steps": 19,
+      "edits": 5,
       "reads": 4,
       "shell": 8,
-      "judge_calls": 4,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 4,
+      "judge_fail": 5,
       "nudges": 0,
-      "ctx_now": 27963
+      "ctx_now": 28627
      },
-     "cost_so_far": 0.0153,
-     "last_event": "2026-12-11T09:57:29Z"
+     "cost_so_far": 0.0175,
+     "last_event": "2026-12-11T09:58:00Z"
     }
    ],
    "total_cost": 0,
@@ -1127,13 +1133,20 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "FAIL",
+     "cost_usd": 0.1458,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 6.9,
      "start": "2026-12-11T09:50:32Z",
-     "end": null,
+     "end": "2026-12-11T09:57:26Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 37472,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 9,
+     "nudges": 10,
+     "load1_mean": 3.1,
      "activity": {
       "steps": 35,
       "edits": 9,
@@ -1144,15 +1157,45 @@
       "judge_fail": 9,
       "nudges": 10,
       "ctx_now": 37472
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T09:57:52Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "why": "stronger",
+     "activity": {
+      "steps": 4,
+      "edits": 0,
+      "reads": 1,
+      "shell": 5,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 17438
      },
-     "cost_so_far": 0.154,
-     "last_event": "2026-12-11T09:57:24Z"
+     "cost_so_far": 0.0321,
+     "last_event": "2026-12-11T09:58:00Z"
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
+   "total_cost": 0.1458,
+   "total_min": 6.9,
+   "after_first": true,
+   "rescue": true,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
@@ -1161,7 +1204,7 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T09:50:32Z",
+    "since": "2026-12-11T09:57:52Z",
     "note": null
    },
    "plan": [
@@ -1220,18 +1263,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 62,
+      "steps": 63,
       "edits": 21,
       "reads": 2,
       "shell": 18,
-      "judge_calls": 24,
+      "judge_calls": 25,
       "judge_pass": 0,
-      "judge_fail": 24,
+      "judge_fail": 25,
       "nudges": 0,
-      "ctx_now": 145333
+      "ctx_now": 150298
      },
-     "cost_so_far": 0.2581,
-     "last_event": "2026-12-11T09:57:34Z"
+     "cost_so_far": 0.2641,
+     "last_event": "2026-12-11T09:57:45Z"
     }
    ],
    "total_cost": 0,
