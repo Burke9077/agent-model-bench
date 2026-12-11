@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:39:39Z",
+ "generated": "2026-12-11T08:40:49Z",
  "id": "d4310f7e46a3",
  "url": "https://opengoat.com/pnp/lemmas/og-d4310f7e46a3",
  "label": "L2 task #22",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:37:31Z",
+  "since": "2026-12-11T08:40:47Z",
   "note": null
  },
  "plan": [
@@ -50,26 +50,63 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
+   "outcome": "FAIL",
+   "cost_usd": 0.0247,
+   "metered": true,
+   "wall_min": 3.2,
+   "start": "2026-12-11T08:37:31Z",
+   "end": "2026-12-11T08:40:41Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 50637,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 1,
+   "nudges": 4,
+   "load1_mean": 6.0,
+   "activity": {
+    "steps": 11,
+    "edits": 0,
+    "reads": 3,
+    "shell": 2,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 4,
+    "ctx_now": 50637
+   }
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gemini-4-hydrogen|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T08:37:31Z",
+   "start": "2026-12-11T08:40:47Z",
    "end": null,
    "harness_epoch": "e1",
+   "why": "stronger",
    "activity": {
-    "steps": 3,
+    "steps": 0,
     "edits": 0,
-    "reads": 3,
-    "shell": 2,
+    "reads": 0,
+    "shell": 0,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 16668
+    "ctx_now": null
    },
-   "cost_so_far": 0.0018,
-   "last_event": "2026-12-11T08:37:38Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:40:47Z"
   }
  ],
  "feeds": [
@@ -111,6 +148,104 @@
      "tools": {
       "read": 3
      }
+    },
+    {
+     "t": 1796978386.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 20365,
+     "usd": 0.0161
+    },
+    {
+     "t": 1796978389.1,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796978403.1,
+     "k": "step",
+     "n": 5,
+     "ctx": 47894,
+     "usd": 0.0201
+    },
+    {
+     "t": 1796978403.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796978406.0,
+     "k": "step",
+     "n": 6,
+     "ctx": 48672,
+     "usd": 0.0209
+    },
+    {
+     "t": 1796978409.1,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796978413.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 49202,
+     "usd": 0.0216
+    },
+    {
+     "t": 1796978415.3,
+     "k": "step",
+     "n": 8,
+     "ctx": 49410,
+     "usd": 0.0222
+    },
+    {
+     "t": 1796978419.1,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796978424.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 49792,
+     "usd": 0.023
+    },
+    {
+     "t": 1796978426.5,
+     "k": "step",
+     "n": 10,
+     "ctx": 50164,
+     "usd": 0.0237
+    },
+    {
+     "t": 1796978429.1,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796978437.7,
+     "k": "step",
+     "n": 11,
+     "ctx": 50637,
+     "usd": 0.0247
+    },
+    {
+     "t": 1796978441.1,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "gemini-4-hydrogen",
+   "events": [
+    {
+     "t": 1796978447.6,
+     "k": "start"
     }
    ]
   }

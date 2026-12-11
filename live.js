@@ -147,6 +147,10 @@
   function isLive(r) { return r && r.round === 'live'; }
   function mine(list) { return (list || []).filter(function (r) { return page === 'live' ? isLive(r) : !isLive(r); }); }
   var ROLE = {first: 'first try', rescue: 'rescue', bailout: 'bailout', backstop: 'backstop'};
+  var WHY = {stronger: 'picked as the cheapest model measured stronger than the failed one',
+    'as-strong': 'no stronger model left: picked as the cheapest model measured as strong',
+    'cheapest-different': 'picked as the cheapest model not yet tried on this task',
+    'strongest-in-cap': 'picked as the strongest measured model not yet tried that fits the cost cap'};
   function renderBanner() {
     var b = document.getElementById('pausebanner'); if (!b || !S || !S.flags) return;
     var t = [];
@@ -170,6 +174,7 @@
       ' (<b class="ok">' + (+r.judge_pass || 0) + ' ✓</b> <b class="no">' + (+r.judge_fail || 0) + ' ✕</b>)' : ''));
     if (r.nudges != null) bits.push(plural(r.nudges, 'nudge'));
     bits.push(plural(r.compactions, 'compaction'));
+    if (WHY[r.why]) bits.push('<span class="muted">' + esc(WHY[r.why]) + '</span>');
     return '<div class="work" data-upd="' + esc(r.updated) + '"><div class="wh"><span class="role ro-' + esc(r.role) + '">' +
       esc(ROLE[r.role] || '') + '</span> <span class="mn">' + esc(r.model) + '</span>' +
       ' <span class="set">' + esc(r.setting || 'default') + '</span>' +

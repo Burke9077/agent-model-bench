@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:39:39Z",
+ "generated": "2026-12-11T08:40:49Z",
  "empty": false,
  "counters": {
   "finished": 16,
@@ -273,33 +273,33 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "n": 8,
+     "n": 9,
      "s": 6,
-     "p": 0.75,
+     "p": 0.6667,
      "wilson": [
-      0.4093,
-      0.9285
+      0.3542,
+      0.8794
      ],
-     "mean_cost": 0.0909,
-     "spend_per_solved": 0.1212,
+     "mean_cost": 0.0835,
+     "spend_per_solved": 0.1253,
      "median_min_solved": 3.2,
-     "mean_min": 4.2,
-     "cost_to_finish": 0.8914,
+     "mean_min": 4.1,
+     "cost_to_finish": 1.1509,
      "ctf_ci": [
-      0.077,
-      1.7364
+      0.1934,
+      2.1847
      ],
-     "time_to_finish": 10.5,
+     "time_to_finish": 12.4,
      "ttf_ci": [
-      3.5927,
-      18.1815
+      5.2601,
+      20.3358
      ],
      "ttf_prior": false,
-     "spent_as_run": 0.7271,
-     "spent_now": 0.7271,
+     "spent_as_run": 0.7518,
+     "spent_now": 0.7518,
      "compacted": {
       "k": 0,
-      "n": 8,
+      "n": 9,
       "median_peak_pct": 6
      },
      "badge": "provisional",
@@ -843,32 +843,69 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
+     "outcome": "FAIL",
+     "cost_usd": 0.0247,
+     "metered": true,
+     "wall_min": 3.2,
+     "start": "2026-12-11T08:37:31Z",
+     "end": "2026-12-11T08:40:41Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 50637,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 1,
+     "nudges": 4,
+     "load1_mean": 6.0,
+     "activity": {
+      "steps": 11,
+      "edits": 0,
+      "reads": 3,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 0,
+      "judge_fail": 1,
+      "nudges": 4,
+      "ctx_now": 50637
+     }
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
      "outcome": "RUNNING",
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T08:37:31Z",
+     "start": "2026-12-11T08:40:47Z",
      "end": null,
      "harness_epoch": "e1",
+     "why": "stronger",
      "activity": {
-      "steps": 3,
+      "steps": 0,
       "edits": 0,
-      "reads": 3,
-      "shell": 2,
+      "reads": 0,
+      "shell": 0,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 16668
+      "ctx_now": null
      },
-     "cost_so_far": 0.0018,
-     "last_event": "2026-12-11T08:37:38Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T08:40:47Z"
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
+   "total_cost": 0.0247,
+   "total_min": 3.2,
+   "after_first": true,
+   "rescue": true,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
@@ -877,7 +914,7 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:37:31Z",
+    "since": "2026-12-11T08:40:47Z",
     "note": null
    },
    "plan": [
@@ -971,19 +1008,20 @@
      "start": "2026-12-11T08:38:54Z",
      "end": null,
      "harness_epoch": "e1",
+     "why": "stronger",
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 7,
+      "edits": 1,
       "reads": 0,
       "shell": 2,
-      "judge_calls": 1,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 1,
+      "judge_fail": 2,
       "nudges": 0,
-      "ctx_now": 17046
+      "ctx_now": 30443
      },
-     "cost_so_far": 0.0684,
-     "last_event": "2026-12-11T08:39:26Z"
+     "cost_so_far": 0.1634,
+     "last_event": "2026-12-11T08:40:19Z"
     }
    ],
    "total_cost": 0.0205,
@@ -1150,18 +1188,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 11,
-      "edits": 2,
+      "steps": 14,
+      "edits": 4,
       "reads": 7,
       "shell": 5,
-      "judge_calls": 2,
+      "judge_calls": 3,
       "judge_pass": 0,
-      "judge_fail": 2,
+      "judge_fail": 3,
       "nudges": 0,
-      "ctx_now": 61872
+      "ctx_now": 101119
      },
-     "cost_so_far": 0.0593,
-     "last_event": "2026-12-11T08:35:58Z"
+     "cost_so_far": 0.1284,
+     "last_event": "2026-12-11T08:40:26Z"
     }
    ],
    "total_cost": 0,

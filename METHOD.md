@@ -33,7 +33,7 @@ runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its r
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
 tasks from the board at that level (L1, L2 and L3; an L3 task goes only to models that passed T4, under T4's
 $6 cap). Each task gets one first try under the same harness, brief, judge and
-caps; a failed first try goes to a rescue model or the bailout model and, last, to the backstop agent, so every task is
+caps; a failed first try goes up a ladder of different models (a rescue model, then a bailout model) and, last, to the backstop agent, so every task is
 finished or handed back. Live tasks are unseen: no public answer exists when the run starts. See
 [Live tasks](#live-tasks) for how models are picked and scored.
 
@@ -73,7 +73,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:39 UTC:
+Limits as of 11 Dec 2026, 08:40 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -250,17 +250,27 @@ we take has its own section, with an honest empty state until its first task arr
   finish, and a model leaves it (it is archived) when a newer version of it joins, its route drops it or it stops working
   unattended, it gets no live task for 60 days, or a harness change makes its rows non-comparable. Archived models keep
   their results and move to a collapsed group.
-- **Bailout model.** Each level also has one bailout model, chosen by the same measure among models with enough live
-  tries at that level or higher. It starts as claude-opus-5-5 (effort high, via the Anthropic API) until another model earns the place.
-  The Live page shows one table per level: each model's first-try record, cost to finish and chance of next try, with the
-  current bailout model and why in its footer. Wherever a model is named, its setting (effort) and route (API,
+- **After a failed first try: one step up.** *Changed 11 Dec 2026, about 09:00 UTC; earlier tasks used a rescue from
+  the pool and a fixed bailout model.* Every step after the first try uses a **different model** from all earlier steps
+  on that task: never the same model at another setting, as another variant or on another route. The next model is
+  picked from the data, not from a fixed list: among all models that passed the Qualifier at that level (not only the
+  pool), the **rescue** is the cheapest model, by expected cost to finish, that is measured stronger than the one that
+  failed. Stronger means it passed a harder Qualifier test (T4 over T3 over T2), or the same test with a clearly higher
+  pass rate (at least 80% probability on the same posterior the pool uses: Qualifier prior plus live first tries). If no
+  stronger model is left, the rescue is the cheapest model measured as strong, and failing that the cheapest model not
+  yet tried. Among equals, a model from another family than the first try is preferred. The **bailout** is the strongest
+  measured model not yet tried on the task whose mean cost per attempt fits the per-task cap (ties go to the cheaper
+  one). At L3 the ladder has two steps: the first try, then one step up. Each rescue and bailout on the Live page says
+  which rule picked it. We do not also require the stronger model to cost more: live costs can make a weaker model's
+  mean cost higher than a stronger one's, and that rule would then skip a stronger, cheaper model.
+  The Live page shows one table per level: each model's first-try record, cost to finish and chance of next try. Wherever a model is named, its setting (effort) and route (API,
   Copilot or Qwen, which is also its price basis) are named with it: the same model at another setting or on another
   route is a different row.
 - **Scoring.** Only first tries are scored, per level (no cross-level total). For a model m at level L: p = solved
   first tries / first tries, with a Wilson 95% interval; c = mean metered cost of its first tries; B = mean metered cost
   of finishing a task at that level after a failed first try (rescue, bailout and backstop rungs, pooled over all
-  models; until the first bailout it is the bailout model's mean Qualifier cost on that level's tasks, marked as a
-  prior). **Cost to finish a task = c + (1 − p) × B**, the headline number; time to finish is the same formula in
+  models; until the first bailout it is a prior from the Qualifier cost of the strongest measured model on that
+  level's tasks, marked as a prior). **Cost to finish a task = c + (1 − p) × B**, the headline number; time to finish is the same formula in
   minutes. Intervals for both come from a bootstrap over the model's tasks (2,000 resamples, fixed seed, B held fixed).
   Costs are re-priced at today's list prices for ranking; the task log shows the cost as run.
 - **Small samples.** A model's numbers are provisional until it has 10 first tries at that level; such models are
