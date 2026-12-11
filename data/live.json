@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T13:24:54Z",
+ "generated": "2026-12-11T13:25:20Z",
  "empty": false,
  "counters": {
   "finished": 50,
@@ -4047,12 +4047,12 @@
      "setting_tip": null,
      "rung": 4,
      "role": "backstop",
-     "outcome": "RUNNING",
-     "cost_usd": 0.3148,
+     "outcome": "FAIL",
+     "cost_usd": 0.3896,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 3.2,
      "start": "2026-12-11T13:21:57Z",
-     "end": null,
+     "end": "2026-12-11T13:25:09Z",
      "harness_epoch": "e1",
      "passes": [
       {
@@ -4068,18 +4068,24 @@
        "end": "2026-12-11T13:24:13Z",
        "cost_usd": 0.0793,
        "judge": null
+      },
+      {
+       "n": 3,
+       "start": "2026-12-11T13:24:20Z",
+       "end": "2026-12-11T13:25:02Z",
+       "cost_usd": 0.0747,
+       "judge": null
       }
      ],
      "activity": {
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0
-     },
-     "cost_so_far": 0.3148
+     }
     }
    ],
-   "total_cost": 0.7068,
-   "total_min": 35.4,
+   "total_cost": 0.7816,
+   "total_min": 38.6,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.1422,
@@ -4106,7 +4112,7 @@
    "stage": {
     "at": 1,
     "since": "2026-12-11T13:21:57Z",
-    "note": null
+    "note": "the backstop agent took over"
    },
    "plan": [
     {
