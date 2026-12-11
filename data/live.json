@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:14:45Z",
+ "generated": "2026-12-11T08:15:44Z",
  "empty": false,
  "counters": {
   "finished": 11,
@@ -613,22 +613,22 @@
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": null,
+     "start": "2026-12-11T08:14:46Z",
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 0,
+      "steps": 4,
       "edits": 0,
-      "reads": 0,
-      "shell": 0,
+      "reads": 4,
+      "shell": 1,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 40338
      },
-     "cost_so_far": 0.0,
-     "last_event": null
+     "cost_so_far": 0.0073,
+     "last_event": "2026-12-11T08:15:25Z"
     }
    ],
    "total_cost": 0,
@@ -642,7 +642,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": null,
+    "since": "2026-12-11T08:14:46Z",
     "note": null
    },
    "plan": [
@@ -1289,11 +1289,11 @@
    "final_text": "in progress",
    "attempts": [
     {
-     "model": "claude-haiku-5-5",
+     "model": "claude-opus-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
      "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
+     "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
      "rung": null,
@@ -1302,22 +1302,22 @@
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T08:07:44Z",
+     "start": "2026-12-11T08:15:42Z",
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 14,
-      "edits": 2,
-      "reads": 4,
-      "shell": 1,
-      "judge_calls": 3,
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
       "judge_pass": 0,
-      "judge_fail": 3,
-      "nudges": 5,
-      "ctx_now": 74473
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
      },
-     "cost_so_far": 0.032,
-     "last_event": "2026-12-11T08:14:43Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T08:15:42Z"
     },
     {
      "model": "gpt-6.1-terra",
@@ -1354,20 +1354,56 @@
       "nudges": 15,
       "ctx_now": 73807
      }
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "FAIL",
+     "cost_usd": 0.0338,
+     "metered": true,
+     "wall_min": 7.5,
+     "start": "2026-12-11T08:07:44Z",
+     "end": "2026-12-11T08:15:16Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 75115,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 4,
+     "nudges": 7,
+     "load1_mean": 6.4,
+     "activity": {
+      "steps": 16,
+      "edits": 2,
+      "reads": 4,
+      "shell": 1,
+      "judge_calls": 4,
+      "judge_pass": 0,
+      "judge_fail": 4,
+      "nudges": 7,
+      "ctx_now": 75115
+     }
     }
    ],
-   "total_cost": 0.4854,
-   "total_min": 16.0,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
+   "total_cost": 0.5192,
+   "total_min": 23.5,
+   "after_first": true,
+   "rescue": true,
+   "rescue_cost": 0.0338,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:11:15Z",
+    "since": "2026-12-11T08:15:39Z",
     "note": null
    },
    "plan": [
@@ -1610,18 +1646,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 51,
+      "steps": 56,
       "edits": 43,
       "reads": 4,
       "shell": 3,
-      "judge_calls": 34,
+      "judge_calls": 35,
       "judge_pass": 0,
-      "judge_fail": 34,
-      "nudges": 10,
-      "ctx_now": 408702
+      "judge_fail": 35,
+      "nudges": 13,
+      "ctx_now": 413580
      },
-     "cost_so_far": 0.3293,
-     "last_event": "2026-12-11T08:14:42Z"
+     "cost_so_far": 0.3522,
+     "last_event": "2026-12-11T08:15:44Z"
     }
    ],
    "total_cost": 0,
