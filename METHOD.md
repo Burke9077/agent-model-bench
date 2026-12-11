@@ -74,14 +74,14 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 10:51 UTC:
+Limits as of 11 Dec 2026, 10:53 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
-| T1 | L1 | 27 (48) | 3.8 min, $0.080 | $2.19 (the $2.00 cap is lower) | 39 min | 125 min (spend up to $0.003) |
-| T2 | L1 | 17 (28) | 6.9 min, $0.207 | $2.48 (the $2.00 cap is lower) | 72 min | 231 min (spend up to $0.017) |
-| T3 | L2 | 14 (22) | 12.3 min, $0.224 | $2.39 (the $2.00 cap is lower) | 108 min | 321 min (spend up to $0.021) |
-| T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
+| T1 | L1 | 27 (48) | 3.8 min, $0.080 | $2.18 (the $2.00 cap is lower) | 39 min | 125 min (spend up to $0.003) |
+| T2 | L1 | 17 (28) | 6.9 min, $0.207 | $2.47 (the $2.00 cap is lower) | 72 min | 231 min (spend up to $0.017) |
+| T3 | L2 | 14 (22) | 12.3 min, $0.224 | $2.38 (the $2.00 cap is lower) | 108 min | 321 min (spend up to $0.021) |
+| T4 | L3 | 4 (6) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
 transcript. We did this in two ways: against all other passes, and against only the passes that had finished before
@@ -327,6 +327,10 @@ live attempt never gives the task up: the task moves to the next step of the lad
   judged (PASS if it passes), and otherwise it is shown as HOLD-CUT, which is not a result for the model and does not
   count toward its record. (Before about 09:15 UTC on 11 Dec 2026 this showed as DQ-TIME with the reason "hold
   deadline".) A 120-minute limit remains only as a guard against faults; the hold always ends an attempt first.
+- **The board settles the task first.** If the board marks a task moot (settled by others), cancelled, withdrawn or
+  paused while we hold it, the ladder stops, no backstop runs, and the task is released and shown as "moot, not
+  scored" (or cancelled, withdrawn, paused). Attempts that already ran keep their cost on the page, but no outcome on
+  such a task counts for or against a model.
 
 ### What the Live page shows of a task {#live-privacy}
 
