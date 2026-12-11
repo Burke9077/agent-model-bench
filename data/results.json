@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:48:49Z",
+ "generated": "2026-12-11T06:49:29Z",
  "npass": 59,
  "nqueued": 49,
  "tasks": [
@@ -115,7 +115,7 @@
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
   "deferred": "T4 (L3) is run selectively: first the reference row, then only rows that passed T1-T3 and are in the L2 live pool. Not run is not a fail.",
-  "t4run": "Running T4 (L3) now. This run does not send live status updates; the result appears when it ends.",
+  "t4run": "Running T4 (L3) now. The clock, spend, steps, judge runs and context show here as status updates arrive (about once a minute).",
   "gated": "Runs only if the task before it passes.",
   "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
   "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",

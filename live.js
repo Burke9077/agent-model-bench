@@ -304,8 +304,10 @@
         (r.setting && r.setting !== 'default' ? ' ' + esc(r.setting) : '') +
         ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + what +
         ' · <span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span>' +
-        (r.metered === false ? ' · not metered · ' : ' · $' + Number(r.spend_usd || 0).toFixed(2) + ' so far · ') + (r.compactions || 0) + ' compaction' +
-        (r.compactions === 1 ? '' : 's') + ctxBar(r) + '<span class="stl">' + esc(st) + '</span></li>';
+        (r.metered === false ? ' · not metered · ' : r.spend_usd == null ? ' · ' : ' · $' + Number(r.spend_usd).toFixed(2) + ' so far · ') +
+        (r.compactions || 0) + ' compaction' + (r.compactions === 1 ? '' : 's') +
+        (r.steps != null ? ' · ' + plural(r.steps, 'step') : '') + (r.judge_calls != null ? ' · ' + plural(r.judge_calls, 'judge run') +
+          (r.judge_calls ? ' (' + (+r.judge_pass || 0) + ' ✓ ' + (+r.judge_fail || 0) + ' ✕)' : '') : '') + ctxBar(r) + '<span class="stl">' + esc(st) + '</span></li>';
     }).join('') + '</ul>';
     if (recent.length) h += '<div class="done">Finished: ' + recent.map(function (r) {
       return esc(r.model) + ' ' + (isLive(r) ? esc(r.task) + ' ' + esc(ROLE[r.role] || '') : esc((taskLabel(r.task) || '').split(' ')[0])) +
@@ -392,7 +394,8 @@
       td.setAttribute('data-upd', r.updated || '');
       td.innerHTML = tt(m ? 're-running' : 'running', m ? J.tips.rerun : (J.tips.running || J.tips.rerun), 'tt o') +
         '<span class="s clock" data-start="' + esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>' +
-        '<span class="k">' + money(Number(r.spend_usd || 0)) + ' so far · ' + (r.compactions || 0) + '×</span>' + was +
+        '<span class="k">' + (r.spend_usd == null ? '' : money(Number(r.spend_usd)) + ' so far · ') + (r.compactions || 0) + '×' +
+        (r.steps != null ? ' · ' + r.steps + ' steps' : '') + (r.judge_calls != null ? ' · ' + r.judge_calls + ' judge' : '') + '</span>' + was +
         '<span class="stl">' + esc(stl) + '</span>';
     });
   }
