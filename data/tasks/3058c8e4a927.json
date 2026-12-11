@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:49:10Z",
+ "generated": "2026-12-11T11:49:28Z",
  "id": "3058c8e4a927",
  "url": "https://opengoat.com/pnp/lemmas/og-3058c8e4a927",
  "label": "L2 task #32",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:33:26Z",
+  "since": "2026-12-11T11:49:17Z",
   "note": null
  },
  "plan": [
@@ -123,13 +123,20 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.574,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 15.8,
    "start": "2026-12-11T11:33:26Z",
-   "end": null,
+   "end": "2026-12-11T11:49:13Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 188617,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 11,
+   "nudges": 0,
+   "load1_mean": 2.0,
    "why": "strongest-in-cap",
    "activity": {
     "steps": 20,
@@ -141,9 +148,26 @@
     "judge_fail": 11,
     "nudges": 0,
     "ctx_now": 188617
-   },
-   "cost_so_far": 1.574,
-   "last_event": "2026-12-11T11:48:49Z"
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T11:49:17Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -1172,7 +1196,7 @@
      "k": "step",
      "n": 10,
      "ctx": 144559,
-     "usd": 1.1735,
+     "usd": 1.1734,
      "tools": {
       "edit": 2
      }
@@ -1250,7 +1274,7 @@
      "k": "step",
      "n": 16,
      "ctx": 173788,
-     "usd": 1.4521,
+     "usd": 1.452,
      "tools": {
       "edit": 1
      }
@@ -1275,7 +1299,7 @@
      "k": "step",
      "n": 18,
      "ctx": 184469,
-     "usd": 1.5127
+     "usd": 1.5126
     },
     {
      "t": 1796989694.9,
@@ -1287,7 +1311,7 @@
      "k": "step",
      "n": 19,
      "ctx": 185283,
-     "usd": 1.5549,
+     "usd": 1.5548,
      "tools": {
       "edit": 4
      }
@@ -1303,6 +1327,11 @@
      "t": 1796989729.9,
      "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796989753.3,
+     "k": "end",
+     "o": "HOLD-CUT"
     }
    ]
   }

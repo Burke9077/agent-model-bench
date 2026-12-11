@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:49:10Z",
+ "generated": "2026-12-11T11:49:28Z",
  "id": "8458d1682937",
  "url": "https://opengoat.com/pnp/lemmas/og-8458d1682937",
  "label": "L2 task #35",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T11:49:05Z",
-  "note": "waiting for a model slot"
+  "since": "2026-12-11T11:49:23Z",
+  "note": null
  },
  "plan": [
   {
@@ -112,6 +112,38 @@
     "nudges": 1,
     "ctx_now": 156964
    }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "max",
+   "match": "claude-haiku-5.5|max|GitHub Copilot",
+   "setting_pill": "effort: max",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T11:49:23Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "strongest-in-cap",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T11:49:23Z"
   }
  ],
  "feeds": [
@@ -948,6 +980,17 @@
      "t": 1796989742.4,
      "k": "end",
      "o": "DQ-COST"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796989763.3,
+     "k": "start"
     }
    ]
   }
