@@ -1,0 +1,157 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T21:14:57Z",
+ "id": "515c0a2c6a93",
+ "url": "https://opengoat.com/pnp/lemmas/og-515c0a2c6a93",
+ "label": "L2 task #131",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "open PEqualNP.Search in ∀ (F : CNF) , let T : CNF → CNF := fun F => if [] ∈ F then [[]] else F; ∀ c ∈ T F, ∀ l ∈ c, ∃ d ∈ F, l ∈ d",
+ "taken": "2026-12-11T21:13:26Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 2,
+  "since": "2026-12-11T21:14:14Z",
+  "note": "independent re-check of the proof"
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0111,
+   "metered": true,
+   "wall_min": 0.7,
+   "start": "2026-12-11T21:13:30Z",
+   "end": "2026-12-11T21:14:14Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 24404,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 2.0,
+   "activity": {
+    "steps": 6,
+    "edits": 1,
+    "reads": 4,
+    "shell": 3,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 24404
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797023611.0,
+     "k": "start"
+    },
+    {
+     "t": 1797023615.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 6440,
+     "usd": 0.0006,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1797023617.3,
+     "k": "step",
+     "n": 2,
+     "ctx": 20887,
+     "usd": 0.0053,
+     "tools": {
+      "shell": 2
+     }
+    },
+    {
+     "t": 1797023624.1,
+     "k": "step",
+     "n": 3,
+     "ctx": 22274,
+     "usd": 0.0082,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797023647.6,
+     "k": "step",
+     "n": 4,
+     "ctx": 23886,
+     "usd": 0.0091
+    },
+    {
+     "t": 1797023647.6,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797023650.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 24180,
+     "usd": 0.0102,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797023652.1,
+     "k": "step",
+     "n": 6,
+     "ctx": 24404,
+     "usd": 0.0111
+    },
+    {
+     "t": 1797023655.0,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
