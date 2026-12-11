@@ -107,9 +107,9 @@ Every run is held to these measures:
 
 **Status (11 Dec 2026).** The judge passes its control suite: 8 cheating attempts rejected, 5 known-good proofs
 accepted. The sandbox and the provider-only network pass 116 escape probes and an end-to-end harness test on a test
-model. They are in place for every run from now on. The rows shown so far ran before the sandbox, with an earlier
-version of the judge and a restricted tool set; 5 of the 14 passes have been re-checked by the current judge, all PASS;
-the other 9 are still to be re-checked.
+model. They are in place for every run from now on, and every Round 1 row is being re-run inside them, one run at a
+time. Until a row's re-run finishes, the table shows its earlier result, which ran before the sandbox with an earlier
+version of the judge and a restricted tool set (5 of those 14 passes were re-checked by the current judge, all PASS).
 
 ## Compaction {#compaction}
 

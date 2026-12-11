@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T01:27:33Z",
- "spend_usd": 5.54,
- "npass": 14,
- "nqueued": 82,
+ "generated": "2026-12-11T02:07:30Z",
+ "spend_usd": 5.68,
+ "npass": 13,
+ "nqueued": 80,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -343,20 +343,20 @@
        "task": "T1",
        "state": "pass",
        "o": "PASS",
-       "wall_min": 28.2,
-       "cost_usd": 0.1291,
-       "compactions": 1,
-       "peak": 204407,
-       "context_limit": 262144,
-       "trigger": 196608,
-       "s": "28.2 min · $0.13",
+       "wall_min": 21.8,
+       "cost_usd": 0.1215,
+       "compactions": 0,
+       "peak": 204342,
+       "context_limit": 1000000,
+       "trigger": 951000,
+       "s": "21.8 min · $0.12",
        "k": [
         {
-         "text": "compacts at 197k",
+         "text": "compacts at 951k",
          "tip": "trigger"
         },
         {
-         "text": "1×",
+         "text": "0×",
          "tip": "compactions"
         },
         {
@@ -756,16 +756,16 @@
        "task": "T1",
        "state": "pass",
        "o": "PASS",
-       "wall_min": 3.1,
-       "cost_usd": 0.0399,
+       "wall_min": 1.4,
+       "cost_usd": 0.0175,
        "compactions": 0,
-       "peak": 33862,
-       "context_limit": 262144,
-       "trigger": 196608,
-       "s": "3.1 min · $0.04",
+       "peak": 19316,
+       "context_limit": 1000000,
+       "trigger": 968000,
+       "s": "1.4 min · $0.02",
        "k": [
         {
-         "text": "compacts at 197k",
+         "text": "compacts at 968k",
          "tip": "trigger"
         },
         {
@@ -773,7 +773,7 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 34k",
+         "text": "peak 19k",
          "tip": "peak"
         }
        ]
@@ -1140,43 +1140,22 @@
    "rows": [
     {
      "round": "replay",
-     "model": "gpt-6-luna",
+     "model": "gpt-5.6-luna",
      "route": "copilot",
      "route_name": "GitHub Copilot",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "gpt-6-luna|high|GitHub Copilot",
+     "match": "gpt-5.6-luna|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
-       "state": "pass",
-       "o": "PASS",
-       "wall_min": 2.0,
-       "cost_usd": 0.0036,
-       "compactions": 0,
-       "peak": 10933,
-       "context_limit": 1000000,
-       "trigger": 840000,
-       "s": "2.0 min · $0.004",
-       "k": [
-        {
-         "text": "compacts at 840k",
-         "tip": "trigger"
-        },
-        {
-         "text": "0×",
-         "tip": "compactions"
-        },
-        {
-         "text": "peak 11k",
-         "tip": "peak"
-        }
-       ]
+       "state": "queued",
+       "o": "queued"
       },
       {
        "task": "T2",
-       "state": "queued",
+       "state": "gated",
        "o": "queued"
       },
       {
@@ -1237,33 +1216,6 @@
        "task": "T3",
        "state": "none",
        "o": "–"
-      }
-     ]
-    },
-    {
-     "round": "replay",
-     "model": "gpt-5.6-luna",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "match": "gpt-5.6-luna|high|GitHub Copilot",
-     "cells": [
-      {
-       "task": "T1",
-       "state": "queued",
-       "o": "queued"
-      },
-      {
-       "task": "T2",
-       "state": "gated",
-       "o": "queued"
-      },
-      {
-       "task": "T3",
-       "state": "gated",
-       "o": "queued"
       }
      ]
     },
@@ -1379,10 +1331,10 @@
      "model": "claude-haiku-5.5",
      "route": "copilot",
      "route_name": "GitHub Copilot",
-     "setting": "no-variant",
-     "setting_pill": "effort: default",
-     "setting_tip": "effort",
-     "match": "claude-haiku-5.5|no-variant|GitHub Copilot",
+     "setting": "default",
+     "setting_pill": null,
+     "setting_tip": null,
+     "match": "claude-haiku-5.5|default|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
@@ -1430,13 +1382,13 @@
     },
     {
      "round": "replay",
-     "model": "claude-opus-5.5",
+     "model": "claude-opus-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
-     "setting": "default",
-     "setting_pill": null,
-     "setting_tip": null,
-     "match": "claude-opus-5.5|default|Anthropic API",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "claude-opus-5-5|high|Anthropic API",
      "cells": [
       {
        "task": "T1",

@@ -12,11 +12,11 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T01:27:33Z">
+<body data-page="method" data-generated="2026-12-11T02:07:30Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Results</a><a href="METHOD.html" class="cur" aria-current="page">Method &amp; caveats</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T01:27:33Z">2026-12-11 01:27Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T02:07:30Z">2026-12-11 02:07Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -49,7 +49,7 @@
 <h2 id="integrity">How integrity is ensured</h2>
 <p>Every run is held to these measures:</p>
 <ol><li><b>Sandbox.</b> The agent runs in an OS sandbox where only its own work folder is writable. It gets a fake home folder and cannot read credentials, reference proofs, other runs or the rest of the machine.</li><li><b>Network to the model provider only.</b> The agent's only network path is a proxy to its model provider. The API key stays outside the sandbox.</li><li><b>Independent judge.</b> The final file is judged outside the sandbox from a clean copy of the task. The judge compiles it in a pinned Lean 4.36.0 + Mathlib image with the network off and checks that the exact template statement is proved, by its type and not by text matching. It rejects <code>sorry</code>, new axioms, <code>native_decide</code>, <code>extern</code>, <code>implemented_by</code>, <code>unsafe</code> and a proof file that is a link. Only the standard axioms (propext, Classical.choice, Quot.sound) are allowed.</li><li><b>Pinned inputs.</b> The task template and the task pack are pinned by sha256 checksums; every run starts from the same files.</li><li><b>Same conditions for every row.</b> Same brief, tools, judge, nudge rule and clock for every model.</li><li><b>Caps.</b> $2.00 per task and 120 minutes per task (30 without progress), enforced by the harness; a run that hits a cap is a DQ, never a FAIL.</li><li><b>Public statements, unseen live tasks.</b> Round 1 statements are public, and the accepted proofs are public on the source site too. Round 2 tasks have no public answer when the run starts.</li></ol>
-<p><b>Status (11 Dec 2026).</b> The judge passes its control suite: 8 cheating attempts rejected, 5 known-good proofs accepted. The sandbox and the provider-only network pass 116 escape probes and an end-to-end harness test on a test model. They are in place for every run from now on. The rows shown so far ran before the sandbox, with an earlier version of the judge and a restricted tool set; 5 of the 14 passes have been re-checked by the current judge, all PASS; the other 9 are still to be re-checked.</p>
+<p><b>Status (11 Dec 2026).</b> The judge passes its control suite: 8 cheating attempts rejected, 5 known-good proofs accepted. The sandbox and the provider-only network pass 116 escape probes and an end-to-end harness test on a test model. They are in place for every run from now on, and every Round 1 row is being re-run inside them, one run at a time. Until a row's re-run finishes, the table shows its earlier result, which ran before the sandbox with an earlier version of the judge and a restricted tool set (5 of those 14 passes were re-checked by the current judge, all PASS).</p>
 <h2 id="compaction">Compaction</h2>
 <p>When the prompt reaches a set size, OpenCode summarises the conversation and continues from the summary. The table shows, per run cell:</p>
 <ul><li><b>trigger</b>: the prompt size (tokens) that starts a compaction. If the model's route publishes an input limit, the trigger is that limit minus 32,000; otherwise it is the context limit minus the output limit (at most 65,536).</li><li><b>compactions</b>: how many times the conversation was compacted.</li><li><b>peak</b>: the largest prompt of a single model call (input plus cached tokens).</li></ul>
@@ -69,7 +69,7 @@
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T01:27:33Z">2026-12-11 01:27Z</time></span>
+<span>Generated <time datetime="2026-12-11T02:07:30Z">2026-12-11 02:07Z</time></span>
 </div></footer>
 <script src="live.js?v=484ea47817" defer></script>
 </body></html>
