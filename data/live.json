@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T13:26:12Z",
+ "generated": "2026-12-11T13:26:38Z",
  "empty": false,
  "counters": {
   "finished": 51,
@@ -2620,13 +2620,20 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0083,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 1.9,
      "start": "2026-12-11T13:24:05Z",
-     "end": null,
+     "end": "2026-12-11T13:26:01Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 16498,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 5.0,
      "activity": {
       "steps": 6,
       "edits": 1,
@@ -2637,13 +2644,11 @@
       "judge_fail": 0,
       "nudges": 0,
       "ctx_now": 16498
-     },
-     "cost_so_far": 0.0083,
-     "last_event": "2026-12-11T13:25:57Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0083,
+   "total_min": 1.9,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -2653,9 +2658,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T13:24:05Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T13:26:01Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
