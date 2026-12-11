@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:18:07Z",
+ "generated": "2026-12-11T13:19:22Z",
  "id": "59cd7ede1066",
  "url": "https://opengoat.com/pnp/lemmas/og-59cd7ede1066",
  "label": "L2 task #51",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ x c : Nat, c % 17 = 5 → ((∃ y : Nat, 0 < y ∧ 5 * x ^ 2 + 17 * y = c) ↔ (5 * x ^ 2 < c ∧ (x % 17 = 1 ∨ x % 17 = 16)))",
  "taken": "2026-12-11T13:02:23Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 4.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:13:53Z"
+   },
    "activity": {
     "steps": 13,
     "edits": 3,

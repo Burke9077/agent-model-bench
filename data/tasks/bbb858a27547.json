@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:18:07Z",
+ "generated": "2026-12-11T13:19:22Z",
  "id": "bbb858a27547",
  "url": "https://opengoat.com/pnp/lemmas/og-bbb858a27547",
  "label": "L2 task #45",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T12:45:52Z",
+  "since": "2026-12-11T13:19:18Z",
   "note": null
  },
  "plan": [
@@ -50,26 +50,63 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
+   "outcome": "HOLD-CUT",
+   "cost_usd": 0.2498,
+   "metered": true,
+   "wall_min": 33.1,
+   "start": "2026-12-11T12:45:52Z",
+   "end": "2026-12-11T13:18:56Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 165174,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 38,
+   "nudges": 0,
+   "load1_mean": 4.5,
+   "activity": {
+    "steps": 104,
+    "edits": 49,
+    "reads": 8,
+    "shell": 16,
+    "judge_calls": 38,
+    "judge_pass": 0,
+    "judge_fail": 38,
+    "nudges": 0,
+    "ctx_now": 165174
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T12:45:52Z",
+   "start": "2026-12-11T13:19:18Z",
    "end": null,
    "harness_epoch": "e1",
+   "why": "stronger",
    "activity": {
-    "steps": 101,
-    "edits": 48,
-    "reads": 8,
-    "shell": 15,
-    "judge_calls": 37,
+    "steps": 1,
+    "edits": 0,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 0,
     "judge_pass": 0,
-    "judge_fail": 37,
+    "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 163180
+    "ctx_now": 9194
    },
-   "cost_so_far": 0.2408,
-   "last_event": "2026-12-11T13:17:58Z"
+   "cost_so_far": 0.0237,
+   "last_event": "2026-12-11T13:19:22Z"
   }
  ],
  "feeds": [
@@ -194,7 +231,7 @@
      "k": "step",
      "n": 11,
      "ctx": 43843,
-     "usd": 0.0196,
+     "usd": 0.0197,
      "tools": {
       "shell": 1
      }
@@ -267,7 +304,7 @@
      "k": "step",
      "n": 18,
      "ctx": 49132,
-     "usd": 0.0279
+     "usd": 0.028
     },
     {
      "t": 1796993435.4,
@@ -280,7 +317,7 @@
      "k": "step",
      "n": 19,
      "ctx": 49401,
-     "usd": 0.03,
+     "usd": 0.0301,
      "tools": {
       "edit": 1
      }
@@ -395,7 +432,7 @@
      "k": "step",
      "n": 29,
      "ctx": 70979,
-     "usd": 0.0526
+     "usd": 0.0527
     },
     {
      "t": 1796993709.6,
@@ -693,7 +730,7 @@
      "k": "step",
      "n": 56,
      "ctx": 101081,
-     "usd": 0.1048,
+     "usd": 0.1049,
      "tools": {
       "edit": 1
      }
@@ -725,7 +762,7 @@
      "k": "step",
      "n": 59,
      "ctx": 104602,
-     "usd": 0.1121,
+     "usd": 0.1122,
      "tools": {
       "edit": 1
      }
@@ -735,7 +772,7 @@
      "k": "step",
      "n": 60,
      "ctx": 105720,
-     "usd": 0.1141
+     "usd": 0.1142
     },
     {
      "t": 1796994197.2,
@@ -747,7 +784,7 @@
      "k": "step",
      "n": 61,
      "ctx": 107472,
-     "usd": 0.1205,
+     "usd": 0.1206,
      "tools": {
       "edit": 1
      }
@@ -779,7 +816,7 @@
      "k": "step",
      "n": 64,
      "ctx": 117562,
-     "usd": 0.1304,
+     "usd": 0.1305,
      "tools": {
       "shell": 1
      }
@@ -865,7 +902,7 @@
      "k": "step",
      "n": 72,
      "ctx": 130465,
-     "usd": 0.1527,
+     "usd": 0.1528,
      "tools": {
       "shell": 1
      }
@@ -907,7 +944,7 @@
      "k": "step",
      "n": 76,
      "ctx": 133544,
-     "usd": 0.1665,
+     "usd": 0.1666,
      "tools": {
       "edit": 1
      }
@@ -922,7 +959,7 @@
      "k": "step",
      "n": 77,
      "ctx": 141563,
-     "usd": 0.1703
+     "usd": 0.1704
     },
     {
      "t": 1796994730.9,
@@ -951,7 +988,7 @@
      "k": "step",
      "n": 80,
      "ctx": 144044,
-     "usd": 0.1787,
+     "usd": 0.1788,
      "tools": {
       "edit": 1
      }
@@ -973,7 +1010,7 @@
      "k": "step",
      "n": 82,
      "ctx": 145828,
-     "usd": 0.1844,
+     "usd": 0.1845,
      "tools": {
       "edit": 1
      }
@@ -993,7 +1030,7 @@
      "k": "step",
      "n": 84,
      "ctx": 147136,
-     "usd": 0.1895
+     "usd": 0.1896
     },
     {
      "t": 1796994821.2,
@@ -1005,7 +1042,7 @@
      "k": "step",
      "n": 85,
      "ctx": 148303,
-     "usd": 0.1925,
+     "usd": 0.1926,
      "tools": {
       "edit": 1
      }
@@ -1059,7 +1096,7 @@
      "k": "step",
      "n": 90,
      "ctx": 151570,
-     "usd": 0.206,
+     "usd": 0.2061,
      "tools": {
       "edit": 1
      }
@@ -1111,7 +1148,7 @@
      "k": "step",
      "n": 95,
      "ctx": 156806,
-     "usd": 0.2213,
+     "usd": 0.2214,
      "tools": {
       "shell": 1
      }
@@ -1121,7 +1158,7 @@
      "k": "step",
      "n": 96,
      "ctx": 157156,
-     "usd": 0.224,
+     "usd": 0.2241,
      "tools": {
       "edit": 1
      }
@@ -1179,6 +1216,64 @@
      "t": 1796995078.3,
      "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796995092.6,
+     "k": "step",
+     "n": 102,
+     "ctx": 163557,
+     "usd": 0.2439,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796995100.4,
+     "k": "step",
+     "n": 103,
+     "ctx": 164665,
+     "usd": 0.247,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796995111.1,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796995111.2,
+     "k": "step",
+     "n": 104,
+     "ctx": 165174,
+     "usd": 0.2498
+    },
+    {
+     "t": 1796995136.5,
+     "k": "end",
+     "o": "HOLD-CUT"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796995158.5,
+     "k": "start"
+    },
+    {
+     "t": 1796995162.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 9194,
+     "usd": 0.0237,
+     "tools": {
+      "shell": 1
+     }
     }
    ]
   }
