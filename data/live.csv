@@ -42,3 +42,4 @@ L2 task #21,eb65e58fd047,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,D
 L2 task #20,f16cde2ff4e2,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,high,PASS,0.0277,True,0.6,0,7817,1048576,1,0,e1
 L2 task #19,f61e6709f261,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-TIME,0.2302,True,20.3,0,130412,1000000,9,0,e1
 L2 task #19,f61e6709f261,2,,OPEN,2,rescue,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0638,True,6.3,0,100596,1000000,2,7,e1
+L2 task #19,f61e6709f261,2,,OPEN,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0696,True,10.2,0,107218,1000000,0,0,e1
