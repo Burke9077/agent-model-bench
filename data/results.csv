@@ -35,6 +35,7 @@ gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.1,9346,
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,DQ-TIME,120.3,656538,49157143,0,168397,0.9885,1000000,840000,0,352506,0
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.9,47401,1282660,0,24919,0.03,1000000,840000,0,47263,0
 gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.9,11528,81704,0,1347,0.0223,1000000,968000,0,11501,0
+gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,2.9,16062,197489,0,4720,0.0495,1000000,968000,0,16017,0
 gpt-6.1-terra,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,11569,161601,0,2983,0.0346,1000000,968000,0,16163,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.0,135373,254976,0,8319,0.4481,500000,340000,0,18747,0
 grok-4.7,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,DQ-COST,5.2,116573,1495168,0,13726,1.0631,500000,340000,0,35778,0
