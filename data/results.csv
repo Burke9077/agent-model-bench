@@ -7,6 +7,7 @@ deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.6,56962,672128,0,38596,0.0836,1000000,968000,0,56719
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,38610,17040,4661,0.0048,1000000,904000,0,17042
 gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.1,9346,69749,0,4645,0.004,1000000,840000,0,9319
+gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.9,47401,1282660,0,24919,0.03,1000000,840000,0,47263
 mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.2,48901,148992,0,2841,0.0039,1050000,890000,0,14328
 glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,262144,196608,0,118849
 kimi-k2.7-code,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,14.3,192,2260593,84447,65720,0.7728,262144,197376,0,84451
