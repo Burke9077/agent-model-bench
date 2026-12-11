@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "generated": "2026-12-11T13:25:20Z",
+ "generated": "2026-12-11T13:26:12Z",
  "empty": false,
  "counters": {
-  "finished": 50,
+  "finished": 51,
   "solved_first": 24,
   "bailouts": 20,
-  "running": 2,
+  "running": 1,
   "waiting": 1,
   "rescued": 5,
   "by_opus": 0,
   "backstop": 4,
-  "handed_back": 17
+  "handed_back": 18
  },
  "paused": {},
  "levels": [
@@ -2183,10 +2183,10 @@
    },
    "method": "thompson",
    "bands": {
-    "source": "live",
+    "source": "live-window",
     "n": 50,
-    "live_finished": 50,
-    "great_max": 0.0234,
+    "live_finished": 51,
+    "great_max": 0.026,
     "fine_max": 2.7371
    }
   },
@@ -2409,6 +2409,194 @@
  ],
  "tasks": [
   {
+   "id": "bbb858a27547",
+   "url": "https://opengoat.com/pnp/lemmas/og-bbb858a27547",
+   "label": "L2 task #45",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "open PEqualNP.Library in ∀ (m a : ℕ) (p : Prop), (p → 2*2^m ≤ 3*a) → (¬p → 3*a ≤ 2^m) → (p ↔ 2^m < 2*a)",
+   "taken": "2026-12-11T12:45:50Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T13:26:08Z",
+   "final": "HANDED-BACK",
+   "final_text": "handed back to the board",
+   "attempts": [
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "HOLD-CUT",
+     "cost_usd": 0.2498,
+     "metered": true,
+     "wall_min": 33.1,
+     "start": "2026-12-11T12:45:52Z",
+     "end": "2026-12-11T13:18:56Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 165174,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 38,
+     "nudges": 0,
+     "load1_mean": 4.5,
+     "activity": {
+      "steps": 104,
+      "edits": 49,
+      "reads": 8,
+      "shell": 16,
+      "judge_calls": 38,
+      "judge_pass": 0,
+      "judge_fail": 38,
+      "nudges": 0,
+      "ctx_now": 165174
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "FAIL",
+     "cost_usd": 0.1422,
+     "metered": true,
+     "wall_min": 2.3,
+     "start": "2026-12-11T13:19:18Z",
+     "end": "2026-12-11T13:21:36Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 21820,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 10,
+     "nudges": 3,
+     "load1_mean": 5.7,
+     "why": "stronger",
+     "activity": {
+      "steps": 19,
+      "edits": 3,
+      "reads": 1,
+      "shell": 4,
+      "judge_calls": 10,
+      "judge_pass": 0,
+      "judge_fail": 10,
+      "nudges": 3,
+      "ctx_now": 21820
+     }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "FAIL",
+     "cost_usd": 0.3896,
+     "metered": true,
+     "wall_min": 3.2,
+     "start": "2026-12-11T13:21:57Z",
+     "end": "2026-12-11T13:25:09Z",
+     "harness_epoch": "e1",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T13:21:58Z",
+       "end": "2026-12-11T13:23:25Z",
+       "cost_usd": 0.2356,
+       "judge": null
+      },
+      {
+       "n": 2,
+       "start": "2026-12-11T13:23:31Z",
+       "end": "2026-12-11T13:24:13Z",
+       "cost_usd": 0.0793,
+       "judge": null
+      },
+      {
+       "n": 3,
+       "start": "2026-12-11T13:24:20Z",
+       "end": "2026-12-11T13:25:02Z",
+       "cost_usd": 0.0747,
+       "judge": null
+      }
+     ],
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     }
+    }
+   ],
+   "total_cost": 0.7816,
+   "total_min": 38.6,
+   "after_first": true,
+   "rescue": true,
+   "rescue_cost": 0.1422,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": true,
+   "feedback": [
+    "statement",
+    "tooling"
+   ],
+   "skipped": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "max",
+     "match": "claude-haiku-5.5|max|GitHub Copilot",
+     "setting_pill": "effort: max",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout"
+    }
+   ],
+   "handback": "other",
+   "stage": {
+    "at": 5,
+    "verdict": "handed back"
+   },
+   "plan": [
+    {
+     "model": "qwen3.8-flash",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "max",
+     "setting_pill": "effort: max",
+     "route_name": "GitHub Copilot",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "9b062a57cdcd",
    "url": "https://opengoat.com/pnp/lemmas/og-9b062a57cdcd",
    "label": "L2 task #54",
@@ -2440,18 +2628,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 1,
-      "edits": 0,
+      "steps": 6,
+      "edits": 1,
       "reads": 0,
-      "shell": 1,
-      "judge_calls": 0,
-      "judge_pass": 0,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 1,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 6517
+      "ctx_now": 16498
      },
-     "cost_so_far": 0.0013,
-     "last_event": "2026-12-11T13:24:09Z"
+     "cost_so_far": 0.0083,
+     "last_event": "2026-12-11T13:25:57Z"
     }
    ],
    "total_cost": 0,
@@ -3932,194 +4120,6 @@
      "setting": "high",
      "setting_pill": "effort: high",
      "route_name": "GitHub Copilot",
-     "role": "first"
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "rescue"
-    },
-    {
-     "model": "claude-haiku-5.5",
-     "setting": "max",
-     "setting_pill": "effort: max",
-     "route_name": "GitHub Copilot",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
-   "id": "bbb858a27547",
-   "url": "https://opengoat.com/pnp/lemmas/og-bbb858a27547",
-   "label": "L2 task #45",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "open PEqualNP.Library in ∀ (m a : ℕ) (p : Prop), (p → 2*2^m ≤ 3*a) → (¬p → 3*a ≤ 2^m) → (p ↔ 2^m < 2*a)",
-   "taken": "2026-12-11T12:45:50Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "qwen3.8-flash",
-     "route": "qwen",
-     "route_name": "Qwen Cloud",
-     "setting": "default",
-     "match": "qwen3.8-flash|default|Qwen Cloud",
-     "setting_pill": "effort: default",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "HOLD-CUT",
-     "cost_usd": 0.2498,
-     "metered": true,
-     "wall_min": 33.1,
-     "start": "2026-12-11T12:45:52Z",
-     "end": "2026-12-11T13:18:56Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 165174,
-     "context_limit": 1000000,
-     "compaction_trigger": 951616,
-     "judge_calls": 38,
-     "nudges": 0,
-     "load1_mean": 4.5,
-     "activity": {
-      "steps": 104,
-      "edits": 49,
-      "reads": 8,
-      "shell": 16,
-      "judge_calls": 38,
-      "judge_pass": 0,
-      "judge_fail": 38,
-      "nudges": 0,
-      "ctx_now": 165174
-     }
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "outcome": "FAIL",
-     "cost_usd": 0.1422,
-     "metered": true,
-     "wall_min": 2.3,
-     "start": "2026-12-11T13:19:18Z",
-     "end": "2026-12-11T13:21:36Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 21820,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 10,
-     "nudges": 3,
-     "load1_mean": 5.7,
-     "why": "stronger",
-     "activity": {
-      "steps": 19,
-      "edits": 3,
-      "reads": 1,
-      "shell": 4,
-      "judge_calls": 10,
-      "judge_pass": 0,
-      "judge_fail": 10,
-      "nudges": 3,
-      "ctx_now": 21820
-     }
-    },
-    {
-     "model": "backstop agent",
-     "route": "claude-code",
-     "route_name": "Claude Code",
-     "setting": "default",
-     "match": null,
-     "setting_pill": null,
-     "setting_tip": null,
-     "rung": 4,
-     "role": "backstop",
-     "outcome": "FAIL",
-     "cost_usd": 0.3896,
-     "metered": true,
-     "wall_min": 3.2,
-     "start": "2026-12-11T13:21:57Z",
-     "end": "2026-12-11T13:25:09Z",
-     "harness_epoch": "e1",
-     "passes": [
-      {
-       "n": 1,
-       "start": "2026-12-11T13:21:58Z",
-       "end": "2026-12-11T13:23:25Z",
-       "cost_usd": 0.2356,
-       "judge": null
-      },
-      {
-       "n": 2,
-       "start": "2026-12-11T13:23:31Z",
-       "end": "2026-12-11T13:24:13Z",
-       "cost_usd": 0.0793,
-       "judge": null
-      },
-      {
-       "n": 3,
-       "start": "2026-12-11T13:24:20Z",
-       "end": "2026-12-11T13:25:02Z",
-       "cost_usd": 0.0747,
-       "judge": null
-      }
-     ],
-     "activity": {
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0
-     }
-    }
-   ],
-   "total_cost": 0.7816,
-   "total_min": 38.6,
-   "after_first": true,
-   "rescue": true,
-   "rescue_cost": 0.1422,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": true,
-   "feedback": [
-    "statement",
-    "tooling"
-   ],
-   "skipped": [
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "max",
-     "match": "claude-haiku-5.5|max|GitHub Copilot",
-     "setting_pill": "effort: max",
-     "setting_tip": "effort",
-     "rung": 3,
-     "role": "bailout"
-    }
-   ],
-   "stage": {
-    "at": 1,
-    "since": "2026-12-11T13:21:57Z",
-    "note": "the backstop agent took over"
-   },
-   "plan": [
-    {
-     "model": "qwen3.8-flash",
-     "setting": "default",
-     "setting_pill": "effort: default",
-     "route_name": "Qwen Cloud",
      "role": "first"
     },
     {

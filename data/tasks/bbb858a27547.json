@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:25:20Z",
+ "generated": "2026-12-11T13:26:12Z",
  "id": "bbb858a27547",
  "url": "https://opengoat.com/pnp/lemmas/og-bbb858a27547",
  "label": "L2 task #45",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "open PEqualNP.Library in ∀ (m a : ℕ) (p : Prop), (p → 2*2^m ≤ 3*a) → (¬p → 3*a ≤ 2^m) → (p ↔ 2^m < 2*a)",
  "taken": "2026-12-11T12:45:50Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:21:57Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
