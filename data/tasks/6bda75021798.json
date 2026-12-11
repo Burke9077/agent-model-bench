@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:27:46Z",
+ "generated": "2026-12-11T08:31:17Z",
  "id": "6bda75021798",
  "url": "https://opengoat.com/pnp/lemmas/og-6bda75021798",
  "label": "L2 task #13",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n → Plan n G → (∀ D : Finset (Fin n), D.card ≤ 2 → (G.induce {x : Fin n | x ∉ D}).Connected) → ∀ a b c : Fin n, (G.Adj a b ∧ G.Adj b c ∧ G.Adj c a ∧ (G.induce {x : Fin n | x ≠ a ∧ x ≠ b ∧ x ≠ c}).Connected) → ∀ x y : Fin n, ¬ (x = a ∨ x = b ∨ x = c) → ¬ (y = a ∨ y = b ∨ y = c) → x ≠ y → ¬ G.Adj x y → (G.Adj x a ∧ G.Adj y a) → (G.Adj x b ∧ G.Adj y b) → ¬ (G.Adj x c ∧ G.Adj y c) → (∃ U : Set (Fin n), y ∈ U ∧ a ∉ U ∧ b ∉ U ∧ c ∉ U ∧ x ∉ U ∧ ∀ z ∈ U, ∀ w, G.Adj z w → w ∈ U ∨ w = a ∨ w = b ∨ w = x) ∨ (∃ U : Set (Fin n), x ∈ U ∧ a ∉ U ∧ b ∉ U ∧ c ∉ U ∧ y ∉ U ∧ ∀ z ∈ U, ∀ w, G.Adj z w → w ∈ U ∨ w = a ∨ w = b ∨ w = y)",
  "taken": "2026-12-11T07:51:15Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T08:27:40Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
@@ -147,6 +146,24 @@
     "nudges": 0,
     "ctx_now": 108550
    }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "other",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:27:40Z",
+   "end": "2026-12-11T08:31:12Z",
+   "harness_epoch": "e1"
   }
  ],
  "feeds": [

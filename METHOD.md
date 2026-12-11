@@ -73,7 +73,7 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:27 UTC:
+Limits as of 11 Dec 2026, 08:31 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -154,6 +154,12 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
   help. Nudged rounds are part of the run, so their tokens and minutes are already in its cost and time. Three nudged
   rounds in a row with no edit and no judge call means the model gave up (FAIL); a round with an edit or a judge call
   resets that count, so a run can take many nudges before it passes or gives up.
+- Going in circles (Qualifier runs started from 11 Dec 2026, about 08:45 UTC): a run also stops after 4 judge calls in a
+  row with no new proof-file content and no new judge result, or after 4 nudges in a row with no new content and no new
+  judge result. Checking an unchanged file again is not progress. The final file is then judged as usual (PASS or
+  FAIL, reason "stalled"). The nudge text and the cost and time caps are unchanged. Checked against every earlier
+  Qualifier run that passed (102): none would have been cut; the most any did before passing was 1 repeated check and
+  1 nudge without progress. Runs started before then keep the old rules.
 - Nudges shown: a Qualifier cell whose run needed nudges carries a small "· N nudges" marker after its outcome, and the
   model cell gives a per-row summary, "unprompted x/y" (passes that needed no nudge, out of all passes; a row with no
   pass shows its total nudges). On the Live tab each attempt's details list its nudge count. Fewer nudges means the
@@ -168,7 +174,7 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
 | outcome | meaning |
 |---|---|
 | **PASS** | The independent judge accepted a proof of the exact statement. |
-| **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
+| **FAIL** | The model gave up: three nudges in a row with no edit and no judge call; or, from 11 Dec 2026, it went in circles (4 judge calls or 4 nudges in a row with no progress) and its final file does not pass. |
 | **DQ-COST** | Out on cost: spend went over the task's cost limit (see [time and cost limits](#time-limits)), reached the per-task cap ($2.00; $6.00 on T4), was stopped by the operator as too costly, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
 | **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once 8 models have passed a task; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC; Live attempts: [their own limits](#live-limits)), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |

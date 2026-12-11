@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:27:46Z",
+ "generated": "2026-12-11T08:31:17Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:27:01Z",
+  "since": "2026-12-11T08:27:03Z",
   "note": null
  },
  "plan": [
@@ -40,37 +40,6 @@
   }
  ],
  "attempts": [
-  {
-   "model": "claude-opus-5-5",
-   "route": "anthropic",
-   "route_name": "Anthropic API",
-   "setting": "high",
-   "match": "claude-opus-5-5|high|Anthropic API",
-   "setting_pill": "effort: high",
-   "setting_tip": "effort",
-   "rung": null,
-   "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
-   "metered": true,
-   "wall_min": null,
-   "start": "2026-12-11T08:27:03Z",
-   "end": null,
-   "harness_epoch": "e1",
-   "activity": {
-    "steps": 2,
-    "edits": 0,
-    "reads": 0,
-    "shell": 2,
-    "judge_calls": 0,
-    "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": 12878
-   },
-   "cost_so_far": 0.0309,
-   "last_event": "2026-12-11T08:27:09Z"
-  },
   {
    "model": "claude-haiku-5-5",
    "route": "anthropic",
@@ -142,40 +111,40 @@
     "nudges": 5,
     "ctx_now": 59835
    }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-opus-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:27:03Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 6,
+    "edits": 2,
+    "reads": 0,
+    "shell": 2,
+    "judge_calls": 2,
+    "judge_pass": 0,
+    "judge_fail": 2,
+    "nudges": 0,
+    "ctx_now": 45578
+   },
+   "cost_so_far": 0.6814,
+   "last_event": "2026-12-11T08:31:10Z"
   }
  ],
  "feeds": [
-  {
-   "rung": null,
-   "role": "first",
-   "model": "claude-opus-5-5",
-   "events": [
-    {
-     "t": 1796977623.5,
-     "k": "start"
-    },
-    {
-     "t": 1796977627.9,
-     "k": "step",
-     "n": 1,
-     "ctx": 9404,
-     "usd": 0.0097,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796977629.6,
-     "k": "step",
-     "n": 2,
-     "ctx": 12878,
-     "usd": 0.0309,
-     "tools": {
-      "shell": 1
-     }
-    }
-   ]
-  },
   {
    "rung": 1,
    "role": "first",
@@ -1465,6 +1434,82 @@
      "t": 1796977597.9,
      "k": "end",
      "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "events": [
+    {
+     "t": 1796977623.5,
+     "k": "start"
+    },
+    {
+     "t": 1796977627.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 9404,
+     "usd": 0.0097,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796977629.6,
+     "k": "step",
+     "n": 2,
+     "ctx": 12878,
+     "usd": 0.0309,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796977840.6,
+     "k": "step",
+     "n": 3,
+     "ctx": 18688,
+     "usd": 0.5092
+    },
+    {
+     "t": 1796977844.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 41265,
+     "usd": 0.633,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977855.1,
+     "k": "step",
+     "n": 5,
+     "ctx": 41635,
+     "usd": 0.6444
+    },
+    {
+     "t": 1796977855.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1796977870.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796977870.3,
+     "k": "step",
+     "n": 6,
+     "ctx": 45578,
+     "usd": 0.6814,
+     "tools": {
+      "edit": 1
+     }
     }
    ]
   }
