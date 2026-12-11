@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T06:52:46Z",
+ "generated": "2026-12-11T06:52:55Z",
  "empty": false,
  "counters": {
   "finished": 1,
@@ -384,7 +384,10 @@
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
-   "feedback": [],
+   "feedback": [
+    "statement",
+    "tooling"
+   ],
    "stage": {
     "at": 0,
     "since": "2026-12-11T06:46:55Z"
