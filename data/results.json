@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:33:16Z",
- "npass": 74,
+ "generated": "2026-12-11T07:34:08Z",
+ "npass": 76,
  "nqueued": 27,
  "tasks": [
   {
@@ -2921,20 +2921,40 @@
      "cells": [
       {
        "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 0.8,
+       "cost_usd": 0.0024,
+       "compactions": 0,
+       "peak": 15349,
+       "context_limit": 1000000,
+       "trigger": 934464,
+       "nudges": 0,
+       "s": "0.8 min · $0.002",
+       "k": [
+        {
+         "text": "compacts at 934k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 15k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
        "state": "queued",
        "o": "queued"
       },
       {
-       "task": "T2",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
-      },
-      {
        "task": "T3",
-       "state": "cond",
-       "o": "if cheaper",
-       "tip": "cheaper"
+       "state": "gated",
+       "o": "queued"
       },
       {
        "task": "T4",
@@ -2943,7 +2963,12 @@
        "tip": "deferred"
       }
      ],
-     "nudge_sum": null,
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     },
      "role": "setting"
     },
     {
@@ -4165,17 +4190,37 @@
       },
       {
        "task": "T4",
-       "state": "running",
-       "o": "running",
-       "s": "L3 run",
-       "tip": "t4run"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 34.3,
+       "cost_usd": 3.8305,
+       "compactions": 0,
+       "peak": 382209,
+       "context_limit": 1048576,
+       "trigger": 951040,
+       "nudges": 0,
+       "s": "34.3 min · $3.83",
+       "k": [
+        {
+         "text": "compacts at 951k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 382k",
+         "tip": "peak"
+        }
+       ]
       }
      ],
      "nudge_sum": {
-      "runs": 3,
+      "runs": 4,
       "total": 0,
-      "passes": 3,
-      "unprompted": 3
+      "passes": 4,
+      "unprompted": 4
      }
     }
    ]
