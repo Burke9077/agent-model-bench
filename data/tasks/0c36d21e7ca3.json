@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:59:20Z",
+ "generated": "2026-12-11T12:59:43Z",
  "id": "0c36d21e7ca3",
  "url": "https://opengoat.com/pnp/lemmas/og-0c36d21e7ca3",
  "label": "L2 task #47",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ x c : Nat, c % 5 = 1 → ((∃ y : Nat, 0 < y ∧ 1 * x ^ 2 + 5 * y = c) ↔ (1 * x ^ 2 < c ∧ (x % 5 = 1 ∨ x % 5 = 4)))",
  "taken": "2026-12-11T12:50:01Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T12:55:33Z"
+   },
    "activity": {
     "steps": 14,
     "edits": 6,

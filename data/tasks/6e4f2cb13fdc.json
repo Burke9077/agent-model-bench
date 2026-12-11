@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:59:20Z",
+ "generated": "2026-12-11T12:59:43Z",
  "id": "6e4f2cb13fdc",
  "url": "https://opengoat.com/pnp/lemmas/og-6e4f2cb13fdc",
  "label": "L2 task #50",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": null,
+  "since": "2026-12-11T12:59:23Z",
   "note": null
  },
  "plan": [
@@ -54,23 +54,23 @@
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": null,
+   "start": "2026-12-11T12:59:23Z",
    "end": null,
    "harness_epoch": "e1",
    "why": "stronger",
    "activity": {
-    "steps": 0,
+    "steps": 1,
     "edits": 0,
     "reads": 0,
-    "shell": 0,
+    "shell": 1,
     "judge_calls": 0,
     "judge_pass": 0,
     "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": null
+    "ctx_now": 9313
    },
-   "cost_so_far": 0.0,
-   "last_event": null
+   "cost_so_far": 0.0045,
+   "last_event": "2026-12-11T12:59:26Z"
   }
  ],
  "feeds": [
@@ -78,7 +78,22 @@
    "rung": 2,
    "role": "rescue",
    "model": "claude-sonnet-5-5",
-   "events": []
+   "events": [
+    {
+     "t": 1796993963.1,
+     "k": "start"
+    },
+    {
+     "t": 1796993966.5,
+     "k": "step",
+     "n": 1,
+     "ctx": 9313,
+     "usd": 0.0045,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
   }
  ]
 }
