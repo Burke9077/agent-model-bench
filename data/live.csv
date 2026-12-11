@@ -119,6 +119,7 @@ L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,1,first,gpt-6.1-terra,GitHub C
 L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,2,rescue,claude-haiku-5-5,Anthropic API,high,FAIL,0.0338,True,7.5,0,75115,1000000,4,7,e1
 L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.0884,True,11.5,0,108550,1000000,1,0,e1
 L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,other,0.5438,True,3.5,,,,,,e1
+L2 task #148,6e40967dadc0,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0071,True,0.9,0,11257,1000000,2,0,e1
 L2 task #50,6e4f2cb13fdc,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.053,True,0.9,0,15923,1000000,1,0,e1
 L2 task #117,6e667d29bf40,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0052,True,1.9,0,14737,1000000,2,0,e1
 L2 task #74,73f157ed643a,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0507,True,0.7,0,12751,1000000,1,0,e1
@@ -153,6 +154,7 @@ L2 task #119,9dfeee18db2c,2,2026-12-11,BACKSTOP,2,backstop,backstop agent,Claude
 L2 task #128,a32719befc71,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0848,True,4.6,0,63265,1000000,11,0,e1
 L2 task #3,a33a20f71418,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0067,True,0.8,0,32552,1000000,2,0,e1
 L2 task #49,a4458528bf3e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0056,True,1.8,0,14070,1000000,1,0,e1
+L2 task #147,a522ec93ea4c,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0039,True,0.6,0,8998,1000000,1,0,e1
 L2 task #66,a658ef55e6aa,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0048,True,1.2,0,13442,1000000,1,0,e1
 L2 task #105,a8243bc1ebda,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0765,True,13.4,0,92340,1000000,6,0,e1
 L2 task #11,a92de48bb9a7,2,2026-12-11,BACKSTOP,1,first,claude-haiku-5-5,Anthropic API,high,DQ-COST,2.0333,True,36.4,0,432356,1000000,43,30,e1
