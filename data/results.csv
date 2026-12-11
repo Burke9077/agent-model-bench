@@ -1,0 +1,34 @@
+model,setting,route,harness,task,outcome,wall_min,input_tokens,cache_read_tokens,cache_write_tokens,output_tokens,cost_usd,comparable
+deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,17.7,66224,918272,0,51497,0.4126,yes
+deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,3.1,33360,143232,0,21361,0.0399,yes
+claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.3,16,101128,21705,7374,0.0074,yes
+gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.0,5820,117257,0,3774,0.0036,yes
+mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,6.3,52620,511488,0,7692,0.0071,yes
+glm-5.3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,20.1,120661,1279232,0,105356,0.9907,yes
+kimi-k2.7-code,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,9.9,112,802482,53857,40789,0.3669,yes
+kimi-k3,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,4.0,88,87323,15438,6104,0.1643,yes
+qwen3-coder-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,FAIL,15.3,360,1798415,560085,22538,0.4036,yes
+qwen3.8-2.4t-a95b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,10.5,114,459269,33652,19528,0.3852,yes
+qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,28.8,144,1928807,194195,98655,0.6103,yes
+qwen3.8-flash,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,18.2,186,2357801,120320,103431,0.1104,yes
+qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,28.2,185,1447081,425215,221704,0.1291,yes
+qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,65.2,235,2517288,1223960,605646,0.3401,yes
+qwen4-35b-a3b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,53.7,323,3172495,800880,464407,0.2653,yes
+Opus (earlier live agent run),(in name),Anthropic,Claude Code,2876cea80f3f,PASS,1.0,,531000,,3700,,no
+Opus (earlier live agent run),(in name),Anthropic,Claude Code,f792bad1bded,PASS,1.9,,521000,,6600,,no
+Opus (earlier live agent run),(in name),Anthropic,Claude Code,7927d19f4de5,PASS,2.8,,500000,,11600,,no
+Sonnet (effort high),(in name),Anthropic,Claude Code -p,2876cea80f3f,PASS,0.8,,48000,,1800,0.1,partly
+Sonnet (effort high),(in name),Anthropic,Claude Code -p,f792bad1bded,PASS,1.8,,49000,,3400,0.12,partly
+Sonnet (effort high),(in name),Anthropic,Claude Code -p,7927d19f4de5,PASS,9.1,,191000,,11400,0.27,partly
+"qwen4-max (effort xhigh, 983k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),2876cea80f3f,PASS,6.5,,206229,,27586,0.26,no (earlier replay config; re-run queued)
+"qwen4-max (effort xhigh, 983k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),f792bad1bded,PASS,18.8,,1760559,,64918,0.78,no (earlier replay config; re-run queued)
+"qwen4-max (effort xhigh, 983k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),7927d19f4de5,PASS,10.9,,637490,,59608,0.59,no (earlier replay config; re-run queued)
+"qwen3.7-plus (thinking 8k, 131k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),2876cea80f3f,PASS,29.2,,2399928,,41724,0.21,no (earlier replay config; re-run queued)
+"qwen3.7-plus (thinking 8k, 131k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),f792bad1bded,PASS,64.7,,6778413,,126935,0.65,no (earlier replay config; re-run queued)
+"qwen3.7-plus (thinking 8k, 131k ctx)",(in name),Qwen Cloud,OpenCode (replay cfg),7927d19f4de5,UNKNOWN,,,5411511,,117919,0.52,no (earlier replay config; re-run queued)
+(smoke),,Qwen Cloud,OpenCode 1.18.30 (bench cfg),qualify,n/a,,,,,,0.01,n/a (not a scored run)
+qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,ABORTED,,258,5224413,341162,173816,1.27,n/a (not a scored run)
+qwen3.8-27b,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,ABORTED,,24,28335,2540,444,0.01,n/a (not a scored run)
+mai-code-2-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,VOID,,6439,4608,0,356,0.0004,n/a (not a scored run)
+gpt-6-luna,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,VOID,,5632,11066,0,410,0.0009,n/a (not a scored run)
+(diagnostics),various,Copilot,OpenCode 1.18.30 (bench cfg),-,DIAG,,29169,30277,6977,463,0.0133,n/a (not a scored run)
