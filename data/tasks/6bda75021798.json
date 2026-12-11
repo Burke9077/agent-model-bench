@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:27:06Z",
+ "generated": "2026-12-11T08:27:46Z",
  "id": "6bda75021798",
  "url": "https://opengoat.com/pnp/lemmas/og-6bda75021798",
  "label": "L2 task #13",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:21:15Z",
-  "note": null
+  "since": "2026-12-11T08:27:40Z",
+  "note": "the backstop agent took over"
  },
  "plan": [
   {
@@ -40,37 +40,6 @@
   }
  ],
  "attempts": [
-  {
-   "model": "claude-opus-5-5",
-   "route": "anthropic",
-   "route_name": "Anthropic API",
-   "setting": "high",
-   "match": "claude-opus-5-5|high|Anthropic API",
-   "setting_pill": "effort: high",
-   "setting_tip": "effort",
-   "rung": null,
-   "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
-   "metered": true,
-   "wall_min": null,
-   "start": "2026-12-11T08:15:42Z",
-   "end": null,
-   "harness_epoch": "e1",
-   "activity": {
-    "steps": 5,
-    "edits": 1,
-    "reads": 2,
-    "shell": 3,
-    "judge_calls": 1,
-    "judge_pass": 0,
-    "judge_fail": 1,
-    "nudges": 0,
-    "ctx_now": 108550
-   },
-   "cost_so_far": 2.0884,
-   "last_event": "2026-12-11T08:26:56Z"
-  },
   {
    "model": "gpt-6.1-terra",
    "route": "copilot",
@@ -142,76 +111,45 @@
     "nudges": 7,
     "ctx_now": 75115
    }
+  },
+  {
+   "model": "claude-opus-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-opus-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0884,
+   "metered": true,
+   "wall_min": 11.5,
+   "start": "2026-12-11T08:15:42Z",
+   "end": "2026-12-11T08:27:13Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 108550,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 5.4,
+   "activity": {
+    "steps": 7,
+    "edits": 2,
+    "reads": 2,
+    "shell": 3,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 0,
+    "ctx_now": 108550
+   }
   }
  ],
  "feeds": [
-  {
-   "rung": null,
-   "role": "first",
-   "model": "claude-opus-5-5",
-   "events": [
-    {
-     "t": 1796976942.2,
-     "k": "start"
-    },
-    {
-     "t": 1796976989.9,
-     "k": "step",
-     "n": 1,
-     "ctx": 10314,
-     "usd": 0.1043,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796976991.8,
-     "k": "step",
-     "n": 2,
-     "ctx": 19377,
-     "usd": 0.1542,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796976993.2,
-     "k": "step",
-     "n": 3,
-     "ctx": 19893,
-     "usd": 0.1629,
-     "tools": {
-      "read": 2
-     }
-    },
-    {
-     "t": 1796977605.3,
-     "k": "step",
-     "n": 4,
-     "ctx": 43748,
-     "usd": 1.5744,
-     "tools": {
-      "shell": 1
-     }
-    },
-    {
-     "t": 1796977616.1,
-     "k": "judge",
-     "v": "FAIL",
-     "err": 3
-    },
-    {
-     "t": 1796977616.2,
-     "k": "step",
-     "n": 5,
-     "ctx": 108550,
-     "usd": 2.0884,
-     "tools": {
-      "edit": 1
-     }
-    }
-   ]
-  },
   {
    "rung": 1,
    "role": "first",
@@ -1604,6 +1542,93 @@
      "t": 1796976916.9,
      "k": "end",
      "o": "FAIL"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "events": [
+    {
+     "t": 1796976942.2,
+     "k": "start"
+    },
+    {
+     "t": 1796976989.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 10314,
+     "usd": 0.0998,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796976991.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 19377,
+     "usd": 0.1475,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796976993.2,
+     "k": "step",
+     "n": 3,
+     "ctx": 19893,
+     "usd": 0.1559,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1796977605.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 43748,
+     "usd": 1.5068,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796977616.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 3
+    },
+    {
+     "t": 1796977616.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 108550,
+     "usd": 1.9987,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977633.6,
+     "k": "end",
+     "o": "DQ-COST"
+    },
+    {
+     "t": 1796977652.2,
+     "k": "step",
+     "n": 6,
+     "usd": 2.0517,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977656.6,
+     "k": "step",
+     "n": 7,
+     "usd": 2.0884
     }
    ]
   }
