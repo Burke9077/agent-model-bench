@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:52:37Z",
+ "generated": "2026-12-11T08:52:51Z",
  "id": "f61e6709f261",
  "url": "https://opengoat.com/pnp/lemmas/og-f61e6709f261",
  "label": "L2 task #19",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:32:16Z",
+  "since": "2026-12-11T08:52:47Z",
   "note": null
  },
  "plan": [
@@ -50,13 +50,20 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-TIME",
+   "cost_usd": 0.2302,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 20.3,
    "start": "2026-12-11T08:32:16Z",
-   "end": null,
+   "end": "2026-12-11T08:52:32Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 130412,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 9,
+   "nudges": 0,
+   "load1_mean": 4.5,
    "activity": {
     "steps": 35,
     "edits": 13,
@@ -67,9 +74,38 @@
     "judge_fail": 9,
     "nudges": 0,
     "ctx_now": 130412
+   }
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:52:47Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.2302,
-   "last_event": "2026-12-11T08:51:26Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T08:52:47Z"
   }
  ],
  "feeds": [
@@ -214,7 +250,7 @@
      "k": "step",
      "n": 13,
      "ctx": 99726,
-     "usd": 0.1195
+     "usd": 0.1196
     },
     {
      "t": 1796978402.8,
@@ -381,7 +417,7 @@
      "k": "step",
      "n": 29,
      "ctx": 119950,
-     "usd": 0.1958,
+     "usd": 0.1959,
      "tools": {
       "edit": 1
      }
@@ -449,6 +485,22 @@
      "tools": {
       "edit": 2
      }
+    },
+    {
+     "t": 1796979152.5,
+     "k": "end",
+     "o": "DQ-TIME"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796979167.4,
+     "k": "start"
     }
    ]
   }

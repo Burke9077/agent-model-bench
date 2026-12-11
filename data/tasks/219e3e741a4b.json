@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:52:37Z",
+ "generated": "2026-12-11T08:52:51Z",
  "id": "219e3e741a4b",
  "url": "https://opengoat.com/pnp/lemmas/og-219e3e741a4b",
  "label": "L2 task #17",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:41:12Z",
+  "since": "2026-12-11T08:52:50Z",
   "note": null
  },
  "plan": [
@@ -122,15 +122,22 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0235,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 11.1,
    "start": "2026-12-11T08:41:12Z",
-   "end": null,
+   "end": "2026-12-11T08:52:19Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 105421,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 1,
+   "load1_mean": 4.5,
    "activity": {
-    "steps": 6,
+    "steps": 7,
     "edits": 2,
     "reads": 1,
     "shell": 3,
@@ -139,9 +146,26 @@
     "judge_fail": 1,
     "nudges": 1,
     "ctx_now": 105421
-   },
-   "cost_so_far": 2.0711,
-   "last_event": "2026-12-11T08:52:37Z"
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T08:52:50Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -480,7 +504,7 @@
      "k": "step",
      "n": 1,
      "ctx": 9911,
-     "usd": 0.0118,
+     "usd": 0.0113,
      "tools": {
       "shell": 1
      }
@@ -490,7 +514,7 @@
      "k": "step",
      "n": 2,
      "ctx": 13923,
-     "usd": 0.0365,
+     "usd": 0.0351,
      "tools": {
       "shell": 1
      }
@@ -500,7 +524,7 @@
      "k": "step",
      "n": 3,
      "ctx": 14448,
-     "usd": 0.0443,
+     "usd": 0.0425,
      "tools": {
       "shell": 1,
       "read": 1
@@ -511,7 +535,7 @@
      "k": "step",
      "n": 4,
      "ctx": 39786,
-     "usd": 1.4846
+     "usd": 1.4253
     },
     {
      "t": 1796979120.9,
@@ -521,8 +545,8 @@
     {
      "t": 1796979137.6,
      "k": "step",
-     "n": 6,
-     "usd": 2.0711,
+     "n": 7,
+     "usd": 2.0235,
      "tools": {
       "edit": 1
      }
@@ -534,14 +558,25 @@
      "err": 1
     },
     {
+     "t": 1796979139.0,
+     "k": "end",
+     "o": "DQ-COST"
+    },
+    {
      "t": 1796979157.4,
      "k": "step",
      "n": 5,
      "ctx": 105421,
-     "usd": 1.5322,
+     "usd": 1.4711,
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1796979163.7,
+     "k": "step",
+     "n": 6,
+     "usd": 1.5061
     }
    ]
   }
