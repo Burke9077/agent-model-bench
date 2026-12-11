@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:37:37Z",
+ "generated": "2026-12-11T09:38:57Z",
  "id": "64aa12f4d677",
  "url": "https://opengoat.com/pnp/lemmas/og-64aa12f4d677",
  "label": "L2 task #23",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T09:18:47Z",
+  "since": "2026-12-11T09:38:51Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.008,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 20.0,
    "start": "2026-12-11T09:18:47Z",
-   "end": null,
+   "end": "2026-12-11T09:38:47Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 145789,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 8,
+   "nudges": 4,
+   "load1_mean": 4.1,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 20,
-    "edits": 6,
+    "steps": 23,
+    "edits": 9,
     "reads": 1,
-    "shell": 7,
-    "judge_calls": 6,
+    "shell": 8,
+    "judge_calls": 8,
     "judge_pass": 0,
-    "judge_fail": 6,
-    "nudges": 3,
-    "ctx_now": 138108
-   },
-   "cost_so_far": 1.8958,
-   "last_event": "2026-12-11T09:37:35Z"
+    "judge_fail": 8,
+    "nudges": 4,
+    "ctx_now": 145789
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T09:38:51Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -675,6 +699,11 @@
      "usd": 0.9173
     },
     {
+     "t": 1796981341.6,
+     "k": "nudge",
+     "n": 4
+    },
+    {
      "t": 1796981664.4,
      "k": "step",
      "n": 10,
@@ -729,7 +758,7 @@
      "k": "step",
      "n": 15,
      "ctx": 125593,
-     "usd": 1.6961
+     "usd": 1.6962
     },
     {
      "t": 1796981729.1,
@@ -784,12 +813,14 @@
     {
      "t": 1796981828.4,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 3
     },
     {
      "t": 1796981855.2,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 2
     },
     {
      "t": 1796981855.3,
@@ -800,6 +831,49 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1796981894.5,
+     "k": "step",
+     "n": 21,
+     "ctx": 139454,
+     "usd": 1.9513,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796981894.5,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796981903.7,
+     "k": "step",
+     "n": 22,
+     "ctx": 144189,
+     "usd": 1.9883,
+     "tools": {
+      "shell": 1,
+      "edit": 2
+     }
+    },
+    {
+     "t": 1796981926.4,
+     "k": "step",
+     "n": 23,
+     "ctx": 145789,
+     "usd": 2.008
+    },
+    {
+     "t": 1796981926.4,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796981928.0,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }
