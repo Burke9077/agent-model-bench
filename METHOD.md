@@ -33,7 +33,8 @@ runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its r
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
 tasks from the board at that level (L1, L2 and L3; an L3 task goes only to models that passed T4, under T4's
 $6 cap). Each task gets one first try under the same harness, brief, judge and
-caps; a failed first try goes up a ladder of different models (a rescue model, then a bailout model) and, last, to the backstop agent, so every task is
+caps; a failed first try goes up a ladder of different models (a rescue model, then a bailout model) and, last, to the backstop agent (whose model is
+never also a step of the ladder), so every task is
 finished or handed back. Live tasks are unseen: no public answer exists when the run starts. See
 [Live tasks](#live-tasks) for how models are picked and scored.
 
@@ -73,13 +74,13 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 09:13 UTC:
+Limits as of 11 Dec 2026, 09:16 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
 | T1 | L1 | 27 (48) | 3.8 min, $0.080 | $2.19 (the $2.00 cap is lower) | 39 min | 125 min (spend up to $0.003) |
-| T2 | L1 | 17 (28) | 6.9 min, $0.207 | $2.49 (the $2.00 cap is lower) | 72 min | 231 min (spend up to $0.017) |
-| T3 | L2 | 13 (19) | 12.3 min, $0.231 | $2.60 (the $2.00 cap is lower) | 107 min | 314 min (spend up to $0.020) |
+| T2 | L1 | 17 (28) | 6.9 min, $0.207 | $2.48 (the $2.00 cap is lower) | 72 min | 231 min (spend up to $0.017) |
+| T3 | L2 | 13 (20) | 12.3 min, $0.231 | $2.35 (the $2.00 cap is lower) | 106 min | 312 min (spend up to $0.023) |
 | T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
@@ -269,6 +270,11 @@ we take has its own section, with an honest empty state until its first task arr
   one). At L3 the ladder has two steps: the first try, then one step up. Each rescue and bailout on the Live page says
   which rule picked it. We do not also require the stronger model to cost more: live costs can make a weaker model's
   mean cost higher than a stronger one's, and that rule would then skip a stronger, cheaper model.
+  *Changed 11 Dec 2026, about 09:20 UTC:* the backstop agent counts as a step too. It always works a task last when the
+  ladder fails, so its model is never a first try, rescue or bailout, on any route or setting. Before this change the
+  bailout was often that same model in the bench harness, which then ran a second time as the backstop. The bailout is
+  now the strongest other model that fits the cap; if none is left, the task goes from the rescue straight to the
+  backstop, which receives the earlier attempts. This is a cost choice: the backstop is the step that can hand a proof in or hand the task back.
   The Live page shows one table per level: each model's first-try record, cost to finish and chance of next try. Wherever a model is named, its setting (effort) and route (API,
   Copilot or Qwen, which is also its price basis) are named with it: the same model at another setting or on another
   route is a different row.
