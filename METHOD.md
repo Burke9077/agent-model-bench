@@ -73,11 +73,11 @@ already in progress at the change keep the fixed caps. A run the operator stops 
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits
 (see [Live attempt limits](#live-limits)), never above 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 08:47 UTC:
+Limits as of 11 Dec 2026, 08:50 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
-| T1 | L1 | 27 (46) | 3.8 min, $0.080 | $2.19 (the $2.00 cap is lower) | 39 min | 125 min (spend up to $0.003) |
+| T1 | L1 | 27 (47) | 3.8 min, $0.080 | $2.20 (the $2.00 cap is lower) | 39 min | 126 min (spend up to $0.003) |
 | T2 | L1 | 17 (22) | 6.1 min, $0.207 | $2.74 (the $2.00 cap is lower) | 64 min | 209 min (spend up to $0.016) |
 | T3 | L2 | 13 (17) | 12.4 min, $0.231 | $2.64 (the $2.00 cap is lower) | 108 min | 318 min (spend up to $0.020) |
 | T4 | L3 | 3 (5) | fewer than 8 models: fixed caps | $6.00 | 120 min | 120 min |
@@ -178,6 +178,7 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
 | **DQ-COST** | Out on cost: spend went over the task's cost limit (see [time and cost limits](#time-limits)), reached the per-task cap ($2.00; $6.00 on T4), was stopped by the operator as too costly, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
 | **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once 8 models have passed a task; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC; Live attempts: [their own limits](#live-limits)), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
+| **HOLD-CUT** | Live only: stopped because the board's hold on the task was running out (see [time left on the task](#live-limits)); not a result for the model and not counted. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
 | **deferred / not run** | T4 (L3) only: the row is not selected for T4 (see Rounds). Not run is not a fail. |
@@ -304,16 +305,19 @@ live attempt never gives the task up: the task moves to the next step of the lad
   arriving after 30 minutes without a file change or judge call could end the attempt as a stall). The final file is then
   judged as usual, so the outcome is PASS or FAIL, with the reason "stalled". On every earlier run that reached a pass,
   the most it ever did before passing was 1 repeated check and 1 nudge without progress.
-- **Cost and time, per model.** Each attempt gets limits from earlier passes at the same level (Qualifier and Live):
+- **Cost, per model.** Each attempt gets a cost limit from earlier passes at the same level (Qualifier and Live):
   this model's own passes if it has at least 3, else the same model on another route, else all models (one vote per
-  model). On a log scale: cost limit = typical pass cost × e^(2 × spread), time limit = typical pass time ×
-  e^((2 + up to 1 more for a run that is cheaper than typical) × spread); with all models as the basis, 3.5 spreads.
-  The limits never go below $0.50 and 20 minutes (L3: $1.50 and 40 minutes) and never above the per-task cap and 120
-  minutes. A cheap, fast model therefore gets a short leash and a slow, costly one a long one. Checked against every
-  earlier pass: none would have been cut.
-- **Time left on the task.** The board holds a task for us for a limited time (about 90 minutes from the take). Each
-  attempt also ends early enough for the later steps of the ladder and the backstop to fit inside that time. An attempt
-  ended this way is DQ-TIME with the reason "hold deadline".
+  model). On a log scale: cost limit = typical pass cost × e^(2 × spread); with all models as the basis, 3.5 spreads.
+  The limit never goes below $0.50 (L3: $1.50) and never above the per-task cap. Checked against every earlier pass:
+  none would have been cut. There is no time limit per model: we optimize cost, and time is plentiful. (From about
+  08:00 to 09:15 UTC on 11 Dec 2026 attempts also had a time limit worked out the same way; it cut at least one cheap
+  attempt early, so it was removed. Attempts started in that window are marked by the reason "escalation".)
+- **Time left on the task.** The board holds a task for us for a limited time (about 90 minutes from the take). An
+  attempt may run until the latest moment that still leaves the later steps of the ladder and the backstop room inside
+  that time, and is never stopped earlier for time. An attempt stopped there is a **hold cut**: its final file is still
+  judged (PASS if it passes), and otherwise it is shown as HOLD-CUT, which is not a result for the model and does not
+  count toward its record. (Before about 09:15 UTC on 11 Dec 2026 this showed as DQ-TIME with the reason "hold
+  deadline".) A 120-minute limit remains only as a guard against faults; the hold always ends an attempt first.
 
 ### What the Live page shows of a task {#live-privacy}
 

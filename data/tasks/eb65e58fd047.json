@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:47:46Z",
+ "generated": "2026-12-11T08:50:39Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -95,18 +95,18 @@
    "harness_epoch": "e1",
    "why": "stronger",
    "activity": {
-    "steps": 7,
+    "steps": 9,
     "edits": 1,
     "reads": 0,
     "shell": 2,
-    "judge_calls": 2,
+    "judge_calls": 3,
     "judge_pass": 0,
-    "judge_fail": 2,
+    "judge_fail": 3,
     "nudges": 0,
-    "ctx_now": 30443
+    "ctx_now": 101312
    },
-   "cost_so_far": 0.1634,
-   "last_event": "2026-12-11T08:40:19Z"
+   "cost_so_far": 1.1403,
+   "last_event": "2026-12-11T08:50:33Z"
   }
  ],
  "feeds": [
@@ -333,7 +333,27 @@
     {
      "t": 1796978419.9,
      "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1796978980.5,
+     "k": "step",
+     "n": 8,
+     "ctx": 35677,
+     "usd": 0.8349
+    },
+    {
+     "t": 1796979033.1,
+     "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796979033.2,
+     "k": "step",
+     "n": 9,
+     "ctx": 101312,
+     "usd": 1.1403
     }
    ]
   }

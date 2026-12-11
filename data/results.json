@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:47:46Z",
- "npass": 91,
- "nqueued": 18,
+ "generated": "2026-12-11T08:50:39Z",
+ "npass": 92,
+ "nqueued": 16,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -314,9 +314,9 @@
       },
       {
        "task": "T4",
-       "state": "gated",
-       "o": "queued",
-       "s": "if T3 passes"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -439,9 +439,9 @@
       },
       {
        "task": "T4",
-       "state": "gated",
-       "o": "queued",
-       "s": "if T3 passes"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -797,9 +797,9 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -1262,9 +1262,9 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -2129,9 +2129,9 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -2140,6 +2140,43 @@
       "passes": 3,
       "unprompted": 3
      }
+    },
+    {
+     "round": "replay",
+     "model": "kimi-k3.1-pro",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "think-off",
+     "setting_pill": "thinking: off",
+     "setting_tip": "think",
+     "match": "kimi-k3.1-pro|think-off|Qwen Cloud",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T3",
+       "state": "cond",
+       "o": "if cheaper",
+       "tip": "cheaper"
+      },
+      {
+       "task": "T4",
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
+      }
+     ],
+     "nudge_sum": null,
+     "role": "setting"
     }
    ]
   },
@@ -2367,9 +2404,9 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -2713,9 +2750,9 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "deferred",
+       "o": "deferred / not run",
+       "tip": "deferred"
       }
      ],
      "nudge_sum": {
@@ -3672,9 +3709,9 @@
       },
       {
        "task": "T4",
-       "state": "deferred",
-       "o": "deferred / not run",
-       "tip": "deferred"
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
       }
      ],
      "nudge_sum": {
@@ -4683,6 +4720,68 @@
       "text": "in live pool L2 · L3",
       "tip": "pool"
      }
+    },
+    {
+     "round": "replay",
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "match": "gemini-4-hydrogen|medium|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 1.2,
+       "cost_usd": 0.048,
+       "compactions": 0,
+       "peak": 10722,
+       "context_limit": 1048576,
+       "trigger": 951040,
+       "nudges": 0,
+       "s": "1.2 min · $0.05",
+       "k": [
+        {
+         "text": "compacts at 951k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 11k",
+         "tip": "peak"
+        }
+       ]
+      },
+      {
+       "task": "T2",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "gated",
+       "o": "queued",
+       "s": "if T3 passes"
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 0,
+      "passes": 1,
+      "unprompted": 1
+     },
+     "role": "setting"
     }
    ]
   },
