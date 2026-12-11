@@ -61,6 +61,7 @@ gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,34
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.3,41128,197326,0,18124,0.2124,1048576,951040,0,32861,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.6,35630,161801,0,10908,0.1474,1048576,951040,0,22707,0
 gemini-4-hydrogen,low,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.8,16667,28623,0,2114,0.043,1048576,951040,0,10521,0
+gemini-4-hydrogen,low,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.3,48975,240302,0,8675,0.1565,1048576,951040,0,23259,0
 gemini-4-hydrogen,medium,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.2,18917,37017,0,2245,0.048,1048576,951040,0,10722,0
 gemini-4-hydrogen,medium,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,4.1,38520,160232,0,13849,0.1737,1048576,951040,0,27591,0
 gemini-4-hydrogen,medium,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,2.2,45387,181808,0,7846,0.1406,1048576,951040,0,17650,0
