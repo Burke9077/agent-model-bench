@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T06:42:52Z",
+ "generated": "2026-12-11T06:46:58Z",
  "empty": false,
  "counters": {
   "finished": 1,
   "solved_first": 1,
   "bailouts": 0,
-  "running": 1,
+  "running": 2,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -333,6 +333,33 @@
   }
  ],
  "tasks": [
+  {
+   "id": "dddd350d15e6",
+   "url": "https://opengoat.com/pnp/lemmas/og-dddd350d15e6",
+   "label": "L1 task",
+   "level": 1,
+   "kind": "other",
+   "title": "Board task",
+   "goal": null,
+   "taken": "2026-12-11T06:46:55Z",
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 0,
+    "since": "2026-12-11T06:46:55Z"
+   }
+  },
   {
    "id": "1d23da95905b",
    "url": "https://opengoat.com/pnp/lemmas/og-1d23da95905b",

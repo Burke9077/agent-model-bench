@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:42:52Z",
+ "generated": "2026-12-11T06:46:58Z",
  "npass": 59,
  "nqueued": 49,
  "tasks": [
@@ -111,7 +111,7 @@
   "FAIL": "The model gave up: three nudges in a row with no edit and no judge call.",
   "DQ": "Disqualified: stopped by a standing rule. Not a FAIL.",
   "DQ-COST": "Disqualified on cost: spend reached the per-task cap ($2; $6 on T4), or the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run; never on T4). Not a FAIL.",
-  "DQ-TIME": "Disqualified: over 120 min, or 30 min with no edit and no judge call. Not a FAIL.",
+  "DQ-TIME": "Disqualified on time: over the task's time cap (T1 30, T2 60, T3 95, T4 120 min), or 30 min with no edit and no judge call, or stopped by the operator as too slow. Not a FAIL.",
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
   "deferred": "T4 (L3) is run selectively: first the reference row, then only rows that passed T1-T3 and are in the L2 live pool. Not run is not a fail.",
@@ -1800,7 +1800,7 @@
       {
        "task": "T1",
        "state": "dq",
-       "o": "DQ-OTHER",
+       "o": "DQ-TIME",
        "wall_min": 31.4,
        "cost_usd": 0.4357,
        "compactions": 0,
@@ -1808,7 +1808,7 @@
        "context_limit": 1048576,
        "trigger": 1016576,
        "nudges": 1,
-       "s": "DQ-TIME (user 2026-12-11 ~06:58Z): T1 ra · 31.4 min · $0.44",
+       "s": "operator stop (too slow) · 31.4 min · $0.44",
        "k": [
         {
          "text": "compacts at 1017k",

@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T06:46:58Z",
+ "id": "dddd350d15e6",
+ "url": "https://opengoat.com/pnp/lemmas/og-dddd350d15e6",
+ "label": "L1 task",
+ "level": 1,
+ "kind": "other",
+ "title": "Board task",
+ "goal": null,
+ "taken": "2026-12-11T06:46:55Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 0,
+  "since": "2026-12-11T06:46:55Z"
+ },
+ "plan": null,
+ "attempts": [],
+ "feeds": []
+}
