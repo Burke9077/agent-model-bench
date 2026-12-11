@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:43:21Z",
+ "generated": "2026-12-11T09:43:53Z",
  "id": "f61e6709f261",
  "url": "https://opengoat.com/pnp/lemmas/og-f61e6709f261",
  "label": "L2 task #19",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (v : ℕ) (edge : Fin v → Fin v → Prop), 4 ≤ v → (∀ i j, edge i j → (i : ℕ) < (j : ℕ)) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (edge a b ∨ edge b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, edge a b ∨ edge b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → (∀ (F : Fin v → Fin v → Prop), (∀ i j, F i j → (i : ℕ) < (j : ℕ)) → (∀ i j, edge i j → F i j) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (F a b ∨ F b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, F a b ∨ F b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → ∀ i j, F i j → edge i j) → ∀ (X : Finset (Fin v)), X.card = 2 → ∀ a b : Fin v, a ∉ X → b ∉ X → a ≠ b → ¬ Relation.ReflTransGen (fun x y : Fin v => (edge x y ∨ edge y x) ∧ x ∉ X ∧ y ∉ X) a b → ¬ (∃ u w : Fin v, ¬ Relation.ReflTransGen (fun p q : Fin v => edge p q ∨ edge q p) u w) → ¬ (∃ z ∈ X, ∃ u w : Fin v, u ≠ z ∧ w ≠ z ∧ ¬ Relation.ReflTransGen (fun p q : Fin v => (edge p q ∨ edge q p) ∧ p ≠ z ∧ q ≠ z) u w) → (∃ p ∈ X, ∃ q ∈ X, edge p q) → 7 ≤ v → ∀ S : Fin 5 → Set (Fin v), (let F := fun i j :  …",
  "taken": "2026-12-11T08:32:14Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "BACKSTOP",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": "2026-12-11T09:35:18Z"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -166,7 +165,7 @@
    "end": "2026-12-11T09:35:18Z",
    "harness_epoch": "e1",
    "handin": {
-    "result": "handed-in",
+    "result": "accepted",
     "at": "2026-12-11T09:35:18Z"
    },
    "passes": [
