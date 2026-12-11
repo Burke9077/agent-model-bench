@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T21:34:39Z",
+ "generated": "2026-12-11T21:41:21Z",
  "id": "1ac89c2a74a4",
  "url": "https://opengoat.com/pnp/lemmas/og-1ac89c2a74a4",
  "label": "L2 task #133",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let u : Fin 3 → Fin 8 := ![0,3,7]; let v : Fin 5 → Fin 8 := ![1,2,4,5,6]; (∑ σ : Equiv.Perm (Fin 8), if (∀ i : Fin 3, ∃ j : Fin 3, σ (Fin.ofNat 8 i.val) = u j) then (∏ i : Fin 8, A i (σ i)) else 0) = (∑ π : Equiv.Perm (Fin 3), ∏ i : Fin 3, A (Fin.ofNat 8 i.val) (u (π i))) * (∑ τ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A (Fin.ofNat 8 (3+i.val)) (v (τ i)))",
  "taken": "2026-12-11T21:25:03Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T21:25:07Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,26 +49,35 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.1779,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 10.8,
    "start": "2026-12-11T21:25:07Z",
-   "end": null,
+   "end": "2026-12-11T21:35:54Z",
    "harness_epoch": "e1",
-   "activity": {
-    "steps": 29,
-    "edits": 7,
-    "reads": 7,
-    "shell": 3,
-    "judge_calls": 14,
-    "judge_pass": 0,
-    "judge_fail": 14,
-    "nudges": 0,
-    "ctx_now": 95664
+   "compactions": 0,
+   "peak_context": 99884,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 16,
+   "nudges": 0,
+   "load1_mean": 2.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T21:37:13Z"
    },
-   "cost_so_far": 0.1506,
-   "last_event": "2026-12-11T21:34:38Z"
+   "activity": {
+    "steps": 37,
+    "edits": 9,
+    "reads": 7,
+    "shell": 6,
+    "judge_calls": 16,
+    "judge_pass": 1,
+    "judge_fail": 15,
+    "nudges": 0,
+    "ctx_now": 99884
+   }
   }
  ],
  "feeds": [
@@ -137,7 +145,7 @@
      "k": "step",
      "n": 5,
      "ctx": 31423,
-     "usd": 0.0284
+     "usd": 0.0285
     },
     {
      "t": 1797024447.4,
@@ -271,14 +279,14 @@
      "k": "step",
      "n": 16,
      "ctx": 75934,
-     "usd": 0.0969
+     "usd": 0.097
     },
     {
      "t": 1797024782.0,
      "k": "step",
      "n": 17,
      "ctx": 76413,
-     "usd": 0.1058
+     "usd": 0.1059
     },
     {
      "t": 1797024782.0,
@@ -349,14 +357,15 @@
     {
      "t": 1797024829.6,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 0
     },
     {
      "t": 1797024838.4,
      "k": "step",
      "n": 24,
      "ctx": 88600,
-     "usd": 0.1295
+     "usd": 0.1296
     },
     {
      "t": 1797024838.4,
@@ -409,6 +418,92 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1797024881.5,
+     "k": "step",
+     "n": 30,
+     "ctx": 96113,
+     "usd": 0.1538,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797024889.9,
+     "k": "step",
+     "n": 31,
+     "ctx": 96260,
+     "usd": 0.1568
+    },
+    {
+     "t": 1797024889.9,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797024902.6,
+     "k": "step",
+     "n": 32,
+     "ctx": 96747,
+     "usd": 0.1614,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797024907.8,
+     "k": "step",
+     "n": 33,
+     "ctx": 98039,
+     "usd": 0.1645,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797024914.4,
+     "k": "step",
+     "n": 34,
+     "ctx": 98225,
+     "usd": 0.1677,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797024944.2,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797024944.3,
+     "k": "step",
+     "n": 35,
+     "ctx": 98865,
+     "usd": 0.1713
+    },
+    {
+     "t": 1797024947.1,
+     "k": "step",
+     "n": 36,
+     "ctx": 99754,
+     "usd": 0.1747,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797024950.4,
+     "k": "step",
+     "n": 37,
+     "ctx": 99884,
+     "usd": 0.1779
+    },
+    {
+     "t": 1797024954.3,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
