@@ -1,19 +1,23 @@
 {
  "schema": 2,
- "generated": "2026-12-11T09:52:17Z",
+ "generated": "2026-12-11T09:57:18Z",
  "empty": false,
  "counters": {
   "finished": 23,
   "solved_first": 14,
   "bailouts": 8,
-  "running": 4,
+  "running": 5,
   "waiting": 1,
   "rescued": 1,
   "by_opus": 0,
   "backstop": 2,
   "handed_back": 6
  },
- "paused": {},
+ "paused": {
+  "first_tries": {
+   "since": "2026-12-11T09:57:10Z"
+  }
+ },
  "levels": [
   {
    "level": 1,
@@ -180,8 +184,8 @@
      "cost_to_finish": 3.0855,
      "n": 3,
      "ci": [
-      1.2755,
-      4.5585
+      1.3089,
+      4.5804
      ],
      "eligible": false
     },
@@ -196,8 +200,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      1.1055,
-      4.9164
+      1.1512,
+      4.9128
      ],
      "eligible": false
     },
@@ -212,8 +216,8 @@
      "cost_to_finish": 3.4657,
      "n": 1,
      "ci": [
-      1.1579,
-      5.0288
+      1.3203,
+      5.0157
      ],
      "eligible": false
     },
@@ -241,11 +245,11 @@
      "match": "claude-sonnet-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 5.8177,
-     "n": 3,
+     "cost_to_finish": 6.0448,
+     "n": 4,
      "ci": [
-      4.1918,
-      6.8684
+      4.5862,
+      6.9566
      ],
      "eligible": false
     },
@@ -260,8 +264,8 @@
      "cost_to_finish": 6.1057,
      "n": 3,
      "ci": [
-      4.4344,
-      7.1914
+      4.4373,
+      7.2058
      ],
      "eligible": false
     }
@@ -277,7 +281,7 @@
   },
   {
    "level": 2,
-   "tasks": 28,
+   "tasks": 29,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -704,8 +708,8 @@
      "cost_to_finish": 3.0855,
      "n": 3,
      "ci": [
-      1.3266,
-      4.5705
+      1.4531,
+      4.6057
      ],
      "eligible": false
     },
@@ -736,8 +740,8 @@
      "cost_to_finish": 3.4657,
      "n": 1,
      "ci": [
-      1.4004,
-      5.0276
+      1.26,
+      5.0209
      ],
      "eligible": false
     },
@@ -765,11 +769,11 @@
      "match": "claude-sonnet-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 5.8177,
-     "n": 3,
+     "cost_to_finish": 6.0448,
+     "n": 4,
      "ci": [
-      4.2399,
-      6.9301
+      4.5379,
+      6.9304
      ],
      "eligible": false
     },
@@ -784,8 +788,8 @@
      "cost_to_finish": 6.1057,
      "n": 3,
      "ci": [
-      4.3936,
-      7.2077
+      4.5208,
+      7.2581
      ],
      "eligible": false
     }
@@ -901,6 +905,91 @@
   }
  ],
  "tasks": [
+  {
+   "id": "cabc4699ce02",
+   "url": "https://opengoat.com/pnp/lemmas/og-cabc4699ce02",
+   "label": "L2 task #29",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let H := fun (T : List P → Prop → Prop) => ({w : List Bool | ∃ (k : ℕ) (L : List P), w = E k L ∧ L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q) ∧ T L ((∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)) ∧ ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2)} : Language Bool); let A := H (fun L t => (∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q) ∧ t); let Z := H (fun L t => (∀ q : P, q ∉ L → O L (0,0) q) ∧ t); let M := fun (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ r ∉ L ∧ ¬ O L (0,0) r; let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let aligned := fun (axis : P → ℕ) (w : List Bool) => ∃ (k : ℕ) (L : List P) (q r : P), w = E k L ∧ q ≠ r ∧ q ∉ L ∧ r ∉ L ∧ ¬ O L (0,0) q ∧ ¬ …",
+   "taken": "2026-12-11T09:54:34Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T09:54:36Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 15,
+      "edits": 3,
+      "reads": 4,
+      "shell": 8,
+      "judge_calls": 3,
+      "judge_pass": 0,
+      "judge_fail": 3,
+      "nudges": 0,
+      "ctx_now": 26645
+     },
+     "cost_so_far": 0.0139,
+     "last_event": "2026-12-11T09:57:13Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T09:54:36Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "qwen3.8-flash",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "bailout"
+    }
+   ]
+  },
   {
    "id": "f3e79a8616e7",
    "url": "https://opengoat.com/pnp/lemmas/og-f3e79a8616e7",
@@ -1026,18 +1115,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 10,
-      "edits": 2,
+      "steps": 34,
+      "edits": 9,
       "reads": 9,
       "shell": 0,
-      "judge_calls": 1,
+      "judge_calls": 9,
       "judge_pass": 0,
-      "judge_fail": 1,
-      "nudges": 0,
-      "ctx_now": 31656
+      "judge_fail": 9,
+      "nudges": 9,
+      "ctx_now": 37284
      },
-     "cost_so_far": 0.0655,
-     "last_event": "2026-12-11T09:52:09Z"
+     "cost_so_far": 0.1509,
+     "last_event": "2026-12-11T09:57:14Z"
     }
    ],
    "total_cost": 0,
@@ -1111,18 +1200,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 37,
-      "edits": 14,
-      "reads": 1,
-      "shell": 9,
-      "judge_calls": 14,
+      "steps": 61,
+      "edits": 20,
+      "reads": 2,
+      "shell": 18,
+      "judge_calls": 24,
       "judge_pass": 0,
-      "judge_fail": 14,
+      "judge_fail": 24,
       "nudges": 0,
-      "ctx_now": 104393
+      "ctx_now": 145192
      },
-     "cost_so_far": 0.1221,
-     "last_event": "2026-12-11T09:52:08Z"
+     "cost_so_far": 0.2478,
+     "last_event": "2026-12-11T09:56:59Z"
     }
    ],
    "total_cost": 0,
@@ -1596,18 +1685,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 37,
-      "edits": 17,
+      "steps": 48,
+      "edits": 21,
       "reads": 6,
       "shell": 2,
-      "judge_calls": 14,
+      "judge_calls": 19,
       "judge_pass": 0,
-      "judge_fail": 14,
+      "judge_fail": 19,
       "nudges": 0,
-      "ctx_now": 39450
+      "ctx_now": 46465
      },
-     "cost_so_far": 0.3071,
-     "last_event": "2026-12-11T09:52:10Z"
+     "cost_so_far": 0.3853,
+     "last_event": "2026-12-11T09:56:23Z"
     }
    ],
    "total_cost": 0,
@@ -1909,42 +1998,78 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-COST",
+     "cost_usd": 2.0601,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 19.5,
      "start": "2026-12-11T09:37:34Z",
-     "end": null,
+     "end": "2026-12-11T09:57:07Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 147753,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 2,
+     "nudges": 2,
+     "load1_mean": 3.5,
      "why": "as-strong",
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 7,
+      "edits": 1,
       "reads": 0,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 15762
-     },
-     "cost_so_far": 0.6787,
-     "last_event": "2026-12-11T09:46:54Z"
+      "judge_fail": 2,
+      "nudges": 2,
+      "ctx_now": 147753
+     }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": false,
+     "wall_min": null,
+     "start": "2026-12-11T09:57:10Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "cost_so_far": null
     }
    ],
-   "total_cost": 2.0313,
-   "total_min": 21.9,
+   "total_cost": 4.0914,
+   "total_min": 41.4,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 2.0601,
    "bailout": false,
    "bailout_cost": 0,
-   "backstop": false,
+   "backstop": true,
    "feedback": [],
-   "skipped": [],
+   "skipped": [
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout"
+    }
+   ],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T09:37:34Z",
+    "since": "2026-12-11T09:57:10Z",
     "note": null
    },
    "plan": [

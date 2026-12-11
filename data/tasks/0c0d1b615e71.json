@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:52:17Z",
+ "generated": "2026-12-11T09:57:18Z",
  "id": "0c0d1b615e71",
  "url": "https://opengoat.com/pnp/lemmas/og-0c0d1b615e71",
  "label": "L2 task #24",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T09:37:34Z",
+  "since": "2026-12-11T09:57:10Z",
   "note": null
  },
  "plan": [
@@ -86,27 +86,51 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0601,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 19.5,
    "start": "2026-12-11T09:37:34Z",
-   "end": null,
+   "end": "2026-12-11T09:57:07Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 147753,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 2,
+   "nudges": 2,
+   "load1_mean": 3.5,
    "why": "as-strong",
    "activity": {
-    "steps": 3,
-    "edits": 0,
+    "steps": 7,
+    "edits": 1,
     "reads": 0,
     "shell": 2,
-    "judge_calls": 0,
+    "judge_calls": 2,
     "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": 15762
-   },
-   "cost_so_far": 0.6787,
-   "last_event": "2026-12-11T09:46:54Z"
+    "judge_fail": 2,
+    "nudges": 2,
+    "ctx_now": 147753
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T09:57:10Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -644,6 +668,64 @@
      "n": 3,
      "ctx": 15762,
      "usd": 0.6787
+    },
+    {
+     "t": 1796982417.2,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796982919.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 81397,
+     "usd": 1.5376
+    },
+    {
+     "t": 1796982921.4,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796982928.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 147032,
+     "usd": 1.9069
+    },
+    {
+     "t": 1796982934.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1796982935.0,
+     "k": "step",
+     "n": 6,
+     "ctx": 147600,
+     "usd": 1.924
+    },
+    {
+     "t": 1796983026.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 147753,
+     "usd": 2.0601,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796983026.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796983027.6,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }
