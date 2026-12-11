@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:36:42Z",
+ "generated": "2026-12-11T05:39:38Z",
  "empty": false,
  "counters": {
   "finished": 0,
   "solved_first": 0,
   "bailouts": 0,
-  "running": 1,
+  "running": 2,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -296,6 +296,23 @@
   }
  ],
  "tasks": [
+  {
+   "label": "LNone task",
+   "level": null,
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": []
+  },
   {
    "label": "L2 task #1",
    "level": 2,
