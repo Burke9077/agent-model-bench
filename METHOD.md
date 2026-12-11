@@ -208,13 +208,22 @@ compaction.
   each level's ladder bar and the task list):
   they work on harder leftovers and are not comparable with first tries. The backstop agent is not metered per token,
   so its cost is shown as "not metered", never as $0.
-- **Privacy of open work.** A task's id and link appear only once it is settled (solved and accepted, handed back or
-  withdrawn); until then the task log shows only its label, such as "L1 task #12". No proof text, reviewer feedback text
-  or free-text reasons are published: hand-backs show a reason code, and feedback is shown as categories only.
 - **Pauses.** New runs on some routes can be paused for a while: on Qwen Cloud and GitHub Copilot models (including a
   cheap model acting as the bailout model), or on Anthropic API models. A banner on the Live page says which routes are
   paused; a task that would go to a paused model goes on to the next step instead. Runs skipped this way are not
   counted as tries. The per-task caps ($2, $6 on T4) and the value cutoff above are unchanged by a pause.
+
+### What the Live page shows of a task {#live-privacy}
+
+The board's tasks are public, so every task shows its board id, a link to it on the board, a short title and the Lean
+statement to prove from the moment it is taken (until 11 Dec 2026 ids were shown only once a task was settled).
+Progress is a fixed stepper: taken, model working, passed our judge, handed in, board verdict (pending, accepted or
+rejected). Each task's detail view (live.html#<id>) lists its attempts and an activity feed of fixed event types with
+counts only: steps and how many edits, reads, shell commands and other tool calls each made, judge runs with their
+verdict and number of Lean errors, nudges, compactions, start and end. The feed never holds the model's text, the
+commands it ran or their arguments, tool output, file contents or proof text: those can carry proof attempts for open
+tasks, file paths and other private detail, and a list of fixed codes cannot. No reviewer feedback text or free-text
+reasons are published either: hand-backs show a reason code, and feedback is shown as categories only.
 
 ### Cost bands {#cost-bands}
 
@@ -240,7 +249,9 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
   during it, and at the end. The bar is green below 70% of the compaction point, orange from 70%, red from 90%, and
   the text next to it says the same in words. The table marks the cell at once:
   "running", or "re-running" with the earlier result kept in small type until the new one lands. A run with no row
-  yet gets a temporary row. A run with no update for more than 10 minutes is marked as possibly stopped.
+  yet gets a temporary row. A run with no update for more than 10 minutes is marked as possibly stopped. On the Live
+  page the same record updates each running task's card (spend so far, steps, judge runs, nudges, compactions,
+  context) and adds new rows to an open task's activity feed.
 - **Results** are rebuilt and published automatically when a run ends. Until the rebuilt table arrives, the finished
   cell shows the outcome, time and cost from the running-now record, marked "just finished".
 - **Measured** on 11 Dec 2026 (headless browser on this page during real runs): start of a run to "running" in its
@@ -263,13 +274,20 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
   setting, `weight`, `n`, `s`, `cost_to_finish` and its `ci`, `source` "live" or "prior", `explore`), `bailout` (the
   current bailout model, `reason` "initial" or "earned", its numbers) and `rows[]` (scored first tries: `n`, `s`, `p`,
   `wilson`, `mean_cost`, `cost_to_finish`, `ctf_ci`, `time_to_finish`, `ttf_ci`, `badge`, `rank`, `tied_with`), plus `B`
-  and the best `policy`. `tasks[]` is the task log, newest first (`id` and `url` only once settled; `attempts[]` with
-  role, model, outcome, `cost_usd` (null when not metered), `wall_min`, and `nudges` when the run recorded it). `paused` says which routes have new runs paused.
+  and the best `policy`. `tasks[]` is the task log, newest first (`id`, `url`, `title`, `goal`, `stage` (the stepper:
+  `at` 0 to 4, 5 when done, `verdict`, `since`); `attempts[]` with role, model, outcome, `cost_usd` (null when not
+  metered), `wall_min`, `judge_calls`, and `nudges` when the run recorded it). `paused` says which routes have new runs
+  paused.
+- `data/tasks/<id>.json`: one task's detail view: the fields above plus `plan` (the ladder) and `feeds[]` (per attempt,
+  `events[]` with `k` one of step, judge, nudge, compact, start, end; `t` the time; for steps `n`, `tools` counts by
+  kind, `ctx` and `usd` so far; for judge runs `v` PASS or FAIL and `err` the number of Lean errors).
 - [data/live.csv](data/live.csv): one line per live attempt.
 - [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,
   outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit,
   compaction_trigger, compactions, peak_prompt_tokens and nudges.
-- `data/status.json` on the repository's `status` branch: the running-now record (`running[]` and `recent[]`).
+- `data/status.json` on the repository's `status` branch: the running-now record (`running[]` and `recent[]`). A live
+  entry also has `id` (the board id), `steps`, `judge_calls`, `judge_pass`, `judge_fail`, `nudges` and `feed_tail`
+  (the last few feed events, same fields as above), so an open page can update a card and its feed between builds.
 
 ## Caveats
 

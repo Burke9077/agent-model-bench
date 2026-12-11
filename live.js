@@ -155,10 +155,11 @@
   // the context bar and staleness. A running entry with no card yet gets a small card until the next page build.
   // Only allow-listed status fields are used; the feed rows hold counts and fixed event types only.
   var STEPS = ['taken', 'model working', 'passed our judge', 'handed in', 'board verdict'];
+  function lmoney(x) { x = +x || 0; return '$' + x.toFixed(x >= 0.995 ? 2 : x >= 0.0995 ? 3 : 4); }   // livegen.money
   function plural(n, w) { n = +n || 0; return n + ' ' + w + (n === 1 ? '' : 's'); }
   function workHtml(r) {
     var st = staleText(r.updated), run = !r.end;
-    var cost = r.metered === false ? 'not metered' : money(Number(r.spend_usd || 0)) + (run ? ' so far' : '');
+    var cost = r.metered === false ? 'not metered' : lmoney(r.spend_usd) + (run ? ' so far' : '');
     var bits = ['<span class="sp">' + cost + '</span>'];
     if (r.steps != null) bits.push(plural(r.steps, 'step'));
     if (r.judge_calls != null) bits.push(plural(r.judge_calls, 'judge run') + (r.judge_calls ?
@@ -176,7 +177,10 @@
   function setStep(ol, at) {
     if (!ol || +ol.getAttribute('data-at') === at) return;
     ol.setAttribute('data-at', at);
-    Array.prototype.forEach.call(ol.children, function (li, i) { li.className = i < at ? 'dn' : i === at ? 'cur' : 'td'; });
+    Array.prototype.forEach.call(ol.children, function (li, i) {
+      li.className = i < at ? 'dn' : i === at ? 'cur' : 'td';
+      if (i >= at && STEPS[i]) li.textContent = STEPS[i];   // a new attempt: drop the old verdict or note
+    });
   }
   function cardFor(r) {
     var box = document.querySelector('#running .rcs'); if (!box) return null;
@@ -210,13 +214,24 @@
     else return null;
     var t = new Date((+e.t || 0) * 1000).toISOString().slice(11, 19);
     return '<tr class="f-' + e.c + ' f-new" data-t="' + Math.floor(+e.t || 0) + '"><td class="ft">' + t + '</td><td class="fw">' + w +
-      '</td><td class="fc">' + (e.ctx ? kt(+e.ctx) : '') + '</td><td class="fu">' + (e.usd != null ? money(+e.usd) : '') + '</td></tr>';
+      '</td><td class="fc">' + (e.ctx ? kt(+e.ctx) : '') + '</td><td class="fu">' + (e.usd != null ? lmoney(e.usd) : '') + '</td></tr>';
   }
   function feedAppend(r) {
     // the open detail of a running task: new events from the status tail go under the server-rendered rows
-    if (!r.id || !r.feed_tail || !r.feed_tail.length) return;
-    var sec = document.getElementById(r.id); if (!sec) return;
-    var tb = sec.querySelector('tbody.feed-live'); if (!tb) return;
+    if (!r.id) return;
+    var sec = document.getElementById(r.id); if (!sec || !sec.classList.contains('tdet')) return;
+    var tb = sec.querySelector('tbody.feed-live');
+    if (!tb) {   // an attempt that started after the page was built: a block for it until the next build
+      var atts = sec.querySelectorAll('.att'), prev = atts[atts.length - 1];
+      if (!prev) return;
+      prev.insertAdjacentHTML('afterend', '<div class="att"><h4>Attempt ' + (atts.length + 1) + '</h4><div class="work"></div>' +
+        '<table class="feed"><thead><tr><th>UTC</th><th>what happened</th><th>context</th><th>$ so far</th></tr></thead>' +
+        '<tbody class="feed-live"><tr><td colspan="4" class="muted">no steps yet</td></tr></tbody></table></div>');
+      tb = sec.querySelector('tbody.feed-live');
+    }
+    var aw = tb.closest('.att').querySelector('.work'); if (aw) aw.outerHTML = workHtml(r);
+    setStep(sec.querySelector('ol.stp'), 1);
+    if (!r.feed_tail || !r.feed_tail.length) return;
     var last = 0;
     tb.querySelectorAll('tr[data-t]').forEach(function (tr) { last = Math.max(last, +tr.getAttribute('data-t') || 0); });
     var add = r.feed_tail.filter(function (e) { return Math.floor(+e.t || 0) > last; }).map(feedRow).filter(Boolean);
