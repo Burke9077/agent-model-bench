@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:17:59Z",
+ "generated": "2026-12-11T11:19:21Z",
  "id": "3058c8e4a927",
  "url": "https://opengoat.com/pnp/lemmas/og-3058c8e4a927",
  "label": "L2 task #32",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:46:14Z",
+  "since": "2026-12-11T11:19:18Z",
   "note": null
  },
  "plan": [
@@ -50,26 +50,63 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
+   "outcome": "HOLD-CUT",
+   "cost_usd": 0.4845,
+   "metered": true,
+   "wall_min": 33.0,
+   "start": "2026-12-11T10:46:14Z",
+   "end": "2026-12-11T11:19:13Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 268416,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 22,
+   "nudges": 0,
+   "load1_mean": 3.7,
+   "activity": {
+    "steps": 47,
+    "edits": 22,
+    "reads": 7,
+    "shell": 4,
+    "judge_calls": 22,
+    "judge_pass": 0,
+    "judge_fail": 22,
+    "nudges": 0,
+    "ctx_now": 268416
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T10:46:14Z",
+   "start": "2026-12-11T11:19:18Z",
    "end": null,
    "harness_epoch": "e1",
+   "why": "stronger",
    "activity": {
-    "steps": 46,
-    "edits": 22,
-    "reads": 7,
-    "shell": 4,
-    "judge_calls": 21,
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
     "judge_pass": 0,
-    "judge_fail": 21,
+    "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 267541
+    "ctx_now": null
    },
-   "cost_so_far": 0.4761,
-   "last_event": "2026-12-11T11:17:21Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T11:19:18Z"
   }
  ],
  "feeds": [
@@ -607,6 +644,34 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1796987912.7,
+     "k": "step",
+     "n": 47,
+     "ctx": 268416,
+     "usd": 0.4845
+    },
+    {
+     "t": 1796987912.7,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796987953.9,
+     "k": "end",
+     "o": "HOLD-CUT"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796987958.7,
+     "k": "start"
     }
    ]
   }
