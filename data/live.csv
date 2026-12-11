@@ -1,8 +1,8 @@
 task_label,task_id,level,settled,final,rung,role,model,route,setting,outcome,cost_usd,metered,wall_min,compactions,peak_context,context_limit,judge_calls,nudges,harness_epoch
 L2 task #4,12665e67c872,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.0226,True,2.5,0,57984,1000000,1,0,e1
 L2 task #14,133eceb7c106,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.3605,True,11.0,0,193462,1000000,7,0,e1
-L2 task #16,169e62809d0b,2,,OPEN,1,first,claude-haiku-5-5,Anthropic API,low,FAIL,0.0148,True,2.4,0,48032,1000000,2,5,e1
-L2 task #16,169e62809d0b,2,,OPEN,2,rescue,claude-haiku-5.5,GitHub Copilot,high,PASS,0.1613,True,10.4,0,124927,1000000,3,1,e1
+L2 task #16,169e62809d0b,2,2026-12-11,RESCUED,1,first,claude-haiku-5-5,Anthropic API,low,FAIL,0.0148,True,2.4,0,48032,1000000,2,5,e1
+L2 task #16,169e62809d0b,2,2026-12-11,RESCUED,2,rescue,claude-haiku-5.5,GitHub Copilot,high,PASS,0.1613,True,10.4,0,124927,1000000,3,1,e1
 L2 task #2,1d23da95905b,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0019,True,0.6,0,15911,1000000,1,0,e1
 L2 task #17,219e3e741a4b,2,,OPEN,1,first,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0286,True,3.6,0,67164,1000000,1,4,e1
 L2 task #17,219e3e741a4b,2,,OPEN,2,rescue,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-TIME,0.1322,True,20.3,0,99521,1000000,8,0,e1

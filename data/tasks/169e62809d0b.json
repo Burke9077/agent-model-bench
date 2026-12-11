@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:41:15Z",
+ "generated": "2026-12-11T08:43:48Z",
  "id": "169e62809d0b",
  "url": "https://opengoat.com/pnp/lemmas/og-169e62809d0b",
  "label": "L2 task #16",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 4 ≤ n → Plan n G → (∀ K : SimpleGraph (Fin n), G ≤ K → Plan n K → K = G) → ∀ (a : Fin n) (s : Finset (Fin n)), (∀ x, x ∈ s ↔ G.Adj a x) → s.card = 5 → n ≤ 6 → ∀ x : Fin n, x ≠ a → (∃ u v w : Fin n, u ≠ v ∧ u ≠ x ∧ v ≠ x ∧ ¬ G.Adj u v ∧ w ≠ a ∧ G.Adj x w ∧ w ≠ u ∧ w ≠ v) → ∃ y z : Fin n, y ≠ z ∧ y ≠ a ∧ z ≠ a ∧ G.Adj x y ∧ G.Adj x z",
  "taken": "2026-12-11T08:14:43Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "RESCUED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -100,6 +99,10 @@
    "judge_calls": 3,
    "nudges": 1,
    "load1_mean": 5.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T08:32:53Z"
+   },
    "activity": {
     "steps": 12,
     "edits": 7,
