@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:31:17Z",
+ "generated": "2026-12-11T08:32:35Z",
  "id": "2478c3b5c63d",
  "url": "https://opengoat.com/pnp/lemmas/og-2478c3b5c63d",
  "label": "L2 task",
@@ -31,7 +31,7 @@
    "outcome": "PASS",
    "cost_usd": null,
    "metered": false,
-   "wall_min": null,
+   "wall_min": 4.8,
    "start": "2026-12-11T06:48:06Z",
    "end": "2026-12-11T06:52:57Z",
    "harness_epoch": "e1"

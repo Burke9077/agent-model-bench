@@ -173,7 +173,7 @@
     return '<div class="work" data-upd="' + esc(r.updated) + '"><div class="wh"><span class="role ro-' + esc(r.role) + '">' +
       esc(ROLE[r.role] || '') + '</span> <span class="mn">' + esc(r.model) + '</span>' +
       ' <span class="set">' + esc(r.setting || 'default') + '</span>' +
-      ' <span class="muted">via ' + esc(r.route) + '</span> <span class="wst">' + (run ? '<span class="clock" data-start="' +
+      ' <span class="muted">via ' + esc(r.route) + '</span> <span class="wst">' + (run ? '<b class="run">running</b> · <span class="clock" data-start="' +
       esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>' : '<b class="' + (r.outcome === 'PASS' ? 'ok' : 'no') +
       '">' + esc(r.outcome) + '</b>') + '</span></div><div class="wf">' + bits.join(' · ') + '</div>' +
       ctxBar(r).replace(/^ · /, '') + '<span class="stl">' + esc(st) + '</span></div>';

@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:31:17Z",
+ "generated": "2026-12-11T08:32:35Z",
  "empty": false,
  "counters": {
   "finished": 14,
   "solved_first": 11,
   "bailouts": 3,
-  "running": 3,
+  "running": 4,
   "waiting": 1,
   "rescued": 0,
   "by_opus": 0,
@@ -189,7 +189,7 @@
   },
   {
    "level": 2,
-   "tasks": 18,
+   "tasks": 19,
    "rows": [
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -244,15 +244,15 @@
      "spend_per_solved": 0.1178,
      "median_min_solved": 3.2,
      "mean_min": 4.4,
-     "cost_to_finish": 0.4753,
+     "cost_to_finish": 0.5584,
      "ctf_ci": [
       0.0449,
-      1.2287
+      1.4779
      ],
-     "time_to_finish": 7.4,
+     "time_to_finish": 8.0,
      "ttf_ci": [
       2.4771,
-      13.8005
+      15.4737
      ],
      "ttf_prior": false,
      "spent_as_run": 0.7066,
@@ -284,15 +284,15 @@
      "spend_per_solved": 0.7182,
      "median_min_solved": 0.9,
      "mean_min": 13.4,
-     "cost_to_finish": 1.5336,
+     "cost_to_finish": 1.7827,
      "ctf_ci": [
-      0.3831,
-      2.9681
+      0.4662,
+      3.4491
      ],
-     "time_to_finish": 22.3,
+     "time_to_finish": 24.1,
      "ttf_ci": [
-      4.1907,
-      42.0388
+      4.7907,
+      45.0787
      ],
      "ttf_prior": false,
      "spent_as_run": 2.8728,
@@ -324,9 +324,9 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 2.4,
-     "cost_to_finish": 2.6355,
+     "cost_to_finish": 3.2169,
      "ctf_ci": null,
-     "time_to_finish": 23.2,
+     "time_to_finish": 27.4,
      "ttf_ci": null,
      "ttf_prior": false,
      "spent_as_run": 0.0148,
@@ -358,9 +358,9 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 16.0,
-     "cost_to_finish": 3.1061,
+     "cost_to_finish": 3.6875,
      "ctf_ci": null,
-     "time_to_finish": 36.8,
+     "time_to_finish": 41.0,
      "ttf_ci": null,
      "ttf_prior": false,
      "spent_as_run": 0.4854,
@@ -375,12 +375,12 @@
     }
    ],
    "B": {
-    "usd": 2.6207,
+    "usd": 3.2021,
     "n": 3,
     "source": "measured"
    },
    "W": {
-    "min": 20.8,
+    "min": 25.0,
     "n": 3,
     "source": "measured"
    },
@@ -684,6 +684,91 @@
  ],
  "tasks": [
   {
+   "id": "f61e6709f261",
+   "url": "https://opengoat.com/pnp/lemmas/og-f61e6709f261",
+   "label": "L2 task #19",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (v : ℕ) (edge : Fin v → Fin v → Prop), 4 ≤ v → (∀ i j, edge i j → (i : ℕ) < (j : ℕ)) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (edge a b ∨ edge b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, edge a b ∨ edge b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → (∀ (F : Fin v → Fin v → Prop), (∀ i j, F i j → (i : ℕ) < (j : ℕ)) → (∀ i j, edge i j → F i j) → (let minor := fun (k : ℕ) (H : Fin k → Fin k → Prop) => ∃ S : Fin k → Set (Fin v), (∀ i, (S i).Nonempty) ∧ (∀ i j, i ≠ j → Disjoint (S i) (S j)) ∧ (∀ i (U : Set (Fin v)), (∃ a ∈ S i, a ∈ U) → (∃ b ∈ S i, b ∉ U) → ∃ a ∈ S i, ∃ b ∈ S i, a ∈ U ∧ b ∉ U ∧ (F a b ∨ F b a)) ∧ ∀ i j, H i j → ∃ a ∈ S i, ∃ b ∈ S j, F a b ∨ F b a; ¬ minor 5 (fun i j => i ≠ j) ∧ ¬ minor 6 (fun i j => i.val < 3 ∧ 3 ≤ j.val)) → ∀ i j, F i j → edge i j) → ∀ (X : Finset (Fin v)), X.card = 2 → ∀ a b : Fin v, a ∉ X → b ∉ X → a ≠ b → ¬ Relation.ReflTransGen (fun x y : Fin v => (edge x y ∨ edge y x) ∧ x ∉ X ∧ y ∉ X) a b → ¬ (∃ u w : Fin v, ¬ Relation.ReflTransGen (fun p q : Fin v => edge p q ∨ edge q p) u w) → ¬ (∃ z ∈ X, ∃ u w : Fin v, u ≠ z ∧ w ≠ z ∧ ¬ Relation.ReflTransGen (fun p q : Fin v => (edge p q ∨ edge q p) ∧ p ≠ z ∧ q ≠ z) u w) → (∃ p ∈ X, ∃ q ∈ X, edge p q) → 7 ≤ v → ∀ S : Fin 5 → Set (Fin v), (let F := fun i j :  …",
+   "taken": "2026-12-11T08:32:14Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T08:32:16Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "activity": {
+      "steps": 4,
+      "edits": 0,
+      "reads": 6,
+      "shell": 3,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 12446
+     },
+     "cost_so_far": 0.0038,
+     "last_event": "2026-12-11T08:32:28Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T08:32:16Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "first"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "GitHub Copilot",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-opus-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
    "id": "6bda75021798",
    "url": "https://opengoat.com/pnp/lemmas/og-6bda75021798",
    "label": "L2 task #13",
@@ -816,16 +901,17 @@
      "rung": 4,
      "role": "backstop",
      "outcome": "other",
-     "cost_usd": null,
+     "cost_usd": 0.5438,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 3.5,
      "start": "2026-12-11T08:27:40Z",
      "end": "2026-12-11T08:31:12Z",
-     "harness_epoch": "e1"
+     "harness_epoch": "e1",
+     "outcome_txt": "HANDED BACK"
     }
    ],
-   "total_cost": 2.6076,
-   "total_min": 35.0,
+   "total_cost": 3.1514,
+   "total_min": 38.5,
    "after_first": true,
    "rescue": true,
    "rescue_cost": 0.0338,
@@ -838,6 +924,7 @@
     "statement",
     "tooling"
    ],
+   "skipped": [],
    "handback": "other",
    "stage": {
     "at": 5,
@@ -927,6 +1014,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 4,
     "verdict": "pending",
@@ -1053,16 +1141,17 @@
      "rung": 4,
      "role": "backstop",
      "outcome": "other",
-     "cost_usd": null,
+     "cost_usd": 0.4493,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 3.0,
      "start": "2026-12-11T08:22:04Z",
      "end": "2026-12-11T08:25:03Z",
-     "harness_epoch": "e1"
+     "harness_epoch": "e1",
+     "outcome_txt": "HANDED BACK"
     }
    ],
-   "total_cost": 3.431,
-   "total_min": 33.7,
+   "total_cost": 3.8803,
+   "total_min": 36.7,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
@@ -1073,6 +1162,19 @@
     "docs",
     "statement",
     "tooling"
+   ],
+   "skipped": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue"
+    }
    ],
    "handback": "other",
    "stage": {
@@ -1167,6 +1269,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -1263,18 +1366,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 13,
+      "steps": 14,
       "edits": 0,
       "reads": 4,
       "shell": 8,
-      "judge_calls": 4,
+      "judge_calls": 5,
       "judge_pass": 0,
-      "judge_fail": 4,
+      "judge_fail": 5,
       "nudges": 0,
-      "ctx_now": 79810
+      "ctx_now": 90223
      },
-     "cost_so_far": 0.108,
-     "last_event": "2026-12-11T08:29:20Z"
+     "cost_so_far": 0.1192,
+     "last_event": "2026-12-11T08:32:22Z"
     }
    ],
    "total_cost": 0.0286,
@@ -1286,6 +1389,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 1,
     "since": "2026-12-11T08:20:52Z",
@@ -1411,6 +1515,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 2,
     "since": "2026-12-11T08:27:56Z",
@@ -1504,6 +1609,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -1629,16 +1735,17 @@
      "rung": 4,
      "role": "backstop",
      "outcome": "other",
-     "cost_usd": null,
+     "cost_usd": 0.7512,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 5.9,
      "start": "2026-12-11T08:07:50Z",
      "end": "2026-12-11T08:13:43Z",
-     "harness_epoch": "e1"
+     "harness_epoch": "e1",
+     "outcome_txt": "HANDED BACK"
     }
    ],
-   "total_cost": 3.1163,
-   "total_min": 62.4,
+   "total_cost": 3.8675,
+   "total_min": 68.3,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
@@ -1650,6 +1757,19 @@
     "missing_lemma",
     "statement",
     "tooling"
+   ],
+   "skipped": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue"
+    }
    ],
    "handback": "other",
    "stage": {
@@ -1744,6 +1864,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -1836,6 +1957,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -1928,6 +2050,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2020,6 +2143,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2112,6 +2236,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2267,6 +2392,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 1,
     "since": "2026-12-11T08:27:03Z",
@@ -2360,6 +2486,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2452,6 +2579,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2544,6 +2672,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2599,14 +2728,14 @@
      "outcome": "PASS",
      "cost_usd": null,
      "metered": false,
-     "wall_min": null,
+     "wall_min": 6.5,
      "start": "2026-12-11T06:46:32Z",
      "end": "2026-12-11T06:53:04Z",
      "harness_epoch": "e1"
     }
    ],
    "total_cost": 0,
-   "total_min": 0,
+   "total_min": 6.5,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
@@ -2617,6 +2746,7 @@
     "statement",
     "tooling"
    ],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "not scored",
@@ -2650,14 +2780,14 @@
      "outcome": "PASS",
      "cost_usd": null,
      "metered": false,
-     "wall_min": null,
+     "wall_min": 4.8,
      "start": "2026-12-11T06:48:06Z",
      "end": "2026-12-11T06:52:57Z",
      "harness_epoch": "e1"
     }
    ],
    "total_cost": 0,
-   "total_min": 0,
+   "total_min": 4.8,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
@@ -2668,6 +2798,7 @@
     "statement",
     "tooling"
    ],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "not scored",
@@ -2738,6 +2869,7 @@
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "accepted"
@@ -2793,14 +2925,14 @@
      "outcome": "PASS",
      "cost_usd": null,
      "metered": false,
-     "wall_min": null,
+     "wall_min": 2.5,
      "start": "2026-12-11T05:32:30Z",
      "end": "2026-12-11T05:35:00Z",
      "harness_epoch": "e1"
     }
    ],
    "total_cost": 0,
-   "total_min": 0,
+   "total_min": 2.5,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
@@ -2810,6 +2942,7 @@
    "feedback": [
     "tooling"
    ],
+   "skipped": [],
    "stage": {
     "at": 5,
     "verdict": "not scored",

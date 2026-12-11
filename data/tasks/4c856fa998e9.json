@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:31:17Z",
+ "generated": "2026-12-11T08:32:35Z",
  "id": "4c856fa998e9",
  "url": "https://opengoat.com/pnp/lemmas/og-4c856fa998e9",
  "label": "L2 task #6",
@@ -122,12 +122,13 @@
    "rung": 4,
    "role": "backstop",
    "outcome": "other",
-   "cost_usd": null,
+   "cost_usd": 0.7512,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 5.9,
    "start": "2026-12-11T08:07:50Z",
    "end": "2026-12-11T08:13:43Z",
-   "harness_epoch": "e1"
+   "harness_epoch": "e1",
+   "outcome_txt": "HANDED BACK"
   }
  ],
  "feeds": [
