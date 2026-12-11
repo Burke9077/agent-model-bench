@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:45:01Z",
+ "generated": "2026-12-11T07:46:21Z",
  "empty": false,
  "counters": {
   "finished": 5,
   "solved_first": 5,
   "bailouts": 0,
-  "running": 4,
+  "running": 5,
   "waiting": 2,
   "rescued": 0,
   "by_opus": 0,
@@ -141,10 +141,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 64,
+    "n": 65,
     "live_finished": 0,
-    "great_max": 0.03,
-    "fine_max": 0.2302
+    "great_max": 0.0315,
+    "fine_max": 0.2222
    }
   },
   {
@@ -404,6 +404,51 @@
  ],
  "tasks": [
   {
+   "id": "323dae5dc577",
+   "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
+   "label": "L2 task #12",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (t l : Nat), 1 ≤ l → l < t → 2 ^ l < Nat.choose (t + l) l ∧ 2 ^ l ≤ Nat.choose (2 * l) l",
+   "taken": "2026-12-11T07:45:12Z",
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T07:45:13Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
+  {
    "id": "905c378edac3",
    "url": "https://opengoat.com/pnp/lemmas/og-905c378edac3",
    "label": "L2 task #10",
@@ -519,18 +564,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 3,
-      "edits": 0,
+      "steps": 6,
+      "edits": 1,
       "reads": 3,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 13503
+      "ctx_now": 29813
      },
-     "cost_so_far": 0.0013,
-     "last_event": "2026-12-11T07:44:44Z"
+     "cost_so_far": 0.0092,
+     "last_event": "2026-12-11T07:45:43Z"
     }
    ],
    "total_cost": 0,
@@ -888,18 +933,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 184,
+      "steps": 190,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 60,
+      "judge_calls": 62,
       "judge_pass": 0,
-      "judge_fail": 60,
-      "nudges": 119,
-      "ctx_now": 114061
+      "judge_fail": 62,
+      "nudges": 124,
+      "ctx_now": 115533
      },
-     "cost_so_far": 0.2137,
-     "last_event": "2026-12-11T07:45:00Z"
+     "cost_so_far": 0.221,
+     "last_event": "2026-12-11T07:46:17Z"
     }
    ],
    "total_cost": 0,
