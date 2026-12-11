@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:28:38Z",
+ "generated": "2026-12-11T10:33:56Z",
  "id": "03df5fb5e504",
  "url": "https://opengoat.com/pnp/lemmas/og-03df5fb5e504",
  "label": "L2 task #27",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:18:53Z",
+  "since": "2026-12-11T10:33:53Z",
   "note": null
  },
  "plan": [
@@ -86,27 +86,64 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.4373,
+   "metered": true,
+   "wall_min": 14.9,
+   "start": "2026-12-11T10:18:53Z",
+   "end": "2026-12-11T10:33:48Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 124475,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 8,
+   "nudges": 1,
+   "load1_mean": 2.8,
+   "why": "stronger",
+   "activity": {
+    "steps": 16,
+    "edits": 8,
+    "reads": 0,
+    "shell": 3,
+    "judge_calls": 8,
+    "judge_pass": 0,
+    "judge_fail": 8,
+    "nudges": 1,
+    "ctx_now": 124475
+   }
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gemini-4-hydrogen|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
    "outcome": "RUNNING",
    "cost_usd": null,
    "metered": true,
    "wall_min": null,
-   "start": "2026-12-11T10:18:53Z",
+   "start": "2026-12-11T10:33:53Z",
    "end": null,
    "harness_epoch": "e1",
-   "why": "stronger",
+   "why": "strongest-in-cap",
    "activity": {
-    "steps": 5,
-    "edits": 1,
+    "steps": 0,
+    "edits": 0,
     "reads": 0,
-    "shell": 2,
-    "judge_calls": 1,
+    "shell": 0,
+    "judge_calls": 0,
     "judge_pass": 0,
-    "judge_fail": 1,
+    "judge_fail": 0,
     "nudges": 0,
-    "ctx_now": 23747
+    "ctx_now": null
    },
-   "cost_so_far": 0.1163,
-   "last_event": "2026-12-11T10:19:45Z"
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T10:33:54Z"
   }
  ],
  "feeds": [
@@ -1488,6 +1525,155 @@
      "k": "judge",
      "v": "FAIL",
      "err": 3
+    },
+    {
+     "t": 1796984955.0,
+     "k": "step",
+     "n": 6,
+     "ctx": 28290,
+     "usd": 0.7854
+    },
+    {
+     "t": 1796984958.1,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1796984972.3,
+     "k": "step",
+     "n": 7,
+     "ctx": 93925,
+     "usd": 1.0038
+    },
+    {
+     "t": 1796984972.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796984983.5,
+     "k": "step",
+     "n": 8,
+     "ctx": 96161,
+     "usd": 1.0211
+    },
+    {
+     "t": 1796984983.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 3
+    },
+    {
+     "t": 1796984991.8,
+     "k": "step",
+     "n": 9,
+     "ctx": 96566,
+     "usd": 1.0337
+    },
+    {
+     "t": 1796984991.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796985000.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 3
+    },
+    {
+     "t": 1796985000.9,
+     "k": "step",
+     "n": 10,
+     "ctx": 97027,
+     "usd": 1.048
+    },
+    {
+     "t": 1796985158.5,
+     "k": "step",
+     "n": 11,
+     "ctx": 97809,
+     "usd": 1.2649
+    },
+    {
+     "t": 1796985158.5,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796985168.4,
+     "k": "step",
+     "n": 12,
+     "ctx": 119379,
+     "usd": 1.3428
+    },
+    {
+     "t": 1796985172.4,
+     "k": "step",
+     "n": 13,
+     "ctx": 121189,
+     "usd": 1.3661,
+     "tools": {
+      "edit": 3
+     }
+    },
+    {
+     "t": 1796985182.1,
+     "k": "step",
+     "n": 14,
+     "ctx": 121981,
+     "usd": 1.3841,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796985182.1,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796985192.2,
+     "k": "step",
+     "n": 15,
+     "ctx": 122931,
+     "usd": 1.4115,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796985204.3,
+     "k": "step",
+     "n": 16,
+     "ctx": 124475,
+     "usd": 1.4373,
+     "tools": {
+      "edit": 3
+     }
+    },
+    {
+     "t": 1796985204.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796985228.3,
+     "k": "end",
+     "o": "HOLD-CUT"
+    }
+   ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "gemini-4-hydrogen",
+   "events": [
+    {
+     "t": 1796985234.0,
+     "k": "start"
     }
    ]
   }

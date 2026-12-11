@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T10:28:38Z",
+ "generated": "2026-12-11T10:33:56Z",
  "empty": false,
  "counters": {
   "finished": 25,
@@ -1459,18 +1459,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 4,
+      "steps": 5,
       "edits": 0,
       "reads": 0,
       "shell": 3,
-      "judge_calls": 1,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 1,
+      "judge_fail": 2,
       "nudges": 0,
-      "ctx_now": 23313
+      "ctx_now": 33375
      },
-     "cost_so_far": 0.0607,
-     "last_event": "2026-12-11T10:28:12Z"
+     "cost_so_far": 0.2342,
+     "last_event": "2026-12-11T10:30:24Z"
     }
    ],
    "total_cost": 0.1914,
@@ -1711,18 +1711,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 6,
+      "steps": 7,
       "edits": 1,
       "reads": 8,
       "shell": 2,
       "judge_calls": 1,
       "judge_pass": 0,
       "judge_fail": 1,
-      "nudges": 1,
-      "ctx_now": 41873
+      "nudges": 2,
+      "ctx_now": 41960
      },
-     "cost_so_far": 1.1549,
-     "last_event": "2026-12-11T10:21:02Z"
+     "cost_so_far": 1.7094,
+     "last_event": "2026-12-11T10:28:50Z"
     }
    ],
    "total_cost": 0.8837,
@@ -1824,42 +1824,79 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
+     "outcome": "HOLD-CUT",
+     "cost_usd": 1.4373,
+     "metered": true,
+     "wall_min": 14.9,
+     "start": "2026-12-11T10:18:53Z",
+     "end": "2026-12-11T10:33:48Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 124475,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 8,
+     "nudges": 1,
+     "load1_mean": 2.8,
+     "why": "stronger",
+     "activity": {
+      "steps": 16,
+      "edits": 8,
+      "reads": 0,
+      "shell": 3,
+      "judge_calls": 8,
+      "judge_pass": 0,
+      "judge_fail": 8,
+      "nudges": 1,
+      "ctx_now": 124475
+     }
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
      "outcome": "RUNNING",
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T10:18:53Z",
+     "start": "2026-12-11T10:33:53Z",
      "end": null,
      "harness_epoch": "e1",
-     "why": "stronger",
+     "why": "strongest-in-cap",
      "activity": {
-      "steps": 5,
-      "edits": 1,
+      "steps": 0,
+      "edits": 0,
       "reads": 0,
-      "shell": 2,
-      "judge_calls": 1,
+      "shell": 0,
+      "judge_calls": 0,
       "judge_pass": 0,
-      "judge_fail": 1,
+      "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 23747
+      "ctx_now": null
      },
-     "cost_so_far": 0.1163,
-     "last_event": "2026-12-11T10:19:45Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T10:33:54Z"
     }
    ],
-   "total_cost": 0.8198,
-   "total_min": 33.5,
+   "total_cost": 2.2571,
+   "total_min": 48.4,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
-   "bailout": false,
+   "rescue_cost": 1.4373,
+   "bailout": true,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T10:18:53Z",
+    "since": "2026-12-11T10:33:53Z",
     "note": null
    },
    "plan": [
