@@ -130,6 +130,7 @@ L2 task #8,97c6973844d9,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthr
 L2 task #8,97c6973844d9,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,other,0.4493,True,3.0,,,,,,e1
 L2 task #54,9b062a57cdcd,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0083,True,1.9,0,16498,1000000,1,0,e1
 L2 task #119,9dfeee18db2c,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,REFUSED,0.1248,True,20.1,0,138133,1000000,18,0,e1
+L2 task #119,9dfeee18db2c,2,,OPEN,2,backstop,backstop agent,Claude Code,default,PASS,0.1672,True,5.1,,,,,,e1
 L2 task #3,a33a20f71418,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0067,True,0.8,0,32552,1000000,2,0,e1
 L2 task #49,a4458528bf3e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0056,True,1.8,0,14070,1000000,1,0,e1
 L2 task #66,a658ef55e6aa,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0048,True,1.2,0,13442,1000000,1,0,e1
