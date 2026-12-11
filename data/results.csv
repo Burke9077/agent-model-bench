@@ -11,6 +11,7 @@ claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,P
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,1.4,10,44549,21232,8148,0.139,1000000,934464,0,21234,0
 claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,10.3,35303,305152,0,22771,0.1771,1000000,968000,0,33548,0
+deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,DQ-COST,46.0,150538,2643200,0,124427,1.0403,1000000,968000,0,147272,0
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,33.0,114201,1005056,0,102657,0.6899,1000000,968000,0,118258,0
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316,0
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,12.4,118248,2738560,0,94160,0.2306,1000000,968000,0,116748,0
