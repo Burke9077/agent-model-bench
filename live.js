@@ -427,7 +427,10 @@
       if (!h) return;
       var d = new DOMParser().parseFromString(h, 'text/html'), nm = d.getElementById('livemain'), om = document.getElementById('livemain');
       if (!nm || !om || !(nm.getAttribute('data-generated') > liveStamp())) return;
-      om.replaceWith(document.importNode(nm, true)); liveBind();
+      var keep = Array.prototype.map.call(om.querySelectorAll('details[id][open]'), function (x) { return x.id; });   // folded lists stay open
+      om.replaceWith(document.importNode(nm, true));
+      keep.forEach(function (id) { var x = document.getElementById(id); if (x && x.tagName === 'DETAILS') x.open = true; });
+      liveBind();
     }, function () { return null; });
   }
 
