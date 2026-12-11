@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T13:47:06Z",
+ "id": "7dc6a3555ee1",
+ "url": "https://opengoat.com/pnp/lemmas/og-7dc6a3555ee1",
+ "label": "L2 task #60",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c d k : ℤ), a < b → c < d → 0 < k → ∀ L U : ℤ, ((Finset.Icc L U).filter (fun x => (x+k < a) ∧ (d = x))).card = ((min U (min (a-k-1) (d)) - max L (d) + 1).toNat)",
+ "taken": "2026-12-11T13:43:42Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T13:43:46Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T13:43:46Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 5,
+    "edits": 1,
+    "reads": 4,
+    "shell": 4,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 29923
+   },
+   "cost_so_far": 0.0155,
+   "last_event": "2026-12-11T13:47:02Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1796996626.5,
+     "k": "start"
+    },
+    {
+     "t": 1796996712.5,
+     "k": "step",
+     "n": 1,
+     "ctx": 6551,
+     "usd": 0.0045,
+     "tools": {
+      "shell": 1,
+      "read": 3
+     }
+    },
+    {
+     "t": 1796996716.7,
+     "k": "step",
+     "n": 2,
+     "ctx": 16901,
+     "usd": 0.0068,
+     "tools": {
+      "read": 1,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796996720.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 18432,
+     "usd": 0.0074,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796996819.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 18908,
+     "usd": 0.013,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796996822.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 29923,
+     "usd": 0.0155,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
+  }
+ ]
+}

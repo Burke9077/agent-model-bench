@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:40:12Z",
+ "generated": "2026-12-11T13:47:06Z",
  "id": "24cac2d83c0b",
  "url": "https://opengoat.com/pnp/lemmas/og-24cac2d83c0b",
  "label": "L2 task #57",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n : ℕ) (i j : Fin n), i ≠ j → PEqualNP.Library.ApproxDegreeLE n (fun x : Fin n → Bool => (x i) && (!(x j))) 1",
  "taken": "2026-12-11T13:32:17Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:32:21Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -43,13 +42,24 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0389,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 7.6,
    "start": "2026-12-11T13:32:21Z",
-   "end": null,
+   "end": "2026-12-11T13:39:58Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 54877,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 4,
+   "nudges": 0,
+   "load1_mean": 3.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:41:35Z"
+   },
    "activity": {
     "steps": 24,
     "edits": 5,
@@ -60,9 +70,7 @@
     "judge_fail": 3,
     "nudges": 0,
     "ctx_now": 54877
-   },
-   "cost_so_far": 0.0389,
-   "last_event": "2026-12-11T13:39:55Z"
+   }
   }
  ],
  "feeds": [
@@ -322,6 +330,11 @@
      "n": 24,
      "ctx": 54877,
      "usd": 0.0389
+    },
+    {
+     "t": 1796996398.2,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }

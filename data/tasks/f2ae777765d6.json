@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:40:12Z",
+ "generated": "2026-12-11T13:47:06Z",
  "id": "f2ae777765d6",
  "url": "https://opengoat.com/pnp/lemmas/og-f2ae777765d6",
  "label": "L2 task #59",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T13:38:34Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -43,13 +43,20 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0058,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.5,
    "start": "2026-12-11T13:38:34Z",
-   "end": null,
+   "end": "2026-12-11T13:40:06Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 14709,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 2,
+   "nudges": 0,
+   "load1_mean": 3.1,
    "activity": {
     "steps": 9,
     "edits": 2,
@@ -60,9 +67,7 @@
     "judge_fail": 1,
     "nudges": 0,
     "ctx_now": 14709
-   },
-   "cost_so_far": 0.0058,
-   "last_event": "2026-12-11T13:40:03Z"
+   }
   }
  ],
  "feeds": [
@@ -91,7 +96,7 @@
      "k": "step",
      "n": 2,
      "ctx": 7403,
-     "usd": 0.0007,
+     "usd": 0.0008,
      "tools": {
       "read": 4
      }
@@ -125,7 +130,7 @@
      "k": "step",
      "n": 5,
      "ctx": 13664,
-     "usd": 0.0043,
+     "usd": 0.0044,
      "tools": {
       "shell": 1
      }
@@ -157,7 +162,7 @@
      "k": "step",
      "n": 8,
      "ctx": 14618,
-     "usd": 0.0054,
+     "usd": 0.0055,
      "tools": {
       "shell": 1
      }
@@ -168,6 +173,11 @@
      "n": 9,
      "ctx": 14709,
      "usd": 0.0058
+    },
+    {
+     "t": 1796996406.3,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
