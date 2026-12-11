@@ -79,7 +79,10 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 - Nudge: when the session ends without a passing proof, the driver sends one fixed message:
   `Continue. Your goal is unchanged: keep working until ./judge Main.lean prints JUDGE: PASS.`
   Three nudged rounds in a row with no edit and no judge call means the model gave up (FAIL).
-- One run at a time per machine.
+- Several runs at once (from 11 Dec 2026; earlier Qualifier runs went one at a time): a scheduler starts the next
+  queued run whenever a slot is free, with 5 to 8 runs in flight and at most 3 on Qwen Cloud, 2 on GitHub Copilot, 2 on
+  the Anthropic API and 1 on the local GPU box at the same time. Each run still has its own sandbox, work folder and
+  clock.
 
 ## Outcomes
 
@@ -91,7 +94,7 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 | **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated ("over value cutoff ($1.00)" is one, see Rounds). |
 | **stopped** | Not cost-competitive: passed T1 for more than $0.50, so no T2 or T3 (value cutoff, see Rounds). Not a FAIL. |
-| **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure) is also shown as queued and run again. |
+| **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
 | **if cheaper** | Setting comparison: runs only if this setting passes T1 at a lower cost than the model's main setting (and the task before passes). |
 | **not needed** | Setting comparison that did not qualify for T2 and T3 (it did not pass T1 more cheaply than the main setting). |

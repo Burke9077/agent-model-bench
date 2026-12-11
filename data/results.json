@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:13:01Z",
- "spend_usd": 7.64,
+ "generated": "2026-12-11T03:23:21Z",
+ "spend_usd": 8.37,
  "npass": 14,
  "nqueued": 87,
  "tasks": [
@@ -135,16 +135,16 @@
        "task": "T1",
        "state": "fail",
        "o": "FAIL",
-       "wall_min": 15.3,
-       "cost_usd": 0.4036,
+       "wall_min": 26.1,
+       "cost_usd": 0.7301,
        "compactions": 0,
-       "peak": 40483,
-       "context_limit": 262144,
-       "trigger": 196608,
-       "s": "15.3 min · $0.40",
+       "peak": 57587,
+       "context_limit": 1000000,
+       "trigger": 965952,
+       "s": "26.1 min · $0.73",
        "k": [
         {
-         "text": "compacts at 197k",
+         "text": "compacts at 966k",
          "tip": "trigger"
         },
         {
@@ -152,11 +152,10 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 40k",
+         "text": "peak 58k",
          "tip": "peak"
         }
-       ],
-       "pre": true
+       ]
       },
       {
        "task": "T2",
