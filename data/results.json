@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:32:47Z",
- "npass": 109,
- "nqueued": 12,
+ "generated": "2026-12-11T14:37:42Z",
+ "npass": 110,
+ "nqueued": 14,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1132,8 +1132,30 @@
       },
       {
        "task": "T3",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 71.8,
+       "cost_usd": 0.47,
+       "compactions": 0,
+       "peak": 529490,
+       "context_limit": 1000000,
+       "trigger": 951000,
+       "nudges": 0,
+       "s": "71.8 min · $0.47",
+       "k": [
+        {
+         "text": "compacts at 951k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 529k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
@@ -1143,10 +1165,10 @@
       }
      ],
      "nudge_sum": {
-      "runs": 2,
+      "runs": 3,
       "total": 0,
-      "passes": 2,
-      "unprompted": 2
+      "passes": 3,
+      "unprompted": 3
      },
      "role": "setting",
      "lifecycle": {
@@ -3260,6 +3282,66 @@
     },
     {
      "round": "replay",
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "match": "gpt-6-luna|default|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T4",
+       "state": "fail",
+       "o": "FAIL",
+       "wall_min": 82.6,
+       "cost_usd": 0.9196,
+       "compactions": 0,
+       "peak": 262452,
+       "context_limit": 1000000,
+       "trigger": 840000,
+       "nudges": 1,
+       "s": "82.6 min · $0.92",
+       "k": [
+        {
+         "text": "compacts at 840k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 262k",
+         "tip": "peak"
+        }
+       ]
+      }
+     ],
+     "nudge_sum": {
+      "runs": 1,
+      "total": 1,
+      "passes": 0,
+      "unprompted": 0
+     }
+    },
+    {
+     "round": "replay",
      "model": "gpt-6.1-terra",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -4136,7 +4218,12 @@
       "passes": 4,
       "unprompted": 2
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -4500,12 +4587,7 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L3",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
