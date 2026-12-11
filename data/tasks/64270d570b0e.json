@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T17:41:36Z",
+ "generated": "2026-12-11T17:43:51Z",
  "id": "64270d570b0e",
  "url": "https://opengoat.com/pnp/lemmas/og-64270d570b0e",
  "label": "L2 task #91",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T17:41:32Z",
+  "since": "2026-12-11T17:43:45Z",
   "note": null
  },
  "plan": [
@@ -87,27 +87,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "FAIL",
+   "cost_usd": 0.1159,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.8,
    "start": "2026-12-11T17:41:32Z",
-   "end": null,
+   "end": "2026-12-11T17:43:22Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 18716,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 2,
+   "nudges": 6,
+   "load1_mean": 2.6,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 1,
-    "edits": 0,
+    "steps": 13,
+    "edits": 1,
     "reads": 0,
-    "shell": 1,
-    "judge_calls": 0,
+    "shell": 2,
+    "judge_calls": 2,
     "judge_pass": 0,
-    "judge_fail": 0,
-    "nudges": 0,
-    "ctx_now": null
-   },
-   "cost_so_far": 0.024,
-   "last_event": "2026-12-11T17:41:36Z"
+    "judge_fail": 2,
+    "nudges": 6,
+    "ctx_now": 18716
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 5,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T17:43:45Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -1035,10 +1059,148 @@
      "t": 1797010896.9,
      "k": "step",
      "n": 1,
+     "ctx": 9322,
      "usd": 0.024,
      "tools": {
       "shell": 1
      }
+    },
+    {
+     "t": 1797010913.0,
+     "k": "step",
+     "n": 2,
+     "ctx": 10503,
+     "usd": 0.042
+    },
+    {
+     "t": 1797010913.0,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010916.6,
+     "k": "step",
+     "n": 3,
+     "ctx": 11955,
+     "usd": 0.0507
+    },
+    {
+     "t": 1797010918.8,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1797010923.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 12454,
+     "usd": 0.0544
+    },
+    {
+     "t": 1797010927.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 12603,
+     "usd": 0.0601
+    },
+    {
+     "t": 1797010930.8,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1797010935.5,
+     "k": "step",
+     "n": 6,
+     "ctx": 13109,
+     "usd": 0.064,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797010940.7,
+     "k": "step",
+     "n": 7,
+     "ctx": 15186,
+     "usd": 0.0761
+    },
+    {
+     "t": 1797010942.8,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1797010947.7,
+     "k": "step",
+     "n": 8,
+     "ctx": 15919,
+     "usd": 0.081
+    },
+    {
+     "t": 1797010969.2,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797010969.3,
+     "k": "step",
+     "n": 9,
+     "ctx": 16466,
+     "usd": 0.0881,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797010973.0,
+     "k": "step",
+     "n": 10,
+     "ctx": 16985,
+     "usd": 0.0947
+    },
+    {
+     "t": 1797010976.9,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797010983.3,
+     "k": "step",
+     "n": 11,
+     "ctx": 17484,
+     "usd": 0.1019
+    },
+    {
+     "t": 1797010986.9,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797010992.7,
+     "k": "step",
+     "n": 12,
+     "ctx": 18088,
+     "usd": 0.1088
+    },
+    {
+     "t": 1797010994.9,
+     "k": "nudge",
+     "n": 6
+    },
+    {
+     "t": 1797011000.7,
+     "k": "step",
+     "n": 13,
+     "ctx": 18716,
+     "usd": 0.1159
+    },
+    {
+     "t": 1797011002.9,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
