@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T20:43:24Z",
+ "id": "19c8296a8fc5",
+ "url": "https://opengoat.com/pnp/lemmas/og-19c8296a8fc5",
+ "label": "L2 task #123",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ a2 a1 a0 b2 b1 b0 : Bool, let a := 4*a2.toNat + 2*a1.toNat + a0.toNat; let b := 4*b2.toNat + 2*b1.toNat + b0.toNat; let lt := decide (a < b); let eq := decide (a = b); let gt := decide (b < a); (a2 = false ∨ b1 = true ∨ b0 = true ∨ eq = true ∨ gt = true)",
+ "taken": "2026-12-11T20:43:08Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T20:43:12Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T20:43:12Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 2,
+    "edits": 0,
+    "reads": 5,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 7808
+   },
+   "cost_so_far": 0.0025,
+   "last_event": "2026-12-11T20:43:24Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797021792.7,
+     "k": "start"
+    },
+    {
+     "t": 1797021796.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 6450,
+     "usd": 0.0006,
+     "tools": {
+      "read": 3,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797021804.0,
+     "k": "step",
+     "n": 2,
+     "ctx": 7808,
+     "usd": 0.0025,
+     "tools": {
+      "read": 2
+     }
+    }
+   ]
+  }
+ ]
+}
