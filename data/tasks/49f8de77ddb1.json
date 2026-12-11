@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T12:43:59Z",
+ "id": "49f8de77ddb1",
+ "url": "https://opengoat.com/pnp/lemmas/og-49f8de77ddb1",
+ "label": "L2 task #44",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (k t : ℕ) (L : List ℕ), ((L : List ℕ).sublists.filter (fun s => decide (s.length = k ∧ s.sum = t))).length = 0 ↔ ¬ (∃ s ∈ (L : List ℕ).sublists, s.length = k ∧ s.sum = t)",
+ "taken": "2026-12-11T12:43:45Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T12:43:47Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T12:43:47Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 2,
+    "edits": 0,
+    "reads": 4,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 6439
+   },
+   "cost_so_far": 0.0061,
+   "last_event": "2026-12-11T12:43:59Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1796993028.0,
+     "k": "start"
+    },
+    {
+     "t": 1796993032.5,
+     "k": "step",
+     "n": 1,
+     "ctx": 6439,
+     "usd": 0.0006,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1796993039.4,
+     "k": "step",
+     "n": 2,
+     "usd": 0.0061,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
+  }
+ ]
+}
