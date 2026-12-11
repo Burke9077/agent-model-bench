@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:53:44Z",
+ "generated": "2026-12-11T10:57:50Z",
  "id": "cabc4699ce02",
  "url": "https://opengoat.com/pnp/lemmas/og-cabc4699ce02",
  "label": "L2 task #29",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:42:45Z",
+  "since": "2026-12-11T10:57:44Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.2697,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 14.9,
    "start": "2026-12-11T10:42:45Z",
-   "end": null,
+   "end": "2026-12-11T10:57:40Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 178622,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 19,
+   "nudges": 0,
+   "load1_mean": 3.0,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 21,
-    "edits": 16,
+    "steps": 24,
+    "edits": 19,
     "reads": 8,
     "shell": 3,
-    "judge_calls": 16,
+    "judge_calls": 19,
     "judge_pass": 0,
-    "judge_fail": 16,
+    "judge_fail": 19,
     "nudges": 0,
-    "ctx_now": 149901
-   },
-   "cost_so_far": 0.9733,
-   "last_event": "2026-12-11T10:53:07Z"
+    "ctx_now": 178622
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T10:57:44Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -1628,7 +1652,7 @@
      "k": "step",
      "n": 9,
      "ctx": 45746,
-     "usd": 0.1318,
+     "usd": 0.1317,
      "tools": {
       "edit": 1
      }
@@ -1708,7 +1732,7 @@
      "k": "step",
      "n": 14,
      "ctx": 88397,
-     "usd": 0.4813,
+     "usd": 0.4812,
      "tools": {
       "edit": 1
      }
@@ -1786,7 +1810,8 @@
     {
      "t": 1796986280.8,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 6
     },
     {
      "t": 1796986280.9,
@@ -1811,7 +1836,8 @@
     {
      "t": 1796986334.9,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 3
     },
     {
      "t": 1796986387.9,
@@ -1826,7 +1852,58 @@
     {
      "t": 1796986387.9,
      "k": "judge",
+     "v": "FAIL",
+     "err": 8
+    },
+    {
+     "t": 1796986463.4,
+     "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796986463.5,
+     "k": "step",
+     "n": 22,
+     "ctx": 157854,
+     "usd": 1.0726,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796986532.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796986532.4,
+     "k": "step",
+     "n": 23,
+     "ctx": 168988,
+     "usd": 1.1709,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796986600.7,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796986600.8,
+     "k": "step",
+     "n": 24,
+     "ctx": 178622,
+     "usd": 1.2697,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796986660.4,
+     "k": "end",
+     "o": "HOLD-CUT"
     }
    ]
   }
