@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:33:56Z",
+ "generated": "2026-12-11T10:37:42Z",
  "id": "109f9ef206fa",
  "url": "https://opengoat.com/pnp/lemmas/og-109f9ef206fa",
  "label": "L2 task #28",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:06:39Z",
+  "since": "2026-12-11T10:37:36Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.264,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 30.6,
    "start": "2026-12-11T10:06:39Z",
-   "end": null,
+   "end": "2026-12-11T10:37:15Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 42069,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 1,
+   "nudges": 4,
+   "load1_mean": 2.9,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 7,
+    "steps": 8,
     "edits": 1,
     "reads": 8,
     "shell": 2,
     "judge_calls": 1,
     "judge_pass": 0,
     "judge_fail": 1,
-    "nudges": 2,
-    "ctx_now": 41960
-   },
-   "cost_so_far": 1.7094,
-   "last_event": "2026-12-11T10:28:50Z"
+    "nudges": 4,
+    "ctx_now": 42069
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T10:37:36Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -827,6 +851,28 @@
      "n": 7,
      "ctx": 41960,
      "usd": 1.7094
+    },
+    {
+     "t": 1796984934.2,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796985415.5,
+     "k": "step",
+     "n": 8,
+     "ctx": 42069,
+     "usd": 2.264
+    },
+    {
+     "t": 1796985418.5,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1796985435.5,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }
