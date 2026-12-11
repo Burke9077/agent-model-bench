@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:24:03Z",
+ "generated": "2026-12-11T18:24:50Z",
  "id": "da2694649acc",
  "url": "https://opengoat.com/pnp/lemmas/og-da2694649acc",
  "label": "L2 task #99",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (α : Type) (R : α → α → Prop) (n m : ℕ) (x y z : α), (∃ k : ℕ, k ≤ (n) ∧ (∃ f : ℕ → α, f 0 = x ∧ f (k) = y ∧ ∀ i < (k), R (f i) (f (i+1)))) ↔ (∃ k : ℕ, k ≤ (n) ∧ (∃ f : ℕ → α, f 0 = y ∧ f (k) = x ∧ ∀ i < (k), (fun a b => R b a) (f i) (f (i+1))))",
  "taken": "2026-12-11T17:50:03Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 1.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T17:52:15Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 1,
