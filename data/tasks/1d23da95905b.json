@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:30:12Z",
+ "generated": "2026-12-11T06:35:46Z",
  "id": "1d23da95905b",
  "url": "https://opengoat.com/pnp/lemmas/og-1d23da95905b",
  "label": "L2 task #2",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {α β αΓ βΓ : Type} (ea : α → List αΓ) (eb : β → List βΓ) (f : α → β) (T T' : ℕ → ℕ), PEqualNP.Library.ComputableInTime ea eb f T → (∀ l, T l ≤ T' l) → PEqualNP.Library.ComputableInTime ea eb f T'",
  "taken": "2026-12-11T05:39:35Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": "2026-12-11T05:43:06Z"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -59,7 +58,7 @@
    "nudges": 0,
    "load1_mean": 5.8,
    "handin": {
-    "result": "handed-in",
+    "result": "accepted",
     "at": "2026-12-11T05:43:06Z"
    },
    "activity": {

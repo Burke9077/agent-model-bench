@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T06:30:12Z",
+ "generated": "2026-12-11T06:35:46Z",
  "empty": false,
  "counters": {
-  "finished": 0,
-  "solved_first": 0,
+  "finished": 1,
+  "solved_first": 1,
   "bailouts": 0,
-  "running": 2,
+  "running": 1,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -148,15 +148,68 @@
   },
   {
    "level": 2,
-   "tasks": 0,
-   "rows": [],
+   "tasks": 1,
+   "rows": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "n": 1,
+     "s": 1,
+     "p": 1.0,
+     "wilson": [
+      0.2065,
+      1.0
+     ],
+     "mean_cost": 0.0019,
+     "spend_per_solved": 0.0019,
+     "median_min_solved": 0.6,
+     "mean_min": 0.6,
+     "cost_to_finish": 0.0019,
+     "ctf_ci": null,
+     "time_to_finish": null,
+     "ttf_ci": null,
+     "spent_as_run": 0.0019,
+     "spent_now": 0.0019,
+     "compacted": {
+      "k": 0,
+      "n": 1,
+      "median_peak_pct": 2
+     },
+     "badge": "provisional",
+     "rank": null
+    }
+   ],
    "B": {
     "usd": 0.4246,
     "n": 1,
     "source": "prior"
    },
    "W": null,
-   "policy": null,
+   "policy": {
+    "E": 0.0019,
+    "ci": null,
+    "n": [
+     1
+    ],
+    "provisional": true,
+    "who": [
+     {
+      "model": "claude-haiku-5-5",
+      "route": "anthropic",
+      "route_name": "Anthropic API",
+      "setting": "high",
+      "match": "claude-haiku-5-5|high|Anthropic API",
+      "setting_pill": "effort: high",
+      "setting_tip": "effort"
+     }
+    ],
+    "B_source": "prior"
+   },
    "pool": [
     {
      "model": "claude-haiku-5-5",
@@ -273,7 +326,7 @@
    "bands": {
     "source": "qualifier",
     "n": 12,
-    "live_finished": 0,
+    "live_finished": 1,
     "great_max": 0.1879,
     "fine_max": 0.4763
    }
@@ -289,9 +342,9 @@
    "title": "Prove a level 2 statement in Lean",
    "goal": "∀ {α β αΓ βΓ : Type} (ea : α → List αΓ) (eb : β → List βΓ) (f : α → β) (T T' : ℕ → ℕ), PEqualNP.Library.ComputableInTime ea eb f T → (∀ l, T l ≤ T' l) → PEqualNP.Library.ComputableInTime ea eb f T'",
    "taken": "2026-12-11T05:39:35Z",
-   "settled": null,
-   "final": "OPEN",
-   "final_text": "in progress",
+   "settled": "2026-12-11",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
    "attempts": [
     {
      "model": "claude-haiku-5-5",
@@ -318,7 +371,7 @@
      "nudges": 0,
      "load1_mean": 5.8,
      "handin": {
-      "result": "handed-in",
+      "result": "accepted",
       "at": "2026-12-11T05:43:06Z"
      },
      "activity": {
@@ -344,9 +397,8 @@
    "backstop": false,
    "feedback": [],
    "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": "2026-12-11T05:43:06Z"
+    "at": 5,
+    "verdict": "accepted"
    },
    "plan": [
     {
