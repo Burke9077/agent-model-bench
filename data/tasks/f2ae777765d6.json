@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:47:06Z",
+ "generated": "2026-12-11T13:47:34Z",
  "id": "f2ae777765d6",
  "url": "https://opengoat.com/pnp/lemmas/og-f2ae777765d6",
  "label": "L2 task #59",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ t : ℚ, (let x := (1-t)/2; 1-2*(1*x^3*(1-x)^0)) = ((6 : ℚ)*t^0 + (6 : ℚ)*t^1 + (-6 : ℚ)*t^2 + (2 : ℚ)*t^3)/8",
  "taken": "2026-12-11T13:38:30Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 3.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:42:03Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 2,
