@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:28:19Z",
- "empty": true,
+ "generated": "2026-12-11T05:32:17Z",
+ "empty": false,
  "counters": {
   "finished": 0,
   "solved_first": 0,
   "bailouts": 0,
-  "running": 0,
+  "running": 1,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -175,25 +175,6 @@
    "policy": null,
    "pool": [
     {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-haiku-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "weight": 0.411,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 0.2724,
-     "ci": [
-      0.0393,
-      0.6907
-     ],
-     "source": "prior",
-     "explore": true
-    },
-    {
      "model": "claude-haiku-5.5",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -201,13 +182,32 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.4088,
+     "weight": 0.3802,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.2742,
      "ci": [
-      0.0384,
-      0.6943
+      0.037,
+      0.7006
+     ],
+     "source": "prior",
+     "explore": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-haiku-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "weight": 0.378,
+     "n": 0,
+     "s": 0,
+     "cost_to_finish": 0.2724,
+     "ci": [
+      0.0382,
+      0.6796
      ],
      "source": "prior",
      "explore": true
@@ -220,13 +220,32 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.1802,
+     "weight": 0.1593,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.3617,
      "ci": [
-      0.0982,
-      0.7871
+      0.0941,
+      0.7855
+     ],
+     "source": "prior",
+     "explore": true
+    },
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": null,
+     "setting_tip": null,
+     "weight": 0.0825,
+     "n": 0,
+     "s": 0,
+     "cost_to_finish": 0.4235,
+     "ci": [
+      0.1435,
+      0.8572
      ],
      "source": "prior",
      "explore": true
@@ -276,7 +295,25 @@
    }
   }
  ],
- "tasks": [],
+ "tasks": [
+  {
+   "label": "LNone task",
+   "level": null,
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": []
+  }
+ ],
  "archived": [],
  "method": {
   "provisional_n": 10,
