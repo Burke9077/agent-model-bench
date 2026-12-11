@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:10:20Z",
+ "generated": "2026-12-11T08:13:48Z",
  "id": "4c856fa998e9",
  "url": "https://opengoat.com/pnp/lemmas/og-4c856fa998e9",
  "label": "L2 task #6",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n : ℕ) (G : SimpleGraph (Fin (n+1))) [DecidableRel G.Adj] (v : Fin (n+1)), 6 ≤ n+1 → G.Connected → Plan (n+1) G → G.degree v ≤ 3 → ∀ a b : Fin n, G.Adj v (v.succAbove a) → G.Adj v (v.succAbove b) → ¬ (G.comap v.succAbove).Reachable a b → ¬ (G.degree (v.succAbove a) = 1 ∨ G.degree (v.succAbove b) = 1) → G.degree v = 3 → ¬ (∃ c : Fin n, c ≠ a ∧ c ≠ b ∧ G.Adj v (v.succAbove c) ∧ ((G.comap v.succAbove).Reachable a c ∨ (G.comap v.succAbove).Reachable b c)) → ∃ H : SimpleGraph (Fin (n+1)), G < H ∧ Plan (n+1) H",
  "taken": "2026-12-11T07:04:34Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T08:07:50Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
@@ -111,6 +110,24 @@
     "nudges": 1,
     "ctx_now": 118820
    }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "other",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T08:07:50Z",
+   "end": "2026-12-11T08:13:43Z",
+   "harness_epoch": "e1"
   }
  ],
  "feeds": [
