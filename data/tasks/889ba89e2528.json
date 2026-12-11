@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:58:45Z",
+ "generated": "2026-12-11T11:10:45Z",
  "id": "889ba89e2528",
  "url": "https://opengoat.com/pnp/lemmas/og-889ba89e2528",
  "label": "L2 task #30",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T10:46:56Z",
+  "since": "2026-12-11T11:10:39Z",
   "note": null
  },
  "plan": [
@@ -123,27 +123,51 @@
    "setting_tip": "effort",
    "rung": 3,
    "role": "bailout",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 1.8198,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 23.6,
    "start": "2026-12-11T10:46:56Z",
-   "end": null,
+   "end": "2026-12-11T11:10:35Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 61084,
+   "context_limit": 1048576,
+   "compaction_trigger": 951040,
+   "judge_calls": 5,
+   "nudges": 3,
+   "load1_mean": 3.5,
    "why": "strongest-in-cap",
    "activity": {
-    "steps": 9,
+    "steps": 11,
     "edits": 5,
     "reads": 12,
     "shell": 1,
     "judge_calls": 5,
     "judge_pass": 0,
     "judge_fail": 5,
-    "nudges": 0,
-    "ctx_now": 59267
-   },
-   "cost_so_far": 0.7373,
-   "last_event": "2026-12-11T10:55:39Z"
+    "nudges": 3,
+    "ctx_now": 61084
+   }
+  },
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 4,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T11:10:39Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
   }
  ],
  "feeds": [
@@ -973,6 +997,11 @@
      "usd": 0.6452
     },
     {
+     "t": 1796986507.2,
+     "k": "nudge",
+     "n": 1
+    },
+    {
      "t": 1796986523.6,
      "k": "step",
      "n": 8,
@@ -1001,6 +1030,35 @@
      "t": 1796986539.2,
      "k": "judge",
      "v": "FAIL"
+    },
+    {
+     "t": 1796986962.3,
+     "k": "step",
+     "n": 10,
+     "ctx": 61021,
+     "usd": 1.2367
+    },
+    {
+     "t": 1796986965.5,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1796987334.8,
+     "k": "step",
+     "n": 11,
+     "ctx": 61084,
+     "usd": 1.8198
+    },
+    {
+     "t": 1796987337.7,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1796987435.8,
+     "k": "end",
+     "o": "HOLD-CUT"
     }
    ]
   }
