@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T02:07:30Z",
+ "generated": "2026-12-11T02:08:14Z",
  "spend_usd": 5.68,
- "npass": 13,
- "nqueued": 80,
+ "npass": 14,
+ "nqueued": 82,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -1140,22 +1140,43 @@
    "rows": [
     {
      "round": "replay",
-     "model": "gpt-5.6-luna",
+     "model": "gpt-6-luna",
      "route": "copilot",
      "route_name": "GitHub Copilot",
      "setting": "high",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "match": "gpt-5.6-luna|high|GitHub Copilot",
+     "match": "gpt-6-luna|high|GitHub Copilot",
      "cells": [
       {
        "task": "T1",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 2.0,
+       "cost_usd": 0.0036,
+       "compactions": 0,
+       "peak": 10933,
+       "context_limit": 1000000,
+       "trigger": 840000,
+       "s": "2.0 min · $0.004",
+       "k": [
+        {
+         "text": "compacts at 840k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 11k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T2",
-       "state": "gated",
+       "state": "queued",
        "o": "queued"
       },
       {
@@ -1216,6 +1237,33 @@
        "task": "T3",
        "state": "none",
        "o": "–"
+      }
+     ]
+    },
+    {
+     "round": "replay",
+     "model": "gpt-5.6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "match": "gpt-5.6-luna|high|GitHub Copilot",
+     "cells": [
+      {
+       "task": "T1",
+       "state": "queued",
+       "o": "queued"
+      },
+      {
+       "task": "T2",
+       "state": "gated",
+       "o": "queued"
+      },
+      {
+       "task": "T3",
+       "state": "gated",
+       "o": "queued"
       }
      ]
     },
