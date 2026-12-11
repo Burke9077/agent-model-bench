@@ -4,10 +4,10 @@ L2 task #27,03df5fb5e504,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,H
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,1,first,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.0313,True,21.9,0,228996,1048576,26,0,e1
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,2.0601,True,19.5,0,147753,1000000,2,2,e1
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.6483,True,7.7,,,,,,e1
-L2 task #28,109f9ef206fa,2,,OPEN,1,first,gpt-6.1-terra,GitHub Copilot,high,FAIL,0.1458,True,6.9,0,37472,1000000,9,10,e1
-L2 task #28,109f9ef206fa,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,0.7379,True,8.3,0,71165,1000000,1,6,e1
-L2 task #28,109f9ef206fa,2,,OPEN,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.264,True,30.6,0,42069,1048576,1,4,e1
-L2 task #28,109f9ef206fa,2,,OPEN,4,backstop,backstop agent,Claude Code,default,FAIL,0.6022,True,3.9,,,,,,e1
+L2 task #28,109f9ef206fa,2,2026-12-11,HANDED-BACK,1,first,gpt-6.1-terra,GitHub Copilot,high,FAIL,0.1458,True,6.9,0,37472,1000000,9,10,e1
+L2 task #28,109f9ef206fa,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,0.7379,True,8.3,0,71165,1000000,1,6,e1
+L2 task #28,109f9ef206fa,2,2026-12-11,HANDED-BACK,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.264,True,30.6,0,42069,1048576,1,4,e1
+L2 task #28,109f9ef206fa,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.6022,True,3.9,,,,,,e1
 L2 task #4,12665e67c872,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.0226,True,2.5,0,57984,1000000,1,0,e1
 L2 task #14,133eceb7c106,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.3605,True,11.0,0,193462,1000000,7,0,e1
 L2 task #16,169e62809d0b,2,2026-12-11,RESCUED,1,first,claude-haiku-5-5,Anthropic API,low,FAIL,0.0148,True,2.4,0,48032,1000000,2,5,e1

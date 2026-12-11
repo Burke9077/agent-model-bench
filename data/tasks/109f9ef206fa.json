@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:41:37Z",
+ "generated": "2026-12-11T10:42:08Z",
  "id": "109f9ef206fa",
  "url": "https://opengoat.com/pnp/lemmas/og-109f9ef206fa",
  "label": "L2 task #28",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; let Side := fun (m : ℕ) (x y : Fin m) (s : Fin m → Bool) (i : Bool) (z : Fin m) => z = x ∨ z = y ∨ s z = i; let Partition := fun (m : ℕ) (H : SimpleGraph (Fin m)) (x y : Fin m) (s : Fin m → Bool) => (∀ i : Bool, ∃ z, z ≠ x ∧ z ≠ y ∧ s z = i) ∧ ∀ u v, H.Adj u v → ∃ i, Side m x y s i u ∧ Side m x y s i v; let Piece := fun (m : ℕ) (H : SimpleGraph (Fin m)) (x y : Fin m) (s : Fin m → Bool) (i : Bool) => let A := Side m x y s i; ∃ p : Fin m → ℚ × ℚ, p x = (0,0) ∧ p y = (1,0) ∧ (∀ z, A z → z ≠ x → z ≠ y → 0 < (p z).2) ∧ (∀ u v, A u → A v → p u = p v → u = v) ∧ ∀ a b c d : Fin m, A a → A b → A c → A d → a<b → c<d → H.Adj a b → H.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c) …",
  "taken": "2026-12-11T09:50:28Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T10:37:36Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
