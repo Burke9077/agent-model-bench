@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T20:25:38Z",
+ "id": "2b2a4781eafb",
+ "url": "https://opengoat.com/pnp/lemmas/og-2b2a4781eafb",
+ "label": "L2 task #121",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (A : Matrix (Fin 4) (Fin 4) ℚ), (A + (Matrix.single 1 1 1 : Matrix (Fin 4) (Fin 4) ℚ) + (Matrix.single 2 2 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 1 1 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 2 2 1 : Matrix (Fin 4) (Fin 4) ℚ)).det + A.det = (A.submatrix (![0, 3] : Fin 2 → Fin 4) (![0, 3] : Fin 2 → Fin 4)).det",
+ "taken": "2026-12-11T20:22:54Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T20:22:59Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T20:22:59Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 2,
+    "edits": 0,
+    "reads": 4,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 7593
+   },
+   "cost_so_far": 0.0006,
+   "last_event": "2026-12-11T20:23:06Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1797020579.4,
+     "k": "start"
+    },
+    {
+     "t": 1797020583.7,
+     "k": "step",
+     "n": 1,
+     "ctx": 6587,
+     "usd": 0.0003,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797020586.1,
+     "k": "step",
+     "n": 2,
+     "ctx": 7593,
+     "usd": 0.0006,
+     "tools": {
+      "read": 3
+     }
+    }
+   ]
+  }
+ ]
+}
