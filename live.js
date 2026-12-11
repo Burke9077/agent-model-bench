@@ -1,15 +1,20 @@
-// live.js: shared by every page. Polls data/results.json (this site) and data/status.json (the `status` branch) every
-// 60 s while the tab is visible, re-renders only when the data changed, backs off up to 5 min on errors, and shows
-// "live · updated Xs ago" / "reconnecting…". No server, no websockets.
+// live.js: shared by every page. Polls only the small data/status.json (on the `status` branch; GitHub API with a
+// conditional request, raw.githubusercontent.com once the visitor's API allowance runs low): every 60 s while a run
+// is in progress, every 5 min when nothing runs, never while the tab is hidden. results.json is fetched once at load
+// and again only when status.json says a newer copy is live on Pages (its "results" stamp). Between fetches the page
+// overlays status onto the table: running / re-running cells with a local clock, finished runs at once (before the
+// results rebuild lands), temporary rows for runs that have no row yet, stale runs (no update for 10 min).
+// No server, no websockets, no third-party service.
 (function () {
   'use strict';
   var REPO = 'Burke9077/agent-model-bench';
   var ST_API = 'https://api.github.com/repos/' + REPO + '/contents/data/status.json?ref=status';
   var ST_RAW = 'https://raw.githubusercontent.com/' + REPO + '/status/data/status.json';
   var RES = 'data/results.json';
-  var POLL = 60000, MAXB = 300000;
+  var API_KEEP = 5;   // leave a few API calls of the visitor's hourly allowance unused
+  var POLL_RUN = 60000, POLL_IDLE = 300000, MAXB = 600000, STALE = 600000;
   var page = document.body.getAttribute('data-page');
-  var etag = {}, text = {}, okAt = 0, fails = 0, apiOffUntil = 0, timer = null, lastPoll = 0;
+  var etag = {}, text = {}, okAt = 0, fails = 0, apiOffUntil = 0, timer = null, lastPoll = 0, nextIn = POLL_RUN;
   var J = null, S = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -52,6 +57,7 @@
     var s = c.s ? '<span class="s">' + esc(c.s) + '</span>' : '';
     var k = '';
     if (c.k && c.k.length) k = '<span class="k">' + c.k.map(function (p) { return tt(esc(p.text), tips[p.tip], 'tt'); }).join(' · ') + '</span>';
+    if (c.pre) k += tt('pre-sandbox · re-run queued', tips.pre, 'tt pre');
     return '<td class="cell c-' + esc(c.state) + '" data-task="' + esc(c.task) + '">' + o + s + k + '</td>';
   }
   function rowHtml(r) {
@@ -73,7 +79,6 @@
     tb.innerHTML = h.join('\n');
     var a = document.getElementById('npass'), b = document.getElementById('nq');
     if (a) a.textContent = J.npass; if (b) b.textContent = J.nqueued;
-    markRunning();
   }
 
   // ---- running-now strip ----
@@ -90,6 +95,10 @@
     if (s < 90) return s + ' s ago'; if (s < 5400) return Math.round(s / 60) + ' min ago';
     return Math.round(s / 3600) + ' h ago';
   }
+  function staleText(upd) {
+    var m = (Date.now() - Date.parse(upd)) / 60000;
+    return upd && m * 60000 > STALE ? 'no update for ' + Math.round(m) + ' min' : '';
+  }
   function renderStrip() {
     var el = document.getElementById('running'); if (!el) return;
     if (!S) { el.hidden = true; return; }
@@ -98,33 +107,108 @@
     var h = '<h2>Running now</h2>';
     if (!run.length) h += '<div class="idle">No runs in progress.</div>';
     else h += '<ul>' + run.map(function (r) {
-      return '<li><b>' + esc(r.model) + '</b>' + (r.setting && r.setting !== 'default' ? ' ' + esc(r.setting) : '') +
+      var st = staleText(r.updated);
+      return '<li data-upd="' + esc(r.updated) + '"' + (st ? ' class="stale"' : '') + '><b>' + esc(r.model) + '</b>' +
+        (r.setting && r.setting !== 'default' ? ' ' + esc(r.setting) : '') +
         ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + esc(taskLabel(r.task)) +
         ' · <span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span>' +
         ' · $' + Number(r.spend_usd || 0).toFixed(2) + ' so far · ' + (r.compactions || 0) + ' compaction' +
-        (r.compactions === 1 ? '' : 's') + '</li>';
+        (r.compactions === 1 ? '' : 's') + '<span class="stl">' + esc(st) + '</span></li>';
     }).join('') + '</ul>';
     if (recent.length) h += '<div class="done">Finished: ' + recent.map(function (r) {
       return esc(r.model) + ' ' + esc((taskLabel(r.task) || '').split(' ')[0]) + ' ' + esc(r.outcome) + ' (' + ago(now - Date.parse(r.end)) + ')';
     }).join(' · ') + '</div>';
     el.innerHTML = h; el.hidden = false;
-    markRunning();
   }
-  function markRunning() {
-    if (!S || !J) return;
-    (S.running || []).forEach(function (r) {
-      var lab = taskLabel(r.task).split(' ')[0];
-      var tr = document.querySelector('tr[data-match="' + (window.CSS && CSS.escape ? CSS.escape(r.model + '|' + r.setting + '|' + r.route) : '') + '"]');
-      var td = tr && tr.querySelector('td[data-task="' + lab + '"]');
-      if (td && !/c-(pass|fail|dq)/.test(td.className)) {
-        td.className = 'cell c-running';
-        td.innerHTML = '<span class="o">running</span><span class="s clock" data-start="' + esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>';
-      }
+
+  // ---- status overlay on the table (results.json stays the source of truth once it has the run) ----
+  var MAKERS = [['qwen', 'Alibaba (Qwen)'], ['deepseek', 'DeepSeek'], ['kimi', 'Moonshot (Kimi)'], ['glm', 'Zhipu (GLM)'],
+                ['mai', 'Microsoft'], ['gpt', 'OpenAI'], ['claude', 'Anthropic'], ['gemini', 'Google'], ['grok', 'xAI']];
+  var EFFORT = ['none', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'];
+  function settingPill(r) {
+    var s = r.setting, m;
+    if (!s || s === 'default') return r.route === 'GitHub Copilot' ? ['effort: default', 'effort'] : null;
+    if (EFFORT.indexOf(s) >= 0) return ['effort: ' + s, 'effort'];
+    if (s === 'no-variant') return ['effort: default', 'effort'];
+    if ((m = /^think-(off|\d+k)$/.exec(s))) return ['thinking: ' + (m[1] === 'off' ? 'off' : m[1] + ' tokens'), 'think'];
+    if ((m = /^ctx-(\d+k)$/.exec(s))) return ['context: ' + m[1], 'ctx'];
+    return [s, null];
+  }
+  function cssq(v) { return window.CSS && CSS.escape ? CSS.escape(v) : String(v).replace(/["\\]/g, '\\$&'); }
+  function rowFor(r) {
+    var tb = document.getElementById('tb'); if (!tb) return null;
+    var match = r.model + '|' + (r.setting || 'default') + '|' + r.route;
+    var tr = tb.querySelector('tr[data-match="' + cssq(match) + '"]');
+    if (tr) return tr;
+    // no row yet (not in results.json, not queued): a temporary row in the maker's group, gone once results.json has it
+    var rid = null; for (var k in J.routes) if (J.routes[k].name === r.route) rid = k;
+    var gname = r.route === 'local GPU' ? null : 'Other';
+    MAKERS.forEach(function (mk) { if (r.model.indexOf(mk[0]) === 0) gname = mk[1]; });
+    var pill = settingPill(r), ph = '';
+    if (pill) ph = pill[1] ? tt(esc(pill[0]), J.tips[pill[1]], 'tt pill setting') : '<span class="pill setting">' + esc(pill[0]) + '</span>';
+    var via = rid ? tt('<span class="via">via</span> ' + esc(J.routes[rid].name), J.routes[rid].tip, 'tt pill r-' + esc(rid))
+                  : '<span class="pill"><span class="via">via</span> ' + esc(r.route) + '</span>';
+    tr = document.createElement('tr'); tr.className = 'tmp'; tr.setAttribute('data-match', match);
+    tr.innerHTML = '<td class="model"><span class="mname">' + esc(r.model) + '</span> ' + ph + ' ' + via + '</td>' +
+      J.tasks.map(function (t) { return '<td class="cell c-none" data-task="' + esc(t.label) + '"><span class="o">–</span></td>'; }).join('');
+    var grps = tb.querySelectorAll('tr.grp'), g = null;
+    for (var i = 0; i < grps.length; i++) {
+      var n = grps[i].textContent.trim();
+      if (gname ? n === gname : /^local gpu/i.test(n)) g = grps[i];
+    }
+    if (!g) {
+      g = document.createElement('tr'); g.className = 'grp';
+      g.innerHTML = '<td colspan="' + (1 + J.tasks.length) + '">' + esc(gname || 'Local GPU box') + '</td>';
+      tb.appendChild(g); tb.appendChild(tr); return tr;
+    }
+    var at = g.nextElementSibling;
+    while (at && !at.classList.contains('grp')) at = at.nextElementSibling;
+    tb.insertBefore(tr, at);
+    return tr;
+  }
+  function cellFor(r) {
+    var tr = rowFor(r); if (!tr) return null;
+    return tr.querySelector('td[data-task="' + cssq(taskLabel(r.task).split(' ')[0]) + '"]');
+  }
+  function money(c) { return c < 0.01 ? '$' + c.toFixed(3) : '$' + c.toFixed(2); }
+  function overlay() {
+    if (!S || !J || page !== 'results') return;
+    // 1. finished runs that results.json does not include yet (it was generated before the run ended)
+    (S.recent || []).forEach(function (r) {
+      if (!r.end || !(r.end > J.generated)) return;
+      var td = cellFor(r); if (!td) return;
+      var st = /^DQ/.test(r.outcome) ? 'dq' : String(r.outcome).toLowerCase();
+      td.className = 'cell c-' + st;
+      td.innerHTML = tt(esc(r.outcome), J.tips[r.outcome] || '', 'tt o') +
+        '<span class="s">' + ((Date.parse(r.end) - Date.parse(r.start)) / 60000).toFixed(1) + ' min · ' + money(Number(r.spend_usd || 0)) + '</span>' +
+        '<span class="fresh">just finished · full row updating</span>';
     });
+    // 2. runs in progress: running, or re-running over an earlier result (kept in small type until the new one lands)
+    (S.running || []).forEach(function (r) {
+      var td = cellFor(r); if (!td) return;
+      var m = /c-(pass|fail|dq)/.exec(td.className), was = '';
+      if (m) {
+        var o = td.querySelector('.o'), s = td.querySelector('.s');
+        was = '<span class="was">was <b>' + esc(o && o.firstChild ? o.firstChild.textContent : '') + '</b>' + (s ? ' · ' + esc(s.textContent) : '') + '</span>';
+      }
+      var stl = staleText(r.updated);
+      td.className = 'cell c-running' + (stl ? ' stale' : '');
+      td.setAttribute('data-upd', r.updated || '');
+      td.innerHTML = tt(m ? 're-running' : 'running', m ? J.tips.rerun : (J.tips.running || J.tips.rerun), 'tt o') +
+        '<span class="s clock" data-start="' + esc(r.start) + '">' + dur(Date.now() - Date.parse(r.start)) + '</span>' +
+        '<span class="k">' + money(Number(r.spend_usd || 0)) + ' so far · ' + (r.compactions || 0) + '×</span>' + was +
+        '<span class="stl">' + esc(stl) + '</span>';
+    });
+  }
+  function render(table) {
+    if (page === 'results' && J && (table || S)) { renderTable(); overlay(); }
+    renderStrip();
   }
 
   // ---- fetching ----
   function get(name, url, opt) {
+    // Every request carries a unique ?t= query (no cache on the way can answer with an old copy). With opt.etag the
+    // request is conditional: an unchanged file costs a 304 with no body.
     opt = opt || {};
     var h = {};
     if (opt.accept) h.Accept = opt.accept;
@@ -132,7 +216,7 @@
     return fetch(url + (url.indexOf('?') < 0 ? '?' : '&') + 't=' + Date.now(), {headers: h, cache: 'no-store'}).then(function (r) {
       if (opt.api) {
         var rem = r.headers.get('X-RateLimit-Remaining'), rst = r.headers.get('X-RateLimit-Reset');
-        if (r.status === 403 || r.status === 429 || (rem !== null && +rem <= 2))
+        if (r.status === 403 || r.status === 429 || (rem !== null && +rem <= API_KEEP))
           apiOffUntil = rst ? +rst * 1000 : Date.now() + 15 * 60e3;
       }
       if (r.status === 304) return null;
@@ -145,20 +229,31 @@
       text[name] = t; return JSON.parse(t);
     });
   }
+  // status.json lives on the `status` branch. The GitHub contents API sees a push at once; raw.githubusercontent.com
+  // can lag a push by about 3 minutes even with a cache-busting query (measured), but has no rate limit. A visitor
+  // who is not signed in may make 60 API requests an hour (a 304 counts too, measured), so the page uses the API until
+  // only API_KEEP calls are left, then raw until the allowance resets. Polls never go backwards (older copies are
+  // ignored), so mixing the two routes is safe.
   function getStatus() {
     if (Date.now() >= apiOffUntil)
       return get('st-api', ST_API, {accept: 'application/vnd.github.raw+json', etag: true, api: true, missingOk: true})
         .catch(function (e) { if (e.status === 403 || e.status === 429) return get('st-raw', ST_RAW, {missingOk: true}); throw e; });
     return get('st-raw', ST_RAW, {missingOk: true});
   }
+  function needResults() { return !J || (S && S.results && S.results > J.generated); }
   function poll() {
     clearTimeout(timer); lastPoll = Date.now();
-    Promise.all([get('res', RES, {etag: true}), getStatus()]).then(function (v) {
-      if (v[0]) { J = v[0]; if (page === 'results') renderTable(); }
-      if (v[1]) { S = v[1]; renderStrip(); }
-      okAt = Date.now(); fails = 0; schedule(POLL); tick();
+    getStatus().then(function (st) {
+      if (st && !(S && S.updated && st.updated && st.updated < S.updated)) S = st; else st = null;
+      if (!needResults()) return [null, !!st];
+      return get('res', RES, {etag: true}).then(function (j) { if (j) J = j; return [j, !!st]; });
+    }).then(function (v) {
+      if (v[0] || v[1]) render(!!v[0]);
+      okAt = Date.now(); fails = 0;
+      nextIn = S && S.running && S.running.length ? POLL_RUN : POLL_IDLE;
+      schedule(nextIn); tick();
     }).catch(function () {
-      fails++; schedule(Math.min(MAXB, POLL * Math.pow(2, fails))); tick();
+      fails++; nextIn = Math.min(MAXB, POLL_RUN * Math.pow(2, fails)); schedule(nextIn); tick();
     });
   }
   function schedule(ms) { clearTimeout(timer); if (!document.hidden) timer = setTimeout(poll, ms); }
@@ -166,9 +261,13 @@
     var el = document.getElementById('live');
     if (el) {
       if (fails) { el.className = 'live retry'; el.textContent = 'reconnecting…'; }
-      else if (okAt) { el.className = 'live on'; el.textContent = 'live · updated ' + Math.round((Date.now() - okAt) / 1000) + 's ago'; }
+      else if (okAt) { el.className = 'live on'; el.textContent = 'live · checked ' + ago(Date.now() - okAt); }
     }
     document.querySelectorAll('.clock[data-start]').forEach(function (c) { c.textContent = dur(Date.now() - Date.parse(c.getAttribute('data-start'))); });
+    document.querySelectorAll('[data-upd]').forEach(function (c) {
+      var st = staleText(c.getAttribute('data-upd')), l = c.querySelector('.stl');
+      c.classList.toggle('stale', !!st); if (l && l.textContent !== st) l.textContent = st;
+    });
   }
 
   popovers();
@@ -177,7 +276,7 @@
   }
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) clearTimeout(timer);
-    else if (Date.now() - lastPoll >= POLL || fails) poll(); else schedule(POLL - (Date.now() - lastPoll));
+    else if (Date.now() - lastPoll >= nextIn || fails) poll(); else schedule(nextIn - (Date.now() - lastPoll));
   });
   setInterval(tick, 1000);
   poll();

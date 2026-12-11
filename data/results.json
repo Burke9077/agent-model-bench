@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T02:19:55Z",
+ "generated": "2026-12-11T02:28:13Z",
  "spend_usd": 5.72,
  "npass": 14,
- "nqueued": 82,
+ "nqueued": 84,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -106,6 +106,7 @@
   "compactions": "Times the conversation was compacted during the run.",
   "peak": "Largest prompt of one call: input plus cached tokens.",
   "pre": "Ran before the sandbox, with an earlier judge and a restricted tool set. A re-run in the hardened harness is queued; its result will replace this one.",
+  "running": "Running now. The clock counts locally; spend and compactions come from the runner's updates every 5 minutes.",
   "rerun": "Re-running in the hardened harness. The earlier result stays until the new one lands.",
   "stale": "No status update from this run for over 10 minutes; it may have stopped. The table will catch up."
  },
@@ -1028,13 +1029,13 @@
       },
       {
        "task": "T2",
-       "state": "none",
-       "o": "–"
+       "state": "gated",
+       "o": "queued"
       },
       {
        "task": "T3",
-       "state": "none",
-       "o": "–"
+       "state": "gated",
+       "o": "queued"
       }
      ]
     }
