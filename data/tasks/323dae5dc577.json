@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:49:05Z",
+ "generated": "2026-12-11T07:49:17Z",
  "id": "323dae5dc577",
  "url": "https://opengoat.com/pnp/lemmas/og-323dae5dc577",
  "label": "L2 task #12",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T07:47:36Z",
-  "note": null
+  "at": 2,
+  "since": "2026-12-11T07:48:38Z",
+  "note": "independent re-check of the proof"
  },
  "plan": [
   {
@@ -42,15 +42,22 @@
    "match": "claude-haiku-5-5|high|Anthropic API",
    "setting_pill": "effort: high",
    "setting_tip": "effort",
-   "rung": null,
+   "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0076,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.0,
    "start": "2026-12-11T07:47:36Z",
-   "end": null,
+   "end": "2026-12-11T07:48:38Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 34710,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 11.7,
    "activity": {
     "steps": 5,
     "edits": 1,
@@ -61,14 +68,12 @@
     "judge_fail": 0,
     "nudges": 0,
     "ctx_now": 34710
-   },
-   "cost_so_far": 0.0076,
-   "last_event": "2026-12-11T07:48:35Z"
+   }
   }
  ],
  "feeds": [
   {
-   "rung": null,
+   "rung": 1,
    "role": "first",
    "model": "claude-haiku-5-5",
    "events": [
@@ -116,7 +121,7 @@
      "k": "step",
      "n": 4,
      "ctx": 34449,
-     "usd": 0.007,
+     "usd": 0.0071,
      "tools": {
       "shell": 1
      }
@@ -127,6 +132,11 @@
      "n": 5,
      "ctx": 34710,
      "usd": 0.0076
+    },
+    {
+     "t": 1796975318.2,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }

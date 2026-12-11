@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:49:05Z",
+ "generated": "2026-12-11T07:49:17Z",
  "empty": false,
  "counters": {
   "finished": 5,
@@ -424,15 +424,22 @@
      "match": "claude-haiku-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "rung": null,
+     "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0076,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 1.0,
      "start": "2026-12-11T07:47:36Z",
-     "end": null,
+     "end": "2026-12-11T07:48:38Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 34710,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 11.7,
      "activity": {
       "steps": 5,
       "edits": 1,
@@ -443,13 +450,11 @@
       "judge_fail": 0,
       "nudges": 0,
       "ctx_now": 34710
-     },
-     "cost_so_far": 0.0076,
-     "last_event": "2026-12-11T07:48:35Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0076,
+   "total_min": 1.0,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -458,9 +463,9 @@
    "backstop": false,
    "feedback": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T07:47:36Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T07:48:38Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
@@ -1002,18 +1007,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 201,
+      "steps": 202,
       "edits": 1,
       "reads": 4,
       "shell": 1,
       "judge_calls": 66,
       "judge_pass": 0,
       "judge_fail": 66,
-      "nudges": 131,
-      "ctx_now": 117811
+      "nudges": 132,
+      "ctx_now": 118033
      },
-     "cost_so_far": 0.2346,
-     "last_event": "2026-12-11T07:49:02Z"
+     "cost_so_far": 0.2358,
+     "last_event": "2026-12-11T07:49:09Z"
     }
    ],
    "total_cost": 0,
