@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:52:55Z",
+ "generated": "2026-12-11T06:53:03Z",
  "id": "2478c3b5c63d",
  "url": "https://opengoat.com/pnp/lemmas/og-2478c3b5c63d",
  "label": "L2 task",
@@ -9,13 +9,33 @@
  "title": "Board task",
  "goal": null,
  "taken": "2026-12-11T06:48:46Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "OUT-OF-SCOPE",
  "stage": {
-  "at": 0,
-  "since": "2026-12-11T06:48:46Z"
+  "at": 5,
+  "verdict": "not scored",
+  "outside": true
  },
  "plan": null,
- "attempts": [],
+ "attempts": [
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 1,
+   "role": "backstop",
+   "outcome": "PASS",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T06:48:06Z",
+   "end": "2026-12-11T06:52:57Z",
+   "harness_epoch": "e1"
+  }
+ ],
  "feeds": []
 }
