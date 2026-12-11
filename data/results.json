@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:24:12Z",
+ "generated": "2026-12-11T03:24:40Z",
  "spend_usd": 8.37,
  "npass": 15,
- "nqueued": 86,
+ "nqueued": 88,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -256,17 +256,13 @@
       },
       {
        "task": "T2",
-       "state": "stopped",
-       "o": "stopped",
-       "tip": "valuestop",
-       "s": "not cost-competitive ($0.61 on T1 > $0.50)"
+       "state": "queued",
+       "o": "queued"
       },
       {
        "task": "T3",
-       "state": "stopped",
-       "o": "stopped",
-       "tip": "valuestop",
-       "s": "not cost-competitive ($0.61 on T1 > $0.50)"
+       "state": "gated",
+       "o": "queued"
       }
      ]
     },

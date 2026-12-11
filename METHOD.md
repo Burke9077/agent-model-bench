@@ -20,7 +20,8 @@ clearly not cost-competitive is stopped early and labelled as such, never as FAI
 but spends more than $0.50 on it does not run T2 or T3 and shows "stopped: not cost-competitive" with its T1 cost (a
 cheaper thinking or effort setting of the same model may run T1 instead, and goes on under the setting-comparison rule
 if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00 of spend is stopped and shown as DQ-OTHER "over
-value cutoff ($1.00)". The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both.
+value cutoff ($1.00)". The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only
+runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.
 
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
 tasks from the board at that level (L1 and L2). Each task gets one first try under the same harness, brief, judge and
