@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T12:08:50Z",
+ "id": "1805bb749d57",
+ "url": "https://opengoat.com/pnp/lemmas/og-1805bb749d57",
+ "label": "L2 task #38",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "open PEqualNP.Library PEqualNP.CircuitLowerBounds PEqualNP.Search in let P := ℤ × ℤ; let pt := fun z : P => encodeInt z.1 ++ encodeInt z.2; let d := fun a b : P => (a.1 - b.1).natAbs + (a.2 - b.2).natAbs; let X := CNF × List P × List P × List (List (List P)); let eX := fun x : X => encodeList (encodeList fun l : ℕ × Bool => encodeNat l.1 ++ encodeNat l.2.toNat) x.1 ++ encodeList pt x.2.1 ++ encodeList pt x.2.2.1 ++ encodeList (encodeList (encodeList pt)) x.2.2.2; let pl := fun x : X => let f := x.1; let V := x.2.1; let K := x.2.2.1; let p := fun i j => (x.2.2.2.getD i []).getD j []; let o := fun i j => i < f.length ∧ j < (f.getD i []).length; (∀ C ∈ f, C.length ≤ 3) ∧ (∀ v : ℕ, (f.flatten.filter fun l => l.1 == v).length ≤ 3) ∧ K.length = f.length ∧ (V ++ K).Nodup ∧ ∀ i j, o i j → ((f.getD i []).getD j (0, true)).1 < V.length ∧ (p i j).head? = some (V.getD ((f.getD i []).getD j (0, true)).1 (0, 0)) ∧ (p i j).getLast? = some (K.getD i (0, 0)) ∧ (p i j).Nodup ∧ (p i j).IsChain (fun a b => d a b = 1) ∧ ∀ z ∈ (p i j).tail.dropLast, z ∉ V ∧ z ∉ K ∧ ∀ i' j', o i' j' → (i, j) ≠ (i', j') → z ∉ (p i' j').tail.dropLast; let D := fun (f : CNF) => ∀ l ∈ f.flatten, l.1 < f.flatten.length; let E := fun (l : List Bool) (i j : ℕ) => l.getD (j * (j - 1) / 2 + i) false; let NC := fun (v : ℕ) (l : List Bool) (pos : Fin v → ℕ × ℕ) => Function.Injective pos ∧ ∀ a b c d : Fin v, (a : ℕ) < (b : ℕ) → (c : ℕ) < (d : ℕ) → E l a b = true → E l c d = true → ∀ t u : ℚ, 0 ≤ t → t ≤ 1 → 0 ≤ u → u ≤ 1 → (1  …",
+ "taken": "2026-12-11T12:02:26Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T12:02:29Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T12:02:29Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 19,
+    "edits": 2,
+    "reads": 13,
+    "shell": 9,
+    "judge_calls": 2,
+    "judge_pass": 0,
+    "judge_fail": 2,
+    "nudges": 0,
+    "ctx_now": 81433
+   },
+   "cost_so_far": 0.0404,
+   "last_event": "2026-12-11T12:08:50Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1796990549.2,
+     "k": "start"
+    },
+    {
+     "t": 1796990553.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 7685,
+     "usd": 0.0016,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1796990556.4,
+     "k": "step",
+     "n": 2,
+     "ctx": 8141,
+     "usd": 0.0018,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796990559.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 11493,
+     "usd": 0.0027,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1796990563.2,
+     "k": "step",
+     "n": 4,
+     "ctx": 11798,
+     "usd": 0.003,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990569.9,
+     "k": "step",
+     "n": 5,
+     "ctx": 13165,
+     "usd": 0.0037,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1796990572.7,
+     "k": "step",
+     "n": 6,
+     "ctx": 14023,
+     "usd": 0.0042,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1796990575.8,
+     "k": "step",
+     "n": 7,
+     "ctx": 18114,
+     "usd": 0.0053,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1796990623.9,
+     "k": "step",
+     "n": 8,
+     "ctx": 23598,
+     "usd": 0.0086,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990627.1,
+     "k": "step",
+     "n": 9,
+     "ctx": 28057,
+     "usd": 0.01,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796990630.5,
+     "k": "step",
+     "n": 10,
+     "ctx": 30043,
+     "usd": 0.0108,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990636.4,
+     "k": "step",
+     "n": 11,
+     "ctx": 36771,
+     "usd": 0.0128,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990639.8,
+     "k": "step",
+     "n": 12,
+     "ctx": 37240,
+     "usd": 0.0135,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796990642.9,
+     "k": "step",
+     "n": 13,
+     "ctx": 42841,
+     "usd": 0.0153,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990865.2,
+     "k": "step",
+     "n": 14,
+     "ctx": 52993,
+     "usd": 0.0277,
+     "tools": {
+      "read": 1,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796990878.8,
+     "k": "step",
+     "n": 15,
+     "ctx": 79366,
+     "usd": 0.0344,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796990883.4,
+     "k": "step",
+     "n": 16,
+     "ctx": 80575,
+     "usd": 0.0359
+    },
+    {
+     "t": 1796990904.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 8
+    },
+    {
+     "t": 1796990904.4,
+     "k": "step",
+     "n": 17,
+     "ctx": 80877,
+     "usd": 0.0373
+    },
+    {
+     "t": 1796990912.6,
+     "k": "step",
+     "n": 18,
+     "ctx": 81433,
+     "usd": 0.039,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796990930.0,
+     "k": "step",
+     "n": 19,
+     "usd": 0.0404
+    },
+    {
+     "t": 1796990930.0,
+     "k": "judge",
+     "v": "FAIL"
+    }
+   ]
+  }
+ ]
+}
