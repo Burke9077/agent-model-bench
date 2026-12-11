@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T23:04:52Z",
+ "generated": "2026-12-11T23:10:55Z",
  "id": "eaf306bff9f0",
  "url": "https://opengoat.com/pnp/lemmas/og-eaf306bff9f0",
  "label": "L2 task #142",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let c : Fin 6 → Fin 8 := ![0, 1, 2, 3, 5, 7]; (∑ σ : Equiv.Perm (Fin 6), ∏ i : Fin 6, A (Fin.ofNat 8 i.val) (c (σ i))) = ∑ j : Fin 6, A 5 (c j) * ∑ τ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A (Fin.ofNat 8 i.val) (c (j.succAbove (τ i)))",
  "taken": "2026-12-11T22:48:34Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 17,
    "nudges": 0,
    "load1_mean": 2.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T22:58:32Z"
+   },
    "activity": {
     "steps": 45,
     "edits": 27,
