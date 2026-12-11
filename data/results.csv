@@ -5,6 +5,7 @@ an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,
 an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.1,20,209244,24471,13015,0.4246,1000000,934464,0,32775
 an/claude-opus-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.8,20,147450,14911,7357,0.2513,1000000,934464,0,23215
 an/claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.6,10,34719,13459,1377,0.0509,1000000,934464,0,13461
+an/claude-sonnet-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,1.4,18,114560,11313,6038,0.1002,1000000,934464,0,19621
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,10.3,35303,305152,0,22771,0.1771,1000000,968000,0,33548
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,4.6,56962,672128,0,38596,0.0836,1000000,968000,0,56719
