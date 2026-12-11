@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T12:38:35Z",
+ "id": "fd3a2cdaf12e",
+ "url": "https://opengoat.com/pnp/lemmas/og-fd3a2cdaf12e",
+ "label": "L2 task #42",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c d e : Bool), ((a && !b && !c && !d && !e) || (!a && b && !c && !d && !e) || (!a && !b && c && !d && !e) || (!a && !b && !c && d && !e) || (!a && !b && !c && !d && e)) = (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor (xor ((a)) (b)) (c)) (a && b && c)) (d)) (a && b && d)) (a && c && d)) (b && c && d)) (e)) (a && b && e)) (a && c && e)) (b && c && e)) (a && d && e)) (b && d && e)) (c && d && e)) (a && b && c && d && e))",
+ "taken": "2026-12-11T12:38:29Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T12:38:32Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6-luna",
+   "setting": "xhigh",
+   "setting_pill": "effort: xhigh",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T12:38:32Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "stronger",
+   "activity": {
+    "steps": 1,
+    "edits": 0,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0042,
+   "last_event": "2026-12-11T12:38:35Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1796992712.1,
+     "k": "start"
+    },
+    {
+     "t": 1796992715.7,
+     "k": "step",
+     "n": 1,
+     "usd": 0.0042,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
+  }
+ ]
+}
