@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T17:55:05Z",
+ "generated": "2026-12-11T17:56:30Z",
  "empty": false,
  "counters": {
   "finished": 90,
   "solved_first": 49,
   "bailouts": 30,
-  "running": 1,
+  "running": 2,
   "waiting": 9,
   "rescued": 6,
   "by_opus": 9,
@@ -315,8 +315,8 @@
       "c_mean": 0.0756,
       "cost_to_finish": 1.7324,
       "ci": [
-       0.8922,
-       2.5772
+       0.9351,
+       2.5312
       ],
       "source": "prior"
      },
@@ -355,8 +355,8 @@
       "c_mean": 0.0251,
       "cost_to_finish": 1.6819,
       "ci": [
-       0.7856,
-       2.4867
+       0.823,
+       2.4938
       ],
       "source": "prior"
      },
@@ -375,8 +375,8 @@
       "c_mean": 0.0284,
       "cost_to_finish": 1.6852,
       "ci": [
-       0.8131,
-       2.477
+       0.8682,
+       2.4853
       ],
       "source": "prior"
      },
@@ -395,8 +395,8 @@
       "c_mean": 0.0343,
       "cost_to_finish": 1.6911,
       "ci": [
-       0.8285,
-       2.5037
+       0.8491,
+       2.5313
       ],
       "source": "prior"
      },
@@ -415,8 +415,8 @@
       "c_mean": 0.0555,
       "cost_to_finish": 1.7123,
       "ci": [
-       0.8759,
-       2.5701
+       0.8743,
+       2.5399
       ],
       "source": "prior"
      },
@@ -435,8 +435,8 @@
       "c_mean": 0.0449,
       "cost_to_finish": 1.7017,
       "ci": [
-       0.8849,
-       2.5033
+       0.8304,
+       2.493
       ],
       "source": "prior"
      },
@@ -455,8 +455,8 @@
       "c_mean": 0.053,
       "cost_to_finish": 1.7098,
       "ci": [
-       0.8148,
-       2.5908
+       0.8113,
+       2.5254
       ],
       "source": "prior"
      },
@@ -475,8 +475,8 @@
       "c_mean": 0.0505,
       "cost_to_finish": 1.7073,
       "ci": [
-       0.7834,
-       2.5467
+       0.837,
+       2.5297
       ],
       "source": "prior"
      },
@@ -495,8 +495,8 @@
       "c_mean": 0.0998,
       "cost_to_finish": 1.7566,
       "ci": [
-       0.8625,
-       2.5612
+       0.8926,
+       2.6035
       ],
       "source": "prior"
      },
@@ -515,8 +515,8 @@
       "c_mean": 0.0363,
       "cost_to_finish": 1.6931,
       "ci": [
-       0.8332,
-       2.5044
+       0.797,
+       2.4969
       ],
       "source": "prior"
      },
@@ -555,8 +555,8 @@
       "c_mean": 0.0943,
       "cost_to_finish": 1.7511,
       "ci": [
-       0.8568,
-       2.5806
+       0.829,
+       2.5559
       ],
       "source": "prior"
      },
@@ -595,8 +595,8 @@
       "c_mean": 0.008,
       "cost_to_finish": 1.6648,
       "ci": [
-       0.8078,
-       2.4972
+       0.7972,
+       2.473
       ],
       "source": "prior"
      },
@@ -615,8 +615,8 @@
       "c_mean": 0.1662,
       "cost_to_finish": 1.823,
       "ci": [
-       0.9425,
-       2.6841
+       0.9206,
+       2.6702
       ],
       "source": "prior"
      },
@@ -635,8 +635,8 @@
       "c_mean": 0.1499,
       "cost_to_finish": 1.8067,
       "ci": [
-       0.9981,
-       2.6362
+       0.9274,
+       2.6883
       ],
       "source": "prior"
      },
@@ -655,8 +655,8 @@
       "c_mean": 0.0101,
       "cost_to_finish": 1.6669,
       "ci": [
-       0.7599,
-       2.4649
+       0.7555,
+       2.5319
       ],
       "source": "prior"
      },
@@ -675,8 +675,8 @@
       "c_mean": 0.0135,
       "cost_to_finish": 1.6703,
       "ci": [
-       0.7902,
-       2.5385
+       0.7981,
+       2.4775
       ],
       "source": "prior"
      },
@@ -695,8 +695,8 @@
       "c_mean": 0.1883,
       "cost_to_finish": 1.8451,
       "ci": [
-       1.0097,
-       2.6994
+       0.9697,
+       2.7335
       ],
       "source": "prior"
      },
@@ -715,8 +715,8 @@
       "c_mean": 0.0082,
       "cost_to_finish": 1.665,
       "ci": [
-       0.7895,
-       2.501
+       0.781,
+       2.5402
       ],
       "source": "prior"
      },
@@ -735,8 +735,8 @@
       "c_mean": 0.2192,
       "cost_to_finish": 1.876,
       "ci": [
-       0.978,
-       2.7834
+       0.9452,
+       2.7446
       ],
       "source": "prior"
      },
@@ -755,8 +755,8 @@
       "c_mean": 0.3322,
       "cost_to_finish": 1.989,
       "ci": [
-       1.0832,
-       3.0733
+       1.0446,
+       3.0219
       ],
       "source": "prior"
      },
@@ -775,8 +775,8 @@
       "c_mean": 0.2471,
       "cost_to_finish": 1.9039,
       "ci": [
-       1.0228,
-       2.7274
+       1.0421,
+       2.7766
       ],
       "source": "prior"
      },
@@ -795,8 +795,8 @@
       "c_mean": 0.1759,
       "cost_to_finish": 1.8327,
       "ci": [
-       0.9309,
-       2.6863
+       0.9366,
+       2.637
       ],
       "source": "prior"
      }
@@ -825,7 +825,7 @@
   },
   {
    "level": 2,
-   "tasks": 100,
+   "tasks": 101,
    "rows": [
     {
      "model": "qwen3.8-flash",
@@ -1621,8 +1621,8 @@
       "c_mean": 0.1431,
       "cost_to_finish": 2.1325,
       "ci": [
-       1.3836,
-       2.7833
+       1.3498,
+       2.8256
       ],
       "source": "live"
      },
@@ -1641,8 +1641,8 @@
       "c_mean": 0.053,
       "cost_to_finish": 1.5064,
       "ci": [
-       0.6893,
-       2.3847
+       0.6241,
+       2.3501
       ],
       "source": "prior"
      },
@@ -1661,8 +1661,8 @@
       "c_mean": 0.3329,
       "cost_to_finish": 1.9203,
       "ci": [
-       1.0023,
-       2.9014
+       0.9753,
+       2.8689
       ],
       "source": "prior"
      },
@@ -1681,8 +1681,8 @@
       "c_mean": 0.2401,
       "cost_to_finish": 1.8275,
       "ci": [
-       0.9674,
-       2.6416
+       0.9604,
+       2.7161
       ],
       "source": "prior"
      },
@@ -1701,8 +1701,8 @@
       "c_mean": 0.3026,
       "cost_to_finish": 1.89,
       "ci": [
-       1.0151,
-       2.7117
+       1.0408,
+       2.7584
       ],
       "source": "prior"
      },
@@ -1721,8 +1721,8 @@
       "c_mean": 0.0863,
       "cost_to_finish": 1.7576,
       "ci": [
-       0.9425,
-       2.5245
+       0.9513,
+       2.5542
       ],
       "source": "live"
      },
@@ -1741,8 +1741,8 @@
       "c_mean": 0.2979,
       "cost_to_finish": 1.8853,
       "ci": [
-       1.0008,
-       2.7121
+       0.9891,
+       2.767
       ],
       "source": "prior"
      },
@@ -1761,8 +1761,8 @@
       "c_mean": 0.0849,
       "cost_to_finish": 1.8231,
       "ci": [
-       1.023,
-       2.5927
+       0.9977,
+       2.6021
       ],
       "source": "prior"
      },
@@ -1781,8 +1781,8 @@
       "c_mean": 0.0386,
       "cost_to_finish": 1.7185,
       "ci": [
-       0.8938,
-       2.541
+       0.8483,
+       2.5078
       ],
       "source": "prior"
      },
@@ -1801,8 +1801,8 @@
       "c_mean": 0.037,
       "cost_to_finish": 1.7169,
       "ci": [
-       0.8269,
-       2.5845
+       0.8658,
+       2.5415
       ],
       "source": "prior"
      },
@@ -1821,8 +1821,8 @@
       "c_mean": 0.1664,
       "cost_to_finish": 1.9375,
       "ci": [
-       1.076,
-       2.713
+       1.0544,
+       2.7083
       ],
       "source": "prior"
      },
@@ -1841,8 +1841,8 @@
       "c_mean": 0.4722,
       "cost_to_finish": 2.0596,
       "ci": [
-       1.1105,
-       2.9933
+       1.13,
+       2.9632
       ],
       "source": "prior"
      },
@@ -1861,8 +1861,8 @@
       "c_mean": 0.4486,
       "cost_to_finish": 2.036,
       "ci": [
-       1.0647,
-       2.9968
+       1.0732,
+       3.0593
       ],
       "source": "prior"
      },
@@ -1881,8 +1881,8 @@
       "c_mean": 0.962,
       "cost_to_finish": 2.9039,
       "ci": [
-       1.9101,
-       3.8508
+       1.9259,
+       3.8722
       ],
       "source": "live"
      },
@@ -1901,8 +1901,8 @@
       "c_mean": 0.1258,
       "cost_to_finish": 1.8519,
       "ci": [
-       1.0463,
-       2.6826
+       0.9255,
+       2.6413
       ],
       "source": "prior"
      },
@@ -1921,8 +1921,8 @@
       "c_mean": 0.229,
       "cost_to_finish": 2.0014,
       "ci": [
-       1.07,
-       2.7882
+       1.1513,
+       2.8216
       ],
       "source": "prior"
      },
@@ -1941,8 +1941,8 @@
       "c_mean": 0.0852,
       "cost_to_finish": 2.2475,
       "ci": [
-       1.5506,
-       2.8229
+       1.5704,
+       2.8191
       ],
       "source": "prior"
      },
@@ -1961,8 +1961,8 @@
       "c_mean": 0.0129,
       "cost_to_finish": 1.9391,
       "ci": [
-       1.1169,
-       2.6211
+       1.1865,
+       2.5933
       ],
       "source": "prior"
      },
@@ -1981,8 +1981,8 @@
       "c_mean": 0.0155,
       "cost_to_finish": 1.9417,
       "ci": [
-       1.1932,
-       2.6528
+       1.1625,
+       2.6287
       ],
       "source": "prior"
      },
@@ -2001,8 +2001,8 @@
       "c_mean": 0.2701,
       "cost_to_finish": 2.278,
       "ci": [
-       1.5005,
-       3.0045
+       1.4974,
+       2.9873
       ],
       "source": "live"
      },
@@ -2021,8 +2021,8 @@
       "c_mean": 0.0718,
       "cost_to_finish": 2.0239,
       "ci": [
-       1.3079,
-       2.6784
+       1.3247,
+       2.6825
       ],
       "source": "live"
      },
@@ -2041,8 +2041,8 @@
       "c_mean": 0.0142,
       "cost_to_finish": 1.9959,
       "ci": [
-       1.1931,
-       2.6696
+       1.25,
+       2.649
       ],
       "source": "prior"
      },
@@ -2061,8 +2061,8 @@
       "c_mean": 0.0465,
       "cost_to_finish": 2.0501,
       "ci": [
-       1.1092,
-       2.774
+       1.223,
+       2.7998
       ],
       "source": "prior"
      },
@@ -2081,8 +2081,8 @@
       "c_mean": 0.888,
       "cost_to_finish": 3.3058,
       "ci": [
-       2.6489,
-       3.868
+       2.6975,
+       3.8453
       ],
       "source": "live"
      }
@@ -2109,8 +2109,8 @@
       "c_mean": 0.286,
       "cost_to_finish": 2.4156,
       "ci": [
-       1.6788,
-       3.0374
+       1.611,
+       2.9984
       ],
       "source": "live"
      },
@@ -2129,8 +2129,8 @@
       "c_mean": 0.7394,
       "cost_to_finish": 2.6258,
       "ci": [
-       1.5869,
-       3.6062
+       1.6089,
+       3.5613
       ],
       "source": "live"
      },
@@ -2149,8 +2149,8 @@
       "c_mean": 0.9754,
       "cost_to_finish": 2.9173,
       "ci": [
-       1.8793,
-       3.8433
+       1.8432,
+       3.8958
       ],
       "source": "live"
      },
@@ -2169,8 +2169,8 @@
       "c_mean": 1.6362,
       "cost_to_finish": 3.8645,
       "ci": [
-       2.9933,
-       4.6166
+       2.9559,
+       4.6542
       ],
       "source": "live"
      }
@@ -2688,8 +2688,8 @@
       "c_mean": 3.8305,
       "cost_to_finish": 7.4727,
       "ci": [
-       2.8938,
-       14.2366
+       2.8105,
+       14.1668
       ],
       "source": "prior"
      },
@@ -2708,8 +2708,8 @@
       "c_mean": 4.0784,
       "cost_to_finish": 7.7206,
       "ci": [
-       2.8105,
-       14.8316
+       2.9253,
+       14.5391
       ],
       "source": "prior"
      },
@@ -2748,8 +2748,8 @@
       "c_mean": 4.5549,
       "cost_to_finish": 8.1971,
       "ci": [
-       2.9253,
-       15.6872
+       2.9265,
+       16.1246
       ],
       "source": "prior"
      }
@@ -2778,6 +2778,92 @@
   }
  ],
  "tasks": [
+  {
+   "id": "27c2bf2c8862",
+   "url": "https://opengoat.com/pnp/lemmas/og-27c2bf2c8862",
+   "label": "L2 task #102",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ a b c d t : ZMod 2, (∃ u : ZMod 2, u + a * b = 0 ∧ t + u * c + d + a * b + a * c = 0) ↔ t = a * b * c + d + a * b + a * c",
+   "taken": "2026-12-11T17:56:22Z",
+   "settled": null,
+   "settled_at": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "qwen3.8-flash",
+     "route": "qwen",
+     "route_name": "Qwen Cloud",
+     "setting": "default",
+     "match": "qwen3.8-flash|default|Qwen Cloud",
+     "setting_pill": "effort: default",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "RUNNING",
+     "cost_usd": null,
+     "metered": true,
+     "wall_min": null,
+     "start": "2026-12-11T17:56:28Z",
+     "end": null,
+     "harness_epoch": "e1",
+     "why": "learned",
+     "activity": {
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": null
+     },
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T17:56:28Z"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": true,
+   "rescue": true,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T17:56:28Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "model": "gemini-4-hydrogen",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "route_name": "GitHub Copilot",
+     "role": "first"
+    },
+    {
+     "model": "qwen3.8-flash",
+     "setting": "default",
+     "setting_pill": "effort: default",
+     "route_name": "Qwen Cloud",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
   {
    "id": "cc87ebe03582",
    "url": "https://opengoat.com/pnp/lemmas/og-cc87ebe03582",
@@ -2811,18 +2897,18 @@
      "harness_epoch": "e1",
      "why": "learned",
      "activity": {
-      "steps": 5,
-      "edits": 1,
+      "steps": 13,
+      "edits": 2,
       "reads": 5,
-      "shell": 0,
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0,
+      "shell": 2,
+      "judge_calls": 2,
+      "judge_pass": 1,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 21329
+      "ctx_now": 24438
      },
-     "cost_so_far": 0.062,
-     "last_event": "2026-12-11T17:54:55Z"
+     "cost_so_far": 0.1256,
+     "last_event": "2026-12-11T17:56:26Z"
     }
    ],
    "total_cost": 0,

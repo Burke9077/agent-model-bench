@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T17:56:30Z",
+ "id": "27c2bf2c8862",
+ "url": "https://opengoat.com/pnp/lemmas/og-27c2bf2c8862",
+ "label": "L2 task #102",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ a b c d t : ZMod 2, (∃ u : ZMod 2, u + a * b = 0 ∧ t + u * c + d + a * b + a * c = 0) ↔ t = a * b * c + d + a * b + a * c",
+ "taken": "2026-12-11T17:56:22Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T17:56:28Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T17:56:28Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "learned",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": "2026-12-11T17:56:28Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1797011788.5,
+     "k": "start"
+    }
+   ]
+  }
+ ]
+}
