@@ -71,7 +71,7 @@ are the current result of each row (not results it replaced) that passed in the 
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:39 UTC:
+Limits as of 11 Dec 2026, 07:41 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
@@ -82,11 +82,12 @@ Limits as of 11 Dec 2026, 07:39 UTC:
 
 **Back-test.** We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the
 transcript. We did this in two ways: against all other passes, and against only the passes that had finished before
-the run started. No pass would have been cut either way. One run would have stopped earlier: a T3 run that stopped
-at the 120-minute cap would have stopped 5 to 10 minutes sooner (110 to 115 minutes, depending on how many
-passes the task had). A lower minimum than 8 passes would have cut
-real passes, because the first passes on a task are the fast ones. That is why dynamic limits wait for
-8 passes. A ceiling of 8 hours on any dynamic time limit guards against faults only; with current data the
+the run started. No pass would have been cut either way. Two runs that were already DQ-TIME would have stopped
+a little earlier: a T3 run stopped at the 120-minute cap would have stopped at about 112 minutes, and a T1 run stopped
+at 31.4 minutes would have stopped at 31.2. Counting each model once matters: without it, a batch of cheap,
+fast setting comparisons on T1 would have pulled the limits down enough to cut three real passes. A lower minimum
+than 8 models, or a tighter limit than 2 spreads, would also have cut real passes, because the first
+passes on a task are the fast ones. A ceiling of 8 hours on any dynamic time limit guards against faults only; with current data the
 highest limit is far below it.
 
 ## Tasks {#tasks}
@@ -167,7 +168,7 @@ Statement public since 2026-12-11: [statement page ↗](https://opengoat.com/pnp
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
 | **DQ-COST** | Out on cost: spend went over the task's cost limit (see [time and cost limits](#time-limits)), reached the per-task cap ($2.00; $6.00 on T4), was stopped by the operator as too costly, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
-| **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once a task has 8 passes; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC and on Live tasks), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
+| **DQ-TIME** | Over the task's time limit (dynamic from about 07:25 UTC on 11 Dec 2026 once 8 models have passed a task; otherwise T1 30, T2 60, T3 95, T4 120 minutes; see [time and cost limits](#time-limits); 120 minutes before 11 Dec 2026 07:00 UTC and on Live tasks), or 30 minutes with no change to the proof file and no judge call, or stopped early by the operator because the model was too slow to finish in time. The reason says which. |
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
