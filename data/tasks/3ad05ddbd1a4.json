@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T12:44:19Z",
+ "generated": "2026-12-11T12:46:29Z",
  "id": "3ad05ddbd1a4",
  "url": "https://opengoat.com/pnp/lemmas/og-3ad05ddbd1a4",
  "label": "L2 task #40",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n : ℕ) (f : (Fin n → Bool) → ℤ) (H : Finset (Finset (Fin n))), (∀ x, f x = 1 ∨ f x = -1) → let hat : Finset (Fin n) → ℤ := fun S => ∑ x : Fin n → Bool, f x * ∏ i ∈ S, if x i then (-1 : ℤ) else 1; let g : (Fin n → Bool) → ℤ := fun z => ∑ S ∈ H, hat S * ∏ i ∈ S, if z i then (-1 : ℤ) else 1; (2 : ℤ) ^ n * ((Finset.univ.filter (fun y : Fin n → Bool => f y * g y ≤ 0)).card : ℤ) ≤ ∑ S ∈ (Finset.univ \\ H), (hat S) ^ 2",
  "taken": "2026-12-11T12:35:21Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 18,
    "nudges": 0,
    "load1_mean": 2.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T12:42:22Z"
+   },
    "activity": {
     "steps": 46,
     "edits": 19,
