@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T11:51:23Z",
+ "generated": "2026-12-11T11:53:57Z",
  "empty": false,
  "counters": {
   "finished": 31,
@@ -918,24 +918,24 @@
    "policy": null,
    "pool": [
     {
-     "model": "claude-sonnet-5-5",
+     "model": "claude-opus-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
+     "setting": "medium",
+     "match": "claude-opus-5-5|medium|Anthropic API",
+     "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.36,
+     "weight": 0.3688,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 6.1896,
+     "cost_to_finish": 5.389,
      "ci": [
-      0.9589,
-      13.2378
+      0.8999,
+      11.315
      ],
      "source": "prior",
      "explore": true,
-     "time_prior": 32.3
+     "time_prior": 17.4
     },
     {
      "model": "gemini-4-hydrogen",
@@ -945,37 +945,37 @@
      "match": "gemini-4-hydrogen|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.3555,
+     "weight": 0.3387,
      "n": 0,
      "s": 0,
      "cost_to_finish": 5.9417,
      "ci": [
-      0.924,
-      12.6408
+      0.941,
+      12.6146
      ],
      "source": "prior",
      "explore": true,
      "time_prior": 34.3
     },
     {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "max",
-     "match": "claude-haiku-5.5|max|GitHub Copilot",
-     "setting_pill": "effort: max",
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2845,
+     "weight": 0.2925,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 6.8777,
+     "cost_to_finish": 6.1896,
      "ci": [
-      0.908,
-      15.4554
+      0.8857,
+      13.6972
      ],
      "source": "prior",
      "explore": true,
-     "time_prior": 81.2
+     "time_prior": 32.3
     }
    ],
    "bailout": {
@@ -1140,32 +1140,69 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
+     "outcome": "HOLD-CUT",
+     "cost_usd": 0.5147,
+     "metered": true,
+     "wall_min": 33.4,
+     "start": "2026-12-11T11:20:17Z",
+     "end": "2026-12-11T11:53:42Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 219796,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 33,
+     "nudges": 0,
+     "load1_mean": 3.1,
+     "activity": {
+      "steps": 81,
+      "edits": 37,
+      "reads": 7,
+      "shell": 7,
+      "judge_calls": 33,
+      "judge_pass": 0,
+      "judge_fail": 33,
+      "nudges": 0,
+      "ctx_now": 219796
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
      "outcome": "RUNNING",
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T11:20:17Z",
+     "start": "2026-12-11T11:53:54Z",
      "end": null,
      "harness_epoch": "e1",
+     "why": "stronger",
      "activity": {
-      "steps": 74,
-      "edits": 34,
-      "reads": 7,
-      "shell": 6,
-      "judge_calls": 30,
+      "steps": 0,
+      "edits": 0,
+      "reads": 0,
+      "shell": 0,
+      "judge_calls": 0,
       "judge_pass": 0,
-      "judge_fail": 30,
+      "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 187977
+      "ctx_now": null
      },
-     "cost_so_far": 0.4517,
-     "last_event": "2026-12-11T11:51:12Z"
+     "cost_so_far": 0.0,
+     "last_event": "2026-12-11T11:53:54Z"
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
+   "total_cost": 0.5147,
+   "total_min": 33.4,
+   "after_first": true,
+   "rescue": true,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
@@ -1174,7 +1211,7 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T11:20:17Z",
+    "since": "2026-12-11T11:53:54Z",
     "note": null
    },
    "plan": [
@@ -1708,18 +1745,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 4,
-      "edits": 0,
+      "steps": 7,
+      "edits": 1,
       "reads": 7,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 32421
+      "ctx_now": 72756
      },
-     "cost_so_far": 0.0162,
-     "last_event": "2026-12-11T11:51:15Z"
+     "cost_so_far": 0.0387,
+     "last_event": "2026-12-11T11:53:49Z"
     }
    ],
    "total_cost": 2.055,
@@ -2347,18 +2384,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 10,
-      "edits": 11,
+      "steps": 13,
+      "edits": 16,
       "reads": 8,
       "shell": 0,
-      "judge_calls": 7,
+      "judge_calls": 10,
       "judge_pass": 0,
-      "judge_fail": 7,
+      "judge_fail": 10,
       "nudges": 0,
-      "ctx_now": 145613
+      "ctx_now": 169118
      },
-     "cost_so_far": 1.1681,
-     "last_event": "2026-12-11T11:50:33Z"
+     "cost_so_far": 1.3934,
+     "last_event": "2026-12-11T11:53:28Z"
     }
    ],
    "total_cost": 1.2466,
@@ -2557,7 +2594,10 @@
    "bailout": true,
    "bailout_cost": 1.574,
    "backstop": true,
-   "feedback": [],
+   "feedback": [
+    "missing_lemma",
+    "statement"
+   ],
    "skipped": [],
    "stage": {
     "at": 1,
