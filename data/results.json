@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:25:44Z",
+ "generated": "2026-12-11T18:27:45Z",
  "npass": 123,
  "nqueued": 17,
  "tasks": [
@@ -974,14 +974,14 @@
        "task": "T4",
        "state": "fail",
        "o": "FAIL",
-       "wall_min": 86.4,
-       "cost_usd": 0.5923,
+       "wall_min": 16.1,
+       "cost_usd": 0.1095,
        "compactions": 0,
-       "peak": 814884,
+       "peak": 136053,
        "context_limit": 1000000,
        "trigger": 951000,
        "nudges": 7,
-       "s": "86.4 min · $0.59",
+       "s": "16.1 min · $0.11",
        "k": [
         {
          "text": "compacts at 951k",
@@ -992,7 +992,7 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 815k",
+         "text": "peak 136k",
          "tip": "peak"
         }
        ]

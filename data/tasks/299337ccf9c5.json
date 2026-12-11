@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T18:27:45Z",
+ "id": "299337ccf9c5",
+ "url": "https://opengoat.com/pnp/lemmas/og-299337ccf9c5",
+ "label": "L2 task #110",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ p : ℚ, ((1 * p^0 * (1-p)^4) + (6 * p^2 * (1-p)^2) + (4 * p^3 * (1-p)^1) + (1 * p^4 * (1-p)^0)) = ((1 : ℚ) * p^0) + ((-4 : ℚ) * p^1) + ((12 : ℚ) * p^2) + ((-12 : ℚ) * p^3) + ((4 : ℚ) * p^4)",
+ "taken": "2026-12-11T18:27:38Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T18:27:43Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "backstop agent",
+   "route": "claude-code",
+   "route_name": "Claude Code",
+   "setting": "default",
+   "match": null,
+   "setting_pill": null,
+   "setting_tip": null,
+   "rung": 5,
+   "role": "backstop",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": false,
+   "wall_min": null,
+   "start": "2026-12-11T18:27:43Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "cost_so_far": null
+  }
+ ],
+ "feeds": []
+}

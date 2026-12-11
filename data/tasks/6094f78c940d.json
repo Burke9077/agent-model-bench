@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:25:44Z",
+ "generated": "2026-12-11T18:27:45Z",
  "id": "6094f78c940d",
  "url": "https://opengoat.com/pnp/lemmas/og-6094f78c940d",
  "label": "L2 task #109",
@@ -12,9 +12,9 @@
  "settled": null,
  "final": "OPEN",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T18:24:33Z",
-  "note": null
+  "at": 4,
+  "verdict": "pending",
+  "since": null
  },
  "plan": [
   {
@@ -43,26 +43,31 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0236,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.9,
    "start": "2026-12-11T18:24:33Z",
-   "end": null,
+   "end": "2026-12-11T18:26:29Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 23315,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 4,
+   "nudges": 0,
+   "load1_mean": 3.7,
    "activity": {
-    "steps": 9,
-    "edits": 3,
-    "reads": 5,
-    "shell": 3,
-    "judge_calls": 2,
-    "judge_pass": 0,
-    "judge_fail": 2,
+    "steps": 16,
+    "edits": 5,
+    "reads": 6,
+    "shell": 5,
+    "judge_calls": 4,
+    "judge_pass": 1,
+    "judge_fail": 3,
     "nudges": 0,
-    "ctx_now": 18561
-   },
-   "cost_so_far": 0.0162,
-   "last_event": "2026-12-11T18:25:41Z"
+    "ctx_now": 23315
+   }
   }
  ],
  "feeds": [
@@ -131,7 +136,7 @@
      "k": "step",
      "n": 6,
      "ctx": 12529,
-     "usd": 0.0064
+     "usd": 0.0065
     },
     {
      "t": 1797013504.2,
@@ -171,6 +176,83 @@
      "tools": {
       "edit": 1
      }
+    },
+    {
+     "t": 1797013549.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797013549.8,
+     "k": "step",
+     "n": 10,
+     "ctx": 21195,
+     "usd": 0.0177
+    },
+    {
+     "t": 1797013552.4,
+     "k": "step",
+     "n": 11,
+     "ctx": 21323,
+     "usd": 0.0185,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797013554.7,
+     "k": "step",
+     "n": 12,
+     "ctx": 21650,
+     "usd": 0.0193,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797013559.4,
+     "k": "step",
+     "n": 13,
+     "ctx": 22490,
+     "usd": 0.0209,
+     "tools": {
+      "edit": 2
+     }
+    },
+    {
+     "t": 1797013581.7,
+     "k": "step",
+     "n": 14,
+     "ctx": 23125,
+     "usd": 0.0219
+    },
+    {
+     "t": 1797013581.7,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797013584.6,
+     "k": "step",
+     "n": 15,
+     "ctx": 23235,
+     "usd": 0.0227,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797013587.3,
+     "k": "step",
+     "n": 16,
+     "ctx": 23315,
+     "usd": 0.0236
+    },
+    {
+     "t": 1797013589.5,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
