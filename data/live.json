@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T06:53:03Z",
+ "generated": "2026-12-11T06:53:12Z",
  "empty": false,
  "counters": {
   "finished": 1,
   "solved_first": 1,
   "bailouts": 0,
-  "running": 2,
+  "running": 1,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -334,6 +334,56 @@
  ],
  "tasks": [
   {
+   "id": "dddd350d15e6",
+   "url": "https://opengoat.com/pnp/lemmas/og-dddd350d15e6",
+   "label": "L1 task",
+   "level": 1,
+   "kind": "other",
+   "title": "Board task",
+   "goal": null,
+   "taken": "2026-12-11T06:46:55Z",
+   "settled": "2026-12-11",
+   "final": "OUT-OF-SCOPE",
+   "final_text": "handled by Opus, not scored",
+   "attempts": [
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 1,
+     "role": "backstop",
+     "outcome": "PASS",
+     "cost_usd": null,
+     "metered": false,
+     "wall_min": null,
+     "start": "2026-12-11T06:46:32Z",
+     "end": "2026-12-11T06:53:04Z",
+     "harness_epoch": "e1"
+    }
+   ],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": true,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": true,
+   "feedback": [
+    "statement",
+    "tooling"
+   ],
+   "stage": {
+    "at": 5,
+    "verdict": "not scored",
+    "outside": true
+   }
+  },
+  {
    "id": "2478c3b5c63d",
    "url": "https://opengoat.com/pnp/lemmas/og-2478c3b5c63d",
    "label": "L2 task",
@@ -381,36 +431,6 @@
     "at": 5,
     "verdict": "not scored",
     "outside": true
-   }
-  },
-  {
-   "id": "dddd350d15e6",
-   "url": "https://opengoat.com/pnp/lemmas/og-dddd350d15e6",
-   "label": "L1 task",
-   "level": 1,
-   "kind": "other",
-   "title": "Board task",
-   "goal": null,
-   "taken": "2026-12-11T06:46:55Z",
-   "settled": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [],
-   "total_cost": 0,
-   "total_min": 0,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [
-    "statement",
-    "tooling"
-   ],
-   "stage": {
-    "at": 0,
-    "since": "2026-12-11T06:46:55Z"
    }
   },
   {
