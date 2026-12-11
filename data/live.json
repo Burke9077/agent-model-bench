@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "generated": "2026-12-11T11:55:19Z",
+ "generated": "2026-12-11T11:56:18Z",
  "empty": false,
  "counters": {
-  "finished": 32,
+  "finished": 33,
   "solved_first": 16,
-  "bailouts": 14,
-  "running": 4,
+  "bailouts": 15,
+  "running": 3,
   "waiting": 0,
   "rescued": 1,
   "by_opus": 0,
   "backstop": 4,
-  "handed_back": 11
+  "handed_back": 12
  },
  "paused": {},
  "levels": [
@@ -348,15 +348,15 @@
      "spend_per_solved": 0.2173,
      "median_min_solved": 1.6,
      "mean_min": 9.3,
-     "cost_to_finish": 1.0625,
+     "cost_to_finish": 1.0359,
      "ctf_ci": [
       0.0089,
-      2.8746
+      2.7951
      ],
      "time_to_finish": 17.8,
      "ttf_ci": [
       1.1675,
-      41.0229
+      41.1729
      ],
      "ttf_prior": false,
      "spent_as_run": 0.6519,
@@ -388,15 +388,15 @@
      "spend_per_solved": 0.1253,
      "median_min_solved": 3.2,
      "mean_min": 4.1,
-     "cost_to_finish": 1.2828,
+     "cost_to_finish": 1.2475,
      "ctf_ci": [
       0.1934,
-      2.4485
+      2.3779
      ],
-     "time_to_finish": 15.4,
+     "time_to_finish": 15.5,
      "ttf_ci": [
-      6.1709,
-      26.2612
+      6.1787,
+      26.3945
      ],
      "ttf_prior": false,
      "spent_as_run": 0.7518,
@@ -428,15 +428,15 @@
      "spend_per_solved": 0.7182,
      "median_min_solved": 0.9,
      "mean_min": 13.4,
-     "cost_to_finish": 1.9524,
+     "cost_to_finish": 1.9069,
      "ctf_ci": [
-      0.5227,
-      3.7386
+      0.5076,
+      3.6625
      ],
-     "time_to_finish": 27.9,
+     "time_to_finish": 28.0,
      "ttf_ci": [
-      6.0621,
-      51.7466
+      6.0907,
+      51.9173
      ],
      "ttf_prior": false,
      "spent_as_run": 2.8728,
@@ -468,15 +468,15 @@
      "spend_per_solved": 0.6816,
      "median_min_solved": 1.7,
      "mean_min": 8.2,
-     "cost_to_finish": 2.6258,
+     "cost_to_finish": 2.5551,
      "ctf_ci": [
       0.0504,
-      4.0833
+      3.9773
      ],
-     "time_to_finish": 30.8,
+     "time_to_finish": 30.9,
      "ttf_ci": [
       1.7017,
-      49.9417
+      50.1417
      ],
      "ttf_prior": false,
      "spent_as_run": 0.6816,
@@ -508,15 +508,15 @@
      "spend_per_solved": 2.059,
      "median_min_solved": 0.6,
      "mean_min": 11.3,
-     "cost_to_finish": 2.8285,
+     "cost_to_finish": 2.7754,
      "ctf_ci": [
       0.0277,
-      5.6292
+      5.5232
      ],
-     "time_to_finish": 28.2,
+     "time_to_finish": 28.3,
      "ttf_ci": [
       0.6333,
-      55.8483
+      56.0483
      ],
      "ttf_prior": false,
      "spent_as_run": 2.059,
@@ -548,15 +548,15 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 2.4,
-     "cost_to_finish": 3.6108,
+     "cost_to_finish": 3.5048,
      "ctf_ci": [
-      3.6089,
-      3.6127
+      3.5029,
+      3.5067
      ],
-     "time_to_finish": 36.3,
+     "time_to_finish": 36.5,
      "ttf_ci": [
-      36.2683,
-      36.335
+      36.4683,
+      36.535
      ],
      "ttf_prior": false,
      "spent_as_run": 0.0258,
@@ -588,15 +588,15 @@
      "spend_per_solved": null,
      "median_min_solved": null,
      "mean_min": 24.8,
-     "cost_to_finish": 3.6468,
+     "cost_to_finish": 3.5408,
      "ctf_ci": [
-      3.643,
-      3.6514
+      3.537,
+      3.5454
      ],
-     "time_to_finish": 58.7,
+     "time_to_finish": 58.9,
      "ttf_ci": [
-      51.88,
-      66.4517
+      52.08,
+      66.6517
      ],
      "ttf_prior": false,
      "spent_as_run": 0.1466,
@@ -611,13 +611,13 @@
     }
    ],
    "B": {
-    "usd": 3.5979,
-    "n": 13,
+    "usd": 3.4919,
+    "n": 14,
     "source": "measured"
    },
    "W": {
-    "min": 33.9,
-    "n": 13,
+    "min": 34.1,
+    "n": 14,
     "source": "measured"
    },
    "policy": {
@@ -895,10 +895,10 @@
    "method": "thompson",
    "bands": {
     "source": "live",
-    "n": 32,
-    "live_finished": 32,
-    "great_max": 0.0311,
-    "fine_max": 3.7715
+    "n": 33,
+    "live_finished": 33,
+    "great_max": 0.0345,
+    "fine_max": 3.7607
    }
   },
   {
@@ -1023,6 +1023,205 @@
   }
  ],
  "tasks": [
+  {
+   "id": "cf6b104b454c",
+   "url": "https://opengoat.com/pnp/lemmas/og-cf6b104b454c",
+   "label": "L2 task #34",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (m : ℕ) (H : SimpleGraph (Fin (m+1))) (w x : Fin (m+1)), let G : SimpleGraph (Fin m) := SimpleGraph.fromRel (fun i j : Fin m => H.Adj (w.succAbove i) (w.succAbove j) ∨ (w.succAbove i = x ∧ H.Adj w (w.succAbove j))); let E := fun (a b z : Fin (m+1)) => H.Adj a z ∧ z ≠ b ∧ ¬ H.Adj b z; let spare := fun (a b : Fin (m+1)) => ∀ i j, E a b i → E a b j → i = j; let empty := fun (a b : Fin (m+1)) => ∀ z, ¬ E a b z; ¬ spare w x → ¬ spare x w → ¬ (∃ z, H.Adj w z ∧ H.Adj x z) → H.Adj w x → Plan (m+1) H → ¬ (∃ i j : Fin (m+1), ∀ z, (H.Adj w z ∧ z ≠ x ∧ ¬ H.Adj x z) → z = i ∨ z = j) → (∃ i j : Fin (m+1), ∀ z, (H.Adj x z ∧ z ≠ w ∧ ¬ H.Adj w z) → z = i ∨ z = j) → ¬ ((SimpleGraph.fromRel (fun i j : Fin (m+1) => H.A …",
+   "taken": "2026-12-11T10:53:33Z",
+   "settled": "2026-12-11",
+   "settled_at": "2026-12-11T11:56:15Z",
+   "final": "HANDED-BACK",
+   "final_text": "handed back to the board",
+   "attempts": [
+    {
+     "model": "gpt-6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "xhigh",
+     "match": "gpt-6-luna|xhigh|GitHub Copilot",
+     "setting_pill": "effort: xhigh",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "FAIL",
+     "cost_usd": 0.0425,
+     "metered": true,
+     "wall_min": 23.9,
+     "start": "2026-12-11T10:53:37Z",
+     "end": "2026-12-11T11:17:31Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 41816,
+     "context_limit": 1000000,
+     "compaction_trigger": 840000,
+     "judge_calls": 8,
+     "nudges": 5,
+     "load1_mean": 3.8,
+     "activity": {
+      "steps": 43,
+      "edits": 13,
+      "reads": 10,
+      "shell": 0,
+      "judge_calls": 8,
+      "judge_pass": 0,
+      "judge_fail": 8,
+      "nudges": 5,
+      "ctx_now": 41816
+     }
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "outcome": "FAIL",
+     "cost_usd": 1.0185,
+     "metered": true,
+     "wall_min": 10.8,
+     "start": "2026-12-11T11:17:55Z",
+     "end": "2026-12-11T11:28:42Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 86832,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 4,
+     "load1_mean": 5.1,
+     "why": "stronger",
+     "activity": {
+      "steps": 12,
+      "edits": 1,
+      "reads": 1,
+      "shell": 3,
+      "judge_calls": 1,
+      "judge_pass": 0,
+      "judge_fail": 1,
+      "nudges": 4,
+      "ctx_now": 86832
+     }
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "max",
+     "match": "claude-haiku-5.5|max|GitHub Copilot",
+     "setting_pill": "effort: max",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "FAIL",
+     "cost_usd": 0.6502,
+     "metered": true,
+     "wall_min": 21.2,
+     "start": "2026-12-11T11:29:07Z",
+     "end": "2026-12-11T11:50:22Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 267416,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 1,
+     "nudges": 4,
+     "load1_mean": 2.4,
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 12,
+      "edits": 0,
+      "reads": 7,
+      "shell": 2,
+      "judge_calls": 1,
+      "judge_pass": 0,
+      "judge_fail": 1,
+      "nudges": 4,
+      "ctx_now": 267416
+     }
+    },
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 4,
+     "role": "backstop",
+     "outcome": "FAIL",
+     "cost_usd": 0.4455,
+     "metered": true,
+     "wall_min": 4.5,
+     "start": "2026-12-11T11:50:43Z",
+     "end": "2026-12-11T11:55:14Z",
+     "harness_epoch": "e1",
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T11:51:05Z",
+       "end": "2026-12-11T11:55:14Z",
+       "cost_usd": 0.4455,
+       "judge": null
+      }
+     ],
+     "activity": {
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0
+     }
+    }
+   ],
+   "total_cost": 2.1567,
+   "total_min": 60.4,
+   "after_first": true,
+   "rescue": true,
+   "rescue_cost": 1.0185,
+   "bailout": true,
+   "bailout_cost": 0.6502,
+   "backstop": true,
+   "feedback": [
+    "missing_lemma",
+    "statement"
+   ],
+   "skipped": [],
+   "handback": "missing lemma",
+   "stage": {
+    "at": 5,
+    "verdict": "handed back"
+   },
+   "plan": [
+    {
+     "model": "gpt-6-luna",
+     "setting": "xhigh",
+     "setting_pill": "effort: xhigh",
+     "route_name": "GitHub Copilot",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "rescue"
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "setting": "max",
+     "setting_pill": "effort: max",
+     "route_name": "GitHub Copilot",
+     "role": "bailout"
+    }
+   ]
+  },
   {
    "id": "3058c8e4a927",
    "url": "https://opengoat.com/pnp/lemmas/og-3058c8e4a927",
@@ -1944,18 +2143,18 @@
      "harness_epoch": "e1",
      "why": "strongest-in-cap",
      "activity": {
-      "steps": 7,
-      "edits": 1,
+      "steps": 8,
+      "edits": 2,
       "reads": 7,
       "shell": 2,
-      "judge_calls": 1,
+      "judge_calls": 2,
       "judge_pass": 0,
-      "judge_fail": 1,
+      "judge_fail": 2,
       "nudges": 0,
-      "ctx_now": 72756
+      "ctx_now": 96463
      },
-     "cost_so_far": 0.0387,
-     "last_event": "2026-12-11T11:53:49Z"
+     "cost_so_far": 0.0525,
+     "last_event": "2026-12-11T11:55:40Z"
     }
    ],
    "total_cost": 2.055,
@@ -2086,205 +2285,6 @@
      "setting": "high",
      "setting_pill": "effort: high",
      "route_name": "Anthropic API",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
-   "id": "cf6b104b454c",
-   "url": "https://opengoat.com/pnp/lemmas/og-cf6b104b454c",
-   "label": "L2 task #34",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (m : ℕ) (H : SimpleGraph (Fin (m+1))) (w x : Fin (m+1)), let G : SimpleGraph (Fin m) := SimpleGraph.fromRel (fun i j : Fin m => H.Adj (w.succAbove i) (w.succAbove j) ∨ (w.succAbove i = x ∧ H.Adj w (w.succAbove j))); let E := fun (a b z : Fin (m+1)) => H.Adj a z ∧ z ≠ b ∧ ¬ H.Adj b z; let spare := fun (a b : Fin (m+1)) => ∀ i j, E a b i → E a b j → i = j; let empty := fun (a b : Fin (m+1)) => ∀ z, ¬ E a b z; ¬ spare w x → ¬ spare x w → ¬ (∃ z, H.Adj w z ∧ H.Adj x z) → H.Adj w x → Plan (m+1) H → ¬ (∃ i j : Fin (m+1), ∀ z, (H.Adj w z ∧ z ≠ x ∧ ¬ H.Adj x z) → z = i ∨ z = j) → (∃ i j : Fin (m+1), ∀ z, (H.Adj x z ∧ z ≠ w ∧ ¬ H.Adj w z) → z = i ∨ z = j) → ¬ ((SimpleGraph.fromRel (fun i j : Fin (m+1) => H.A …",
-   "taken": "2026-12-11T10:53:33Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "gpt-6-luna",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "xhigh",
-     "match": "gpt-6-luna|xhigh|GitHub Copilot",
-     "setting_pill": "effort: xhigh",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "FAIL",
-     "cost_usd": 0.0425,
-     "metered": true,
-     "wall_min": 23.9,
-     "start": "2026-12-11T10:53:37Z",
-     "end": "2026-12-11T11:17:31Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 41816,
-     "context_limit": 1000000,
-     "compaction_trigger": 840000,
-     "judge_calls": 8,
-     "nudges": 5,
-     "load1_mean": 3.8,
-     "activity": {
-      "steps": 43,
-      "edits": 13,
-      "reads": 10,
-      "shell": 0,
-      "judge_calls": 8,
-      "judge_pass": 0,
-      "judge_fail": 8,
-      "nudges": 5,
-      "ctx_now": 41816
-     }
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "outcome": "FAIL",
-     "cost_usd": 1.0185,
-     "metered": true,
-     "wall_min": 10.8,
-     "start": "2026-12-11T11:17:55Z",
-     "end": "2026-12-11T11:28:42Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 86832,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 1,
-     "nudges": 4,
-     "load1_mean": 5.1,
-     "why": "stronger",
-     "activity": {
-      "steps": 12,
-      "edits": 1,
-      "reads": 1,
-      "shell": 3,
-      "judge_calls": 1,
-      "judge_pass": 0,
-      "judge_fail": 1,
-      "nudges": 4,
-      "ctx_now": 86832
-     }
-    },
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "max",
-     "match": "claude-haiku-5.5|max|GitHub Copilot",
-     "setting_pill": "effort: max",
-     "setting_tip": "effort",
-     "rung": 3,
-     "role": "bailout",
-     "outcome": "FAIL",
-     "cost_usd": 0.6502,
-     "metered": true,
-     "wall_min": 21.2,
-     "start": "2026-12-11T11:29:07Z",
-     "end": "2026-12-11T11:50:22Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 267416,
-     "context_limit": 1000000,
-     "compaction_trigger": 904000,
-     "judge_calls": 1,
-     "nudges": 4,
-     "load1_mean": 2.4,
-     "why": "strongest-in-cap",
-     "activity": {
-      "steps": 12,
-      "edits": 0,
-      "reads": 7,
-      "shell": 2,
-      "judge_calls": 1,
-      "judge_pass": 0,
-      "judge_fail": 1,
-      "nudges": 4,
-      "ctx_now": 267416
-     }
-    },
-    {
-     "model": "backstop agent",
-     "route": "claude-code",
-     "route_name": "Claude Code",
-     "setting": "default",
-     "match": null,
-     "setting_pill": null,
-     "setting_tip": null,
-     "rung": 4,
-     "role": "backstop",
-     "outcome": "FAIL",
-     "cost_usd": 0.4455,
-     "metered": true,
-     "wall_min": 4.5,
-     "start": "2026-12-11T11:50:43Z",
-     "end": "2026-12-11T11:55:14Z",
-     "harness_epoch": "e1",
-     "passes": [
-      {
-       "n": 1,
-       "start": "2026-12-11T11:51:05Z",
-       "end": "2026-12-11T11:55:14Z",
-       "cost_usd": 0.4455,
-       "judge": null
-      }
-     ],
-     "activity": {
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0
-     }
-    }
-   ],
-   "total_cost": 2.1567,
-   "total_min": 60.4,
-   "after_first": true,
-   "rescue": true,
-   "rescue_cost": 1.0185,
-   "bailout": true,
-   "bailout_cost": 0.6502,
-   "backstop": true,
-   "feedback": [
-    "missing_lemma",
-    "statement"
-   ],
-   "skipped": [],
-   "stage": {
-    "at": 1,
-    "since": "2026-12-11T11:50:43Z",
-    "note": "the backstop agent took over"
-   },
-   "plan": [
-    {
-     "model": "gpt-6-luna",
-     "setting": "xhigh",
-     "setting_pill": "effort: xhigh",
-     "route_name": "GitHub Copilot",
-     "role": "first"
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "rescue"
-    },
-    {
-     "model": "claude-haiku-5.5",
-     "setting": "max",
-     "setting_pill": "effort: max",
-     "route_name": "GitHub Copilot",
      "role": "bailout"
     }
    ]

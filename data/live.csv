@@ -68,10 +68,10 @@ L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,1,first,qwen3.8-flash,Qwen Cloud,
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.5678,True,14.9,0,138729,1000000,8,1,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.2697,True,14.9,0,178622,1048576,19,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,1.4007,True,13.0,,,,,,e1
-L2 task #34,cf6b104b454c,2,,OPEN,1,first,gpt-6-luna,GitHub Copilot,xhigh,FAIL,0.0425,True,23.9,0,41816,1000000,8,5,e1
-L2 task #34,cf6b104b454c,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,1.0185,True,10.8,0,86832,1000000,1,4,e1
-L2 task #34,cf6b104b454c,2,,OPEN,3,bailout,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.6502,True,21.2,0,267416,1000000,1,4,e1
-L2 task #34,cf6b104b454c,2,,OPEN,4,backstop,backstop agent,Claude Code,default,FAIL,0.4455,True,4.5,,,,,,e1
+L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,1,first,gpt-6-luna,GitHub Copilot,xhigh,FAIL,0.0425,True,23.9,0,41816,1000000,8,5,e1
+L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,1.0185,True,10.8,0,86832,1000000,1,4,e1
+L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.6502,True,21.2,0,267416,1000000,1,4,e1
+L2 task #34,cf6b104b454c,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.4455,True,4.5,,,,,,e1
 L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,1,first,claude-haiku-5.5,GitHub Copilot,high,FAIL,0.0247,True,3.2,0,50637,1000000,1,4,e1
 L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,2,rescue,gemini-4-hydrogen,GitHub Copilot,high,FAIL,2.1905,True,25.7,0,35982,1048576,0,3,e1
 L2 task #22,d4310f7e46a3,2,2026-12-11,HANDED-BACK,3,bailout,claude-sonnet-5-5,Anthropic API,high,FAIL,1.399,True,16.0,0,84574,1000000,0,3,e1
