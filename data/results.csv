@@ -55,6 +55,7 @@ gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.7
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,DQ-COST,71.7,967151,27978320,0,401946,4.331,1048576,951040,1,317213,3
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,13.9,262828,6881564,0,51785,0.9074,1048576,951040,0,131885,0
 gemini-3.8-flash,high,Copilot,OpenCode 1.18.30 (bench cfg),f792bad1bded,PASS,9.8,195300,1795913,0,20705,0.3588,1048576,951040,0,37221,0
+gemini-3.8-flash,medium,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,2.9,55059,208172,0,5076,0.0759,1048576,951040,0,14532,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.2,27133,68659,0,3443,0.0717,1048576,951040,0,12791,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),5e542b0ced27,PASS,34.3,707688,12704165,0,242154,3.8305,1048576,951040,0,382209,0
 gemini-4-hydrogen,high,Copilot,OpenCode 1.18.30 (bench cfg),7927d19f4de5,PASS,3.3,41128,197326,0,18124,0.2124,1048576,951040,0,32861,0
