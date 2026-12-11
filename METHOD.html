@@ -21,11 +21,11 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T10:46:59Z">
+<body data-page="method" data-generated="2026-12-11T10:48:59Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Qualifier</a><a href="live.html">Live</a><a href="METHOD.html" class="cur" aria-current="page">Method</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T10:46:59Z">2026-12-11 10:46Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T10:48:59Z">2026-12-11 10:48Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -45,7 +45,7 @@
 <p><b>Cost.</b> A run goes DQ-COST once its spend passes 2 spreads above the typical pass cost on its task. The fixed caps stay on top, whichever comes first: $2.00 per task ($6.00 on T4) and the $1.00 value cutoff (see Rounds).</p>
 <p><b>Time.</b> A run that has spent at least the typical pass cost may run until 2 spreads above the typical pass time. A cheaper run gets more: half a time-spread more for each cost-spread its spend is below typical, up to 3 spreads. That maximum applies to a run 2 or more cost-spreads below typical and to a $0 run on a local model. The limit uses the spend so far, so for the same pass data a run's time limit only shrinks as it spends, never below 2 spreads. An expensive run gets no shorter clock; the cost limit handles it. The 30-minute no-progress rule (no change to the proof file and no judge call) is unchanged on every task. A limit never stops a run after an in-run judge pass.</p>
 <p><b>When it applies.</b> A task gets dynamic limits once at least 8 models have passed it. Before that, the fixed caps apply: time 30 / 60 / 95 / 120 minutes on T1 / T2 / T3 / T4 (10 × the median pass time, at least 30 and at most 120 minutes), plus the cost caps above. The harness recomputes the limits every minute during a run, and each result records the limits in force and the pass statistics they came from. The passes counted are the current result of each row (not results it replaced) that passed in the hardened, sandboxed harness. Runs already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs have their own per-attempt limits (see <a href="#live-limits">Live attempt limits</a>), never above 120 minutes and $2.00 / $6.00.</p>
-<p>Limits as of 11 Dec 2026, 10:46 UTC:</p>
+<p>Limits as of 11 Dec 2026, 10:48 UTC:</p>
 <table class="md"><thead><tr><th>task</th><th>level</th><th>models passed (passes)</th><th>typical pass</th><th>cost limit</th><th>time limit (spend at or above typical)</th><th>most time (cheap run)</th></tr></thead><tbody><tr><td>T1</td><td>L1</td><td>27 (48)</td><td>3.8 min, $0.080</td><td>$2.19 (the $2.00 cap is lower)</td><td>39 min</td><td>125 min (spend up to $0.003)</td></tr><tr><td>T2</td><td>L1</td><td>17 (28)</td><td>6.9 min, $0.207</td><td>$2.48 (the $2.00 cap is lower)</td><td>72 min</td><td>231 min (spend up to $0.017)</td></tr><tr><td>T3</td><td>L2</td><td>14 (22)</td><td>12.3 min, $0.224</td><td>$2.39 (the $2.00 cap is lower)</td><td>108 min</td><td>321 min (spend up to $0.021)</td></tr><tr><td>T4</td><td>L3</td><td>3 (5)</td><td>fewer than 8 models: fixed caps</td><td>$6.00</td><td>120 min</td><td>120 min</td></tr></tbody></table>
 <p><b>Back-test.</b> We replayed every recorded sandboxed run under the rule, using its step-by-step spend from the transcript. We did this in two ways: against all other passes, and against only the passes that had finished before the run started. No pass would have been cut either way. Two runs that were already DQ-TIME would have stopped a little earlier: a T3 run stopped at the 120-minute cap would have stopped at about 112 minutes, and a T1 run stopped at 31.4 minutes would have stopped at 31.2. Counting each model once matters: without it, a batch of cheap, fast setting comparisons on T1 would have pulled the limits down enough to cut three real passes. A lower minimum than 8 models, or a tighter limit than 2 spreads, would also have cut real passes, because the first passes on a task are the fast ones. A ceiling of 8 hours on any dynamic time limit guards against faults only; with current data the highest limit is far below it.</p>
 <h2 id="tasks">Tasks</h2>
@@ -104,7 +104,7 @@
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T10:46:59Z">2026-12-11 10:46Z</time></span>
+<span>Generated <time datetime="2026-12-11T10:48:59Z">2026-12-11 10:48Z</time></span>
 </div></footer>
 <script src="live.js?v=c12d5b432a" defer></script>
 </body></html>
