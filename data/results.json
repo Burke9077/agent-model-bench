@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated": "2026-12-11T02:44:31Z",
- "spend_usd": 7.19,
+ "generated": "2026-12-11T02:56:52Z",
+ "spend_usd": 7.64,
  "npass": 14,
- "nqueued": 84,
+ "nqueued": 78,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -100,9 +100,11 @@
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
   "gated": "Runs only if the task before it passes.",
-  "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting.",
-  "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting; this one did not.",
+  "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
+  "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",
   "setrow": "Setting comparison: the same model with another setting, measured on T1 against its main row. It runs T2 and T3 only if it passes T1 for less than the main setting.",
+  "valuestop": "Stopped by the value cutoff: this row passed T1 but spent more than $0.50 on it, so it is not cost-competitive and does not run T2 or T3. Not a FAIL. A cheaper setting of the same model may be tried on T1 instead.",
+  "valuecut": "Disqualified by the value cutoff: the run reached $1.00 of spend (twice the $0.50 value line) and was stopped early. Not a FAIL; the $2 cap stays the hard limit. The Opus row is exempt (bailout baseline).",
   "wall": "Minutes from the first prompt to the end of the agent loop, judge calls included.",
   "cost": "Tokens × the route's published price. An estimate, not a bill.",
   "trigger": "Prompt size (tokens) at which the harness compacts the conversation: the input limit minus 32k, or the context limit minus the output limit.",
@@ -180,16 +182,16 @@
        "task": "T1",
        "state": "pass",
        "o": "PASS",
-       "wall_min": 10.5,
-       "cost_usd": 0.3852,
+       "wall_min": 11.9,
+       "cost_usd": 0.4504,
        "compactions": 0,
-       "peak": 33658,
-       "context_limit": 262144,
-       "trigger": 196608,
-       "s": "10.5 min · $0.39",
+       "peak": 37908,
+       "context_limit": 1000000,
+       "trigger": 951616,
+       "s": "11.9 min · $0.45",
        "k": [
         {
-         "text": "compacts at 197k",
+         "text": "compacts at 952k",
          "tip": "trigger"
         },
         {
@@ -197,11 +199,10 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 34k",
+         "text": "peak 38k",
          "tip": "peak"
         }
-       ],
-       "pre": true
+       ]
       },
       {
        "task": "T2",
@@ -254,13 +255,17 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.61 on T1 > $0.50)"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.61 on T1 > $0.50)"
       }
      ]
     },
@@ -888,13 +893,17 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.77 on T1 > $0.50)"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.77 on T1 > $0.50)"
       }
      ]
     },
@@ -936,13 +945,17 @@
       },
       {
        "task": "T2",
-       "state": "queued",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.70 on T1 > $0.50)"
       },
       {
        "task": "T3",
-       "state": "gated",
-       "o": "queued"
+       "state": "stopped",
+       "o": "stopped",
+       "tip": "valuestop",
+       "s": "not cost-competitive ($0.70 on T1 > $0.50)"
       }
      ]
     },

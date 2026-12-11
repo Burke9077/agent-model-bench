@@ -1,5 +1,5 @@
 // live.js: shared by every page. Polls only the small data/status.json (on the `status` branch; GitHub API with a
-// conditional request, raw.githubusercontent.com once the visitor's API allowance runs low): every 60 s while a run
+// conditional request, raw.githubusercontent.com once the visitor's API allowance runs low): every 75 s while a run
 // is in progress, every 5 min when nothing runs, never while the tab is hidden. results.json is fetched once at load
 // and again only when status.json says a newer copy is live on Pages (its "results" stamp). Between fetches the page
 // overlays status onto the table: running / re-running cells with a local clock, finished runs at once (before the
@@ -12,7 +12,7 @@
   var ST_RAW = 'https://raw.githubusercontent.com/' + REPO + '/status/data/status.json';
   var RES = 'data/results.json';
   var API_KEEP = 5;   // leave a few API calls of the visitor's hourly allowance unused
-  var POLL_RUN = 60000, POLL_IDLE = 300000, MAXB = 600000, STALE = 600000;
+  var POLL_RUN = 75000, POLL_IDLE = 300000, MAXB = 600000, STALE = 600000;
   var page = document.body.getAttribute('data-page');
   var etag = {}, text = {}, okAt = 0, fails = 0, apiOffUntil = 0, timer = null, lastPoll = 0, nextIn = POLL_RUN;
   var J = null, S = null;
@@ -51,9 +51,9 @@
   // ---- results table (same markup as the static render in sitegen.py) ----
   function cellHtml(c, tips) {
     var o;
-    if ((c.state === 'pass' || c.state === 'fail' || c.state === 'dq') && tips[c.o]) o = tt(esc(c.o), tips[c.o], 'tt o');
+    if (c.tip && tips[c.tip]) o = tt(esc(c.o), tips[c.tip], 'tt o');
+    else if ((c.state === 'pass' || c.state === 'fail' || c.state === 'dq') && tips[c.o]) o = tt(esc(c.o), tips[c.o], 'tt o');
     else if (c.state === 'gated') o = tt(esc(c.o), tips.gated, 'tt o');
-    else if (c.tip && tips[c.tip]) o = tt(esc(c.o), tips[c.tip], 'tt o');
     else o = '<span class="o">' + esc(c.o) + '</span>';
     var s = c.s ? '<span class="s">' + esc(c.s) + '</span>' : '';
     var k = '';
