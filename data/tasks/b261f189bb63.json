@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:17:36Z",
+ "generated": "2026-12-11T08:19:12Z",
  "id": "b261f189bb63",
  "url": "https://opengoat.com/pnp/lemmas/og-b261f189bb63",
  "label": "L2 task #15",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ {G : Type} [Group G] [Fintype G] (f : G → ℚ), let μ : ℚ := (∑ x : G, f x) / (Fintype.card G : ℚ); (∑ x : G, (f x - μ)) = 0 ∧ (∑ x : G, (f x) ^ 2) = (Fintype.card G : ℚ) * μ ^ 2 + ∑ x : G, (f x - μ) ^ 2",
  "taken": "2026-12-11T08:09:34Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 8.5,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T08:11:37Z"
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
