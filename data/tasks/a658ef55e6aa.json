@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:16:46Z",
+ "generated": "2026-12-11T14:21:40Z",
  "id": "a658ef55e6aa",
  "url": "https://opengoat.com/pnp/lemmas/og-a658ef55e6aa",
  "label": "L2 task #66",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d e f g h k : ℤ), a < b → c < d → e < f → g < h → 0 ≤ k → ((∃ x y : ℤ, x ≤ y+k ∧ y ≤ x+k ∧ (a+x = c ∧ b+x < d) ∧ (h < e+y)) ↔ (c-a ≤ d-b-1 ∧ h-e+1 ≤ c-a+k ∧ h-e+1 ≤ d-b-1+k))",
  "taken": "2026-12-11T14:13:45Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T14:16:11Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 1,

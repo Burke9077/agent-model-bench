@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T14:21:40Z",
+ "id": "d12c44d0f1b8",
+ "url": "https://opengoat.com/pnp/lemmas/og-d12c44d0f1b8",
+ "label": "L2 task #67",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ {V : Type} (R : V → V → Prop) (P : V → Prop) (x : V), (¬ (∀ y, (x = y ∨ R x y) → (P y))) ↔ (∃ y, (x = y ∨ R x y) ∧ (¬ P y))",
+ "taken": "2026-12-11T14:18:53Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 2,
+  "since": "2026-12-11T14:20:47Z",
+  "note": "independent re-check of the proof"
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0068,
+   "metered": true,
+   "wall_min": 1.8,
+   "start": "2026-12-11T14:18:57Z",
+   "end": "2026-12-11T14:20:47Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 14691,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 3,
+   "nudges": 0,
+   "load1_mean": 2.7,
+   "activity": {
+    "steps": 13,
+    "edits": 5,
+    "reads": 4,
+    "shell": 3,
+    "judge_calls": 3,
+    "judge_pass": 1,
+    "judge_fail": 2,
+    "nudges": 0,
+    "ctx_now": 14691
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1796998737.5,
+     "k": "start"
+    },
+    {
+     "t": 1796998742.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 6535,
+     "usd": 0.0003,
+     "tools": {
+      "read": 1,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796998744.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 7510,
+     "usd": 0.0006,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796998773.7,
+     "k": "step",
+     "n": 3,
+     "ctx": 8860,
+     "usd": 0.0025,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796998778.0,
+     "k": "step",
+     "n": 4,
+     "ctx": 12173,
+     "usd": 0.0034,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796998786.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 12472,
+     "usd": 0.0037
+    },
+    {
+     "t": 1796998786.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796998792.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 12711,
+     "usd": 0.0042,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796998802.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796998802.4,
+     "k": "step",
+     "n": 7,
+     "ctx": 13198,
+     "usd": 0.0045
+    },
+    {
+     "t": 1796998807.0,
+     "k": "step",
+     "n": 8,
+     "ctx": 13369,
+     "usd": 0.0049,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796998829.0,
+     "k": "step",
+     "n": 9,
+     "ctx": 13685,
+     "usd": 0.0052
+    },
+    {
+     "t": 1796998829.0,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796998831.7,
+     "k": "step",
+     "n": 10,
+     "ctx": 13868,
+     "usd": 0.0055,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796998836.3,
+     "k": "step",
+     "n": 11,
+     "ctx": 13954,
+     "usd": 0.0059,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796998840.3,
+     "k": "step",
+     "n": 12,
+     "ctx": 14361,
+     "usd": 0.0064,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796998843.8,
+     "k": "step",
+     "n": 13,
+     "ctx": 14691,
+     "usd": 0.0068
+    },
+    {
+     "t": 1796998847.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
