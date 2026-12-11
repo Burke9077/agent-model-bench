@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T15:17:14Z",
+ "generated": "2026-12-11T17:25:46Z",
  "npass": 123,
  "nqueued": 17,
  "tasks": [
@@ -972,16 +972,16 @@
       },
       {
        "task": "T4",
-       "state": "fail",
-       "o": "FAIL",
-       "wall_min": 25.1,
-       "cost_usd": 0.1156,
+       "state": "dq",
+       "o": "DQ-TIME",
+       "wall_min": 49.1,
+       "cost_usd": 0.1785,
        "compactions": 0,
-       "peak": 187314,
+       "peak": 272927,
        "context_limit": 1000000,
        "trigger": 951000,
        "nudges": 3,
-       "s": "25.1 min · $0.12",
+       "s": "30 min, no progress · 49.1 min · $0.18",
        "k": [
         {
          "text": "compacts at 951k",
@@ -992,7 +992,7 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 187k",
+         "text": "peak 273k",
          "tip": "peak"
         }
        ]
@@ -1195,7 +1195,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L1",
       "tip": "pool"
      }
     },
@@ -4073,7 +4073,12 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L2",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -5892,14 +5897,14 @@
        "task": "T4",
        "state": "pass",
        "o": "PASS",
-       "wall_min": 30.5,
-       "cost_usd": 2.8366,
+       "wall_min": 29.1,
+       "cost_usd": 4.5549,
        "compactions": 0,
-       "peak": 288194,
+       "peak": 378378,
        "context_limit": 1048576,
        "trigger": 951040,
        "nudges": 0,
-       "s": "30.5 min · $2.84",
+       "s": "29.1 min · $4.55",
        "k": [
         {
          "text": "compacts at 951k",
@@ -5910,7 +5915,7 @@
          "tip": "compactions"
         },
         {
-         "text": "peak 288k",
+         "text": "peak 378k",
          "tip": "peak"
         }
        ]

@@ -1,0 +1,296 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T17:25:46Z",
+ "id": "ebfb1bee358c",
+ "url": "https://opengoat.com/pnp/lemmas/og-ebfb1bee358c",
+ "label": "L2 task #77",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c d : ℚ), a < b → c < d → ((∃ x y : ℚ, x < y ∧ (a < x ∧ x < b ∧ b < y) ∧ (c < x ∧ x < d ∧ d < y)) ↔ ((a < c ∧ c < b ∧ b < d) ∨ (a = c ∧ b < d) ∨ (c < a ∧ b < d) ∨ (c < a ∧ b = d) ∨ (a = c ∧ b = d) ∨ (a < c ∧ b = d) ∨ (a < c ∧ d < b) ∨ (a = c ∧ d < b) ∨ (c < a ∧ a < d ∧ d < b)))",
+ "taken": "2026-12-11T15:55:44Z",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
+ "stage": {
+  "at": 5,
+  "verdict": "accepted"
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0427,
+   "metered": true,
+   "wall_min": 3.4,
+   "start": "2026-12-11T15:55:48Z",
+   "end": "2026-12-11T15:59:11Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 32785,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 6,
+   "nudges": 0,
+   "load1_mean": 1.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T16:00:30Z"
+   },
+   "activity": {
+    "steps": 18,
+    "edits": 7,
+    "reads": 5,
+    "shell": 2,
+    "judge_calls": 6,
+    "judge_pass": 1,
+    "judge_fail": 5,
+    "nudges": 0,
+    "ctx_now": 32785
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797004549.0,
+     "k": "start"
+    },
+    {
+     "t": 1797004553.1,
+     "k": "step",
+     "n": 1,
+     "ctx": 6522,
+     "usd": 0.0016,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797004554.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 7441,
+     "usd": 0.0023,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1797004610.8,
+     "k": "step",
+     "n": 3,
+     "ctx": 8752,
+     "usd": 0.0155,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004618.9,
+     "k": "step",
+     "n": 4,
+     "ctx": 19293,
+     "usd": 0.0163
+    },
+    {
+     "t": 1797004618.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 21
+    },
+    {
+     "t": 1797004634.7,
+     "k": "step",
+     "n": 5,
+     "ctx": 20702,
+     "usd": 0.02,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004642.1,
+     "k": "step",
+     "n": 6,
+     "ctx": 22954,
+     "usd": 0.0208
+    },
+    {
+     "t": 1797004642.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797004655.2,
+     "k": "step",
+     "n": 7,
+     "ctx": 23248,
+     "usd": 0.0239,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004662.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797004662.8,
+     "k": "step",
+     "n": 8,
+     "ctx": 25157,
+     "usd": 0.0253
+    },
+    {
+     "t": 1797004674.6,
+     "k": "step",
+     "n": 9,
+     "ctx": 25601,
+     "usd": 0.0281,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004683.2,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797004683.3,
+     "k": "step",
+     "n": 10,
+     "ctx": 27183,
+     "usd": 0.0294
+    },
+    {
+     "t": 1797004692.2,
+     "k": "step",
+     "n": 11,
+     "ctx": 27386,
+     "usd": 0.0321,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004700.5,
+     "k": "step",
+     "n": 12,
+     "ctx": 28918,
+     "usd": 0.0331
+    },
+    {
+     "t": 1797004700.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1797004711.0,
+     "k": "step",
+     "n": 13,
+     "ctx": 29099,
+     "usd": 0.0359,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004714.1,
+     "k": "step",
+     "n": 14,
+     "ctx": 30686,
+     "usd": 0.0372,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797004718.3,
+     "k": "step",
+     "n": 15,
+     "ctx": 31960,
+     "usd": 0.0393,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797004741.0,
+     "k": "step",
+     "n": 16,
+     "ctx": 32598,
+     "usd": 0.0404
+    },
+    {
+     "t": 1797004741.0,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797004743.6,
+     "k": "step",
+     "n": 17,
+     "ctx": 32716,
+     "usd": 0.0415,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797004747.4,
+     "k": "step",
+     "n": 18,
+     "ctx": 32785,
+     "usd": 0.0427
+    },
+    {
+     "t": 1797004751.1,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}

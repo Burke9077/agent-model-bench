@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T17:25:46Z",
+ "id": "110516e5157d",
+ "url": "https://opengoat.com/pnp/lemmas/og-110516e5157d",
+ "label": "L2 task #80",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c e d L U p q : ℤ), a < b → c < e → 0 < d → p < q → ((∃ s : ℤ, L ≤ s ∧ s ≤ U ∧ b < s ∧ e < s ∧ (s + d ≤ p ∨ q ≤ s)) ↔ ((max (max L (b + 1)) (e + 1)) ≤ min U (p - d) ∨ max (max (max L (b + 1)) (e + 1)) q ≤ U))",
+ "taken": "2026-12-11T16:11:38Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "gpt-5.6-luna",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "PASS",
+   "cost_usd": 0.0379,
+   "metered": true,
+   "wall_min": 0.6,
+   "start": "2026-12-11T16:11:45Z",
+   "end": "2026-12-11T16:12:19Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 11025,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 2.5,
+   "why": "strongest-in-cap",
+   "activity": {
+    "steps": 3,
+    "edits": 0,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 11025
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1797005505.6,
+     "k": "start"
+    },
+    {
+     "t": 1797005509.5,
+     "k": "step",
+     "n": 1,
+     "ctx": 9283,
+     "usd": 0.0239,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797005533.4,
+     "k": "step",
+     "n": 2,
+     "ctx": 10423,
+     "usd": 0.033
+    },
+    {
+     "t": 1797005533.4,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797005536.6,
+     "k": "step",
+     "n": 3,
+     "ctx": 11025,
+     "usd": 0.0379
+    },
+    {
+     "t": 1797005539.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T17:25:46Z",
+ "id": "7de6119a75e0",
+ "url": "https://opengoat.com/pnp/lemmas/og-7de6119a75e0",
+ "label": "L2 task #90",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (a b c d k : ℤ), a < b → c < d → 0 < k → ((∃ x : ℤ, a < x ∧ (x + k) = b ∧ x = c ∧ (x + k) = d) ↔ (max (max (max (a + 1) (b - k)) c) (d - k)) ≤ (min (min (b - k) c) (d - k)))",
+ "taken": "2026-12-11T16:49:43Z",
+ "settled": "2026-12-11",
+ "final": "RESCUED",
+ "stage": {
+  "at": 5,
+  "verdict": "accepted"
+ },
+ "plan": [
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "PASS",
+   "cost_usd": 0.0061,
+   "metered": true,
+   "wall_min": 0.8,
+   "start": "2026-12-11T16:49:49Z",
+   "end": "2026-12-11T16:50:37Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 11379,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T16:51:43Z"
+   },
+   "why": "learned",
+   "activity": {
+    "steps": 6,
+    "edits": 1,
+    "reads": 5,
+    "shell": 2,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 11379
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797007789.1,
+     "k": "start"
+    },
+    {
+     "t": 1797007793.4,
+     "k": "step",
+     "n": 1,
+     "ctx": 6465,
+     "usd": 0.0006,
+     "tools": {
+      "shell": 1,
+      "read": 3
+     }
+    },
+    {
+     "t": 1797007806.5,
+     "k": "step",
+     "n": 2,
+     "ctx": 7835,
+     "usd": 0.0036,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1797007810.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 10835,
+     "usd": 0.0046,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797007830.4,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797007830.5,
+     "k": "step",
+     "n": 4,
+     "ctx": 11170,
+     "usd": 0.0052
+    },
+    {
+     "t": 1797007832.5,
+     "k": "step",
+     "n": 5,
+     "ctx": 11289,
+     "usd": 0.0056,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797007834.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 11379,
+     "usd": 0.0061
+    },
+    {
+     "t": 1797007837.1,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
