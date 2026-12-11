@@ -93,7 +93,7 @@ L2 task #45,bbb858a27547,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Ant
 L2 task #45,bbb858a27547,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.3896,True,3.2,,,,,,e1
 L2 task #36,c2dbfaa46ce2,2,2026-12-11,SOLVED,1,first,gpt-6.1-terra,GitHub Copilot,high,PASS,0.0504,True,1.7,0,22543,1000000,3,0,e1
 Reading task,c6f02b6055ff,,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,2.5,,,,,,e1
-L2 task #56,ca7121335f0f,2,,OPEN,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0357,True,0.7,0,8366,1048576,1,0,e1
+L2 task #56,ca7121335f0f,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0357,True,0.7,0,8366,1048576,1,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,1,first,qwen3.8-flash,Qwen Cloud,default,HOLD-CUT,0.1914,True,33.1,0,138548,1000000,45,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.5678,True,14.9,0,138729,1000000,8,1,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.2697,True,14.9,0,178622,1048576,19,0,e1

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:34:57Z",
+ "generated": "2026-12-11T13:35:22Z",
  "id": "ca7121335f0f",
  "url": "https://opengoat.com/pnp/lemmas/og-ca7121335f0f",
  "label": "L2 task #56",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n : ℕ) (R : (Fin n → Bool) → Prop) (i j : Fin n), let op := fun (a : Bool) (b : Bool) (c : Bool) => a && (b || c) (∀ (x : Fin n → Bool) (y : Fin n → Bool) (z : Fin n → Bool), R x → R y → R z → R (fun i => op (x i) (y i) (z i))) → (∀ (x : Fin n → Bool) (y : Fin n → Bool) (z : Fin n → Bool), (fun u => R u ∧ u i = u j) x → (fun u => R u ∧ u i = u j) y → (fun u => R u ∧ u i = u j) z → (fun u => R u ∧ u i = u j) (fun i => op (x i) (y i) (z i)))",
  "taken": "2026-12-11T13:30:14Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.6,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:32:07Z"
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
