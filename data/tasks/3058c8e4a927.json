@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T10:46:59Z",
+ "id": "3058c8e4a927",
+ "url": "https://opengoat.com/pnp/lemmas/og-3058c8e4a927",
+ "label": "L2 task #32",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (m : ℕ) (H : SimpleGraph (Fin (m+1))) (w x : Fin (m+1)) (q : Fin (m+1) → Fin m), H.Adj w x → (∀ a b c, H.Adj w a → H.Adj x a → H.Adj w b → H.Adj x b → H.Adj w c → H.Adj x c → a = b ∨ a = c ∨ b = c) → Function.Surjective q → (∀ a b, q a = q b ↔ a = b ∨ (a = w ∧ b = x) ∨ (a = x ∧ b = w)) → Plan (m+1) H → (∀ H' : SimpleGraph (Fin (m+1)), H ≤ H' → Plan (m+1) H' → H' = H) → Draw m (H.map q) → 4 ≤ m → (∃ a, H.Adj x a ∧ a ≠ w ∧ ¬ H.Adj w a) → (∀ a, H.Adj w a → a = x ∨ H.Adj x a) → ∀ a b, a ≠ x → b ≠ x → a ≠ b → H.Adj w a → H.Adj w b → (∀ z, H.Adj w z → z = x ∨ z = a ∨ z = b) → H.Adj a b → (H.induce {z : Fin (m+1) | z ≠ w ∧ z ≠ x ∧ z ≠ a ∧ z ≠ b}).Connected",
+ "taken": "2026-12-11T10:46:11Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T10:46:14Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T10:46:14Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 1,
+    "edits": 0,
+    "reads": 3,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 7077
+   },
+   "cost_so_far": 0.0008,
+   "last_event": "2026-12-11T10:46:18Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1796985974.3,
+     "k": "start"
+    },
+    {
+     "t": 1796985978.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 7077,
+     "usd": 0.0008,
+     "tools": {
+      "shell": 1,
+      "read": 3
+     }
+    }
+   ]
+  }
+ ]
+}
