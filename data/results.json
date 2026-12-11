@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:07:38Z",
+ "generated": "2026-12-11T08:07:50Z",
  "npass": 89,
  "nqueued": 23,
  "tasks": [
@@ -3003,7 +3003,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1 · L2",
+      "text": "in live pool L1",
       "tip": "pool"
      }
     }
@@ -4543,7 +4543,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L3",
+      "text": "in live pool L2 · L3",
       "tip": "pool"
      }
     }

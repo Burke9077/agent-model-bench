@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:07:38Z",
+ "generated": "2026-12-11T08:07:50Z",
  "empty": false,
  "counters": {
   "finished": 9,
@@ -32,26 +32,6 @@
    "policy": null,
    "pool": [
     {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "low",
-     "match": "claude-haiku-5-5|low|Anthropic API",
-     "setting_pill": "effort: low",
-     "setting_tip": "effort",
-     "weight": 0.2702,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 0.3629,
-     "ci": [
-      0.0294,
-      0.9137
-     ],
-     "source": "prior",
-     "explore": true,
-     "time_prior": 1.5
-    },
-    {
      "model": "claude-haiku-5.5",
      "route": "copilot",
      "route_name": "GitHub Copilot",
@@ -59,17 +39,37 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.268,
+     "weight": 0.2645,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.3653,
+     "cost_to_finish": 0.733,
      "ci": [
-      0.0327,
-      0.9152
+      0.0558,
+      1.8479
      ],
      "source": "prior",
      "explore": true,
      "time_prior": 1.4
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "low",
+     "match": "claude-haiku-5-5|low|Anthropic API",
+     "setting_pill": "effort: low",
+     "setting_tip": "effort",
+     "weight": 0.26,
+     "n": 0,
+     "s": 0,
+     "cost_to_finish": 0.7307,
+     "ci": [
+      0.0533,
+      1.8533
+     ],
+     "source": "prior",
+     "explore": true,
+     "time_prior": 1.5
     },
     {
      "model": "gpt-6-luna",
@@ -79,13 +79,13 @@
      "match": "gpt-6-luna|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2385,
+     "weight": 0.2377,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.3722,
+     "cost_to_finish": 0.7399,
      "ci": [
-      0.0396,
-      0.9172
+      0.0644,
+      1.8496
      ],
      "source": "prior",
      "explore": true,
@@ -99,13 +99,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2233,
+     "weight": 0.2377,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.3836,
+     "cost_to_finish": 0.7513,
      "ci": [
-      0.054,
-      0.9234
+      0.0789,
+      1.8504
      ],
      "source": "prior",
      "explore": true,
@@ -121,11 +121,11 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "initial",
-    "cost_to_finish": 1.4206,
-    "n": 0,
+    "cost_to_finish": 2.8918,
+    "n": 1,
     "ci": [
-     0.2717,
-     3.3247
+     1.098,
+     5.0951
     ]
    },
    "bailout_candidates": [
@@ -137,11 +137,11 @@
      "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 1.4206,
-     "n": 0,
+     "cost_to_finish": 2.8918,
+     "n": 1,
      "ci": [
-      0.2717,
-      3.3247
+      1.098,
+      5.0951
      ],
      "eligible": true
     }
@@ -272,6 +272,40 @@
      },
      "badge": "provisional",
      "rank": null
+    },
+    {
+     "model": "gpt-6.1-terra",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gpt-6.1-terra|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "n": 1,
+     "s": 0,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.7935
+     ],
+     "mean_cost": 0.4854,
+     "spend_per_solved": null,
+     "median_min_solved": null,
+     "mean_min": 16.0,
+     "cost_to_finish": 0.8551,
+     "ctf_ci": null,
+     "time_to_finish": 19.2,
+     "ttf_ci": null,
+     "ttf_prior": true,
+     "spent_as_run": 0.4854,
+     "spent_now": 0.4854,
+     "compacted": {
+      "k": 0,
+      "n": 1,
+      "median_peak_pct": 7
+     },
+     "badge": "provisional",
+     "rank": null
     }
    ],
    "B": {
@@ -313,13 +347,13 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.3365,
+     "weight": 0.4108,
      "n": 4,
      "s": 4,
-     "cost_to_finish": 0.1939,
+     "cost_to_finish": 0.3257,
      "ci": [
-      0.0476,
-      0.4431
+      0.0624,
+      0.8493
      ],
      "source": "live",
      "explore": true,
@@ -333,37 +367,17 @@
      "match": "claude-haiku-5-5|low|Anthropic API",
      "setting_pill": "effort: low",
      "setting_tip": "effort",
-     "weight": 0.2913,
+     "weight": 0.2722,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.2662,
+     "cost_to_finish": 0.5034,
      "ci": [
-      0.0316,
-      0.6993
+      0.0469,
+      1.2936
      ],
      "source": "prior",
      "explore": true,
      "time_prior": 3.8
-    },
-    {
-     "model": "gpt-6.1-terra",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "gpt-6.1-terra|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "weight": 0.2165,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 0.2866,
-     "ci": [
-      0.0524,
-      0.7231
-     ],
-     "source": "prior",
-     "explore": true,
-     "time_prior": 2.9
     },
     {
      "model": "deepseek-v4.1-flash-1017",
@@ -373,17 +387,37 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.1557,
+     "weight": 0.2102,
      "n": 1,
      "s": 1,
-     "cost_to_finish": 0.2931,
+     "cost_to_finish": 0.4908,
      "ci": [
-      0.0697,
-      0.6756
+      0.0978,
+      1.198
      ],
      "source": "live",
      "explore": true,
      "time_prior": 12.4
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gemini-4-hydrogen|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "weight": 0.1067,
+     "n": 0,
+     "s": 0,
+     "cost_to_finish": 0.6321,
+     "ci": [
+      0.1667,
+      1.4937
+     ],
+     "source": "prior",
+     "explore": true,
+     "time_prior": 3.3
     }
    ],
    "bailout": {
@@ -395,11 +429,11 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "initial",
-    "cost_to_finish": 1.2553,
-    "n": 0,
+    "cost_to_finish": 2.4415,
+    "n": 1,
     "ci": [
-     0.3157,
-     2.7593
+     0.901,
+     4.3449
     ]
    },
    "bailout_candidates": [
@@ -411,11 +445,11 @@
      "match": "claude-opus-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 1.2553,
-     "n": 0,
+     "cost_to_finish": 2.4415,
+     "n": 1,
      "ci": [
-      0.3157,
-      2.7593
+      0.901,
+      4.3449
      ],
      "eligible": true
     }
@@ -907,11 +941,11 @@
    "final_text": "in progress",
    "attempts": [
     {
-     "model": "gpt-6.1-terra",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
      "setting": "high",
-     "match": "gpt-6.1-terra|high|GitHub Copilot",
+     "match": "claude-haiku-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
      "rung": null,
@@ -920,9 +954,47 @@
      "cost_usd": null,
      "metered": true,
      "wall_min": null,
-     "start": "2026-12-11T07:51:19Z",
+     "start": "2026-12-11T08:07:44Z",
      "end": null,
      "harness_epoch": "e1",
+     "activity": {
+      "steps": 1,
+      "edits": 0,
+      "reads": 0,
+      "shell": 1,
+      "judge_calls": 0,
+      "judge_pass": 0,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 10316
+     },
+     "cost_so_far": 0.0005,
+     "last_event": "2026-12-11T08:07:49Z"
+    },
+    {
+     "model": "gpt-6.1-terra",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gpt-6.1-terra|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "FAIL",
+     "cost_usd": 0.4854,
+     "metered": true,
+     "wall_min": 16.0,
+     "start": "2026-12-11T07:51:19Z",
+     "end": "2026-12-11T08:07:21Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 73807,
+     "context_limit": 1000000,
+     "compaction_trigger": 968000,
+     "judge_calls": 38,
+     "nudges": 15,
+     "load1_mean": 5.2,
      "activity": {
       "steps": 106,
       "edits": 46,
@@ -933,13 +1005,11 @@
       "judge_fail": 38,
       "nudges": 15,
       "ctx_now": 73807
-     },
-     "cost_so_far": 0.5038,
-     "last_event": "2026-12-11T08:07:19Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.4854,
+   "total_min": 16.0,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -949,7 +1019,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T07:51:19Z",
+    "since": "2026-12-11T08:07:42Z",
     "note": null
    },
    "plan": [
@@ -1521,37 +1591,6 @@
    "final_text": "in progress",
    "attempts": [
     {
-     "model": "claude-opus-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-opus-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": null,
-     "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
-     "metered": true,
-     "wall_min": null,
-     "start": "2026-12-11T07:54:12Z",
-     "end": null,
-     "harness_epoch": "e1",
-     "activity": {
-      "steps": 6,
-      "edits": 1,
-      "reads": 2,
-      "shell": 3,
-      "judge_calls": 1,
-      "judge_pass": 0,
-      "judge_fail": 1,
-      "nudges": 1,
-      "ctx_now": 118820
-     },
-     "cost_so_far": 2.3341,
-     "last_event": "2026-12-11T08:07:18Z"
-    },
-    {
      "model": "claude-haiku-5-5",
      "route": "anthropic",
      "route_name": "Anthropic API",
@@ -1586,21 +1625,62 @@
       "nudges": 147,
       "ctx_now": 122811
      }
+    },
+    {
+     "model": "claude-opus-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-opus-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "DQ-COST",
+     "cost_usd": 2.3341,
+     "metered": true,
+     "wall_min": 13.2,
+     "start": "2026-12-11T07:54:12Z",
+     "end": "2026-12-11T08:07:25Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 118820,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 1,
+     "load1_mean": 4.8,
+     "activity": {
+      "steps": 8,
+      "edits": 2,
+      "reads": 2,
+      "shell": 3,
+      "judge_calls": 1,
+      "judge_pass": 0,
+      "judge_fail": 1,
+      "nudges": 1,
+      "ctx_now": 118820
+     }
     }
    ],
-   "total_cost": 0.7822,
-   "total_min": 49.2,
-   "after_first": false,
+   "total_cost": 3.1163,
+   "total_min": 62.4,
+   "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
+   "bailout": true,
+   "bailout_cost": 2.3341,
    "backstop": false,
-   "feedback": [],
+   "feedback": [
+    "docs",
+    "missing_lemma",
+    "statement",
+    "tooling"
+   ],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:04:34Z",
-    "note": null
+    "since": "2026-12-11T08:07:50Z",
+    "note": "the backstop agent took over"
    },
    "plan": [
     {
