@@ -71,7 +71,7 @@ are the current result of each row (not results it replaced) that passed in the 
 already in progress at the change keep the fixed caps. A run the operator stops by hand is DQ-TIME (too slow) or
 DQ-COST (too costly), with the reason "operator stop". Round 2 (Live) runs keep 120 minutes and $2.00 / $6.00.
 
-Limits as of 11 Dec 2026, 07:50 UTC:
+Limits as of 11 Dec 2026, 07:51 UTC:
 
 | task | level | models passed (passes) | typical pass | cost limit | time limit (spend at or above typical) | most time (cheap run) |
 |---|---|---|---|---|---|---|
