@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T17:56:30Z",
+ "generated": "2026-12-11T17:57:16Z",
  "empty": false,
  "counters": {
   "finished": 90,
@@ -2811,18 +2811,18 @@
      "harness_epoch": "e1",
      "why": "learned",
      "activity": {
-      "steps": 0,
-      "edits": 0,
-      "reads": 0,
-      "shell": 0,
+      "steps": 3,
+      "edits": 1,
+      "reads": 3,
+      "shell": 1,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 10212
      },
-     "cost_so_far": 0.0,
-     "last_event": "2026-12-11T17:56:28Z"
+     "cost_so_far": 0.0027,
+     "last_event": "2026-12-11T17:57:05Z"
     }
    ],
    "total_cost": 0,
@@ -2888,13 +2888,20 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.1256,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 2.2,
      "start": "2026-12-11T17:54:19Z",
-     "end": null,
+     "end": "2026-12-11T17:56:29Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 24438,
+     "context_limit": 1048576,
+     "compaction_trigger": 1016576,
+     "judge_calls": 2,
+     "nudges": 0,
+     "load1_mean": 2.8,
      "why": "learned",
      "activity": {
       "steps": 13,
@@ -2906,25 +2913,23 @@
       "judge_fail": 1,
       "nudges": 0,
       "ctx_now": 24438
-     },
-     "cost_so_far": 0.1256,
-     "last_event": "2026-12-11T17:56:26Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.1256,
+   "total_min": 2.2,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 0.1256,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T17:54:19Z",
-    "note": null
+    "at": 2,
+    "since": "2026-12-11T17:56:29Z",
+    "note": "independent re-check of the proof"
    },
    "plan": [
     {
