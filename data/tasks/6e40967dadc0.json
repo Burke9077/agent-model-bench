@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T23:55:47Z",
+ "generated": "2026-12-11T23:56:49Z",
  "id": "6e40967dadc0",
  "url": "https://opengoat.com/pnp/lemmas/og-6e40967dadc0",
  "label": "L2 task #148",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (P : List Bool → Prop) (S : Finset (List Bool)) (u v : List Bool → List Bool), (∀ x ∈ S, P x ↔ P (u x) ∧ P (v x)) → ∀ T ⊆ S, (∀ x ∈ T, P (v x)) → ((∀ x ∈ S, P x) ↔ (∀ x ∈ ((S \\ T) ∪ T.image u), P x))",
  "taken": "2026-12-11T23:40:47Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 1.6,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T23:42:55Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,
