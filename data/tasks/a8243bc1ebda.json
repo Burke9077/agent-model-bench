@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T18:44:16Z",
+ "generated": "2026-12-11T18:45:14Z",
  "id": "a8243bc1ebda",
  "url": "https://opengoat.com/pnp/lemmas/og-a8243bc1ebda",
  "label": "L2 task #105",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (A B : Finset ℤ) (m r : ℤ), ∀ k : ℕ, (∀ x ∈ A, (B.filter (fun y => (x + y) % m = r)).card ≤ k) → (((A).product (B)).filter (fun z : ℤ × ℤ => (z.1 + z.2) % m = r)).card ≤ A.card * k",
  "taken": "2026-12-11T18:04:53Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 6,
    "nudges": 0,
    "load1_mean": 2.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T18:19:35Z"
+   },
    "activity": {
     "steps": 22,
     "edits": 8,
