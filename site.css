@@ -412,5 +412,6 @@ td.model .nsum { font-size:11px; color:#6b7385; white-space:nowrap; margin-left:
   table.qual .cell .o { display:block; min-width:0; font-size:13px; white-space:normal; }
   table.qual .cell .s { display:block; margin-left:0; font-size:11px; line-height:1.3; }
   table.qual .cell .k { display:none; }
+  table.qual .cell.c-running .k { display:block; font-size:10.5px; line-height:1.3; }
   table.qual td.model .nsum { white-space:normal; }
 }
