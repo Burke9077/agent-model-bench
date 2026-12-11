@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T09:43:53Z",
+ "generated": "2026-12-11T09:52:03Z",
  "npass": 104,
  "nqueued": 14,
  "tasks": [
@@ -4259,12 +4259,7 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L3",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",

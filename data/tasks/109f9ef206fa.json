@@ -1,0 +1,177 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T09:52:03Z",
+ "id": "109f9ef206fa",
+ "url": "https://opengoat.com/pnp/lemmas/og-109f9ef206fa",
+ "label": "L2 task #28",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; let Side := fun (m : ℕ) (x y : Fin m) (s : Fin m → Bool) (i : Bool) (z : Fin m) => z = x ∨ z = y ∨ s z = i; let Partition := fun (m : ℕ) (H : SimpleGraph (Fin m)) (x y : Fin m) (s : Fin m → Bool) => (∀ i : Bool, ∃ z, z ≠ x ∧ z ≠ y ∧ s z = i) ∧ ∀ u v, H.Adj u v → ∃ i, Side m x y s i u ∧ Side m x y s i v; let Piece := fun (m : ℕ) (H : SimpleGraph (Fin m)) (x y : Fin m) (s : Fin m → Bool) (i : Bool) => let A := Side m x y s i; ∃ p : Fin m → ℚ × ℚ, p x = (0,0) ∧ p y = (1,0) ∧ (∀ z, A z → z ≠ x → z ≠ y → 0 < (p z).2) ∧ (∀ u v, A u → A v → p u = p v → u = v) ∧ ∀ a b c d : Fin m, A a → A b → A c → A d → a<b → c<d → H.Adj a b → H.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c) …",
+ "taken": "2026-12-11T09:50:28Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T09:50:32Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "gpt-6.1-terra",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "GitHub Copilot",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "gpt-6.1-terra",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gpt-6.1-terra|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T09:50:32Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 9,
+    "edits": 1,
+    "reads": 9,
+    "shell": 0,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 0,
+    "ctx_now": 30515
+   },
+   "cost_so_far": 0.0567,
+   "last_event": "2026-12-11T09:51:51Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "gpt-6.1-terra",
+   "events": [
+    {
+     "t": 1796982632.4,
+     "k": "start"
+    },
+    {
+     "t": 1796982637.4,
+     "k": "step",
+     "n": 1,
+     "ctx": 6433,
+     "usd": 0.003,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796982639.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 6609,
+     "usd": 0.0041,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1796982645.7,
+     "k": "step",
+     "n": 3,
+     "ctx": 26919,
+     "usd": 0.0312,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796982648.2,
+     "k": "step",
+     "n": 4,
+     "ctx": 27095,
+     "usd": 0.0333,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796982663.7,
+     "k": "step",
+     "n": 5,
+     "ctx": 29521,
+     "usd": 0.0425,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796982671.7,
+     "k": "step",
+     "n": 6,
+     "ctx": 30087,
+     "usd": 0.045
+    },
+    {
+     "t": 1796982671.7,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796982688.6,
+     "k": "step",
+     "n": 7,
+     "ctx": 30176,
+     "usd": 0.0503,
+     "tools": {
+      "other": 1
+     }
+    },
+    {
+     "t": 1796982693.4,
+     "k": "step",
+     "n": 8,
+     "ctx": 30415,
+     "usd": 0.0528
+    },
+    {
+     "t": 1796982711.2,
+     "k": "step",
+     "n": 9,
+     "ctx": 30515,
+     "usd": 0.0567,
+     "tools": {
+      "read": 1
+     }
+    }
+   ]
+  }
+ ]
+}
