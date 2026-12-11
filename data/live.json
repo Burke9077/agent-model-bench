@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:34:47Z",
+ "generated": "2026-12-11T05:35:02Z",
  "empty": false,
  "counters": {
   "finished": 0,
   "solved_first": 0,
   "bailouts": 0,
-  "running": 1,
+  "running": 0,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -299,21 +299,40 @@
   {
    "label": "LNone task",
    "level": null,
-   "settled": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [],
+   "settled": "2026-12-11",
+   "final": "OUT-OF-SCOPE",
+   "final_text": "handled by Opus, not scored",
+   "attempts": [
+    {
+     "model": "backstop agent",
+     "route": "claude-code",
+     "route_name": "Claude Code",
+     "setting": "default",
+     "match": null,
+     "setting_pill": null,
+     "setting_tip": null,
+     "rung": 1,
+     "role": "backstop",
+     "outcome": "PASS",
+     "cost_usd": null,
+     "metered": false,
+     "wall_min": null,
+     "harness_epoch": "e1"
+    }
+   ],
    "total_cost": 0,
    "total_min": 0,
-   "after_first": false,
+   "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
-   "backstop": false,
+   "backstop": true,
    "feedback": [
     "tooling"
-   ]
+   ],
+   "id": "c6f02b6055ff",
+   "url": "https://opengoat.com/pnp/lemmas/og-c6f02b6055ff"
   }
  ],
  "archived": [],
