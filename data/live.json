@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:55:48Z",
+ "generated": "2026-12-11T08:56:47Z",
  "empty": false,
  "counters": {
   "finished": 18,
@@ -1104,18 +1104,18 @@
      "harness_epoch": "e1",
      "why": "stronger",
      "activity": {
-      "steps": 0,
+      "steps": 2,
       "edits": 0,
-      "reads": 0,
+      "reads": 7,
       "shell": 0,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": null
+      "ctx_now": 8188
      },
-     "cost_so_far": 0.0,
-     "last_event": "2026-12-11T08:55:44Z"
+     "cost_so_far": 0.0163,
+     "last_event": "2026-12-11T08:55:53Z"
     }
    ],
    "total_cost": 0.011,
@@ -1561,34 +1561,39 @@
      "setting_tip": "effort",
      "rung": 2,
      "role": "rescue",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "DQ-COST",
+     "cost_usd": 2.0461,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 17.7,
      "start": "2026-12-11T08:38:54Z",
-     "end": null,
+     "end": "2026-12-11T08:56:38Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 152269,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 18,
+     "nudges": 1,
+     "load1_mean": 5.5,
      "why": "stronger",
      "activity": {
-      "steps": 37,
-      "edits": 21,
+      "steps": 41,
+      "edits": 26,
       "reads": 0,
-      "shell": 7,
-      "judge_calls": 15,
+      "shell": 8,
+      "judge_calls": 18,
       "judge_pass": 0,
-      "judge_fail": 15,
-      "nudges": 0,
-      "ctx_now": 144648
-     },
-     "cost_so_far": 1.9192,
-     "last_event": "2026-12-11T08:55:38Z"
+      "judge_fail": 18,
+      "nudges": 1,
+      "ctx_now": 152269
+     }
     }
    ],
-   "total_cost": 0.0205,
-   "total_min": 3.0,
+   "total_cost": 2.0666,
+   "total_min": 20.7,
    "after_first": true,
    "rescue": true,
-   "rescue_cost": 0,
+   "rescue_cost": 2.0461,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": false,
@@ -1596,8 +1601,8 @@
    "skipped": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:38:54Z",
-    "note": null
+    "since": "2026-12-11T08:56:41Z",
+    "note": "waiting for a model slot"
    },
    "plan": [
     {
@@ -1784,18 +1789,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 2,
+      "steps": 6,
       "edits": 0,
       "reads": 4,
-      "shell": 1,
+      "shell": 3,
       "judge_calls": 0,
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 11518
+      "ctx_now": 82020
      },
-     "cost_so_far": 0.0009,
-     "last_event": "2026-12-11T08:52:54Z"
+     "cost_so_far": 0.0337,
+     "last_event": "2026-12-11T08:56:27Z"
     }
    ],
    "total_cost": 0.2302,

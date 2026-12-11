@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:55:48Z",
+ "generated": "2026-12-11T08:56:47Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:38:54Z",
-  "note": null
+  "since": "2026-12-11T08:56:41Z",
+  "note": "waiting for a model slot"
  },
  "plan": [
   {
@@ -86,27 +86,32 @@
    "setting_tip": "effort",
    "rung": 2,
    "role": "rescue",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 2.0461,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 17.7,
    "start": "2026-12-11T08:38:54Z",
-   "end": null,
+   "end": "2026-12-11T08:56:38Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 152269,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 18,
+   "nudges": 1,
+   "load1_mean": 5.5,
    "why": "stronger",
    "activity": {
-    "steps": 37,
-    "edits": 21,
+    "steps": 41,
+    "edits": 26,
     "reads": 0,
-    "shell": 7,
-    "judge_calls": 15,
+    "shell": 8,
+    "judge_calls": 18,
     "judge_pass": 0,
-    "judge_fail": 15,
-    "nudges": 0,
-    "ctx_now": 144648
-   },
-   "cost_so_far": 1.9192,
-   "last_event": "2026-12-11T08:55:38Z"
+    "judge_fail": 18,
+    "nudges": 1,
+    "ctx_now": 152269
+   }
   }
  ],
  "feeds": [
@@ -344,6 +349,11 @@
      "usd": 0.8349
     },
     {
+     "t": 1796978983.0,
+     "k": "nudge",
+     "n": 1
+    },
+    {
      "t": 1796979033.1,
      "k": "judge",
      "v": "FAIL",
@@ -525,7 +535,8 @@
     {
      "t": 1796979232.1,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 1
     },
     {
      "t": 1796979232.2,
@@ -567,7 +578,8 @@
     {
      "t": 1796979256.6,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 1
     },
     {
      "t": 1796979256.7,
@@ -673,6 +685,66 @@
      "tools": {
       "shell": 1
      }
+    },
+    {
+     "t": 1796979350.9,
+     "k": "step",
+     "n": 38,
+     "ctx": 145483,
+     "usd": 1.9427,
+     "tools": {
+      "edit": 3
+     }
+    },
+    {
+     "t": 1796979350.9,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796979358.0,
+     "k": "step",
+     "n": 39,
+     "ctx": 147349,
+     "usd": 1.9693,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796979380.6,
+     "k": "step",
+     "n": 40,
+     "ctx": 148760,
+     "usd": 2.0116,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979380.6,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796979394.3,
+     "k": "step",
+     "n": 41,
+     "ctx": 152269,
+     "usd": 2.0461,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796979394.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1796979398.3,
+     "k": "end",
+     "o": "DQ-COST"
     }
    ]
   }
