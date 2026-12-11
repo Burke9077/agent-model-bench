@@ -251,9 +251,9 @@
       feedAppend(r);
     });
     var n = el.querySelector('.rnn');
-    var open = el.querySelectorAll('.rcs .rc').length;
-    if (n && run.length) n.textContent = plural(Math.max(open, run.length), 'task') + ' open · ' + run.length + ' model' +
-      (run.length === 1 ? '' : 's') + ' working · updates about once a minute';
+    var open = el.querySelectorAll('.rcs .rc').length, wt = el.querySelectorAll('.rcs .rc.rc-wait').length;   // rc-wait: handed in, board decides
+    if (n && run.length) n.textContent = Math.max(open - wt, run.length) + ' in work' + (wt ? ', ' + wt + ' waiting on the board verdict' : '') +
+      ' · ' + run.length + ' model' + (run.length === 1 ? '' : 's') + ' working · updates about once a minute';
     var recent = mine(S.recent).filter(function (r) { return r.end && now - Date.parse(r.end) < 6 * 3600e3; }).slice(0, 3);
     var d = el.querySelector('.rcdone');
     if (d) d.innerHTML = recent.length ? 'Just finished: ' + recent.map(function (r) {

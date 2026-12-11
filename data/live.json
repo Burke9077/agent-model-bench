@@ -1,12 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T06:53:57Z",
+ "generated": "2026-12-11T06:57:30Z",
  "empty": false,
  "counters": {
   "finished": 2,
   "solved_first": 2,
   "bailouts": 0,
   "running": 0,
+  "waiting": 0,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -252,13 +253,32 @@
      "match": "claude-haiku-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.4635,
+     "weight": 0.3665,
      "n": 1,
      "s": 1,
      "cost_to_finish": 0.2258,
      "ci": [
-      0.0303,
-      0.5924
+      0.0301,
+      0.5967
+     ],
+     "source": "live",
+     "explore": true
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "weight": 0.3105,
+     "n": 1,
+     "s": 1,
+     "cost_to_finish": 0.2361,
+     "ci": [
+      0.0395,
+      0.6003
      ],
      "source": "live",
      "explore": true
@@ -271,13 +291,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.3035,
+     "weight": 0.2243,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.2866,
      "ci": [
       0.052,
-      0.7143
+      0.6895
      ],
      "source": "prior",
      "explore": true
@@ -290,32 +310,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.1442,
+     "weight": 0.0988,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.3617,
      "ci": [
-      0.098,
-      0.7843
-     ],
-     "source": "prior",
-     "explore": true
-    },
-    {
-     "model": "gemini-4-hydrogen",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "gemini-4-hydrogen|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "weight": 0.0887,
-     "n": 0,
-     "s": 0,
-     "cost_to_finish": 0.3949,
-     "ci": [
-      0.1427,
-      0.8285
+      0.092,
+      0.8042
      ],
      "source": "prior",
      "explore": true
