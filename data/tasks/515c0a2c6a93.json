@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T21:14:57Z",
+ "generated": "2026-12-11T21:19:06Z",
  "id": "515c0a2c6a93",
  "url": "https://opengoat.com/pnp/lemmas/og-515c0a2c6a93",
  "label": "L2 task #131",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "open PEqualNP.Search in ∀ (F : CNF) , let T : CNF → CNF := fun F => if [] ∈ F then [[]] else F; ∀ c ∈ T F, ∀ l ∈ c, ∃ d ∈ F, l ∈ d",
  "taken": "2026-12-11T21:13:26Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T21:14:14Z",
-  "note": "independent re-check of the proof"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 2.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T21:15:28Z"
+   },
    "activity": {
     "steps": 6,
     "edits": 1,
