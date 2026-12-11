@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:14:09Z",
+ "generated": "2026-12-11T07:23:57Z",
  "id": "6bc2d5b23564",
  "url": "https://opengoat.com/pnp/lemmas/og-6bc2d5b23564",
  "label": "L2 task #5",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let Shape := fun (L : List P) => (L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q)) ∧ (∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)); let Isol := fun (L : List P) => ∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q; let Gate := fun (L : List P) (q : P) => Shape L ∧ Isol L ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ O L (0,0) (q.1,q.2+2) ∧ ∀ r : P, r ∉ L → ¬ O L (0,0) r → r = q; let Cut := fun (L : List P) (q : P) => (L.flatMap (fun p => [(3*p.1,p.2),(3*p.1+1,p.2),(3*p.1+2,p.2)])).filter (fun p => decide (p ≠ (3*q.1+1,q.2+1))); let Cover := fun (k : ℕ) (L : List P) => ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2; ∀ k L q, Gate L q → Cover (k+1) (Cut L q) → Cover k L",
  "taken": "2026-12-11T07:02:41Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 2,
    "nudges": 1,
    "load1_mean": 7.5,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 6,
     "edits": 2,

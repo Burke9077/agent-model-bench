@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T07:23:57Z",
+ "id": "3eec1bfb0428",
+ "url": "https://opengoat.com/pnp/lemmas/og-3eec1bfb0428",
+ "label": "L2 task #7",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (n : ℕ) (E : Finset (Fin n × Fin n)) (s : Fin n → Bool), (∀ e ∈ E, ¬(s e.1 = true ∧ s e.2 = true)) → (∏ e ∈ E, (1 - (if s e.1 then (1 : ℤ) else 0) * (if s e.2 then 1 else 0))) = 1",
+ "taken": "2026-12-11T07:14:42Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "setting": "high"
+  },
+  {
+   "role": "rescue",
+   "model": "claude-haiku-5-5",
+   "setting": "high"
+  },
+  {
+   "role": "bailout",
+   "model": "claude-opus-5-5",
+   "setting": "high"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-haiku-5.5",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "claude-haiku-5.5|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0021,
+   "metered": true,
+   "wall_min": 0.6,
+   "start": "2026-12-11T07:14:45Z",
+   "end": "2026-12-11T07:15:21Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 13327,
+   "context_limit": 1000000,
+   "compaction_trigger": 904000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 5.0,
+   "activity": {
+    "steps": 5,
+    "edits": 1,
+    "reads": 4,
+    "shell": 1,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 13327
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "claude-haiku-5.5",
+   "events": [
+    {
+     "t": 1796973285.0,
+     "k": "start"
+    },
+    {
+     "t": 1796973290.2,
+     "k": "step",
+     "n": 1,
+     "ctx": 9251,
+     "usd": 0.0004,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1796973291.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 10035,
+     "usd": 0.0007,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796973316.1,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1796973316.2,
+     "k": "step",
+     "n": 3,
+     "ctx": 11747,
+     "usd": 0.0015,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796973317.0,
+     "k": "step",
+     "n": 4,
+     "ctx": 12946,
+     "usd": 0.0018,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1796973318.5,
+     "k": "step",
+     "n": 5,
+     "ctx": 13327,
+     "usd": 0.0021
+    },
+    {
+     "t": 1796973321.0,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}

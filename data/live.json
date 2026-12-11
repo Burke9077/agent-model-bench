@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generated": "2026-12-11T07:14:09Z",
+ "generated": "2026-12-11T07:23:57Z",
  "empty": false,
  "counters": {
-  "finished": 2,
-  "solved_first": 2,
+  "finished": 3,
+  "solved_first": 3,
   "bailouts": 0,
-  "running": 1,
+  "running": 3,
   "waiting": 3,
   "rescued": 0,
   "by_opus": 0,
@@ -149,7 +149,7 @@
   },
   {
    "level": 2,
-   "tasks": 2,
+   "tasks": 3,
    "rows": [
     {
      "model": "claude-haiku-5-5",
@@ -192,27 +192,30 @@
      "match": "claude-haiku-5.5|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "n": 1,
-     "s": 1,
+     "n": 2,
+     "s": 2,
      "p": 1.0,
      "wilson": [
-      0.2065,
+      0.3424,
       1.0
      ],
-     "mean_cost": 0.0379,
-     "spend_per_solved": 0.0379,
-     "median_min_solved": 3.9,
-     "mean_min": 3.9,
-     "cost_to_finish": 0.0379,
-     "ctf_ci": null,
+     "mean_cost": 0.1434,
+     "spend_per_solved": 0.1434,
+     "median_min_solved": 6.1,
+     "mean_min": 6.1,
+     "cost_to_finish": 0.1434,
+     "ctf_ci": [
+      0.0379,
+      0.249
+     ],
      "time_to_finish": null,
      "ttf_ci": null,
-     "spent_as_run": 0.0379,
-     "spent_now": 0.0379,
+     "spent_as_run": 0.2869,
+     "spent_now": 0.2869,
      "compacted": {
       "k": 0,
-      "n": 1,
-      "median_peak_pct": 8
+      "n": 2,
+      "median_peak_pct": 12
      },
      "badge": "provisional",
      "rank": null
@@ -253,32 +256,13 @@
      "match": "claude-haiku-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.3665,
+     "weight": 0.3885,
      "n": 1,
      "s": 1,
      "cost_to_finish": 0.2258,
      "ci": [
-      0.0301,
+      0.0309,
       0.5967
-     ],
-     "source": "live",
-     "explore": true
-    },
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "claude-haiku-5.5|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "weight": 0.3105,
-     "n": 1,
-     "s": 1,
-     "cost_to_finish": 0.2361,
-     "ci": [
-      0.0395,
-      0.6003
      ],
      "source": "live",
      "explore": true
@@ -291,15 +275,34 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.2243,
+     "weight": 0.2522,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.2866,
      "ci": [
-      0.052,
-      0.6895
+      0.0511,
+      0.6797
      ],
      "source": "prior",
+     "explore": true
+    },
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "weight": 0.248,
+     "n": 2,
+     "s": 2,
+     "cost_to_finish": 0.2506,
+     "ci": [
+      0.0596,
+      0.5809
+     ],
+     "source": "live",
      "explore": true
     },
     {
@@ -310,13 +313,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": null,
      "setting_tip": null,
-     "weight": 0.0988,
+     "weight": 0.1113,
      "n": 0,
      "s": 0,
      "cost_to_finish": 0.3617,
      "ci": [
-      0.092,
-      0.8042
+      0.0892,
+      0.8011
      ],
      "source": "prior",
      "explore": true
@@ -360,13 +363,270 @@
    "bands": {
     "source": "qualifier",
     "n": 13,
-    "live_finished": 2,
+    "live_finished": 3,
     "great_max": 0.2124,
     "fine_max": 0.5798
    }
   }
  ],
  "tasks": [
+  {
+   "id": "6bc2d5b23564",
+   "url": "https://opengoat.com/pnp/lemmas/og-6bc2d5b23564",
+   "label": "L2 task #5",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let Shape := fun (L : List P) => (L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q)) ∧ (∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)); let Isol := fun (L : List P) => ∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q; let Gate := fun (L : List P) (q : P) => Shape L ∧ Isol L ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ O L (0,0) (q.1,q.2+2) ∧ ∀ r : P, r ∉ L → ¬ O L (0,0) r → r = q; let Cut := fun (L : List P) (q : P) => (L.flatMap (fun p => [(3*p.1,p.2),(3*p.1+1,p.2),(3*p.1+2,p.2)])).filter (fun p => decide (p ≠ (3*q.1+1,q.2+1))); let Cover := fun (k : ℕ) (L : List P) => ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2; ∀ k L q, Gate L q → Cover (k+1) (Cut L q) → Cover k L",
+   "taken": "2026-12-11T07:02:41Z",
+   "settled": "2026-12-11",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.249,
+     "metered": true,
+     "wall_min": 8.4,
+     "start": "2026-12-11T07:02:45Z",
+     "end": "2026-12-11T07:11:09Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 154708,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 2,
+     "nudges": 1,
+     "load1_mean": 7.5,
+     "handin": {
+      "result": "accepted",
+      "at": null
+     },
+     "activity": {
+      "steps": 6,
+      "edits": 2,
+      "reads": 5,
+      "shell": 1,
+      "judge_calls": 2,
+      "judge_pass": 1,
+      "judge_fail": 1,
+      "nudges": 1,
+      "ctx_now": 154708
+     }
+    }
+   ],
+   "total_cost": 0.249,
+   "total_min": 8.4,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
+  {
+   "id": "5d11c319bc30",
+   "url": "https://opengoat.com/pnp/lemmas/og-5d11c319bc30",
+   "label": "L2 task #9",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let cross2 : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → ℤ := fun a b c => (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1); let onSeg : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → Prop := fun a b p => cross2 a b p = 0 ∧ min a.1 b.1 ≤ p.1 ∧ p.1 ≤ max a.1 b.1 ∧ min a.2 b.2 ≤ p.2 ∧ p.2 ≤ max a.2 b.2; ∀ (n m : ℕ), let vPos : Fin n → ℤ × ℤ := fun i => ((i.val : ℤ), 0); let cPos : Fin m → ℤ × ℤ := fun j => let x : ℤ := ((2 * n + 1 + j.val : ℕ) : ℤ); (x, x * x); Function.Injective vPos ∧ Function.Injective cPos ∧ (∀ i j, vPos i ≠ cPos j) ∧ (∀ i : Fin n, (vPos i).2 = 0) ∧ (∀ j : Fin m, 0 < (cPos j).2) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ i' : Fin n, i' ≠ i → ¬ onSeg (vPos i) (cPos j) (vPos i')) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ j' : Fin m, j' ≠ j → ¬ onSeg (vPos i) (cPos j) (cPos j'))",
+   "taken": "2026-12-11T07:21:59Z",
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T07:22:00Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
+  {
+   "id": "97c6973844d9",
+   "url": "https://opengoat.com/pnp/lemmas/og-97c6973844d9",
+   "label": "L2 task #8",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "let Draw := (fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ p : Fin n → ℚ × ℚ, Function.Injective p ∧ ∀ a b c d : Fin n, a<b → c<d → G.Adj a b → G.Adj c d → ∀ t u : ℚ, 0≤t → t≤1 → 0≤u → u≤1 → (1-t)*(p a).1+t*(p b).1=(1-u)*(p c).1+u*(p d).1 → (1-t)*(p a).2+t*(p b).2=(1-u)*(p c).2+u*(p d).2 → (a=c ∧ b=d) ∨ (t=0 ∧ u=0 ∧ a=c) ∨ (t=0 ∧ u=1 ∧ a=d) ∨ (t=1 ∧ u=0 ∧ b=c) ∨ (t=1 ∧ u=1 ∧ b=d)); let Plan := fun (n : ℕ) (G : SimpleGraph (Fin n)) => ∃ (k : ℕ) (K : SimpleGraph (Fin k)) (v : Fin n → Fin k), Draw k K ∧ Function.Injective v ∧ ∃ W : Fin n → Fin n → Finset (Fin k), ∀ a b, a < b → G.Adj a b → v a ∈ W a b ∧ v b ∈ W a b ∧ (K.induce (W a b : Set (Fin k))).Connected ∧ (∀ c, v c ∈ W a b → c = a ∨ c = b) ∧ ∀ c d, c < d → G.Adj c d → (a ≠ c ∨ b ≠ d) → ∀ z ∈ W a b, z ∈ W c d → z = v a ∨ z = v b; ∀ (n m : ℕ) (G : SimpleGraph (Fin n)) (H : SimpleGraph (Fin m)) (a b : Fin n) (f : Fin n → Fin m), Plan n G → G.Adj a b → Function.Surjective f → (∀ x y, f x = f y ↔ (x = y ∨ ((x = a ∨ x = b) ∧ (y = a ∨ y = b)))) → (∀ x y, H.Adj x y ↔ (x ≠ y ∧ ∃ u v, f u = x ∧ f v = y ∧ G.Adj u v)) → (∃ x y, H.Adj x y) → (∃ c, G.Adj a c ∧ G.Adj b c) → (∃ y, G.Adj b y ∧ y ≠ a ∧ ¬G.Adj a y) → (∃ y, G.Adj a y ∧ y ≠ b ∧ ¬G.Adj b y) → 4 < m → (H.Connected) → (¬ (∃ x : Fin m, ¬ (H.induce {z : Fin m | z ≠ x}).Connected)) → (¬ (∃ x y : Fin m, x ≠ y ∧ ¬ (H.induce {z : Fin m | z ≠ x ∧ z ≠ y}).Connected)) → ∀ (w i j k : Fin m), (∀ x, H.Adj w x ↔ x = i ∨ x = j ∨ x = k) → H.Adj i j → H.Adj i k → H.Adj j k → f a ≠ w → ¬ H.Adj w (f  …",
+   "taken": "2026-12-11T07:18:21Z",
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 1,
+    "since": "2026-12-11T07:18:21Z",
+    "note": null
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
+  {
+   "id": "3eec1bfb0428",
+   "url": "https://opengoat.com/pnp/lemmas/og-3eec1bfb0428",
+   "label": "L2 task #7",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (n : ℕ) (E : Finset (Fin n × Fin n)) (s : Fin n → Bool), (∀ e ∈ E, ¬(s e.1 = true ∧ s e.2 = true)) → (∏ e ∈ E, (1 - (if s e.1 then (1 : ℤ) else 0) * (if s e.2 then 1 else 0))) = 1",
+   "taken": "2026-12-11T07:14:42Z",
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [
+    {
+     "model": "claude-haiku-5.5",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "claude-haiku-5.5|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.0021,
+     "metered": true,
+     "wall_min": 0.6,
+     "start": "2026-12-11T07:14:45Z",
+     "end": "2026-12-11T07:15:21Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 13327,
+     "context_limit": 1000000,
+     "compaction_trigger": 904000,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 5.0,
+     "activity": {
+      "steps": 5,
+      "edits": 1,
+      "reads": 4,
+      "shell": 1,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 13327
+     }
+    }
+   ],
+   "total_cost": 0.0021,
+   "total_min": 0.6,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "stage": {
+    "at": 4,
+    "verdict": "pending",
+    "since": null
+   },
+   "plan": [
+    {
+     "role": "first",
+     "model": "claude-haiku-5.5",
+     "setting": "high"
+    },
+    {
+     "role": "rescue",
+     "model": "claude-haiku-5-5",
+     "setting": "high"
+    },
+    {
+     "role": "bailout",
+     "model": "claude-opus-5-5",
+     "setting": "high"
+    }
+   ]
+  },
   {
    "id": "4c856fa998e9",
    "url": "https://opengoat.com/pnp/lemmas/og-4c856fa998e9",
@@ -398,18 +658,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 33,
+      "steps": 85,
       "edits": 1,
       "reads": 4,
       "shell": 1,
-      "judge_calls": 10,
+      "judge_calls": 27,
       "judge_pass": 0,
-      "judge_fail": 10,
-      "nudges": 19,
-      "ctx_now": 82158
+      "judge_fail": 27,
+      "nudges": 54,
+      "ctx_now": 93433
      },
-     "cost_so_far": 0.0541,
-     "last_event": "2026-12-11T07:14:02Z"
+     "cost_so_far": 0.1037,
+     "last_event": "2026-12-11T07:23:40Z"
     }
    ],
    "total_cost": 0,
@@ -435,88 +695,6 @@
     {
      "role": "rescue",
      "model": "claude-haiku-5.5",
-     "setting": "high"
-    },
-    {
-     "role": "bailout",
-     "model": "claude-opus-5-5",
-     "setting": "high"
-    }
-   ]
-  },
-  {
-   "id": "6bc2d5b23564",
-   "url": "https://opengoat.com/pnp/lemmas/og-6bc2d5b23564",
-   "label": "L2 task #5",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "let P := ℕ × ℕ; let B := fun n : ℕ => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E := fun (k : ℕ) (L : List P) => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let R := fun (S : P → Prop) => Relation.ReflTransGen (fun a b : P => S a ∧ S b ∧ (a.1=b.1 ∧ (a.2+1=b.2 ∨ b.2+1=a.2) ∨ a.2=b.2 ∧ (a.1+1=b.1 ∨ b.1+1=a.1))); let O := fun (L : List P) => R (fun a => a ∉ L); let T := fun (f : List Bool → List Bool) => PEqualNP.Library.ComputableInPolyTime (fun w : List Bool => w) (fun w : List Bool => w) f; let Shape := fun (L : List P) => (L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 1 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, R (fun a => a ∈ L) p q)) ∧ (∀ x y : ℕ, ¬ ((x,y) ∈ L ∧ (x+1,y+1) ∈ L ∧ (x+1,y) ∉ L ∧ (x,y+1) ∉ L) ∧ ¬ ((x+1,y) ∈ L ∧ (x,y+1) ∈ L ∧ (x,y) ∉ L ∧ (x+1,y+1) ∉ L)); let Isol := fun (L : List P) => ∀ q : P, q ∉ L → ¬ O L (0,0) q → ∀ p : P, O L q p → p = q; let Gate := fun (L : List P) (q : P) => Shape L ∧ Isol L ∧ q ∉ L ∧ ¬ O L (0,0) q ∧ O L (0,0) (q.1,q.2+2) ∧ ∀ r : P, r ∉ L → ¬ O L (0,0) r → r = q; let Cut := fun (L : List P) (q : P) => (L.flatMap (fun p => [(3*p.1,p.2),(3*p.1+1,p.2),(3*p.1+2,p.2)])).filter (fun p => decide (p ≠ (3*q.1+1,q.2+1))); let Cover := fun (k : ℕ) (L : List P) => ∃ C : List (ℕ × ℕ × ℕ × ℕ), C.length ≤ k ∧ (∀ r ∈ C, ∀ p : P, r.1 ≤ p.1 → p.1 ≤ r.2.1 → r.2.2.1 ≤ p.2 → p.2 ≤ r.2.2.2 → p ∈ L) ∧ ∀ p ∈ L, ∃ r ∈ C, r.1 ≤ p.1 ∧ p.1 ≤ r.2.1 ∧ r.2.2.1 ≤ p.2 ∧ p.2 ≤ r.2.2.2; ∀ k L q, Gate L q → Cover (k+1) (Cut L q) → Cover k L",
-   "taken": "2026-12-11T07:02:41Z",
-   "settled": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-haiku-5.5",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "claude-haiku-5.5|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "outcome": "PASS",
-     "cost_usd": 0.249,
-     "metered": true,
-     "wall_min": 8.4,
-     "start": "2026-12-11T07:02:45Z",
-     "end": "2026-12-11T07:11:09Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 154708,
-     "context_limit": 1000000,
-     "compaction_trigger": 904000,
-     "judge_calls": 2,
-     "nudges": 1,
-     "load1_mean": 7.5,
-     "activity": {
-      "steps": 6,
-      "edits": 2,
-      "reads": 5,
-      "shell": 1,
-      "judge_calls": 2,
-      "judge_pass": 1,
-      "judge_fail": 1,
-      "nudges": 1,
-      "ctx_now": 154708
-     }
-    }
-   ],
-   "total_cost": 0.249,
-   "total_min": 8.4,
-   "after_first": false,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [],
-   "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": null
-   },
-   "plan": [
-    {
-     "role": "first",
-     "model": "claude-haiku-5.5",
-     "setting": "high"
-    },
-    {
-     "role": "rescue",
-     "model": "claude-haiku-5-5",
      "setting": "high"
     },
     {
