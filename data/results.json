@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:05:40Z",
+ "generated": "2026-12-11T13:09:46Z",
  "npass": 105,
- "nqueued": 6,
+ "nqueued": 8,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -5272,17 +5272,13 @@
       },
       {
        "task": "T2",
-       "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "state": "queued",
+       "o": "queued"
       },
       {
        "task": "T3",
-       "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "state": "gated",
+       "o": "queued"
       },
       {
        "task": "T4",

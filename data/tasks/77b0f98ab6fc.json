@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T13:05:40Z",
+ "generated": "2026-12-11T13:09:46Z",
  "id": "77b0f98ab6fc",
  "url": "https://opengoat.com/pnp/lemmas/og-77b0f98ab6fc",
  "label": "L2 task #52",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a N M : ℕ), a ≤ N → a*M ≤ N*M",
  "taken": "2026-12-11T13:04:29Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "RESCUED",
  "stage": {
-  "at": 2,
-  "since": "2026-12-11T13:05:04Z",
-  "note": "independent re-check of the proof"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 4.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T13:06:08Z"
+   },
    "why": "stronger",
    "activity": {
     "steps": 3,
