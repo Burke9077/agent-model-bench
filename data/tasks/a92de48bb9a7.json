@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:22:12Z",
+ "generated": "2026-12-11T08:24:00Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:21:26Z",
+  "since": "2026-12-11T08:23:12Z",
   "note": null
  },
  "plan": [
@@ -58,18 +58,18 @@
    "end": null,
    "harness_epoch": "e1",
    "activity": {
-    "steps": 2,
-    "edits": 0,
-    "reads": 0,
+    "steps": 8,
+    "edits": 1,
+    "reads": 3,
     "shell": 2,
-    "judge_calls": 0,
+    "judge_calls": 1,
     "judge_pass": 0,
-    "judge_fail": 0,
+    "judge_fail": 1,
     "nudges": 0,
-    "ctx_now": 9407
+    "ctx_now": 37239
    },
-   "cost_so_far": 0.0053,
-   "last_event": "2026-12-11T08:22:11Z"
+   "cost_so_far": 0.0183,
+   "last_event": "2026-12-11T08:23:54Z"
   },
   {
    "model": "claude-haiku-5-5",
@@ -132,10 +132,65 @@
      "t": 1796977331.9,
      "k": "step",
      "n": 2,
+     "ctx": 15151,
      "usd": 0.0053,
      "tools": {
       "shell": 1
      }
+    },
+    {
+     "t": 1796977333.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 23763,
+     "usd": 0.0066,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1796977335.5,
+     "k": "step",
+     "n": 4,
+     "ctx": 26242,
+     "usd": 0.0073
+    },
+    {
+     "t": 1796977337.3,
+     "k": "step",
+     "n": 5,
+     "ctx": 26834,
+     "usd": 0.0078
+    },
+    {
+     "t": 1796977347.0,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1796977347.1,
+     "k": "step",
+     "n": 6,
+     "ctx": 27533,
+     "usd": 0.0083,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1796977387.9,
+     "k": "step",
+     "n": 7,
+     "ctx": 28976,
+     "usd": 0.0129
+    },
+    {
+     "t": 1796977434.9,
+     "k": "step",
+     "n": 8,
+     "ctx": 37239,
+     "usd": 0.0183
     }
    ]
   },

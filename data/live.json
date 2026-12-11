@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-11T08:22:12Z",
+ "generated": "2026-12-11T08:24:00Z",
  "empty": false,
  "counters": {
   "finished": 12,
@@ -165,10 +165,10 @@
    "method": "thompson",
    "bands": {
     "source": "qualifier",
-    "n": 68,
+    "n": 69,
     "live_finished": 0,
-    "great_max": 0.0315,
-    "fine_max": 0.2005
+    "great_max": 0.0331,
+    "fine_max": 0.2142
    }
   },
   {
@@ -775,18 +775,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 2,
+      "steps": 6,
       "edits": 0,
       "reads": 4,
-      "shell": 1,
-      "judge_calls": 0,
+      "shell": 4,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 7794
+      "ctx_now": 31568
      },
-     "cost_so_far": 0.0013,
-     "last_event": "2026-12-11T08:20:58Z"
+     "cost_so_far": 0.0295,
+     "last_event": "2026-12-11T08:23:29Z"
     },
     {
      "model": "claude-haiku-5.5",
@@ -895,7 +895,7 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 1,
+      "steps": 2,
       "edits": 0,
       "reads": 0,
       "shell": 1,
@@ -903,10 +903,10 @@
       "judge_pass": 0,
       "judge_fail": 0,
       "nudges": 0,
-      "ctx_now": 10071
+      "ctx_now": 14371
      },
-     "cost_so_far": 0.0004,
-     "last_event": "2026-12-11T08:17:39Z"
+     "cost_so_far": 0.0338,
+     "last_event": "2026-12-11T08:22:31Z"
     },
     {
      "model": "claude-haiku-5-5",
@@ -1871,18 +1871,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 2,
-      "edits": 0,
-      "reads": 0,
+      "steps": 8,
+      "edits": 1,
+      "reads": 3,
       "shell": 2,
-      "judge_calls": 0,
+      "judge_calls": 1,
       "judge_pass": 0,
-      "judge_fail": 0,
+      "judge_fail": 1,
       "nudges": 0,
-      "ctx_now": 9407
+      "ctx_now": 37239
      },
-     "cost_so_far": 0.0053,
-     "last_event": "2026-12-11T08:22:11Z"
+     "cost_so_far": 0.0183,
+     "last_event": "2026-12-11T08:23:54Z"
     },
     {
      "model": "claude-haiku-5-5",
@@ -1932,7 +1932,7 @@
    "feedback": [],
    "stage": {
     "at": 1,
-    "since": "2026-12-11T08:21:26Z",
+    "since": "2026-12-11T08:23:12Z",
     "note": null
    },
    "plan": [
