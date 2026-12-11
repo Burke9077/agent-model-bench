@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T10:50:33Z",
+ "generated": "2026-12-11T10:51:31Z",
  "id": "03df5fb5e504",
  "url": "https://opengoat.com/pnp/lemmas/og-03df5fb5e504",
  "label": "L2 task #27",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let B : ℕ → List Bool := fun n => (Nat.bits n).flatMap (fun t => [true,t]) ++ [false]; let E : ℕ → List (ℕ × ℕ) → List Bool := fun k L => B k ++ B L.length ++ L.flatMap (fun p => B p.1 ++ B p.2); let V : List (ℕ × ℕ) → Prop := fun L => L ≠ [] ∧ L.Nodup ∧ (∀ p ∈ L, 2 ≤ p.1 ∧ 1 ≤ p.2) ∧ (∀ p ∈ L, ∀ q ∈ L, p.2 ≤ q.2 → (∀ y : ℕ, p.2 ≤ y → y ≤ q.2 → ∃ r ∈ L, r.2 = y) → Relation.ReflTransGen (fun a b : ℕ × ℕ => a ∈ L ∧ b ∈ L ∧ (a.1 = b.1 ∧ (a.2 + 1 = b.2 ∨ b.2 + 1 = a.2) ∨ a.2 = b.2 ∧ (a.1 + 1 = b.1 ∨ b.1 + 1 = a.1))) p q); let rows : List (ℕ × ℕ) → List ℕ := fun L => (L.map Prod.snd).eraseDups; let starts : List (ℕ × ℕ) → List ℕ := fun L => (rows L).filter (fun y => !(rows L).contains (y-1)); let idx : List (ℕ × ℕ) → ℕ → ℕ := fun L y => ((starts L).filter (fun z => decide (z ≤ y))).length - 1; let rankY : List (ℕ × ℕ) → ℕ → ℕ := fun L y => 1 + ((rows L).filter (fun z => decide (z < y))).length + idx L y; let baseX : List (ℕ × ℕ) → ℕ → ℕ := fun L i => 1 + i * (L.length + 2); let minX : List (ℕ × ℕ) → ℕ → ℕ := fun L i => ((L.filter (fun p => idx L p.2 == i)).map Prod.fst).foldl Nat.min (L.foldl (fun a p => max a p.1) 0); let G : List (ℕ × ℕ) → List (ℕ × ℕ) := fun L => (L.map (fun p => (baseX L (idx L p.2) + (p.1 - minX L (idx L p.2)), rankY L p.2))) ++ ((starts L).filter (fun y => decide (0 < idx L y))).flatMap (fun y => (List.range (2 * (L.length + 2))).map (fun j => (baseX L (idx L y - 1) + j, rankY L y - 1))); let d : List (ℕ × ℕ) → ℕ := fun L => (starts L).length - 1; ∃ f : List …",
  "taken": "2026-12-11T09:45:16Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T10:48:52Z",
-  "note": "the backstop agent took over"
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {

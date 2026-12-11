@@ -1,8 +1,8 @@
 task_label,task_id,level,settled,final,rung,role,model,route,setting,outcome,cost_usd,metered,wall_min,compactions,peak_context,context_limit,judge_calls,nudges,harness_epoch
-L2 task #27,03df5fb5e504,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,HOLD-CUT,0.8198,True,33.5,0,314470,1000000,47,0,e1
-L2 task #27,03df5fb5e504,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.4373,True,14.9,0,124475,1000000,8,1,e1
-L2 task #27,03df5fb5e504,2,,OPEN,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.1142,True,14.9,0,143671,1048576,21,0,e1
-L2 task #27,03df5fb5e504,2,,OPEN,4,backstop,backstop agent,Claude Code,default,FAIL,0.411,True,1.6,,,,,,e1
+L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,HOLD-CUT,0.8198,True,33.5,0,314470,1000000,47,0,e1
+L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,HOLD-CUT,1.4373,True,14.9,0,124475,1000000,8,1,e1
+L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.1142,True,14.9,0,143671,1048576,21,0,e1
+L2 task #27,03df5fb5e504,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.411,True,1.6,,,,,,e1
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,1,first,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.0313,True,21.9,0,228996,1048576,26,0,e1
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,2.0601,True,19.5,0,147753,1000000,2,2,e1
 L2 task #24,0c0d1b615e71,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.6483,True,7.7,,,,,,e1
