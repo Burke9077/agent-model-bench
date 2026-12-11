@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T23:10:55Z",
+ "generated": "2026-12-11T23:21:44Z",
  "id": "8ffc63c14553",
  "url": "https://opengoat.com/pnp/lemmas/og-8ffc63c14553",
  "label": "L2 task #145",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let c : Fin 6 → Fin 8 := ![0,2,3,4,5,7]; (∑ σ : Equiv.Perm (Fin 8), if σ 0 = 1 ∧ σ 7 = 6 then ∏ k : Fin 8, A k (σ k) else 0) = A 0 1 * (∑ τ : Equiv.Perm (Fin 6), ∏ k : Fin 6, A (Fin.ofNat 8 (k.val + 1)) (c (τ k))) * A 7 6",
  "taken": "2026-12-11T23:01:01Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-11T23:01:05Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,26 +49,35 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.2594,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 13.3,
    "start": "2026-12-11T23:01:05Z",
-   "end": null,
+   "end": "2026-12-11T23:14:22Z",
    "harness_epoch": "e1",
-   "activity": {
-    "steps": 42,
-    "edits": 18,
-    "reads": 5,
-    "shell": 5,
-    "judge_calls": 19,
-    "judge_pass": 0,
-    "judge_fail": 19,
-    "nudges": 0,
-    "ctx_now": 100756
+   "compactions": 0,
+   "peak_context": 118150,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 24,
+   "nudges": 0,
+   "load1_mean": 2.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T23:15:43Z"
    },
-   "cost_so_far": 0.188,
-   "last_event": "2026-12-11T23:10:51Z"
+   "activity": {
+    "steps": 59,
+    "edits": 23,
+    "reads": 6,
+    "shell": 11,
+    "judge_calls": 24,
+    "judge_pass": 1,
+    "judge_fail": 23,
+    "nudges": 0,
+    "ctx_now": 118150
+   }
   }
  ],
  "feeds": [
@@ -227,7 +235,7 @@
      "k": "step",
      "n": 13,
      "ctx": 62371,
-     "usd": 0.0681
+     "usd": 0.068
     },
     {
      "t": 1797030328.1,
@@ -267,7 +275,7 @@
      "k": "step",
      "n": 17,
      "ctx": 64572,
-     "usd": 0.0788
+     "usd": 0.0787
     },
     {
      "t": 1797030352.6,
@@ -388,7 +396,7 @@
      "k": "step",
      "n": 27,
      "ctx": 83877,
-     "usd": 0.1259
+     "usd": 0.1258
     },
     {
      "t": 1797030500.1,
@@ -476,7 +484,8 @@
     {
      "t": 1797030552.5,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 3
     },
     {
      "t": 1797030569.3,
@@ -491,7 +500,8 @@
     {
      "t": 1797030578.0,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 3
     },
     {
      "t": 1797030578.1,
@@ -503,19 +513,21 @@
     {
      "t": 1797030602.8,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 5
     },
     {
      "t": 1797030602.9,
      "k": "step",
      "n": 38,
      "ctx": 92819,
-     "usd": 0.1691
+     "usd": 0.169
     },
     {
      "t": 1797030638.1,
      "k": "judge",
-     "v": "FAIL"
+     "v": "FAIL",
+     "err": 0
     },
     {
      "t": 1797030638.2,
@@ -553,6 +565,188 @@
      "tools": {
       "shell": 1
      }
+    },
+    {
+     "t": 1797030663.2,
+     "k": "step",
+     "n": 43,
+     "ctx": 101199,
+     "usd": 0.1928,
+     "tools": {
+      "edit": 2
+     }
+    },
+    {
+     "t": 1797030686.0,
+     "k": "step",
+     "n": 44,
+     "ctx": 102624,
+     "usd": 0.1964
+    },
+    {
+     "t": 1797030686.0,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797030690.3,
+     "k": "step",
+     "n": 45,
+     "ctx": 102932,
+     "usd": 0.1997,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030696.4,
+     "k": "step",
+     "n": 46,
+     "ctx": 103401,
+     "usd": 0.2031,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030725.3,
+     "k": "step",
+     "n": 47,
+     "ctx": 104521,
+     "usd": 0.2074
+    },
+    {
+     "t": 1797030725.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797030729.3,
+     "k": "step",
+     "n": 48,
+     "ctx": 105469,
+     "usd": 0.211,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797030777.9,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797030778.0,
+     "k": "step",
+     "n": 49,
+     "ctx": 105623,
+     "usd": 0.2143
+    },
+    {
+     "t": 1797030782.7,
+     "k": "step",
+     "n": 50,
+     "ctx": 106353,
+     "usd": 0.218,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030787.7,
+     "k": "step",
+     "n": 51,
+     "ctx": 107021,
+     "usd": 0.2224,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797030796.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797030796.3,
+     "k": "step",
+     "n": 52,
+     "ctx": 107785,
+     "usd": 0.2259
+    },
+    {
+     "t": 1797030806.6,
+     "k": "step",
+     "n": 53,
+     "ctx": 107876,
+     "usd": 0.2306,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030810.4,
+     "k": "step",
+     "n": 54,
+     "ctx": 109327,
+     "usd": 0.2345,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030814.0,
+     "k": "step",
+     "n": 55,
+     "ctx": 109862,
+     "usd": 0.2382,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797030829.1,
+     "k": "step",
+     "n": 56,
+     "ctx": 114140,
+     "usd": 0.2473,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797030852.2,
+     "k": "step",
+     "n": 57,
+     "ctx": 117931,
+     "usd": 0.2519
+    },
+    {
+     "t": 1797030852.2,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797030855.7,
+     "k": "step",
+     "n": 58,
+     "ctx": 118048,
+     "usd": 0.2556,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797030858.9,
+     "k": "step",
+     "n": 59,
+     "ctx": 118150,
+     "usd": 0.2594
+    },
+    {
+     "t": 1797030862.6,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
