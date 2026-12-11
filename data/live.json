@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T13:12:48Z",
+ "generated": "2026-12-11T13:16:51Z",
  "empty": false,
  "counters": {
   "finished": 48,
   "solved_first": 23,
   "bailouts": 19,
-  "running": 3,
-  "waiting": 0,
+  "running": 2,
+  "waiting": 1,
   "rescued": 5,
   "by_opus": 0,
   "backstop": 4,
@@ -1395,13 +1395,20 @@
      "setting_tip": "effort",
      "rung": 1,
      "role": "first",
-     "outcome": "RUNNING",
-     "cost_usd": null,
+     "outcome": "PASS",
+     "cost_usd": 0.0431,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 10.3,
      "start": "2026-12-11T13:02:26Z",
-     "end": null,
+     "end": "2026-12-11T13:12:43Z",
      "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 59482,
+     "context_limit": 1000000,
+     "compaction_trigger": 951616,
+     "judge_calls": 2,
+     "nudges": 0,
+     "load1_mean": 4.3,
      "activity": {
       "steps": 13,
       "edits": 3,
@@ -1412,13 +1419,11 @@
       "judge_fail": 1,
       "nudges": 0,
       "ctx_now": 59482
-     },
-     "cost_so_far": 0.0431,
-     "last_event": "2026-12-11T13:12:40Z"
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.0431,
+   "total_min": 10.3,
    "after_first": false,
    "rescue": false,
    "rescue_cost": 0,
@@ -1428,9 +1433,9 @@
    "feedback": [],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T13:02:26Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": null
    },
    "plan": [
     {
@@ -2258,18 +2263,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 80,
-      "edits": 35,
+      "steps": 97,
+      "edits": 45,
       "reads": 8,
-      "shell": 13,
-      "judge_calls": 30,
+      "shell": 15,
+      "judge_calls": 36,
       "judge_pass": 0,
-      "judge_fail": 30,
+      "judge_fail": 36,
       "nudges": 0,
-      "ctx_now": 144044
+      "ctx_now": 157374
      },
-     "cost_so_far": 0.1787,
-     "last_event": "2026-12-11T13:12:44Z"
+     "cost_so_far": 0.2267,
+     "last_event": "2026-12-11T13:16:21Z"
     }
    ],
    "total_cost": 0,

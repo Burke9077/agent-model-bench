@@ -50,6 +50,7 @@ L2 task #44,49f8de77ddb1,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qw
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,1,first,claude-haiku-5-5,Anthropic API,high,DQ-OTHER,0.7822,True,49.2,0,122811,1000000,74,147,e1
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.3341,True,13.2,0,118820,1000000,1,1,e1
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,other,0.7512,True,5.9,,,,,,e1
+L2 task #51,59cd7ede1066,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0431,True,10.3,0,59482,1000000,2,0,e1
 L2 task #9,5d11c319bc30,2,2026-12-11,SOLVED,1,first,claude-haiku-5-5,Anthropic API,high,PASS,0.0159,True,2.0,0,50694,1000000,1,0,e1
 L2 task #23,64aa12f4d677,2,2026-12-11,HANDED-BACK,1,first,claude-haiku-5-5,Anthropic API,low,FAIL,0.011,True,2.4,0,27594,1000000,2,5,e1
 L2 task #23,64aa12f4d677,2,2026-12-11,HANDED-BACK,2,rescue,gemini-4-hydrogen,GitHub Copilot,high,DQ-COST,2.0532,True,22.9,0,231470,1048576,15,0,e1
