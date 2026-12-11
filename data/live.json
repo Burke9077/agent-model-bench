@@ -1,13 +1,13 @@
 {
  "schema": 2,
- "generated": "2026-12-11T18:29:20Z",
+ "generated": "2026-12-11T18:30:55Z",
  "empty": false,
  "counters": {
   "finished": 97,
   "solved_first": 53,
   "bailouts": 31,
-  "running": 1,
-  "waiting": 11,
+  "running": 0,
+  "waiting": 12,
   "rescued": 8,
   "by_opus": 10,
   "backstop": 5,
@@ -1670,35 +1670,50 @@
      "setting_tip": null,
      "rung": 5,
      "role": "backstop",
-     "outcome": "RUNNING",
-     "cost_usd": 0.0,
+     "outcome": "PASS",
+     "cost_usd": 0.1187,
      "metered": true,
-     "wall_min": null,
+     "wall_min": 3.1,
      "start": "2026-12-11T18:27:43Z",
-     "end": null,
+     "end": "2026-12-11T18:30:51Z",
      "harness_epoch": "e1",
-     "activity": {
-      "judge_calls": 0,
-      "judge_pass": 0,
-      "judge_fail": 0
+     "handin": {
+      "result": "handed-in",
+      "at": "2026-12-11T18:30:51Z"
      },
-     "cost_so_far": null
+     "passes": [
+      {
+       "n": 1,
+       "start": "2026-12-11T18:28:46Z",
+       "end": "2026-12-11T18:30:00Z",
+       "cost_usd": 0.1187,
+       "judge": "PASS"
+      }
+     ],
+     "activity": {
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0
+     }
     }
    ],
-   "total_cost": 0,
-   "total_min": 0,
+   "total_cost": 0.1187,
+   "total_min": 3.1,
    "after_first": true,
    "rescue": false,
    "rescue_cost": 0,
    "bailout": false,
    "bailout_cost": 0,
    "backstop": true,
-   "feedback": [],
+   "feedback": [
+    "other",
+    "tooling"
+   ],
    "skipped": [],
    "stage": {
-    "at": 1,
-    "since": "2026-12-11T18:27:43Z",
-    "note": null
+    "at": 4,
+    "verdict": "pending",
+    "since": "2026-12-11T18:30:51Z"
    },
    "plan": [
     {

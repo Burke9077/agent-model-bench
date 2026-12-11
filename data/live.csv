@@ -49,6 +49,7 @@ L2 task #57,24cac2d83c0b,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,de
 L2 task #71,257897da843e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0121,True,3.3,0,21570,1000000,4,0,e1
 L2 task #100,2663eb399a69,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.009,True,1.9,0,17149,1000000,2,0,e1
 L2 task #102,27c2bf2c8862,2,,OPEN,2,rescue,qwen3.8-flash,Qwen Cloud,default,PASS,0.0136,True,2.6,0,30491,1000000,2,0,e1
+L2 task #110,299337ccf9c5,2,,OPEN,5,backstop,backstop agent,Claude Code,default,PASS,0.1187,True,3.1,,,,,,e1
 L2 task #41,2a659bce4942,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.017,True,1.1,0,27858,1000000,1,0,e1
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,HOLD-CUT,0.4677,True,33.3,0,239146,1000000,23,0,e1
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,0.7238,True,10.9,0,21216,1000000,0,1,e1
