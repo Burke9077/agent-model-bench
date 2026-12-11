@@ -9,6 +9,7 @@ L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,1,first,qwen4-35b-a3b,Qwen Cloud,
 L2 task #73,07366d536451,2,2026-12-11,BACKSTOP,4,backstop,backstop agent,Claude Code,default,PASS,2.884,True,19.9,,,,,,e1
 L2 task #120,09d601a06869,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0089,True,0.7,0,23132,1000000,1,0,e1
 L2 task #104,0aaae0493d94,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0162,True,1.5,0,17933,1000000,4,0,e1
+L2 task #126,0aec63a83cc6,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0121,True,2.5,0,20116,1000000,3,0,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,1,first,qwen3.8-flash,Qwen Cloud,default,FAIL,0.1983,True,35.7,0,181333,1000000,18,9,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,2,rescue,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.3396,True,11.9,0,178739,1000000,5,5,e1
 L2 task #72,0b6cd6e7dfc3,2,2026-12-11,HANDED-BACK,3,backstop,backstop agent,Claude Code,default,FAIL,0.405,True,1.6,,,,,,e1
@@ -157,6 +158,7 @@ L2 task #65,bf4bf55c483f,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,de
 L2 task #68,bfa94b3d1777,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0267,True,0.6,0,7674,1048576,1,0,e1
 L2 task #36,c2dbfaa46ce2,2,2026-12-11,SOLVED,1,first,gpt-6.1-terra,GitHub Copilot,high,PASS,0.0504,True,1.7,0,22543,1000000,3,0,e1
 Reading task,c6f02b6055ff,,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,2.5,,,,,,e1
+L2 task #125,c7dfced563e4,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0421,True,3.3,0,39107,1000000,5,0,e1
 L2 task #97,c87469d57317,2,2026-12-11,SOLVED,2,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.1252,True,22.2,0,131043,1000000,5,0,e1
 L2 task #56,ca7121335f0f,2,2026-12-11,SOLVED,1,first,gemini-4-hydrogen,GitHub Copilot,medium,PASS,0.0357,True,0.7,0,8366,1048576,1,0,e1
 L2 task #29,cabc4699ce02,2,2026-12-11,BACKSTOP,1,first,qwen3.8-flash,Qwen Cloud,default,HOLD-CUT,0.1914,True,33.1,0,138548,1000000,45,0,e1

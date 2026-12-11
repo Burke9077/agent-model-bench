@@ -1,0 +1,211 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T20:58:53Z",
+ "id": "c7dfced563e4",
+ "url": "https://opengoat.com/pnp/lemmas/og-c7dfced563e4",
+ "label": "L2 task #125",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ (A : Matrix (Fin 4) (Fin 4) ℚ), (A + (Matrix.single 1 0 1 : Matrix (Fin 4) (Fin 4) ℚ) + (Matrix.single 3 3 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 1 0 1 : Matrix (Fin 4) (Fin 4) ℚ)).det - (A + (Matrix.single 3 3 1 : Matrix (Fin 4) (Fin 4) ℚ)).det + A.det = -(A.submatrix (![0, 2] : Fin 2 → Fin 4) (![1, 2] : Fin 2 → Fin 4)).det",
+ "taken": "2026-12-11T20:49:27Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0421,
+   "metered": true,
+   "wall_min": 3.3,
+   "start": "2026-12-11T20:49:31Z",
+   "end": "2026-12-11T20:52:50Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 39107,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 5,
+   "nudges": 0,
+   "load1_mean": 2.4,
+   "activity": {
+    "steps": 10,
+    "edits": 0,
+    "reads": 5,
+    "shell": 4,
+    "judge_calls": 5,
+    "judge_pass": 1,
+    "judge_fail": 4,
+    "nudges": 0,
+    "ctx_now": 39107
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797022171.8,
+     "k": "start"
+    },
+    {
+     "t": 1797022175.9,
+     "k": "step",
+     "n": 1,
+     "ctx": 6474,
+     "usd": 0.0006,
+     "tools": {
+      "shell": 1,
+      "read": 3
+     }
+    },
+    {
+     "t": 1797022191.7,
+     "k": "step",
+     "n": 2,
+     "ctx": 7841,
+     "usd": 0.0041,
+     "tools": {
+      "read": 2,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797022223.7,
+     "k": "step",
+     "n": 3,
+     "ctx": 11616,
+     "usd": 0.01
+    },
+    {
+     "t": 1797022223.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 16
+    },
+    {
+     "t": 1797022281.7,
+     "k": "step",
+     "n": 4,
+     "ctx": 18349,
+     "usd": 0.0234
+    },
+    {
+     "t": 1797022281.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 4
+    },
+    {
+     "t": 1797022301.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1797022302.0,
+     "k": "step",
+     "n": 5,
+     "ctx": 31868,
+     "usd": 0.0311
+    },
+    {
+     "t": 1797022322.6,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797022322.7,
+     "k": "step",
+     "n": 6,
+     "ctx": 34459,
+     "usd": 0.0347
+    },
+    {
+     "t": 1797022358.9,
+     "k": "step",
+     "n": 7,
+     "ctx": 36875,
+     "usd": 0.0381
+    },
+    {
+     "t": 1797022358.9,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797022361.2,
+     "k": "step",
+     "n": 8,
+     "ctx": 38674,
+     "usd": 0.0394,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797022363.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 39001,
+     "usd": 0.0408,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797022366.7,
+     "k": "step",
+     "n": 10,
+     "ctx": 39107,
+     "usd": 0.0421
+    },
+    {
+     "t": 1797022370.0,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
