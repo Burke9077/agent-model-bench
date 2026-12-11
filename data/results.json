@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:59:47Z",
- "npass": 97,
+ "generated": "2026-12-11T09:00:38Z",
+ "npass": 98,
  "nqueued": 15,
  "tasks": [
   {
@@ -2180,10 +2180,30 @@
       },
       {
        "task": "T2",
-       "state": "none",
-       "o": "not needed",
-       "s": "setting comparison",
-       "tip": "notneeded"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 7.6,
+       "cost_usd": 0.3893,
+       "compactions": 0,
+       "peak": 32992,
+       "context_limit": 1048576,
+       "trigger": 1016576,
+       "nudges": 0,
+       "s": "7.6 min · $0.39",
+       "k": [
+        {
+         "text": "compacts at 1017k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 33k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T3",
@@ -2200,10 +2220,10 @@
       }
      ],
      "nudge_sum": {
-      "runs": 1,
+      "runs": 2,
       "total": 0,
-      "passes": 1,
-      "unprompted": 1
+      "passes": 2,
+      "unprompted": 2
      },
      "role": "setting"
     }
