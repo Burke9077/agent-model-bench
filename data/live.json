@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:35:02Z",
+ "generated": "2026-12-11T05:36:42Z",
  "empty": false,
  "counters": {
   "finished": 0,
   "solved_first": 0,
   "bailouts": 0,
-  "running": 0,
+  "running": 1,
   "rescued": 0,
   "by_opus": 0,
   "backstop": 0,
@@ -14,11 +14,11 @@
  },
  "budget": {
   "qc": {
-   "spent": 20.08,
+   "spent": 21.07,
    "cap": 60.0,
-   "qualifier": 20.08,
+   "qualifier": 21.07,
    "live": 0.0,
-   "reserved": 10.0
+   "reserved": 12.0
   },
   "an": {
    "spent_month": 5.79,
@@ -296,6 +296,23 @@
   }
  ],
  "tasks": [
+  {
+   "label": "L2 task #1",
+   "level": 2,
+   "settled": null,
+   "final": "OPEN",
+   "final_text": "in progress",
+   "attempts": [],
+   "total_cost": 0,
+   "total_min": 0,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": []
+  },
   {
    "label": "LNone task",
    "level": null,
