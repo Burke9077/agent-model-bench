@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:46:42Z",
- "npass": 117,
- "nqueued": 19,
+ "generated": "2026-12-11T14:50:14Z",
+ "npass": 118,
+ "nqueued": 18,
  "tasks": [
   {
    "id": "2876cea80f3f",
@@ -3621,8 +3621,30 @@
       },
       {
        "task": "T3",
-       "state": "queued",
-       "o": "queued"
+       "state": "pass",
+       "o": "PASS",
+       "wall_min": 2.7,
+       "cost_usd": 0.0433,
+       "compactions": 0,
+       "peak": 15290,
+       "context_limit": 1000000,
+       "trigger": 968000,
+       "nudges": 0,
+       "s": "2.7 min · $0.04",
+       "k": [
+        {
+         "text": "compacts at 968k",
+         "tip": "trigger"
+        },
+        {
+         "text": "0×",
+         "tip": "compactions"
+        },
+        {
+         "text": "peak 15k",
+         "tip": "peak"
+        }
+       ]
       },
       {
        "task": "T4",
@@ -3632,10 +3654,10 @@
       }
      ],
      "nudge_sum": {
-      "runs": 2,
+      "runs": 3,
       "total": 0,
-      "passes": 2,
-      "unprompted": 2
+      "passes": 3,
+      "unprompted": 3
      },
      "role": "setting"
     }
@@ -4386,7 +4408,12 @@
       "passes": 4,
       "unprompted": 2
      },
-     "role": "setting"
+     "role": "setting",
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L3",
+      "tip": "pool"
+     }
     },
     {
      "round": "replay",
@@ -4750,12 +4777,7 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L3",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",

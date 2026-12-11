@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T14:50:14Z",
+ "id": "0b6cd6e7dfc3",
+ "url": "https://opengoat.com/pnp/lemmas/og-0b6cd6e7dfc3",
+ "label": "L2 task #72",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "open PEqualNP.Library PEqualNP.CircuitLowerBounds PEqualNP.Search in let P := ℤ × ℤ; let pt := fun z : P => encodeInt z.1 ++ encodeInt z.2; let d := fun a b : P => (a.1 - b.1).natAbs + (a.2 - b.2).natAbs; let X := CNF × List P × List P × List (List (List P)); let eX := fun x : X => encodeList (encodeList fun l : ℕ × Bool => encodeNat l.1 ++ encodeNat l.2.toNat) x.1 ++ encodeList pt x.2.1 ++ encodeList pt x.2.2.1 ++ encodeList (encodeList (encodeList pt)) x.2.2.2; let W := List (List P) × List P × ℕ; let eW := fun w : W => encodeList (encodeList pt) w.1 ++ encodeList pt w.2.1 ++ encodeNat w.2.2; let pl := fun x : X => let f := x.1; let V := x.2.1; let K := x.2.2.1; let p := fun i j => (x.2.2.2.getD i []).getD j []; let o := fun i j => i < f.length ∧ j < (f.getD i []).length; (∀ C ∈ f, C.length ≤ 3) ∧ (∀ v : ℕ, (f.flatten.filter fun l => l.1 == v).length ≤ 3) ∧ K.length = f.length ∧ (V ++ K).Nodup ∧ ∀ i j, o i j → ((f.getD i []).getD j (0, true)).1 < V.length ∧ (p i j).head? = some (V.getD ((f.getD i []).getD j (0, true)).1 (0, 0)) ∧ (p i j).getLast? = some (K.getD i (0, 0)) ∧ (p i j).Nodup ∧ (p i j).IsChain (fun a b => d a b = 1) ∧ ∀ z ∈ (p i j).tail.dropLast, z ∉ V ∧ z ∉ K ∧ ∀ i' j', o i' j' → (i, j) ≠ (i', j') → z ∉ (p i' j').tail.dropLast; let raw := fun w : W => let r := fun i : Fin w.1.length => (w.1.get i).toFinset; w.1.length = 3 * w.2.2 + 1 ∧ (∀ i, w.1.get i ≠ [] ∧ (∀ a ∈ r i, ∀ b ∈ r i, Relation.ReflTransGen (fun u v => u ∈ r i ∧ v ∈ r i ∧ d u v = 1) a b)) ∧ (∀ i j, i …",
+ "taken": "2026-12-11T14:48:01Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-11T14:48:05Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-haiku-5.5",
+   "setting": "max",
+   "setting_pill": "effort: max",
+   "route_name": "GitHub Copilot",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-11T14:48:05Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 6,
+    "edits": 0,
+    "reads": 8,
+    "shell": 3,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 26286
+   },
+   "cost_so_far": 0.008,
+   "last_event": "2026-12-11T14:49:26Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1797000485.4,
+     "k": "start"
+    },
+    {
+     "t": 1797000490.4,
+     "k": "step",
+     "n": 1,
+     "ctx": 7395,
+     "usd": 0.0005,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1797000492.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 9298,
+     "usd": 0.001,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797000495.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 9952,
+     "usd": 0.0013,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1797000498.6,
+     "k": "step",
+     "n": 4,
+     "ctx": 17141,
+     "usd": 0.003,
+     "tools": {
+      "read": 2
+     }
+    },
+    {
+     "t": 1797000556.7,
+     "k": "step",
+     "n": 5,
+     "ctx": 21148,
+     "usd": 0.0064,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797000566.5,
+     "k": "step",
+     "n": 6,
+     "ctx": 26286,
+     "usd": 0.008,
+     "tools": {
+      "shell": 1
+     }
+    }
+   ]
+  }
+ ]
+}

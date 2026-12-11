@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T14:46:42Z",
+ "generated": "2026-12-11T14:50:14Z",
  "id": "257897da843e",
  "url": "https://opengoat.com/pnp/lemmas/og-257897da843e",
  "label": "L2 task #71",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (p q m n a b c d L U : ℤ), L ≤ (b - q + 1) → (a - p + 1) ≤ (b - q + 1) → (d - n + 1) ≤ (b - q + 1) → (b - q + 1) ≤ min (min U (b - p - 1)) (c - m - 1) → (∃ t : ℤ, L ≤ t ∧ t ≤ U ∧ (a < p + t ∧ p + t < b ∧ b < q + t) ∧ (m + t < c ∧ d < n + t))",
  "taken": "2026-12-11T14:41:36Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 4,
    "nudges": 0,
    "load1_mean": 4.6,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T14:46:05Z"
+   },
    "activity": {
     "steps": 13,
     "edits": 5,
