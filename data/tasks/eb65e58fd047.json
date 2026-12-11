@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:59:20Z",
+ "generated": "2026-12-11T08:59:34Z",
  "id": "eb65e58fd047",
  "url": "https://opengoat.com/pnp/lemmas/og-eb65e58fd047",
  "label": "L2 task #21",
@@ -13,8 +13,8 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-11T08:56:41Z",
-  "note": "waiting for a model slot"
+  "since": null,
+  "note": null
  },
  "plan": [
   {
@@ -112,6 +112,38 @@
     "nudges": 1,
     "ctx_now": 152269
    }
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "route": "copilot",
+   "route_name": "GitHub Copilot",
+   "setting": "high",
+   "match": "gemini-4-hydrogen|high|GitHub Copilot",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 3,
+   "role": "bailout",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": null,
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "strongest-in-cap",
+   "activity": {
+    "steps": 0,
+    "edits": 0,
+    "reads": 0,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
+   },
+   "cost_so_far": 0.0,
+   "last_event": null
   }
  ],
  "feeds": [
@@ -747,6 +779,12 @@
      "o": "DQ-COST"
     }
    ]
+  },
+  {
+   "rung": 3,
+   "role": "bailout",
+   "model": "gemini-4-hydrogen",
+   "events": []
   }
  ]
 }
