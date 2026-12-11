@@ -49,6 +49,7 @@ L2 task #13,6bda75021798,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Clau
 L2 task #35,8458d1682937,2,,OPEN,1,first,gpt-6-luna,GitHub Copilot,xhigh,FAIL,0.0535,True,18.0,0,48686,1000000,20,10,e1
 L2 task #35,8458d1682937,2,,OPEN,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,2.0015,True,17.6,0,156964,1000000,3,1,e1
 L2 task #35,8458d1682937,2,,OPEN,3,bailout,claude-haiku-5.5,GitHub Copilot,max,HOLD-CUT,0.9283,True,27.0,0,319417,1000000,14,5,e1
+L2 task #35,8458d1682937,2,,OPEN,4,backstop,backstop agent,Claude Code,default,FAIL,0.5704,True,2.2,,,,,,e1
 L2 task #30,889ba89e2528,2,2026-12-11,HANDED-BACK,1,first,gpt-6-luna,GitHub Copilot,xhigh,FAIL,0.0506,True,32.6,0,58215,1000000,14,8,e1
 L2 task #30,889ba89e2528,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,0.614,True,6.7,0,72878,1000000,1,3,e1
 L2 task #30,889ba89e2528,2,2026-12-11,HANDED-BACK,3,bailout,gemini-4-hydrogen,GitHub Copilot,high,HOLD-CUT,1.8198,True,23.6,0,61084,1048576,5,3,e1
