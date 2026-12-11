@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T06:58:16Z",
+ "generated": "2026-12-11T07:06:41Z",
  "npass": 59,
  "nqueued": 45,
  "tasks": [
@@ -212,7 +212,7 @@
       {
        "task": "T1",
        "state": "dq",
-       "o": "DQ-OTHER",
+       "o": "DQ-TIME",
        "wall_min": 30.4,
        "cost_usd": 0.2081,
        "compactions": 0,
@@ -220,7 +220,7 @@
        "context_limit": 1000000,
        "trigger": 951616,
        "nudges": 0,
-       "s": "[AS=DQ-TIME] past 30-min T1 cap (10x med · 30.4 min · $0.21",
+       "s": "operator stop (too slow) · 30.4 min · $0.21",
        "k": [
         {
          "text": "compacts at 952k",
@@ -3715,9 +3715,10 @@
       },
       {
        "task": "T4",
-       "state": "queued",
-       "o": "queued",
-       "s": "cap $6"
+       "state": "running",
+       "o": "running",
+       "s": "L3 run",
+       "tip": "t4run"
       }
      ],
      "nudge_sum": {
