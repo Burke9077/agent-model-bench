@@ -140,7 +140,6 @@ tr.setrow td.model::before { content:''; position:absolute; left:10px; top:0; bo
 .c-cond { background:var(--card); background-image:repeating-linear-gradient(135deg, transparent 0 6px, #f1f2f5 6px 8px); }
 .c-cond .o { color:#6b7385; font-weight:500; font-style:italic; }
 .c-none .s { color:#a3a9b5; }
-.c-stopped { background:#fbf6ee; } .c-stopped .o { color:#8a5a14; font-weight:600; } .c-stopped .s { color:#8a6a3a; }
 /* lifecycle pills and the archived group (Qualifier table) */
 .pill.life { font-weight:600; }
 .l-pool { background:#eef6f0; color:#1c6b37; border-color:#bcdcc6; }

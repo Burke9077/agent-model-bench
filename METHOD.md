@@ -16,11 +16,12 @@ shown under the model's main row: they run T1, and go on to T2 and T3 (with the 
 at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the Qualifier table has `"round": "replay"`.
 
 **Value cutoff (from 11 Dec 2026).** The $2.00 per-task cap stays the hard budget guard. In addition, a row that is
-clearly not cost-competitive is stopped early and labelled as such, never as FAIL: (a) a main-setting row that passes T1
-but spends more than $0.50 on it does not run T2 or T3 and shows "stopped: not cost-competitive" with its T1 cost (a
-cheaper thinking or effort setting of the same model may run T1 instead, and goes on under the setting-comparison rule
-if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00 of spend is stopped and shown as DQ-OTHER "over
-value cutoff ($1.00)". The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only
+clearly not cost-competitive leaves the Qualifier as DQ-COST, never as FAIL: (a) a main-setting row that passes T1
+but spends more than $0.50 on it keeps its T1 PASS (at its real cost) but does not run T2 or T3; those cells show
+DQ-COST "value cutoff: T1 cost $X > $0.50" (a cheaper thinking or effort setting of the same model may run T1 instead,
+and goes on under the setting-comparison rule if it passes for at most $0.50); (b) a Qualifier run that reaches $1.00
+of spend is stopped and shown as DQ-COST "over value cutoff ($1.00)" (earlier runs labelled this DQ-OTHER; they are
+shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthropic API) is exempt from both. Rule (a) counts only
 runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.
 
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
@@ -91,10 +92,9 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 |---|---|
 | **PASS** | The independent judge accepted a proof of the exact statement. |
 | **FAIL** | The model gave up: three nudges in a row with no edit and no judge call. |
-| **DQ-COST** | Spend reached the $2.00 per-task cap. Not a FAIL. |
+| **DQ-COST** | Out on cost: spend reached the $2.00 per-task cap, or the value cutoff applied (T1 passed for more than $0.50, so T2 and T3 are not run; or one run reached $1.00; see Rounds). The reason says which. Not a FAIL. |
 | **DQ-TIME** | Over 120 minutes, or 30 minutes with no change to the proof file and no judge call. The reason says which. |
-| **DQ-OTHER** | Disqualified for another reason, which is always stated ("over value cutoff ($1.00)" is one, see Rounds). |
-| **stopped** | Not cost-competitive: passed T1 for more than $0.50, so no T2 or T3 (value cutoff, see Rounds). Not a FAIL. |
+| **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure, or a run that hit the provider's rate limit and did not pass) is also shown as queued and run again, never as FAIL. |
 | **gated** | Runs only if the task before it passes. |
 | **if cheaper** | Setting comparison: runs only if this setting passes T1 at a lower cost than the model's main setting (and the task before passes). |

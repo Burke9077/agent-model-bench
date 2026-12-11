@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T03:43:55Z",
+ "generated": "2026-12-11T03:44:41Z",
  "spend_usd": 8.98,
  "npass": 27,
  "nqueued": 74,
@@ -95,7 +95,7 @@
   "PASS": "The independent judge accepted a proof of the exact statement.",
   "FAIL": "The model gave up: three nudges in a row with no edit and no judge call.",
   "DQ": "Disqualified: stopped by a standing rule. Not a FAIL.",
-  "DQ-COST": "Disqualified: spend reached the $2 per-task cap. Not a FAIL.",
+  "DQ-COST": "Disqualified on cost: spend reached the $2 per-task cap, or the value cutoff (T1 passed for over $0.50, or $1.00 spent in one run). Not a FAIL.",
   "DQ-TIME": "Disqualified: over 120 min, or 30 min with no edit and no judge call. Not a FAIL.",
   "DQ-OTHER": "Disqualified for another stated reason. Not a FAIL.",
   "queued": "Planned, not run yet.",
@@ -103,8 +103,8 @@
   "cheaper": "Setting comparison: this row runs T1. It goes on to T2 and T3 (each only if the task before passes) only if it passes T1 for less than the model's main setting and for at most $0.50.",
   "notneeded": "Not run: setting comparison. An extra setting goes on to T2 and T3 only if it passes T1 for less than the model's main setting (and for at most $0.50); this one did not.",
   "setrow": "Setting comparison: the same model with another setting, measured on T1 against its main row. It runs T2 and T3 only if it passes T1 for less than the main setting.",
-  "outcost": "Out on cost (value cutoff): this row passed T1 but spent more than $0.50 on it, so T2 and T3 are not run. Not a DQ (no run broke a rule) and not a FAIL. A cheaper setting of the same model may be tried on T1 instead.",
-  "valuecut": "Disqualified by the value cutoff: the run reached $1.00 of spend (twice the $0.50 value line) and was stopped early. Not a FAIL; the $2 cap stays the hard limit. The Opus row is exempt (bailout baseline).",
+  "valuet1": "DQ-COST by the value cutoff: this row passed T1 but spent more than $0.50 on it, so T2 and T3 are not run and the model is out of the Qualifier. The T1 PASS stands. A cheaper setting of the same model may be tried on T1 instead.",
+  "valuecut": "DQ-COST by the value cutoff: the run reached $1.00 of spend (twice the $0.50 value line) and was stopped early. Not a FAIL; the $2 cap stays the hard limit. The Opus row is exempt (bailout baseline).",
   "wall": "Minutes from the first prompt to the end of the agent loop, judge calls included.",
   "cost": "Tokens × the route's published price. An estimate, not a bill.",
   "trigger": "Prompt size (tokens) at which the harness compacts the conversation: the input limit minus 32k, or the context limit minus the output limit.",
@@ -931,17 +931,17 @@
       },
       {
        "task": "T2",
-       "state": "out",
-       "o": "out: cost",
-       "tip": "outcost",
-       "tiptext": "not run: T1 cost $0.77 > $0.50 value line"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "value cutoff: T1 cost $0.77 > $0.50"
       },
       {
        "task": "T3",
-       "state": "out",
-       "o": "out: cost",
-       "tip": "outcost",
-       "tiptext": "not run: T1 cost $0.77 > $0.50 value line"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "value cutoff: T1 cost $0.77 > $0.50"
       }
      ]
     },
@@ -983,17 +983,17 @@
       },
       {
        "task": "T2",
-       "state": "out",
-       "o": "out: cost",
-       "tip": "outcost",
-       "tiptext": "not run: T1 cost $0.70 > $0.50 value line"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "value cutoff: T1 cost $0.70 > $0.50"
       },
       {
        "task": "T3",
-       "state": "out",
-       "o": "out: cost",
-       "tip": "outcost",
-       "tiptext": "not run: T1 cost $0.70 > $0.50 value line"
+       "state": "dq",
+       "o": "DQ-COST",
+       "tip": "valuet1",
+       "s": "value cutoff: T1 cost $0.70 > $0.50"
       }
      ]
     },
