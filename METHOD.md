@@ -31,7 +31,8 @@ shown as DQ-COST too). The bailout baseline row (claude-opus-5-5 via the Anthrop
 runs in the hardened harness: a pre-sandbox T1 result over $0.50 waits for its re-run.
 
 **Round 2: Live (ongoing, from 11 Dec 2026).** Models that pass the Qualifier at a level can be picked for real, open
-tasks from the board at that level (L1 and L2). Each task gets one first try under the same harness, brief, judge and
+tasks from the board at that level (L1, L2 and L3; an L3 task goes only to models that passed T4, under T4's
+$6 cap). Each task gets one first try under the same harness, brief, judge and
 caps; a failed first try goes to a rescue model or the bailout model and, last, to the backstop agent, so every task is
 finished or handed back. Live tasks are unseen: no public answer exists when the run starts. See
 [Live tasks](#live-tasks) for how models are picked and scored.
@@ -231,7 +232,8 @@ compaction.
 
 ## Live tasks {#live-tasks}
 
-*Added 11 Dec 2026.* The Live tab shows Round 2: real, open L1 and L2 proof tasks from the board.
+*Added 11 Dec 2026.* The Live tab shows Round 2: real, open L1, L2 and L3 proof tasks from the board. Every level
+we take has its own section, with an honest empty state until its first task arrives.
 
 - **Who gets a task.** At each level there is a pool of Qualifier models that passed that level. The next first try
   goes to a pool model picked at random with a weight ("next-pick chance"): Thompson sampling on each model's expected

@@ -6,7 +6,7 @@ cost.
 **Site: https://burke9077.github.io/agent-model-bench/** (updates live while runs are going). Tabs: **Qualifier**
 (can the model do the job?), **Live** (real open tasks from the board), **Method**.
 
-Round 1 (Qualifier): solved replay tasks, one agent harness. Round 2 (Live, ongoing): real, open L1/L2 tasks from the
+Round 1 (Qualifier): solved replay tasks, one agent harness. Round 2 (Live, ongoing): real, open L1-L3 tasks from the
 board, given to an adaptive pool of Qualifier models and ranked per level by cost to finish a task.
 
 | file | what |
