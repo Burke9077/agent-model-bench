@@ -241,4 +241,6 @@ is live. The header shows "live · checked Xs ago", or "reconnecting…" while i
 - The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a
   model trained on data from after that date could have seen them.
 - Costs are list-price estimates; GitHub Copilot credits are counted at face value.
+- Since 11 Dec 2026 runs overlap (see Harness). A run that shared a provider with other runs may have a longer wall
+  time than it would alone; cost and outcome are not affected by this.
 - Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.

@@ -12,11 +12,11 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body data-page="method" data-generated="2026-12-11T03:23:21Z">
+<body data-page="method" data-generated="2026-12-11T03:23:27Z">
 <header class="top"><div class="bar">
 <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20"> Agent Model Bench</a>
 <nav aria-label="Pages"><a href="./">Qualifier</a><a href="live.html">Live</a><a href="METHOD.html" class="cur" aria-current="page">Method</a></nav>
-<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T03:23:21Z">2026-12-11 03:23Z</time></span>
+<span id="live" class="live" aria-live="polite">updated <time datetime="2026-12-11T03:23:27Z">2026-12-11 03:23Z</time></span>
 </div></header>
 <main class="wrap">
 <section id="running" class="running" aria-label="Running now" hidden></section>
@@ -67,14 +67,14 @@
 <h2 id="data">Data</h2>
 <ul><li><a href="data/results.json">data/results.json</a>: what the table shows. <code>groups[].rows[]</code> has <code>round</code> ("replay" or "live"), <code>model</code>, <code>route_name</code>, <code>setting</code>, <code>role</code> ("setting" on setting-comparison rows), <code>lifecycle</code> (in the live pool, or archived) and <code>cells[]</code>; each cell has <code>task</code>, <code>state</code> (pass, fail, dq, queued, gated, cond, none), <code>o</code> (outcome), <code>wall_min</code>, <code>cost_usd</code>, <code>compactions</code>, <code>peak</code>, <code>context_limit</code> and <code>trigger</code>. <code>tasks</code> lists the tasks with their public statements and links.</li><li><a href="data/live.json">data/live.json</a>: what the Live tab shows. <code>levels[]</code> has per level <code>pool[]</code> (model, route_name, setting, <code>weight</code>, <code>n</code>, <code>s</code>, <code>cost_to_finish</code> and its <code>ci</code>, <code>source</code> "live" or "prior", <code>explore</code>), <code>bailout</code> (the current bailout model, <code>reason</code> "initial" or "earned", its numbers) and <code>rows[]</code> (scored first tries: <code>n</code>, <code>s</code>, <code>p</code>, <code>wilson</code>, <code>mean_cost</code>, <code>cost_to_finish</code>, <code>ctf_ci</code>, <code>time_to_finish</code>, <code>ttf_ci</code>, <code>badge</code>, <code>rank</code>, <code>tied_with</code>), plus <code>B</code> and the best <code>policy</code>. <code>tasks[]</code> is the task log, newest first (<code>id</code> and <code>url</code> only once settled; <code>attempts[]</code> with role, model, outcome, <code>cost_usd</code> (null when not metered), <code>wall_min</code>). <code>budget</code> and <code>paused</code> describe the spend meters.</li><li><a href="data/live.csv">data/live.csv</a>: one line per live attempt.</li><li><a href="data/results.csv">data/results.csv</a>: one line per scored run, with columns model, setting, route, harness, task, outcome, wall_min, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, context_limit, compaction_trigger, compactions and peak_prompt_tokens.</li><li><code>data/status.json</code> on the repository's <code>status</code> branch: the running-now record (<code>running[]</code> and <code>recent[]</code>).</li></ul>
 <h2 id="caveats">Caveats</h2>
-<ul><li>Qualifier: n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this harness to a checked Lean proof on tasks of this size", not as a general ranking.</li><li>Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.</li><li>The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a model trained on data from after that date could have seen them.</li><li>Costs are list-price estimates; GitHub Copilot credits are counted at face value.</li><li>Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.</li></ul>
+<ul><li>Qualifier: n = 1 per cell, on a small set of tasks from one project. Read a row as "this model can (or cannot) drive this harness to a checked Lean proof on tasks of this size", not as a general ranking.</li><li>Briefs are hint-heavy. The T3 brief includes the T1 proof file as a lemma the agent may reuse.</li><li>The Round 1 statements and their accepted proofs became public on 9 Dec 2026. Runs cannot reach the web, but a model trained on data from after that date could have seen them.</li><li>Costs are list-price estimates; GitHub Copilot credits are counted at face value.</li><li>Since 11 Dec 2026 runs overlap (see Harness). A run that shared a provider with other runs may have a longer wall time than it would alone; cost and outcome are not affected by this.</li><li>Thinking models can spend a whole 65,536-token step on thinking; that ends the step and is part of what is measured.</li></ul>
 </article>
 </main>
 <footer class="foot"><div class="bar">
 <span>Data: <a href="data/results.csv">results.csv</a> &middot; <a href="data/results.json">results.json</a></span>
 <span>Source: <a href="https://github.com/Burke9077/agent-model-bench">GitHub repository</a></span>
 <span>n = 1 per cell; costs are list-price estimates</span>
-<span>Generated <time datetime="2026-12-11T03:23:21Z">2026-12-11 03:23Z</time></span>
+<span>Generated <time datetime="2026-12-11T03:23:27Z">2026-12-11 03:23Z</time></span>
 </div></footer>
 <script src="live.js?v=d8846dab19" defer></script>
 </body></html>
