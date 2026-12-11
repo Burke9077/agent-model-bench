@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T11:19:21Z",
+ "generated": "2026-12-11T11:22:10Z",
  "id": "c2dbfaa46ce2",
  "url": "https://opengoat.com/pnp/lemmas/og-c2dbfaa46ce2",
  "label": "L2 task #36",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (M E A B optY optN p q : ℕ), (96 * A < 95 * B → optY ≤ A * M + E → B * M ≤ optN + E → 191 * E < (95 * B - 96 * A) * M → 96 * optY < 95 * optN) ∧ (95 * p < 96 * q → optY ≤ 95 * M + E → 96 * M ≤ optN + E → (p + q) * E < (96 * q - 95 * p) * M → p * optY < q * optN)",
  "taken": "2026-12-11T11:15:07Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 5.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T11:18:03Z"
+   },
    "activity": {
     "steps": 15,
     "edits": 3,
