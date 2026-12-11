@@ -1,4 +1,5 @@
 model,setting,route,harness,task,outcome,wall_min,input_tokens,cache_read_tokens,cache_write_tokens,output_tokens,cost_usd,context_limit,compaction_trigger,compactions,peak_prompt_tokens
+an/claude-haiku-5-5,high,Anthropic API,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,8,21710,15264,2921,0.0036,1000000,934464,0,15266
 deepseek-v4-pro-0813,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,17.7,66224,918272,0,51497,0.4126,262144,196608,0,63677
 deepseek-v4.1-flash-1017,default,Qwen Cloud,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,1.4,18729,116992,0,6957,0.0175,1000000,968000,0,19316
 claude-haiku-5.5,high,Copilot,OpenCode 1.18.30 (bench cfg),2876cea80f3f,PASS,0.7,10,38610,17040,4661,0.0048,1000000,904000,0,17042
