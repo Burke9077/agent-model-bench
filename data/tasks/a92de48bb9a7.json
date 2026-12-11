@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:55:20Z",
+ "generated": "2026-12-11T07:55:47Z",
  "id": "a92de48bb9a7",
  "url": "https://opengoat.com/pnp/lemmas/og-a92de48bb9a7",
  "label": "L2 task #11",
@@ -60,7 +60,7 @@
     "judge_pass": 0,
     "judge_fail": 6,
     "nudges": 4,
-    "ctx_now": 87114
+    "ctx_now": 125799
    },
    "cost_so_far": 0.0777,
    "last_event": "2026-12-11T07:55:19Z"
@@ -259,6 +259,7 @@
      "t": 1796975719.8,
      "k": "step",
      "n": 16,
+     "ctx": 125799,
      "usd": 0.0777,
      "tools": {
       "edit": 1

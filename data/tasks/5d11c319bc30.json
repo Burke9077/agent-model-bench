@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T07:55:20Z",
+ "generated": "2026-12-11T07:55:47Z",
  "id": "5d11c319bc30",
  "url": "https://opengoat.com/pnp/lemmas/og-5d11c319bc30",
  "label": "L2 task #9",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let cross2 : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → ℤ := fun a b c => (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1); let onSeg : ℤ × ℤ → ℤ × ℤ → ℤ × ℤ → Prop := fun a b p => cross2 a b p = 0 ∧ min a.1 b.1 ≤ p.1 ∧ p.1 ≤ max a.1 b.1 ∧ min a.2 b.2 ≤ p.2 ∧ p.2 ≤ max a.2 b.2; ∀ (n m : ℕ), let vPos : Fin n → ℤ × ℤ := fun i => ((i.val : ℤ), 0); let cPos : Fin m → ℤ × ℤ := fun j => let x : ℤ := ((2 * n + 1 + j.val : ℕ) : ℤ); (x, x * x); Function.Injective vPos ∧ Function.Injective cPos ∧ (∀ i j, vPos i ≠ cPos j) ∧ (∀ i : Fin n, (vPos i).2 = 0) ∧ (∀ j : Fin m, 0 < (cPos j).2) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ i' : Fin n, i' ≠ i → ¬ onSeg (vPos i) (cPos j) (vPos i')) ∧ (∀ i : Fin n, ∀ j : Fin m, ∀ j' : Fin m, j' ≠ j → ¬ onSeg (vPos i) (cPos j) (cPos j'))",
  "taken": "2026-12-11T07:21:59Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-11",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -58,6 +57,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 9.8,
+   "handin": {
+    "result": "accepted",
+    "at": null
+   },
    "activity": {
     "steps": 5,
     "edits": 1,
