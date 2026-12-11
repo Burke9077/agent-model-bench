@@ -121,3 +121,22 @@ table.rtab td { padding:7px 12px; border-bottom:1px solid var(--line); color:#3b
 .foot { border-top:1px solid var(--line); margin-top:26px; background:var(--card); }
 .foot .bar { display:flex; flex-wrap:wrap; gap:8px 26px; padding-top:12px; padding-bottom:14px; font-size:12.5px; color:var(--mute); }
 :focus-visible { outline:2px solid var(--qi); }
+/* context bar in the Running-now strip: fill = context/limit, tick = compaction trigger */
+.ctx { white-space:nowrap; }
+.ctxbar { position:relative; display:inline-block; width:64px; height:8px; vertical-align:middle; background:#e6e8ee;
+  border-radius:4px; overflow:visible; box-shadow:inset 0 0 0 1px #c9ced8; }
+.ctxfill { position:absolute; left:0; top:0; bottom:0; border-radius:4px; background:#2e8b57; }
+.ctx-warn .ctxfill { background:#e08a00; }
+.ctx-hot .ctxfill { background:#c62828; }
+.ctxtick { position:absolute; top:-2px; bottom:-2px; width:2px; margin-left:-1px; background:#333; }
+.ctxt { font-size:12px; }
+.ctx-hot .ctxt { color:#c62828; font-weight:600; }
+.ctx-warn .ctxt { color:#9a4a00; }
+/* setting-comparison rows: sit under the model's main row, slightly indented; conditional T2/T3 cells */
+.pill.role { background:#fff; color:#5a6272; border:1px dashed #b8bfcc; }
+tr.setrow td.model { padding-left:22px; position:relative; }
+tr.setrow td.model::before { content:''; position:absolute; left:10px; top:0; bottom:50%; width:7px;
+  border-left:1px solid #c4c9d3; border-bottom:1px solid #c4c9d3; }
+.c-cond { background:var(--card); background-image:repeating-linear-gradient(135deg, transparent 0 6px, #f1f2f5 6px 8px); }
+.c-cond .o { color:#6b7385; font-weight:500; font-style:italic; }
+.c-none .s { color:#a3a9b5; }

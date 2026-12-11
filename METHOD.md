@@ -8,8 +8,9 @@ cell records whether the agent produced a checked proof, how long it took and wh
 
 **Round 1: replay (in progress).** Every model gets the same already-solved tasks, gated in order: T1 (level L1), then
 T2 (L1) if T1 passed, then T3 (L2) if T2 passed. All runs stay inside the cost and time caps below. Some extra settings
-of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) run T1 only, next to the
-model's main setting. Every row in the results table has `"round": "replay"`.
+of a model (another thinking effort, thinking off, a small thinking budget, a 64k context) are setting comparisons,
+shown under the model's main row: they run T1, and go on to T2 and T3 (with the same pass rule) only if they pass T1
+at a lower T1 cost than the model's main setting; otherwise they stay at T1. Every row in the results table has `"round": "replay"`.
 
 **Round 2: live tasks (planned, after Round 1).** Models that qualify on L1 and are good value get one real, open L1
 task from the board. Cost-effective models that also pass the L2 replay task get an L2 task too. Each run records cost,
@@ -81,6 +82,8 @@ Statement public since 2026-12-09: [statement page ↗](https://opengoat.com/pnp
 | **DQ-OTHER** | Disqualified for another reason, which is always stated. |
 | **queued** | Planned, not run yet. A run that breaks for reasons outside the model (harness or provider failure) is also shown as queued and run again. |
 | **gated** | Runs only if the task before it passes. |
+| **if cheaper** | Setting comparison: runs only if this setting passes T1 at a lower cost than the model's main setting (and the task before passes). |
+| **not needed** | Setting comparison that did not qualify for T2 and T3 (it did not pass T1 more cheaply than the main setting). |
 
 A DQ also ends the model's later tasks in that round. n = 1 per cell.
 
@@ -136,22 +139,33 @@ compaction.
 
 ## Live updates {#live}
 
-The results page refreshes itself while it is open. Every 60 seconds it re-reads the results file and the running-now
-file (with cache-busting and ETags), and backs off up to 5 minutes when a request fails. The header shows
-"live · updated Xs ago", or "reconnecting…" while it retries.
+The results page updates itself while it is open, without reloading. It checks one small file, the running-now
+record, every 60 seconds while a run is in progress and every 5 minutes when nothing is running, and not at all while
+the tab is in the background. The results file is downloaded again only when the running-now record says a newer one
+is live. The header shows "live · checked Xs ago", or "reconnecting…" while it retries (backing off up to 10 minutes).
 
-- **Running now** (which model is on which task, its clock, spend so far and compactions) comes from a separate status
-  record that the harness updates at the start of a run, every 5 minutes during it, and at the end. It is read from the GitHub API, which serves a new
-  version at once. Measured on 11 Dec 2026: the update is pushed in about 1 s and showed on an open page 49 s and
-  53 s later; the worst case is about 61 s (one poll interval). If that API's hourly
-  request allowance runs out, the page falls back to a cached copy that can lag up to 5 minutes.
-- **Results** (the table) are published when a run ends. They are served by GitHub Pages, which rebuilt in 20 s after a publish
-  (measured 11 Dec 2026), so a new result shows on an open page within about 80 s.
+- **Running now** (which model is on which task, its clock, spend so far, compactions and, where the harness reports
+  it, the current context size as a small bar against the model's context limit, with a tick at the point where the
+  conversation is compacted) comes from a record the harness updates at the start of a run, at least every 5 minutes
+  during it, and at the end. The bar is green below 70% of the compaction point, orange from 70%, red from 90%, and
+  the text next to it says the same in words. The table marks the cell at once:
+  "running", or "re-running" with the earlier result kept in small type until the new one lands. A run with no row
+  yet gets a temporary row. A run with no update for more than 10 minutes is marked as possibly stopped.
+- **Results** are rebuilt and published automatically when a run ends. Until the rebuilt table arrives, the finished
+  cell shows the outcome, time and cost from the running-now record, marked "just finished".
+- **Measured** on 11 Dec 2026 (headless browser on this page during real runs): start of a run to "running" in its
+  cell, 26 to 60 s; end of a run to its outcome in the cell, 26 s; end of a run to the rebuilt results file on this
+  site, 28 s; end of a run to the rebuilt table on an open page, 86 s. The worst case adds one check interval.
+- The running-now record is read from the GitHub API, which serves a new version at once. A visitor who is not signed
+  in to GitHub may make 60 such requests an hour; when that allowance runs low the page reads a copy that can lag a
+  few minutes (about 3 to 4 minutes, measured) until the allowance resets.
+- Cells marked **pre-sandbox · re-run queued** ran before the hardened harness (with an earlier judge and a restricted
+  tool set). Every such cell is queued for a re-run, and the new result replaces it.
 
 ## Data {#data}
 
 - [data/results.json](data/results.json): what the table shows. `groups[].rows[]` has `round` ("replay" or "live"),
-  `model`, `route_name`, `setting` and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, none),
+  `model`, `route_name`, `setting`, `role` ("setting" on setting-comparison rows) and `cells[]`; each cell has `task`, `state` (pass, fail, dq, queued, gated, cond, none),
   `o` (outcome), `wall_min`, `cost_usd`, `compactions`, `peak`, `context_limit` and `trigger`. `tasks` lists the
   tasks with their public statements and links.
 - [data/results.csv](data/results.csv): one line per scored run, with columns model, setting, route, harness, task,

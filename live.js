@@ -53,6 +53,7 @@
     var o;
     if ((c.state === 'pass' || c.state === 'fail' || c.state === 'dq') && tips[c.o]) o = tt(esc(c.o), tips[c.o], 'tt o');
     else if (c.state === 'gated') o = tt(esc(c.o), tips.gated, 'tt o');
+    else if (c.tip && tips[c.tip]) o = tt(esc(c.o), tips[c.tip], 'tt o');
     else o = '<span class="o">' + esc(c.o) + '</span>';
     var s = c.s ? '<span class="s">' + esc(c.s) + '</span>' : '';
     var k = '';
@@ -64,9 +65,10 @@
     var pill = '';
     if (r.setting_pill) pill = r.setting_tip ? tt(esc(r.setting_pill), J.tips[r.setting_tip], 'tt pill setting')
                                              : '<span class="pill setting">' + esc(r.setting_pill) + '</span>';
+    if (r.role === 'setting' && J.tips.setrow) pill += ' ' + tt('setting comparison', J.tips.setrow, 'tt pill role');
     var rt = J.routes[r.route];
     var via = tt('<span class="via">via</span> ' + esc(rt.name), rt.tip, 'tt pill r-' + esc(r.route));
-    return '<tr data-match="' + esc(r.match) + '"><td class="model"><span class="mname">' + esc(r.model) + '</span> ' +
+    return '<tr data-match="' + esc(r.match) + '"' + (r.role === 'setting' ? ' class="setrow"' : '') + '><td class="model"><span class="mname">' + esc(r.model) + '</span> ' +
       pill + ' ' + via + '</td>' + r.cells.map(function (c) { return cellHtml(c, J.tips); }).join('') + '</tr>';
   }
   function renderTable() {
@@ -99,6 +101,22 @@
     var m = (Date.now() - Date.parse(upd)) / 60000;
     return upd && m * 60000 > STALE ? 'no update for ' + Math.round(m) + ' min' : '';
   }
+  // Context bar: current context vs the model's limit, a tick at the compaction trigger. Needs context_tokens and
+  // context_limit (the runner's optional status fields); without them nothing is drawn.
+  function kt(n) { return n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0) + 'M' : Math.round(n / 1000) + 'k'; }
+  function ctxBar(r) {
+    var c = +r.context_tokens, lim = +r.context_limit, trg = +r.compaction_trigger;
+    if (!(c > 0 && lim > 0)) return '';
+    var ref = trg > 0 ? trg : lim, f = c / ref, lvl = f >= 0.9 ? 'hot' : f >= 0.7 ? 'warn' : 'ok';
+    var fill = Math.min(100, 100 * c / lim);
+    var tip = kt(c) + ' of ' + kt(lim) + ' tokens' + (trg > 0 ? '; compacts at ~' + kt(trg) : '');
+    var note = lvl === 'hot' ? ' (near compaction)' : lvl === 'warn' ? ' (' + Math.round(100 * f) + '% of compaction point)' : '';
+    return ' · <span class="ctx ctx-' + lvl + '" title="' + esc(tip) + '">' +
+      '<span class="ctxbar" role="meter" aria-valuemin="0" aria-valuemax="' + lim + '" aria-valuenow="' + c + '"' +
+      ' aria-label="Context used: ' + esc(tip) + '"><span class="ctxfill" style="width:' + fill.toFixed(1) + '%"></span>' +
+      (trg > 0 && trg < lim ? '<span class="ctxtick" style="left:' + (100 * trg / lim).toFixed(1) + '%"></span>' : '') +
+      '</span> <span class="ctxt">context ' + kt(c) + '/' + kt(lim) + esc(note) + '</span></span>';
+  }
   function renderStrip() {
     var el = document.getElementById('running'); if (!el) return;
     if (!S) { el.hidden = true; return; }
@@ -113,7 +131,7 @@
         ' <span class="via-t">via ' + esc(r.route) + '</span> · ' + esc(taskLabel(r.task)) +
         ' · <span class="clock" data-start="' + esc(r.start) + '">' + dur(now - Date.parse(r.start)) + '</span>' +
         ' · $' + Number(r.spend_usd || 0).toFixed(2) + ' so far · ' + (r.compactions || 0) + ' compaction' +
-        (r.compactions === 1 ? '' : 's') + '<span class="stl">' + esc(st) + '</span></li>';
+        (r.compactions === 1 ? '' : 's') + ctxBar(r) + '<span class="stl">' + esc(st) + '</span></li>';
     }).join('') + '</ul>';
     if (recent.length) h += '<div class="done">Finished: ' + recent.map(function (r) {
       return esc(r.model) + ' ' + esc((taskLabel(r.task) || '').split(' ')[0]) + ' ' + esc(r.outcome) + ' (' + ago(now - Date.parse(r.end)) + ')';
