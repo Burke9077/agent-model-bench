@@ -1,0 +1,443 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T21:16:58Z",
+ "id": "55e437209f81",
+ "url": "https://opengoat.com/pnp/lemmas/og-55e437209f81",
+ "label": "L2 task #169",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let M : List ℕ := [34636833,35719234,37884036,42213640,50872848,69345793,71581730,76022852,83921032,68227344,138938625,142643714,151068708,135413832,136578192,276906113,285345026,269748740,271061032,272670800,553914433,538452098,539017476,541132296,545392688]; let z : Fin 25 → Fin 30 → Prop := fun i j => (M.getD i.val 0).testBit j.val = false; let a : Finset (Fin 25) × Finset (Fin 30) := ({0,1,5,6,13,23},{2,4,7,8,12,19,23,24,28}); let box := fun S : Finset (Fin 25) => (S,Finset.univ.filter (fun j => ∀ i ∈ S,z i j)); let D := Finset (Fin 25) × Finset (Fin 30); let ar := fun r : D => r.1.card * r.2.card; let ok := fun r : D => ar r ≤ 54 ∧ (∃ j ∈ r.2, ¬ z 18 j) ∧ (∀ i ∈ r.1, ∀ j ∈ r.2, z i j) ∧ (∀ i, (∀ j ∈ r.2, z i j) → i ∈ r.1) ∧ ∀ j, (∀ i ∈ r.1, z i j) → j ∈ r.2; let core := fun R : List D => R.length = 9 ∧ R.Pairwise (fun r s => ar s ≤ ar r) ∧ 441 ≤ (R.map ar).sum ∧ ∀ r ∈ R, ok r ∧ 36 ≤ ar r ∧ 538 ≤ (R.map ar).sum + 2 * ar r; let X := Fin 25 × Fin 30; ∀ R g h, core R → g ≠ h → ¬ z 18 g → ¬ z 18 h → let L := a :: box {2,18} :: box {9,11,18,20} :: R; let H := fun x : X => z x.1 x.2 ∧ ∀ r ∈ L, x.1 ∈ r.1 → x.2 ∉ r.2; ¬ (let D0 := fun i => (∃ j, H (i,j)) ∧ (¬ z i g ∨ ¬ z i h ∨ ∃ x, H x ∧ ¬ z i x.2); ∃ W : Finset (Fin 25), W.card ≤ 8 ∧ (∀ i ∈ W, D0 i ∧ z i g ∧ z i h) ∧ (∀ i, D0 i → z i g ∨ z i h) ∧ (let red := fun i => D0 i ∧ (¬ z i h ∨ i ∈ W); let blue := fun i => D0 i ∧ ¬ red i; ∀ i j, H (i,j) → (¬ blue i ∧ ∀ k, red k → z k j) ∨ (¬ red i ∧ ∀ k, blue k → z k j)))",
+ "taken": "2026-12-12T20:13:58Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-12T20:14:02Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-12T20:14:02Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 34,
+    "edits": 13,
+    "reads": 9,
+    "shell": 5,
+    "judge_calls": 9,
+    "judge_pass": 0,
+    "judge_fail": 9,
+    "nudges": 0,
+    "ctx_now": 152887
+   },
+   "cost_so_far": 0.2359,
+   "last_event": "2026-12-12T21:15:59Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797106442.3,
+     "k": "start"
+    },
+    {
+     "t": 1797106465.4,
+     "k": "step",
+     "n": 1,
+     "ctx": 7053,
+     "usd": 0.0007,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797106468.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 7985,
+     "usd": 0.0014,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1797106508.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 10675,
+     "usd": 0.009,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797106511.3,
+     "k": "step",
+     "n": 4,
+     "ctx": 16424,
+     "usd": 0.0098,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797106591.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 16902,
+     "usd": 0.0246,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797106599.9,
+     "k": "step",
+     "n": 6,
+     "ctx": 28677,
+     "usd": 0.0257
+    },
+    {
+     "t": 1797106599.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 7
+    },
+    {
+     "t": 1797106620.0,
+     "k": "step",
+     "n": 7,
+     "ctx": 29133,
+     "usd": 0.0285,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797106922.7,
+     "k": "step",
+     "n": 8,
+     "ctx": 30676,
+     "usd": 0.0296
+    },
+    {
+     "t": 1797107052.9,
+     "k": "step",
+     "n": 9,
+     "ctx": 30798,
+     "usd": 0.0317,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797107061.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 16
+    },
+    {
+     "t": 1797107061.2,
+     "k": "step",
+     "n": 10,
+     "ctx": 31730,
+     "usd": 0.0329
+    },
+    {
+     "t": 1797107751.0,
+     "k": "step",
+     "n": 11,
+     "ctx": 32483,
+     "usd": 0.0544,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797107762.0,
+     "k": "step",
+     "n": 12,
+     "ctx": 49431,
+     "usd": 0.056
+    },
+    {
+     "t": 1797107762.0,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797107861.6,
+     "k": "step",
+     "n": 13,
+     "ctx": 53525,
+     "usd": 0.0778,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797107872.7,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797107872.8,
+     "k": "step",
+     "n": 14,
+     "ctx": 69450,
+     "usd": 0.08
+    },
+    {
+     "t": 1797108051.5,
+     "k": "step",
+     "n": 15,
+     "ctx": 71002,
+     "usd": 0.0932,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797108656.3,
+     "k": "step",
+     "n": 16,
+     "ctx": 79845,
+     "usd": 0.0958
+    },
+    {
+     "t": 1797108958.2,
+     "k": "step",
+     "n": 17,
+     "ctx": 79968,
+     "usd": 0.1182,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797108972.9,
+     "k": "step",
+     "n": 18,
+     "ctx": 96618,
+     "usd": 0.1213
+    },
+    {
+     "t": 1797108972.9,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797108976.6,
+     "k": "step",
+     "n": 19,
+     "ctx": 97572,
+     "usd": 0.1248,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797108989.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797108989.3,
+     "k": "step",
+     "n": 20,
+     "ctx": 97823,
+     "usd": 0.1279
+    },
+    {
+     "t": 1797109105.5,
+     "k": "step",
+     "n": 21,
+     "ctx": 99946,
+     "usd": 0.1537,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797109109.3,
+     "k": "step",
+     "n": 22,
+     "ctx": 118471,
+     "usd": 0.1576,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797109116.1,
+     "k": "step",
+     "n": 23,
+     "ctx": 118723,
+     "usd": 0.1613,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797109124.3,
+     "k": "step",
+     "n": 24,
+     "ctx": 119048,
+     "usd": 0.1651,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797109129.1,
+     "k": "step",
+     "n": 25,
+     "ctx": 119962,
+     "usd": 0.169,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797109133.2,
+     "k": "step",
+     "n": 26,
+     "ctx": 120356,
+     "usd": 0.1729,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797109148.3,
+     "k": "step",
+     "n": 27,
+     "ctx": 120493,
+     "usd": 0.1766
+    },
+    {
+     "t": 1797109148.3,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797109203.6,
+     "k": "step",
+     "n": 28,
+     "ctx": 120787,
+     "usd": 0.1907,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797109384.1,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797109384.2,
+     "k": "step",
+     "n": 29,
+     "ctx": 129427,
+     "usd": 0.1948
+    },
+    {
+     "t": 1797109425.8,
+     "k": "step",
+     "n": 30,
+     "ctx": 129809,
+     "usd": 0.208,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797109961.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797109961.3,
+     "k": "step",
+     "n": 31,
+     "ctx": 137482,
+     "usd": 0.2122
+    },
+    {
+     "t": 1797110149.7,
+     "k": "step",
+     "n": 32,
+     "ctx": 138579,
+     "usd": 0.2241,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797110155.6,
+     "k": "step",
+     "n": 33,
+     "ctx": 148894,
+     "usd": 0.2301,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797110159.4,
+     "k": "step",
+     "n": 34,
+     "ctx": 152887,
+     "usd": 0.2359,
+     "tools": {
+      "read": 1
+     }
+    }
+   ]
+  }
+ ]
+}
