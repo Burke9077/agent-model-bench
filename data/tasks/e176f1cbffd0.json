@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T05:29:51Z",
+ "generated": "2026-12-12T05:33:25Z",
  "id": "e176f1cbffd0",
  "url": "https://opengoat.com/pnp/lemmas/og-e176f1cbffd0",
  "label": "L2 task #158",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-12T04:46:50Z",
+  "since": "2026-12-12T05:33:22Z",
   "note": null
  },
  "plan": [
@@ -43,26 +43,63 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "DQ-COST",
+   "cost_usd": 0.5773,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 46.1,
    "start": "2026-12-12T04:46:50Z",
-   "end": null,
+   "end": "2026-12-12T05:32:59Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 347240,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 5,
+   "load1_mean": 2.0,
    "activity": {
-    "steps": 13,
+    "steps": 14,
     "edits": 1,
     "reads": 7,
     "shell": 4,
     "judge_calls": 1,
     "judge_pass": 0,
     "judge_fail": 1,
-    "nudges": 3,
-    "ctx_now": 281587
+    "nudges": 5,
+    "ctx_now": 347240
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "high",
+   "match": "claude-sonnet-5-5|high|Anthropic API",
+   "setting_pill": "effort: high",
+   "setting_tip": "effort",
+   "rung": 2,
+   "role": "rescue",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-12T05:33:22Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "why": "learned",
+   "activity": {
+    "steps": 1,
+    "edits": 0,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": null
    },
-   "cost_so_far": 0.488,
-   "last_event": "2026-12-12T05:24:52Z"
+   "cost_so_far": 0.0247,
+   "last_event": "2026-12-12T05:33:26Z"
   }
  ],
  "feeds": [
@@ -188,7 +225,7 @@
      "k": "step",
      "n": 11,
      "ctx": 215845,
-     "usd": 0.3156
+     "usd": 0.3157
     },
     {
      "t": 1797052634.2,
@@ -207,7 +244,49 @@
      "k": "step",
      "n": 13,
      "ctx": 281587,
-     "usd": 0.488
+     "usd": 0.4881
+    },
+    {
+     "t": 1797053095.5,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797053560.9,
+     "k": "step",
+     "n": 14,
+     "ctx": 347240,
+     "usd": 0.5773
+    },
+    {
+     "t": 1797053564.0,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797053579.0,
+     "k": "end",
+     "o": "DQ-COST"
+    }
+   ]
+  },
+  {
+   "rung": 2,
+   "role": "rescue",
+   "model": "claude-sonnet-5-5",
+   "events": [
+    {
+     "t": 1797053602.3,
+     "k": "start"
+    },
+    {
+     "t": 1797053606.3,
+     "k": "step",
+     "n": 1,
+     "usd": 0.0247,
+     "tools": {
+      "shell": 1
+     }
     }
    ]
   }
