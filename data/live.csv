@@ -31,7 +31,7 @@ L2 task #28,109f9ef206fa,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Clau
 L2 task #80,110516e5157d,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0379,True,0.6,0,11025,1000000,1,0,e1
 L2 task #4,12665e67c872,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.0226,True,2.5,0,57984,1000000,1,0,e1
 L2 task #14,133eceb7c106,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,high,PASS,0.3605,True,11.0,0,193462,1000000,7,0,e1
-L2 task #161,13e02f0c0a14,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0131,True,1.4,0,14508,1000000,3,0,e1
+L2 task #161,13e02f0c0a14,2,2026-12-12,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0131,True,1.4,0,14508,1000000,3,0,e1
 L2 task #84,14255cd92a75,2,2026-12-11,BAILED-OUT,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0344,True,0.6,0,10669,1000000,1,0,e1
 L2 task #16,169e62809d0b,2,2026-12-11,RESCUED,1,first,claude-haiku-5-5,Anthropic API,low,FAIL,0.0148,True,2.4,0,48032,1000000,2,5,e1
 L2 task #16,169e62809d0b,2,2026-12-11,RESCUED,2,rescue,claude-haiku-5.5,GitHub Copilot,high,PASS,0.1613,True,10.4,0,124927,1000000,3,1,e1

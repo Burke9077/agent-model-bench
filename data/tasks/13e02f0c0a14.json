@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T06:31:27Z",
+ "generated": "2026-12-12T06:32:34Z",
  "id": "13e02f0c0a14",
  "url": "https://opengoat.com/pnp/lemmas/og-13e02f0c0a14",
  "label": "L2 task #161",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n m k : ℕ) (e : Fin m → Finset (Fin n)) (V : Finset (Fin n)) (c : Fin m → Fin k), (∀ i : Fin m, (e i ∩ V).Nonempty) → (∀ i j : Fin m, i ≠ j → (e i ∩ e j).Nonempty → c i ≠ c j) → m ≤ k * V.card",
  "taken": "2026-12-12T05:06:41Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 2.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T05:09:19Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 3,
