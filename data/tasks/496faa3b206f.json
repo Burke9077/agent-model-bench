@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T07:41:26Z",
+ "generated": "2026-12-12T17:38:29Z",
  "id": "496faa3b206f",
  "url": "https://opengoat.com/pnp/lemmas/og-496faa3b206f",
  "label": "L2 task #88",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d L : ℤ), a < b → c < d → 0 < L → ((∃ t : ℤ, t = a ∧ (t + L) < b ∧ d < t) ↔ ((a) ≤ (a) ∧ (a) ≤ (b - L - 1) ∧ (d + 1) ≤ (a) ∧ (d + 1) ≤ (b - L - 1)))",
  "taken": "2026-12-11T16:42:18Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -22,7 +21,7 @@
    "setting": "default",
    "setting_pill": "effort: default",
    "route_name": "Qwen Cloud",
-   "role": "rescue"
+   "role": "first"
   },
   {
    "model": "claude-sonnet-5-5",
@@ -42,7 +41,7 @@
    "setting_pill": "effort: default",
    "setting_tip": "effort",
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.0077,
    "metered": true,
@@ -57,6 +56,10 @@
    "judge_calls": 3,
    "nudges": 0,
    "load1_mean": 2.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T16:45:41Z"
+   },
    "why": "learned",
    "activity": {
     "steps": 13,
@@ -74,7 +77,7 @@
  "feeds": [
   {
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "model": "qwen3.8-flash",
    "events": [
     {

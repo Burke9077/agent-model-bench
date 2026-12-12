@@ -97,7 +97,7 @@ L2 task #37,4602356eda30,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,Git
 L2 task #37,4602356eda30,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.3394,True,4.5,,,,,,e1
 L2 task #154,47793603a921,2,2026-12-12,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.2444,True,12.6,0,130444,1000000,18,0,e1
 L2 task #62,479f9179264d,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0053,True,1.5,0,13901,1000000,1,0,e1
-L2 task #88,496faa3b206f,2,,OPEN,2,rescue,qwen3.8-flash,Qwen Cloud,default,PASS,0.0077,True,2.2,0,16472,1000000,3,0,e1
+L2 task #88,496faa3b206f,2,2026-12-12,SOLVED,2,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0077,True,2.2,0,16472,1000000,3,0,e1
 L2 task #44,49f8de77ddb1,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0138,True,1.1,0,23386,1000000,3,0,e1
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,1,first,claude-haiku-5-5,Anthropic API,high,DQ-OTHER,0.7822,True,49.2,0,122811,1000000,74,147,e1
 L2 task #6,4c856fa998e9,2,2026-12-11,HANDED-BACK,3,bailout,claude-opus-5-5,Anthropic API,high,DQ-COST,2.3341,True,13.2,0,118820,1000000,1,1,e1
