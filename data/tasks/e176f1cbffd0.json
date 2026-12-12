@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T06:39:37Z",
+ "generated": "2026-12-12T07:41:26Z",
  "id": "e176f1cbffd0",
  "url": "https://opengoat.com/pnp/lemmas/og-e176f1cbffd0",
  "label": "L2 task #158",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n k r d : ℕ) (S : Finset (Fin n → Bool)) (C : Finset (Finset (Finset (Fin n × Bool)))), 1 ≤ k → 5 * k + 1 ≤ 3 * d → k * (k + 2 + r) + d ≤ n → 2 ^ n ≤ S.card * 2 ^ r → (∀ x ∈ S, ∀ y ∈ S, x ≠ y → 2 ≤ (Finset.univ.filter (fun i : Fin n => x i ≠ y i)).card) → (∀ x : Fin n → Bool, (∃ A ∈ C, ∀ B ∈ A, (∃ l ∈ B, x l.1 = l.2)) ↔ x ∈ S) → let W := ((C.biUnion id).filter (fun B => k < B.card)); (∀ B ∈ W, 2 ^ (k + 1) * ((S ×ˢ (Finset.univ : Finset (Fin n))).filter (fun p => let x := p.1; let i := p.2; (∃ l ∈ B, x l.1 = l.2) ∧ (¬ ∃ l ∈ B, Function.update x i (!(x i)) l.1 = l.2))).card ≤ (k + 1) * S.card) → 2 ^ (k + 2) ≤ C.card + W.card",
  "taken": "2026-12-12T04:46:46Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "BACKSTOP",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": "2026-12-12T06:01:21Z"
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -124,7 +123,7 @@
    "end": "2026-12-12T06:01:21Z",
    "harness_epoch": "e1",
    "handin": {
-    "result": "handed-in",
+    "result": "accepted",
     "at": "2026-12-12T06:01:21Z"
    },
    "passes": [
