@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T06:01:24Z",
+ "generated": "2026-12-12T06:12:10Z",
  "id": "fa1686576bff",
  "url": "https://opengoat.com/pnp/lemmas/og-fa1686576bff",
  "label": "L2 task #160",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let M : List ℕ := [34636833, 35719234, 37884036, 42213640, 50872848, 69345793, 71581730, 76022852, 83921032, 68227344, 138938625, 142643714, 151068708, 135413832, 136578192, 276906113, 285345026, 269748740, 271061032, 272670800, 553914433, 538452098, 539017476, 541132296, 545392688] let R := Finset (Fin 25) × Finset (Fin 30) let zero := fun (i : Fin 25) (j : Fin 30) => (M.getD i.val 0).testBit j.val = false let area := fun r : R => r.1.card * r.2.card let block := fun r : R => (∀ i ∈ r.1, ∀ j ∈ r.2, zero i j) ∧ r.1.Nonempty ∧ r.2.Nonempty ∧ (∀ i, (∀ j ∈ r.2, zero i j) → i ∈ r.1) ∧ (∀ j, (∀ i ∈ r.1, zero i j) → j ∈ r.2) let A : R := ({0,1,5,6,13,23}, {2,4,7,8,12,19,23,24,28}) let short := fun B : R => block B ∧ B.1.card = 13 ∧ B.2.card = 3 let apart := fun B C : R => (B.1 ∩ C.1 = ∅ ∨ B.2 ∩ C.2 = ∅) let wide := fun C : R => block C ∧ C.1.card = 6 ∧ C.2.card = 9 let tall := fun C : R => block C ∧ C.1.card = 9 ∧ C.2.card = 6 let pack := fun (B : R) (S : Finset R) => short B ∧ apart A B ∧ (∀ C ∈ S, (wide C ∨ tall C) ∧ apart A C ∧ apart B C) ∧ (∀ C ∈ S, ∀ D ∈ S, C ≠ D → apart C D) ∀ B D, short B → short D → B.2 = D.2 → B = D",
  "taken": "2026-12-12T05:01:28Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 2.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T05:03:59Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,
