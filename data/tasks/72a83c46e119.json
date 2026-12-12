@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T05:40:13Z",
+ "generated": "2026-12-12T05:45:13Z",
  "id": "72a83c46e119",
  "url": "https://opengoat.com/pnp/lemmas/og-72a83c46e119",
  "label": "L2 task #159",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 5 → Fin 8 → ℤ, let u : Fin 5 → Fin 8 := ![0,2,4,6,7]; (∑ σ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A i (u (σ i))) = ∑ k : Fin 5, (∑ τ : Equiv.Perm (Fin 4), ∏ i : Fin 4, A i.castSucc (u (k.succAbove (τ i)))) * A 4 (u k)",
  "taken": "2026-12-12T04:48:51Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 12,
    "nudges": 0,
    "load1_mean": 1.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T04:59:10Z"
+   },
    "activity": {
     "steps": 32,
     "edits": 14,
