@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T05:04:25Z",
+ "generated": "2026-12-12T05:18:47Z",
  "id": "2995a2fba5e0",
  "url": "https://opengoat.com/pnp/lemmas/og-2995a2fba5e0",
  "label": "L2 task #157",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (Z : Fin 25 → Fin 30 → Prop) (B : Fin 12 → Fin 30 → Prop), let R := fun k i => ∀ j, B k j → Z i j; let D := fun k j => ∀ i, i ≠ 2 → R k i → Z i j; ∀ (m : Fin 6 → Fin 12) (x : Fin 6 → Fin 25) (y : Fin 6 → Fin 30), (∀ a, x a ≠ 2 ∧ R (m a) (x a) ∧ B (m a) (y a)) → ∀ a, (∀ t, D (m a) t → Z (x a) t) ∧ D (m a) (y a)",
  "taken": "2026-12-12T04:40:28Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 1.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T04:43:32Z"
+   },
    "activity": {
     "steps": 8,
     "edits": 1,
