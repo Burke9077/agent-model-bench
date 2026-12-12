@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T20:09:54Z",
+ "generated": "2026-12-12T20:11:58Z",
  "id": "05dfbc641c74",
  "url": "https://opengoat.com/pnp/lemmas/og-05dfbc641c74",
  "label": "L2 task #167",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ L : List (Finset (Fin 25) × Finset (Fin 30)), let M : List ℕ := [34636833, 35719234, 37884036, 42213640, 50872848, 69345793, 71581730, 76022852, 83921032, 68227344, 138938625, 142643714, 151068708, 135413832, 136578192, 276906113, 285345026, 269748740, 271061032, 272670800, 553914433, 538452098, 539017476, 541132296, 545392688]; let z : Fin 25 → Fin 30 → Prop := fun i j => (M.getD i.val 0).testBit j.val = false; let cov : Prop := (∀ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L → ∀ i : Fin 25, i ∈ r.1 → ∀ j : Fin 30, j ∈ r.2 → z i j) ∧ ∀ (i : Fin 25) (j : Fin 30), z i j → ∃ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L ∧ i ∈ r.1 ∧ j ∈ r.2; let maxl : Finset (Fin 25) × Finset (Fin 30) → Prop := fun r => r.1.Nonempty ∧ r.2.Nonempty ∧ (∀ i : Fin 25, (∀ j : Fin 30, j ∈ r.2 → z i j) → i ∈ r.1) ∧ ∀ j : Fin 30, (∀ i : Fin 25, i ∈ r.1 → z i j) → j ∈ r.2; let ar : Finset (Fin 25) × Finset (Fin 30) → ℕ := fun r => r.1.card * r.2.card; ¬ (L.length = 14 ∧ cov ∧ (∀ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L → maxl r) ∧ (∃ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L ∧ ar r = 54 ∧ r.1.card = 6) ∧ (∀ p : Fin 25, 3 ≤ L.countP (fun r => p ∈ r.1)) ∧ ∃ (l : Fin 30) (r s : (Finset (Fin 25) × Finset (Fin 30))), (l.val = 23) ∧ (L.filter (fun p => l ∈ p.2) = [r,s] ∨ L.filter (fun p => l ∈ p.2) = [s,r]) ∧ r.2 = {23,0,5} ∧ s.2 ⊆ {4,7,23} ∧ (∀ i : Fin 25, z i l → i ∈ r.1 ∨ i ∈ s.1))",
  "taken": "2026-12-12T19:02:38Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-12T20:02:39Z",
-  "note": null
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
