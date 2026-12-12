@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T19:44:09Z",
+ "id": "05dfbc641c74",
+ "url": "https://opengoat.com/pnp/lemmas/og-05dfbc641c74",
+ "label": "L2 task #167",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ L : List (Finset (Fin 25) × Finset (Fin 30)), let M : List ℕ := [34636833, 35719234, 37884036, 42213640, 50872848, 69345793, 71581730, 76022852, 83921032, 68227344, 138938625, 142643714, 151068708, 135413832, 136578192, 276906113, 285345026, 269748740, 271061032, 272670800, 553914433, 538452098, 539017476, 541132296, 545392688]; let z : Fin 25 → Fin 30 → Prop := fun i j => (M.getD i.val 0).testBit j.val = false; let cov : Prop := (∀ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L → ∀ i : Fin 25, i ∈ r.1 → ∀ j : Fin 30, j ∈ r.2 → z i j) ∧ ∀ (i : Fin 25) (j : Fin 30), z i j → ∃ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L ∧ i ∈ r.1 ∧ j ∈ r.2; let maxl : Finset (Fin 25) × Finset (Fin 30) → Prop := fun r => r.1.Nonempty ∧ r.2.Nonempty ∧ (∀ i : Fin 25, (∀ j : Fin 30, j ∈ r.2 → z i j) → i ∈ r.1) ∧ ∀ j : Fin 30, (∀ i : Fin 25, i ∈ r.1 → z i j) → j ∈ r.2; let ar : Finset (Fin 25) × Finset (Fin 30) → ℕ := fun r => r.1.card * r.2.card; ¬ (L.length = 14 ∧ cov ∧ (∀ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L → maxl r) ∧ (∃ r : Finset (Fin 25) × Finset (Fin 30), r ∈ L ∧ ar r = 54 ∧ r.1.card = 6) ∧ (∀ p : Fin 25, 3 ≤ L.countP (fun r => p ∈ r.1)) ∧ ∃ (l : Fin 30) (r s : (Finset (Fin 25) × Finset (Fin 30))), (l.val = 23) ∧ (L.filter (fun p => l ∈ p.2) = [r,s] ∨ L.filter (fun p => l ∈ p.2) = [s,r]) ∧ r.2 = {23,0,5} ∧ s.2 ⊆ {4,7,23} ∧ (∀ i : Fin 25, z i l → i ∈ r.1 ∨ i ∈ s.1))",
+ "taken": "2026-12-12T19:02:38Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-12T19:02:44Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "low",
+   "setting_pill": "effort: low",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "qwen3.8-flash",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "qwen3.8-flash|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-12T19:02:44Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 10,
+    "edits": 3,
+    "reads": 6,
+    "shell": 2,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 0,
+    "ctx_now": 25899
+   },
+   "cost_so_far": 0.0234,
+   "last_event": "2026-12-12T19:40:48Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "qwen3.8-flash",
+   "events": [
+    {
+     "t": 1797102164.3,
+     "k": "start"
+    },
+    {
+     "t": 1797102169.0,
+     "k": "step",
+     "n": 1,
+     "ctx": 7281,
+     "usd": 0.0015,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797102172.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 8257,
+     "usd": 0.0019,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1797102262.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 11844,
+     "usd": 0.0064,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797102302.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 19918,
+     "usd": 0.0098,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797102312.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 23188,
+     "usd": 0.0112,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797102621.5,
+     "k": "step",
+     "n": 6,
+     "ctx": 24157,
+     "usd": 0.0121
+    },
+    {
+     "t": 1797104428.3,
+     "k": "step",
+     "n": 7,
+     "ctx": 24934,
+     "usd": 0.0171
+    },
+    {
+     "t": 1797104436.1,
+     "k": "step",
+     "n": 8,
+     "ctx": 25144,
+     "usd": 0.0223
+    },
+    {
+     "t": 1797104439.6,
+     "k": "step",
+     "n": 9,
+     "ctx": 25764,
+     "usd": 0.0229,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797104448.9,
+     "k": "step",
+     "n": 10,
+     "ctx": 25899,
+     "usd": 0.0234
+    },
+    {
+     "t": 1797104448.9,
+     "k": "judge",
+     "v": "FAIL"
+    }
+   ]
+  }
+ ]
+}
