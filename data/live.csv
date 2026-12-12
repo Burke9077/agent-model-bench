@@ -68,7 +68,7 @@ L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-10
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,DQ-COST,0.7238,True,10.9,0,21216,1000000,0,1,e1
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.4539,True,13.3,0,195563,1000000,2,5,e1
 L2 task #39,2a7f0338748c,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.3198,True,5.2,,,,,,e1
-L2 task #151,2aa03f8ee3b2,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.017,True,1.5,0,17840,1000000,2,0,e1
+L2 task #151,2aa03f8ee3b2,2,2026-12-12,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.017,True,1.5,0,17840,1000000,2,0,e1
 L2 task #121,2b2a4781eafb,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0687,True,13.2,0,83968,1000000,6,0,e1
 L2 task #32,3058c8e4a927,2,2026-12-11,HANDED-BACK,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,HOLD-CUT,0.4845,True,33.0,0,268416,1000000,22,0,e1
 L2 task #32,3058c8e4a927,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,1.2706,True,13.7,0,107031,1000000,9,8,e1
@@ -125,6 +125,7 @@ L2 task #150,6d5798ad912d,2,2026-12-12,SOLVED,1,first,deepseek-v4.1-flash-1017,Q
 L2 task #148,6e40967dadc0,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0071,True,0.9,0,11257,1000000,2,0,e1
 L2 task #50,6e4f2cb13fdc,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.053,True,0.9,0,15923,1000000,1,0,e1
 L2 task #117,6e667d29bf40,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0052,True,1.9,0,14737,1000000,2,0,e1
+L2 task #152,7347ffc10e99,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0046,True,0.7,0,9574,1000000,1,0,e1
 L2 task #74,73f157ed643a,2,,OPEN,3,bailout,claude-sonnet-5-5,Anthropic API,high,PASS,0.0507,True,0.7,0,12751,1000000,1,0,e1
 L2 task #52,77b0f98ab6fc,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.0116,True,0.5,0,10360,1000000,1,0,e1
 L2 task #89,77ed0800515a,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0025,True,0.9,0,10056,1000000,1,0,e1

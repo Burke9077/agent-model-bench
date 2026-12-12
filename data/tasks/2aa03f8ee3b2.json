@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T00:14:51Z",
+ "generated": "2026-12-12T00:26:41Z",
  "id": "2aa03f8ee3b2",
  "url": "https://opengoat.com/pnp/lemmas/og-2aa03f8ee3b2",
  "label": "L2 task #151",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (P : Nat → Prop) (L : List Bool → Prop) (q : Nat → List Bool) (F : Finset Nat) (a : Nat) (m : Nat), (∀ i ∈ F, L (q i) ↔ P a ∨ P i) → (∀ i ∈ F, (q i).length ≤ m) → ∀ (D E : Finset (List Bool)), (∀ w, L w → w.length ≤ m → w ∈ D ∨ w ∈ E) → P a → ∃ R : Finset Nat, R ⊆ F ∧ R.card ≤ (D.card + E.card) ∧ R.image q = F.image q",
  "taken": "2026-12-12T00:11:02Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 1.3,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T00:13:49Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 2,
