@@ -1,0 +1,443 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T05:04:25Z",
+ "id": "72a83c46e119",
+ "url": "https://opengoat.com/pnp/lemmas/og-72a83c46e119",
+ "label": "L2 task #159",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ A : Fin 5 → Fin 8 → ℤ, let u : Fin 5 → Fin 8 := ![0,2,4,6,7]; (∑ σ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A i (u (σ i))) = ∑ k : Fin 5, (∑ τ : Equiv.Perm (Fin 4), ∏ i : Fin 4, A i.castSucc (u (k.succAbove (τ i)))) * A 4 (u k)",
+ "taken": "2026-12-12T04:48:51Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 4,
+  "verdict": "pending",
+  "since": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.1437,
+   "metered": true,
+   "wall_min": 8.9,
+   "start": "2026-12-12T04:48:55Z",
+   "end": "2026-12-12T04:57:47Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 102644,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 12,
+   "nudges": 0,
+   "load1_mean": 1.9,
+   "activity": {
+    "steps": 32,
+    "edits": 14,
+    "reads": 5,
+    "shell": 4,
+    "judge_calls": 12,
+    "judge_pass": 1,
+    "judge_fail": 11,
+    "nudges": 0,
+    "ctx_now": 102644
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797050935.1,
+     "k": "start"
+    },
+    {
+     "t": 1797050940.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 6406,
+     "usd": 0.0005,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797050942.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 7325,
+     "usd": 0.001,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797050946.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 7642,
+     "usd": 0.0016,
+     "tools": {
+      "read": 4
+     }
+    },
+    {
+     "t": 1797050967.7,
+     "k": "step",
+     "n": 4,
+     "ctx": 9058,
+     "usd": 0.0066,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797050977.5,
+     "k": "step",
+     "n": 5,
+     "ctx": 12682,
+     "usd": 0.008
+    },
+    {
+     "t": 1797050977.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 8
+    },
+    {
+     "t": 1797050990.5,
+     "k": "step",
+     "n": 6,
+     "ctx": 15117,
+     "usd": 0.0118,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797050997.8,
+     "k": "step",
+     "n": 7,
+     "ctx": 17355,
+     "usd": 0.013
+    },
+    {
+     "t": 1797050997.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 18
+    },
+    {
+     "t": 1797051057.8,
+     "k": "step",
+     "n": 8,
+     "ctx": 19978,
+     "usd": 0.0269,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051065.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 30
+    },
+    {
+     "t": 1797051065.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 30415,
+     "usd": 0.0307
+    },
+    {
+     "t": 1797051088.0,
+     "k": "step",
+     "n": 10,
+     "ctx": 32640,
+     "usd": 0.0365,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797051115.0,
+     "k": "step",
+     "n": 11,
+     "ctx": 48691,
+     "usd": 0.047,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051123.1,
+     "k": "step",
+     "n": 12,
+     "ctx": 52611,
+     "usd": 0.0497
+    },
+    {
+     "t": 1797051123.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 31
+    },
+    {
+     "t": 1797051131.0,
+     "k": "step",
+     "n": 13,
+     "ctx": 54010,
+     "usd": 0.0529,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051188.3,
+     "k": "step",
+     "n": 14,
+     "ctx": 55036,
+     "usd": 0.055
+    },
+    {
+     "t": 1797051188.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 5
+    },
+    {
+     "t": 1797051193.8,
+     "k": "step",
+     "n": 15,
+     "ctx": 55930,
+     "usd": 0.0578,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051202.2,
+     "k": "step",
+     "n": 16,
+     "ctx": 56656,
+     "usd": 0.0598
+    },
+    {
+     "t": 1797051202.2,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 6
+    },
+    {
+     "t": 1797051215.2,
+     "k": "step",
+     "n": 17,
+     "ctx": 57963,
+     "usd": 0.0644,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051239.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797051239.4,
+     "k": "step",
+     "n": 18,
+     "ctx": 60045,
+     "usd": 0.0668
+    },
+    {
+     "t": 1797051250.5,
+     "k": "step",
+     "n": 19,
+     "ctx": 77831,
+     "usd": 0.0763,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051267.7,
+     "k": "step",
+     "n": 20,
+     "ctx": 79808,
+     "usd": 0.0793
+    },
+    {
+     "t": 1797051267.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797051323.7,
+     "k": "step",
+     "n": 21,
+     "ctx": 82176,
+     "usd": 0.0956,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051338.1,
+     "k": "step",
+     "n": 22,
+     "ctx": 93125,
+     "usd": 0.1014
+    },
+    {
+     "t": 1797051338.1,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 2
+    },
+    {
+     "t": 1797051356.5,
+     "k": "step",
+     "n": 23,
+     "ctx": 93982,
+     "usd": 0.1082,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051372.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797051372.5,
+     "k": "step",
+     "n": 24,
+     "ctx": 97136,
+     "usd": 0.1121
+    },
+    {
+     "t": 1797051387.6,
+     "k": "step",
+     "n": 25,
+     "ctx": 97497,
+     "usd": 0.117,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051393.2,
+     "k": "step",
+     "n": 26,
+     "ctx": 99075,
+     "usd": 0.1215,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051412.2,
+     "k": "step",
+     "n": 27,
+     "ctx": 100016,
+     "usd": 0.1249
+    },
+    {
+     "t": 1797051412.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797051424.0,
+     "k": "step",
+     "n": 28,
+     "ctx": 100455,
+     "usd": 0.13,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051427.3,
+     "k": "step",
+     "n": 29,
+     "ctx": 102141,
+     "usd": 0.1339,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051449.1,
+     "k": "step",
+     "n": 30,
+     "ctx": 102435,
+     "usd": 0.1372
+    },
+    {
+     "t": 1797051449.1,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797051461.9,
+     "k": "step",
+     "n": 31,
+     "ctx": 102553,
+     "usd": 0.1404,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797051465.0,
+     "k": "step",
+     "n": 32,
+     "ctx": 102644,
+     "usd": 0.1437
+    },
+    {
+     "t": 1797051467.8,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
