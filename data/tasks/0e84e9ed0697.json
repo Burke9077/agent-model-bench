@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:40:52Z",
+ "generated": "2026-12-12T17:42:05Z",
  "id": "0e84e9ed0697",
  "url": "https://opengoat.com/pnp/lemmas/og-0e84e9ed0697",
  "label": "L2 task #144",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let c : Fin 6 → Fin 8 := ![2,3,4,5,6,7]; (∑ σ : Equiv.Perm (Fin 8), if σ 0 = 1 ∧ σ 7 = 0 then ∏ k : Fin 8, A k (σ k) else 0) = A 0 1 * (∑ τ : Equiv.Perm (Fin 6), ∏ k : Fin 6, A (Fin.ofNat 8 (k.val + 1)) (c (τ k))) * A 7 0",
  "taken": "2026-12-11T22:55:54Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 6,
    "nudges": 0,
    "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T23:24:41Z"
+   },
    "activity": {
     "steps": 33,
     "edits": 15,
