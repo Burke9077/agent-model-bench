@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T05:33:25Z",
+ "generated": "2026-12-12T05:34:35Z",
  "id": "79bc49e099c4",
  "url": "https://opengoat.com/pnp/lemmas/og-79bc49e099c4",
  "label": "L2 task #156",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ A : Fin 8 → Fin 8 → ℤ, let u : Fin 3 → Fin 8 := ![0,4,5]; let v : Fin 5 → Fin 8 := ![1,2,3,6,7]; (∑ σ : Equiv.Perm (Fin 8), if (∀ i : Fin 3, ∃ j : Fin 3, σ (Fin.castAdd 5 i) = u j) then ∏ i : Fin 8, A i (σ i) else 0) = (∑ π : Equiv.Perm (Fin 3), ∏ i : Fin 3, A (Fin.castAdd 5 i) (u (π i))) * (∑ τ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A (Fin.natAdd 3 i) (v (τ i)))",
  "taken": "2026-12-12T04:31:07Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 7,
    "nudges": 0,
    "load1_mean": 1.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T04:40:45Z"
+   },
    "activity": {
     "steps": 22,
     "edits": 9,
