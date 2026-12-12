@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:42:05Z",
+ "generated": "2026-12-12T17:43:17Z",
  "id": "4234e256592b",
  "url": "https://opengoat.com/pnp/lemmas/og-4234e256592b",
  "label": "L2 task #113",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (m n c : ℕ) (M : Matrix (Fin m) (Fin n) ℚ) (p : Fin n → Fin c), let S : Matrix (Fin m) (Fin c) ℚ := fun i j => ∑ k : Fin n, if p k = j then M i k else 0; S.rank = M.rank ↔ ∀ k, ∃ a : Fin c → ℚ, ∀ i, M i k = ∑ j, a j * S i j",
  "taken": "2026-12-11T18:50:20Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 11,
    "nudges": 0,
    "load1_mean": 3.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T19:07:03Z"
+   },
    "activity": {
     "steps": 34,
     "edits": 23,
