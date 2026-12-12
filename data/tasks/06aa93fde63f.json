@@ -1,0 +1,374 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T04:47:05Z",
+ "id": "06aa93fde63f",
+ "url": "https://opengoat.com/pnp/lemmas/og-06aa93fde63f",
+ "label": "L2 task #153",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ A : Fin 5 → Fin 8 → ℤ, let u : Fin 5 → Fin 8 := ![0,2,5,6,7]; (∑ σ : Equiv.Perm (Fin 5), ∏ i : Fin 5, A i (u (σ i))) = ∑ j : Fin 5, A (Fin.last 4) (u j) * ∑ τ : Equiv.Perm (Fin 4), ∏ i : Fin 4, A (Fin.castSucc i) (u (j.succAbove (τ i)))",
+ "taken": "2026-12-12T04:13:23Z",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
+ "stage": {
+  "at": 5,
+  "verdict": "accepted"
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.1607,
+   "metered": true,
+   "wall_min": 10.1,
+   "start": "2026-12-12T04:13:27Z",
+   "end": "2026-12-12T04:23:36Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 101444,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 11,
+   "nudges": 0,
+   "load1_mean": 1.8,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T04:24:52Z"
+   },
+   "activity": {
+    "steps": 26,
+    "edits": 6,
+    "reads": 5,
+    "shell": 3,
+    "judge_calls": 11,
+    "judge_pass": 2,
+    "judge_fail": 9,
+    "nudges": 0,
+    "ctx_now": 101444
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797048807.4,
+     "k": "start"
+    },
+    {
+     "t": 1797048811.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 6463,
+     "usd": 0.0017,
+     "tools": {
+      "shell": 1,
+      "read": 3
+     }
+    },
+    {
+     "t": 1797048850.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 7819,
+     "usd": 0.0089
+    },
+    {
+     "t": 1797048850.2,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 6
+    },
+    {
+     "t": 1797048901.2,
+     "k": "step",
+     "n": 3,
+     "ctx": 14661,
+     "usd": 0.0189
+    },
+    {
+     "t": 1797048901.2,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 16
+    },
+    {
+     "t": 1797048945.7,
+     "k": "step",
+     "n": 4,
+     "ctx": 23630,
+     "usd": 0.0281
+    },
+    {
+     "t": 1797048945.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 7
+    },
+    {
+     "t": 1797049079.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 31721,
+     "usd": 0.0559
+    },
+    {
+     "t": 1797049079.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 6
+    },
+    {
+     "t": 1797049117.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1797049118.0,
+     "k": "step",
+     "n": 6,
+     "ctx": 54916,
+     "usd": 0.065
+    },
+    {
+     "t": 1797049132.4,
+     "k": "step",
+     "n": 7,
+     "ctx": 61203,
+     "usd": 0.0686
+    },
+    {
+     "t": 1797049132.4,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    },
+    {
+     "t": 1797049231.8,
+     "k": "step",
+     "n": 8,
+     "ctx": 62613,
+     "usd": 0.0934
+    },
+    {
+     "t": 1797049231.8,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 4
+    },
+    {
+     "t": 1797049234.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 82731,
+     "usd": 0.0964
+    },
+    {
+     "t": 1797049241.2,
+     "k": "step",
+     "n": 10,
+     "ctx": 82912,
+     "usd": 0.0991
+    },
+    {
+     "t": 1797049249.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 9
+    },
+    {
+     "t": 1797049250.0,
+     "k": "step",
+     "n": 11,
+     "ctx": 83213,
+     "usd": 0.1018
+    },
+    {
+     "t": 1797049256.5,
+     "k": "step",
+     "n": 12,
+     "ctx": 83597,
+     "usd": 0.1045,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797049282.2,
+     "k": "step",
+     "n": 13,
+     "ctx": 86015,
+     "usd": 0.1132
+    },
+    {
+     "t": 1797049292.7,
+     "k": "step",
+     "n": 14,
+     "ctx": 90814,
+     "usd": 0.1163,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797049296.0,
+     "k": "step",
+     "n": 15,
+     "ctx": 92764,
+     "usd": 0.1199,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049300.2,
+     "k": "step",
+     "n": 16,
+     "ctx": 93025,
+     "usd": 0.1232,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049306.8,
+     "k": "step",
+     "n": 17,
+     "ctx": 93399,
+     "usd": 0.1266,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049313.6,
+     "k": "step",
+     "n": 18,
+     "ctx": 93733,
+     "usd": 0.1297,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049316.2,
+     "k": "step",
+     "n": 19,
+     "ctx": 93906,
+     "usd": 0.1327,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049328.7,
+     "k": "step",
+     "n": 20,
+     "ctx": 94063,
+     "usd": 0.1357
+    },
+    {
+     "t": 1797049328.7,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797049341.1,
+     "k": "step",
+     "n": 21,
+     "ctx": 94273,
+     "usd": 0.1395,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797049344.4,
+     "k": "step",
+     "n": 22,
+     "ctx": 95137,
+     "usd": 0.1426,
+     "tools": {
+      "read": 1
+     }
+    },
+    {
+     "t": 1797049361.5,
+     "k": "step",
+     "n": 23,
+     "ctx": 97976,
+     "usd": 0.1499,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797049383.0,
+     "k": "step",
+     "n": 24,
+     "ctx": 100982,
+     "usd": 0.1539
+    },
+    {
+     "t": 1797049383.0,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797049405.3,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797049405.4,
+     "k": "step",
+     "n": 25,
+     "ctx": 101136,
+     "usd": 0.1573
+    },
+    {
+     "t": 1797049413.5,
+     "k": "step",
+     "n": 26,
+     "ctx": 101444,
+     "usd": 0.1607
+    },
+    {
+     "t": 1797049416.1,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
