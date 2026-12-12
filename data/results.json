@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T18:53:18Z",
+ "generated": "2026-12-12T18:54:33Z",
  "npass": 123,
  "nqueued": 5,
  "tasks": [
@@ -850,7 +850,7 @@
      },
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L2",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     },
@@ -1256,7 +1256,7 @@
      "role": "setting",
      "lifecycle": {
       "kind": "pool",
-      "text": "in live pool L1",
+      "text": "in live pool L1 · L2",
       "tip": "pool"
      }
     },
@@ -2356,6 +2356,11 @@
       "total": 0,
       "passes": 3,
       "unprompted": 3
+     },
+     "lifecycle": {
+      "kind": "pool",
+      "text": "in live pool L1",
+      "tip": "pool"
      }
     },
     {
@@ -3183,11 +3188,6 @@
       "total": 0,
       "passes": 2,
       "unprompted": 2
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
      }
     },
     {
@@ -3592,11 +3592,6 @@
       "total": 9,
       "passes": 3,
       "unprompted": 3
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
      }
     },
     {
@@ -3703,12 +3698,7 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L2",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -4675,12 +4665,7 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L1",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -4939,12 +4924,7 @@
       "passes": 2,
       "unprompted": 2
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L3",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -5631,12 +5611,7 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L2",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
@@ -5762,11 +5737,6 @@
       "total": 0,
       "passes": 4,
       "unprompted": 4
-     },
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L3",
-      "tip": "pool"
      }
     },
     {
@@ -5979,12 +5949,7 @@
       "passes": 3,
       "unprompted": 3
      },
-     "role": "setting",
-     "lifecycle": {
-      "kind": "pool",
-      "text": "in live pool L2",
-      "tip": "pool"
-     }
+     "role": "setting"
     },
     {
      "round": "replay",
