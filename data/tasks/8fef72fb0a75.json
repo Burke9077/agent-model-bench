@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:39:40Z",
+ "generated": "2026-12-12T17:40:52Z",
  "id": "8fef72fb0a75",
  "url": "https://opengoat.com/pnp/lemmas/og-8fef72fb0a75",
  "label": "L2 task #70",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b e f l u v w : ℤ), a < b → e < f → ((∃ c d : ℤ, l ≤ c ∧ c ≤ u ∧ v ≤ d ∧ d ≤ w ∧ c < d ∧ c < a ∧ d = b ∧ c > f) ↔ ((max (l) (f + 1)) ≤ (min (u) (a - 1)) ∧ (max (v) (b)) ≤ (min (w) (b)) ∧ (max (l) (f + 1)) < (min (w) (b))))",
  "taken": "2026-12-11T14:36:28Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 2.7,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T14:39:13Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 2,
