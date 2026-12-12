@@ -1,0 +1,668 @@
+{
+ "updated": "2026-12-12T19:07:30Z",
+ "results": "2026-12-12T18:55:47Z",
+ "running": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #166",
+   "start": "2026-12-12T18:55:29Z",
+   "spend_usd": 0.0867,
+   "compactions": 0,
+   "updated": "2026-12-12T19:07:30Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "fc6a4f2fe8ac",
+   "steps": 11,
+   "judge_calls": 3,
+   "judge_pass": 0,
+   "judge_fail": 3,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797102049.5,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797102064.1,
+     "k": "step",
+     "n": 8,
+     "ctx": 75559,
+     "usd": 0.0782,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797102089.2,
+     "k": "step",
+     "n": 9,
+     "ctx": 76012,
+     "usd": 0.0806
+    },
+    {
+     "t": 1797102089.2,
+     "k": "judge",
+     "v": "FAIL"
+    },
+    {
+     "t": 1797102092.0,
+     "k": "step",
+     "n": 10,
+     "ctx": 76277,
+     "usd": 0.0831,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797102098.4,
+     "k": "step",
+     "n": 11,
+     "ctx": 77193,
+     "usd": 0.0867,
+     "tools": {
+      "edit": 1
+     }
+    }
+   ],
+   "context_tokens": 77193,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000
+  },
+  {
+   "model": "qwen3.8-flash",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #167",
+   "start": "2026-12-12T19:02:44Z",
+   "spend_usd": 0.0112,
+   "compactions": 0,
+   "updated": "2026-12-12T19:05:44Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "05dfbc641c74",
+   "steps": 5,
+   "judge_calls": 0,
+   "judge_pass": 0,
+   "judge_fail": 0,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797102164.3,
+     "k": "start"
+    },
+    {
+     "t": 1797102169.0,
+     "k": "step",
+     "n": 1,
+     "ctx": 7281,
+     "usd": 0.0015,
+     "tools": {
+      "shell": 1,
+      "read": 1
+     }
+    },
+    {
+     "t": 1797102172.2,
+     "k": "step",
+     "n": 2,
+     "ctx": 8257,
+     "usd": 0.0019,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1797102262.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 11844,
+     "usd": 0.0064,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797102302.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 19918,
+     "usd": 0.0098,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797102312.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 23188,
+     "usd": 0.0112,
+     "tools": {
+      "edit": 1
+     }
+    }
+   ],
+   "context_tokens": 23188,
+   "compaction_trigger": 951616,
+   "context_limit": 1000000
+  }
+ ],
+ "recent": [
+  {
+   "model": "backstop agent",
+   "route": "Claude Code",
+   "setting": "default",
+   "task": "L2 task #158",
+   "start": "2026-12-12T05:39:01Z",
+   "spend_usd": null,
+   "compactions": 0,
+   "updated": "2026-12-12T07:41:21Z",
+   "round": "live",
+   "level": 2,
+   "role": "backstop",
+   "metered": false,
+   "id": "e176f1cbffd0",
+   "end": "2026-12-12T07:41:21Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "route": "Anthropic API",
+   "setting": "high",
+   "task": "L2 task #158",
+   "start": "2026-12-12T05:33:22Z",
+   "spend_usd": 0.5939,
+   "compactions": 0,
+   "updated": "2026-12-12T05:39:01Z",
+   "round": "live",
+   "level": 2,
+   "role": "rescue",
+   "id": "e176f1cbffd0",
+   "steps": 5,
+   "judge_calls": 0,
+   "judge_pass": 0,
+   "judge_fail": 0,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797053606.3,
+     "k": "step",
+     "n": 1,
+     "ctx": 9539,
+     "usd": 0.0247,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797053608.1,
+     "k": "step",
+     "n": 2,
+     "ctx": 12928,
+     "usd": 0.0355,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797053610.0,
+     "k": "step",
+     "n": 3,
+     "ctx": 13453,
+     "usd": 0.0395,
+     "tools": {
+      "read": 1,
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797053907.4,
+     "k": "step",
+     "n": 4,
+     "ctx": 15151,
+     "usd": 0.4352,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797053937.4,
+     "k": "step",
+     "n": 5,
+     "ctx": 55036,
+     "usd": 0.5939,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797053938.7,
+     "k": "end",
+     "o": "DQ-COST"
+    }
+   ],
+   "context_tokens": 55036,
+   "compaction_trigger": 934464,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:39:01Z",
+   "outcome": "DQ-COST"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #158",
+   "start": "2026-12-12T04:46:50Z",
+   "spend_usd": 0.5773,
+   "compactions": 0,
+   "updated": "2026-12-12T05:33:20Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "e176f1cbffd0",
+   "steps": 14,
+   "judge_calls": 1,
+   "judge_pass": 0,
+   "judge_fail": 1,
+   "nudges": 5,
+   "feed_tail": [
+    {
+     "t": 1797052637.0,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1797053092.5,
+     "k": "step",
+     "n": 13,
+     "ctx": 281587,
+     "usd": 0.488
+    },
+    {
+     "t": 1797053095.5,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797053560.9,
+     "k": "step",
+     "n": 14,
+     "ctx": 347240,
+     "usd": 0.5773
+    },
+    {
+     "t": 1797053564.0,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797053579.0,
+     "k": "end",
+     "o": "DQ-COST"
+    }
+   ],
+   "context_tokens": 347240,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:33:20Z",
+   "outcome": "DQ-COST"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #163",
+   "start": "2026-12-12T05:25:24Z",
+   "spend_usd": 0.1093,
+   "compactions": 0,
+   "updated": "2026-12-12T05:31:50Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "24c6a8759c6c",
+   "steps": 19,
+   "judge_calls": 5,
+   "judge_pass": 1,
+   "judge_fail": 4,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797053455.6,
+     "k": "step",
+     "n": 16,
+     "ctx": 79033,
+     "usd": 0.1011,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797053477.4,
+     "k": "step",
+     "n": 17,
+     "ctx": 81655,
+     "usd": 0.1037
+    },
+    {
+     "t": 1797053477.4,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797053482.7,
+     "k": "step",
+     "n": 18,
+     "ctx": 82591,
+     "usd": 0.1065,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797053486.2,
+     "k": "step",
+     "n": 19,
+     "ctx": 82664,
+     "usd": 0.1093
+    },
+    {
+     "t": 1797053488.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 82664,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:31:50Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #162",
+   "start": "2026-12-12T05:12:01Z",
+   "spend_usd": 0.0102,
+   "compactions": 0,
+   "updated": "2026-12-12T05:13:07Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "5a60043890da",
+   "steps": 5,
+   "judge_calls": 1,
+   "judge_pass": 1,
+   "judge_fail": 0,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797052332.9,
+     "k": "step",
+     "n": 2,
+     "ctx": 21224,
+     "usd": 0.0067,
+     "tools": {
+      "read": 3
+     }
+    },
+    {
+     "t": 1797052337.2,
+     "k": "step",
+     "n": 3,
+     "ctx": 23754,
+     "usd": 0.0085,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797052358.8,
+     "k": "step",
+     "n": 4,
+     "ctx": 24278,
+     "usd": 0.0093
+    },
+    {
+     "t": 1797052358.8,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797052361.7,
+     "k": "step",
+     "n": 5,
+     "ctx": 24392,
+     "usd": 0.0102
+    },
+    {
+     "t": 1797052365.1,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 24392,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:13:07Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #161",
+   "start": "2026-12-12T05:06:45Z",
+   "spend_usd": 0.0131,
+   "compactions": 0,
+   "updated": "2026-12-12T05:08:29Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "13e02f0c0a14",
+   "steps": 9,
+   "judge_calls": 3,
+   "judge_pass": 1,
+   "judge_fail": 2,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797052058.2,
+     "k": "step",
+     "n": 6,
+     "ctx": 13556,
+     "usd": 0.0111,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797052079.8,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797052079.9,
+     "k": "step",
+     "n": 7,
+     "ctx": 14308,
+     "usd": 0.0119
+    },
+    {
+     "t": 1797052082.6,
+     "k": "step",
+     "n": 8,
+     "ctx": 14427,
+     "usd": 0.0124,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797052085.5,
+     "k": "step",
+     "n": 9,
+     "ctx": 14508,
+     "usd": 0.0131
+    },
+    {
+     "t": 1797052087.9,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 14508,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:08:29Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #160",
+   "start": "2026-12-12T05:01:34Z",
+   "spend_usd": 0.0102,
+   "compactions": 0,
+   "updated": "2026-12-12T05:03:10Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "fa1686576bff",
+   "steps": 7,
+   "judge_calls": 2,
+   "judge_pass": 1,
+   "judge_fail": 1,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797051739.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 13426,
+     "usd": 0.0084,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051761.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 14243,
+     "usd": 0.009
+    },
+    {
+     "t": 1797051761.2,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797051763.6,
+     "k": "step",
+     "n": 6,
+     "ctx": 14525,
+     "usd": 0.0096,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797051766.0,
+     "k": "step",
+     "n": 7,
+     "ctx": 14596,
+     "usd": 0.0102
+    },
+    {
+     "t": 1797051768.1,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 14596,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T05:03:10Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #159",
+   "start": "2026-12-12T04:48:55Z",
+   "spend_usd": 0.1437,
+   "compactions": 0,
+   "updated": "2026-12-12T04:58:10Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "72a83c46e119",
+   "steps": 32,
+   "judge_calls": 12,
+   "judge_pass": 1,
+   "judge_fail": 11,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797051427.3,
+     "k": "step",
+     "n": 29,
+     "ctx": 102141,
+     "usd": 0.1339,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797051449.1,
+     "k": "step",
+     "n": 30,
+     "ctx": 102435,
+     "usd": 0.1372
+    },
+    {
+     "t": 1797051449.1,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797051461.9,
+     "k": "step",
+     "n": 31,
+     "ctx": 102553,
+     "usd": 0.1404,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797051465.0,
+     "k": "step",
+     "n": 32,
+     "ctx": 102644,
+     "usd": 0.1437
+    },
+    {
+     "t": 1797051467.8,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 102644,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-12T04:58:10Z",
+   "outcome": "PASS"
+  }
+ ],
+ "flags": {}
+}
