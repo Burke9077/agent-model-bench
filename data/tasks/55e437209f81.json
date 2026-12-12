@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T21:36:30Z",
+ "generated": "2026-12-12T21:37:47Z",
  "id": "55e437209f81",
  "url": "https://opengoat.com/pnp/lemmas/og-55e437209f81",
  "label": "L2 task #169",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let M : List ℕ := [34636833,35719234,37884036,42213640,50872848,69345793,71581730,76022852,83921032,68227344,138938625,142643714,151068708,135413832,136578192,276906113,285345026,269748740,271061032,272670800,553914433,538452098,539017476,541132296,545392688]; let z : Fin 25 → Fin 30 → Prop := fun i j => (M.getD i.val 0).testBit j.val = false; let a : Finset (Fin 25) × Finset (Fin 30) := ({0,1,5,6,13,23},{2,4,7,8,12,19,23,24,28}); let box := fun S : Finset (Fin 25) => (S,Finset.univ.filter (fun j => ∀ i ∈ S,z i j)); let D := Finset (Fin 25) × Finset (Fin 30); let ar := fun r : D => r.1.card * r.2.card; let ok := fun r : D => ar r ≤ 54 ∧ (∃ j ∈ r.2, ¬ z 18 j) ∧ (∀ i ∈ r.1, ∀ j ∈ r.2, z i j) ∧ (∀ i, (∀ j ∈ r.2, z i j) → i ∈ r.1) ∧ ∀ j, (∀ i ∈ r.1, z i j) → j ∈ r.2; let core := fun R : List D => R.length = 9 ∧ R.Pairwise (fun r s => ar s ≤ ar r) ∧ 441 ≤ (R.map ar).sum ∧ ∀ r ∈ R, ok r ∧ 36 ≤ ar r ∧ 538 ≤ (R.map ar).sum + 2 * ar r; let X := Fin 25 × Fin 30; ∀ R g h, core R → g ≠ h → ¬ z 18 g → ¬ z 18 h → let L := a :: box {2,18} :: box {9,11,18,20} :: R; let H := fun x : X => z x.1 x.2 ∧ ∀ r ∈ L, x.1 ∈ r.1 → x.2 ∉ r.2; ¬ (let D0 := fun i => (∃ j, H (i,j)) ∧ (¬ z i g ∨ ¬ z i h ∨ ∃ x, H x ∧ ¬ z i x.2); ∃ W : Finset (Fin 25), W.card ≤ 8 ∧ (∀ i ∈ W, D0 i ∧ z i g ∧ z i h) ∧ (∀ i, D0 i → z i g ∨ z i h) ∧ (let red := fun i => D0 i ∧ (¬ z i h ∨ i ∈ W); let blue := fun i => D0 i ∧ ¬ red i; ∀ i j, H (i,j) → (¬ blue i ∧ ∀ k, red k → z k j) ∨ (¬ red i ∧ ∀ k, blue k → z k j)))",
  "taken": "2026-12-12T20:13:58Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-12T21:33:58Z",
-  "note": null
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
