@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T18:55:47Z",
+ "id": "fc6a4f2fe8ac",
+ "url": "https://opengoat.com/pnp/lemmas/og-fc6a4f2fe8ac",
+ "label": "L2 task #166",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let M : List ℕ := [34636833, 35719234, 37884036, 42213640, 50872848, 69345793, 71581730, 76022852, 83921032, 68227344, 138938625, 142643714, 151068708, 135413832, 136578192, 276906113, 285345026, 269748740, 271061032, 272670800, 553914433, 538452098, 539017476, 541132296, 545392688]; let z : Fin 25 → Fin 30 → Prop := fun i j => (M.getD i.val 0).testBit j.val = false; let a : Finset (Fin 25) × Finset (Fin 30) := ({0, 1, 5, 6, 13, 23}, {2, 4, 7, 8, 12, 19, 23, 24, 28}); let box := fun S : Finset (Fin 25) => (S,Finset.univ.filter (fun j => ∀ i ∈ S, z i j)); ∀ B C : Finset (Fin 25), (B,C) ∈ ([({2,12},{2,7,17}), ({2,12},{2,7,22}), ({2,12},{2,17,22})] : List (Finset (Fin 25) × Finset (Fin 25))) → ∀ U V : List (Finset (Fin 25)), let W := U.map box; let T := V.map box; let R := W ++ T; T.length = 5 → List.Forall₂ (fun r (x : Fin 25 × Fin 30) => x.1 ∈ r.1 ∧ x.2 ∈ r.2) W [(0,11),(1,17),(5,5),(10,21),(13,0),(24,27)] → (∀ r ∈ R, r.1.Nonempty ∧ r.2.Nonempty ∧ (∀ i, (∀ j ∈ r.2, z i j) → i ∈ r.1) ∧ ∀ j, (∀ i ∈ r.1, z i j) → j ∈ r.2) → R.countP (fun r => (2 : Fin 25) ∈ r.1) = 0 → (∃ r ∈ R, 8 ≤ r.1.card) → ∃ i j, z i j ∧ ∀ r ∈ a :: box B :: box C :: R, i ∈ r.1 → j ∉ r.2",
+ "taken": "2026-12-12T18:55:25Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-12T18:55:29Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-12T18:55:29Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 1,
+    "edits": 0,
+    "reads": 4,
+    "shell": 0,
+    "judge_calls": 0,
+    "judge_pass": 0,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 6937
+   },
+   "cost_so_far": 0.0007,
+   "last_event": "2026-12-12T18:55:33Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797101729.5,
+     "k": "start"
+    },
+    {
+     "t": 1797101733.7,
+     "k": "step",
+     "n": 1,
+     "ctx": 6937,
+     "usd": 0.0007,
+     "tools": {
+      "read": 4
+     }
+    }
+   ]
+  }
+ ]
+}
