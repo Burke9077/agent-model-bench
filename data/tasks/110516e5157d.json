@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:38:29Z",
+ "generated": "2026-12-12T17:39:40Z",
  "id": "110516e5157d",
  "url": "https://opengoat.com/pnp/lemmas/og-110516e5157d",
  "label": "L2 task #80",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c e d L U p q : ℤ), a < b → c < e → 0 < d → p < q → ((∃ s : ℤ, L ≤ s ∧ s ≤ U ∧ b < s ∧ e < s ∧ (s + d ≤ p ∨ q ≤ s)) ↔ ((max (max L (b + 1)) (e + 1)) ≤ min U (p - d) ∨ max (max (max L (b + 1)) (e + 1)) q ≤ U))",
  "taken": "2026-12-11T16:11:38Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "BAILED-OUT",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,6 +49,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 2.5,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T16:13:28Z"
+   },
    "why": "strongest-in-cap",
    "activity": {
     "steps": 3,

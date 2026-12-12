@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:38:29Z",
+ "generated": "2026-12-12T17:39:40Z",
  "id": "367f6fd00baa",
  "url": "https://opengoat.com/pnp/lemmas/og-367f6fd00baa",
  "label": "L2 task #83",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (s₀ s₁ s₂ : ℚ), (∃ a b : ℚ, s₀ = a + b ∧ s₁ = 9 * a + 11 * b ∧ s₂ = 81 * a + 121 * b) ↔ s₂ + 99 * s₀ = 20 * s₁",
  "taken": "2026-12-11T16:24:01Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -22,7 +21,7 @@
    "setting": "medium",
    "setting_pill": "effort: medium",
    "route_name": "Anthropic API",
-   "role": "rescue"
+   "role": "first"
   },
   {
    "model": "claude-sonnet-5-5",
@@ -42,7 +41,7 @@
    "setting_pill": "effort: medium",
    "setting_tip": "effort",
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "outcome": "PASS",
    "cost_usd": 0.003,
    "metered": true,
@@ -57,6 +56,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 3.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T16:26:00Z"
+   },
    "why": "learned",
    "activity": {
     "steps": 4,
@@ -74,7 +77,7 @@
  "feeds": [
   {
    "rung": 2,
-   "role": "rescue",
+   "role": "first",
    "model": "claude-haiku-5-5",
    "events": [
     {

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T17:38:29Z",
+ "generated": "2026-12-12T17:39:40Z",
  "id": "73f157ed643a",
  "url": "https://opengoat.com/pnp/lemmas/og-73f157ed643a",
  "label": "L2 task #74",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c e p q r s L U : ℤ), a < b → c < e → 0 < L → L ≤ U → ((∃ x y : ℤ, p ≤ x ∧ x ≤ q ∧ r ≤ y ∧ y ≤ s ∧ L ≤ y - x ∧ y - x ≤ U ∧ x < a ∧ b < y ∧ x < c ∧ e < y) ↔ (p ≤ (min (min q (a - 1)) (c - 1)) ∧ (max (max r (b + 1)) (e + 1)) ≤ s ∧ p + L ≤ s ∧ (max (max r (b + 1)) (e + 1)) ≤ (min (min q (a - 1)) (c - 1)) + U))",
  "taken": "2026-12-11T15:41:05Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "BAILED-OUT",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,6 +49,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 2.1,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-11T15:43:02Z"
+   },
    "why": "strongest-in-cap",
    "activity": {
     "steps": 3,

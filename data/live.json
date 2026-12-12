@@ -1,15 +1,15 @@
 {
  "schema": 2,
- "generated": "2026-12-12T17:38:29Z",
+ "generated": "2026-12-12T17:39:40Z",
  "empty": false,
  "counters": {
-  "finished": 154,
-  "solved_first": 108,
-  "bailouts": 33,
+  "finished": 157,
+  "solved_first": 109,
+  "bailouts": 35,
   "running": 2,
-  "waiting": 8,
+  "waiting": 5,
   "rescued": 5,
-  "by_opus": 12,
+  "by_opus": 14,
   "backstop": 8,
   "handed_back": 21
  },
@@ -42,10 +42,10 @@
      "weight": 0.1855,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7265,
+     "cost_to_finish": 0.6844,
      "ci": [
-      0.0549,
-      1.8425
+      0.0526,
+      1.735
      ],
      "source": "prior",
      "explore": true,
@@ -59,13 +59,13 @@
      "match": "claude-haiku-5.5|default|GitHub Copilot",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.1757,
+     "weight": 0.1775,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7268,
+     "cost_to_finish": 0.6846,
      "ci": [
-      0.0652,
-      1.8391
+      0.0618,
+      1.7318
      ],
      "source": "prior",
      "explore": true,
@@ -79,13 +79,13 @@
      "match": "gpt-6-luna|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.1755,
+     "weight": 0.1757,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7358,
+     "cost_to_finish": 0.6936,
      "ci": [
-      0.0654,
-      1.8456
+      0.0624,
+      1.7392
      ],
      "source": "prior",
      "explore": true,
@@ -99,13 +99,13 @@
      "match": "gpt-6.1-terra|high|GitHub Copilot",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "weight": 0.1593,
+     "weight": 0.1588,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7471,
+     "cost_to_finish": 0.705,
      "ci": [
-      0.0761,
-      1.8006
+      0.0731,
+      1.697
      ],
      "source": "prior",
      "explore": true,
@@ -119,13 +119,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.1527,
+     "weight": 0.1517,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7692,
+     "cost_to_finish": 0.7271,
      "ci": [
-      0.0953,
-      1.8844
+      0.0924,
+      1.7759
      ],
      "source": "prior",
      "explore": true,
@@ -139,13 +139,13 @@
      "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
      "setting_pill": "thinking: 4k tokens",
      "setting_tip": "think",
-     "weight": 0.1512,
+     "weight": 0.1507,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.7637,
+     "cost_to_finish": 0.7216,
      "ci": [
-      0.091,
-      1.861
+      0.0881,
+      1.754
      ],
      "source": "prior",
      "explore": true,
@@ -161,14 +161,30 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "earned",
-    "cost_to_finish": 2.875,
-    "n": 30,
+    "cost_to_finish": 2.7066,
+    "n": 32,
     "ci": [
-     2.1111,
-     3.5983
+     1.9399,
+     3.4263
     ]
    },
    "bailout_candidates": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "match": "claude-haiku-5-5|medium|Anthropic API",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "cost_to_finish": 1.6695,
+     "n": 1,
+     "ci": [
+      0.1029,
+      3.8957
+     ],
+     "eligible": false
+    },
     {
      "model": "qwen3.8-flash",
      "route": "qwen",
@@ -196,8 +212,8 @@
      "cost_to_finish": 1.7921,
      "n": 1,
      "ci": [
-      0.2678,
-      4.0042
+      0.2582,
+      4.0734
      ],
      "eligible": false
     },
@@ -225,11 +241,11 @@
      "match": "claude-sonnet-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 2.875,
-     "n": 30,
+     "cost_to_finish": 2.7066,
+     "n": 32,
      "ci": [
-      2.1111,
-      3.5983
+      1.9399,
+      3.4263
      ],
      "eligible": true
     },
@@ -260,8 +276,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      0.949,
-      4.9411
+      1.0724,
+      4.8688
      ],
      "eligible": false
     },
@@ -324,15 +340,15 @@
       "match": "claude-sonnet-5-5|high|Anthropic API",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.1668,
+      "weight": 0.1603,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0756,
-      "cost_to_finish": 1.6209,
+      "cost_to_finish": 1.5304,
       "ci": [
-       0.786,
-       2.3961
+       0.7361,
+       2.2484
       ],
       "source": "prior"
      },
@@ -344,15 +360,15 @@
       "match": "gemini-4-hydrogen|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.1455,
+      "weight": 0.1465,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.1096,
-      "cost_to_finish": 1.6549,
+      "cost_to_finish": 1.5644,
       "ci": [
-       0.8078,
-       2.4142
+       0.7407,
+       2.2891
       ],
       "source": "prior"
      },
@@ -364,35 +380,15 @@
       "match": "claude-haiku-5.5|max|GitHub Copilot",
       "setting_pill": "effort: max",
       "setting_tip": "effort",
-      "weight": 0.09,
+      "weight": 0.0907,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0251,
-      "cost_to_finish": 1.5704,
+      "cost_to_finish": 1.4799,
       "ci": [
-       0.7313,
-       2.3362
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "claude-sonnet-5-5",
-      "route": "anthropic",
-      "route_name": "Anthropic API",
-      "setting": "low",
-      "match": "claude-sonnet-5-5|low|Anthropic API",
-      "setting_pill": "effort: low",
-      "setting_tip": "effort",
-      "weight": 0.0377,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.4625,
-      "c_mean": 0.0555,
-      "cost_to_finish": 1.6008,
-      "ci": [
-       0.8124,
-       2.3866
+       0.6824,
+       2.187
       ],
       "source": "prior"
      },
@@ -404,35 +400,15 @@
       "match": "gpt-6.1-terra|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0375,
+      "weight": 0.0382,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0284,
-      "cost_to_finish": 1.5737,
+      "cost_to_finish": 1.4832,
       "ci": [
-       0.7648,
-       2.3196
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "gpt-6.1-terra",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "medium",
-      "match": "gpt-6.1-terra|medium|GitHub Copilot",
-      "setting_pill": "effort: medium",
-      "setting_tip": "effort",
-      "weight": 0.0362,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.4625,
-      "c_mean": 0.0343,
-      "cost_to_finish": 1.5796,
-      "ci": [
-       0.7589,
-       2.3971
+       0.7284,
+       2.2045
       ],
       "source": "prior"
      },
@@ -444,15 +420,75 @@
       "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.0355,
+      "weight": 0.038,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0505,
-      "cost_to_finish": 1.5958,
+      "cost_to_finish": 1.5053,
       "ci": [
-       0.7902,
-       2.3445
+       0.6886,
+       2.2252
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "gpt-6.1-terra",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "medium",
+      "match": "gpt-6.1-terra|medium|GitHub Copilot",
+      "setting_pill": "effort: medium",
+      "setting_tip": "effort",
+      "weight": 0.0375,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.4625,
+      "c_mean": 0.0343,
+      "cost_to_finish": 1.4891,
+      "ci": [
+       0.7283,
+       2.2243
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "route": "anthropic",
+      "route_name": "Anthropic API",
+      "setting": "low",
+      "match": "claude-sonnet-5-5|low|Anthropic API",
+      "setting_pill": "effort: low",
+      "setting_tip": "effort",
+      "weight": 0.037,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.4625,
+      "c_mean": 0.0555,
+      "cost_to_finish": 1.5103,
+      "ci": [
+       0.75,
+       2.2077
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "gpt-6.1-terra",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "xhigh",
+      "match": "gpt-6.1-terra|xhigh|GitHub Copilot",
+      "setting_pill": "effort: xhigh",
+      "setting_tip": "effort",
+      "weight": 0.035,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.4625,
+      "c_mean": 0.0363,
+      "cost_to_finish": 1.4911,
+      "ci": [
+       0.7406,
+       2.2127
       ],
       "source": "prior"
      },
@@ -464,15 +500,15 @@
       "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
       "setting_pill": "thinking: 4k tokens",
       "setting_tip": "think",
-      "weight": 0.0345,
+      "weight": 0.035,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0449,
-      "cost_to_finish": 1.5902,
+      "cost_to_finish": 1.4997,
       "ci": [
-       0.7668,
-       2.4011
+       0.7532,
+       2.2588
       ],
       "source": "prior"
      },
@@ -489,30 +525,10 @@
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.053,
-      "cost_to_finish": 1.5983,
+      "cost_to_finish": 1.5078,
       "ci": [
-       0.8022,
-       2.3821
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "gemini-4-hydrogen",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "low",
-      "match": "gemini-4-hydrogen|low|GitHub Copilot",
-      "setting_pill": "effort: low",
-      "setting_tip": "effort",
-      "weight": 0.0335,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.4625,
-      "c_mean": 0.0998,
-      "cost_to_finish": 1.6451,
-      "ci": [
-       0.7947,
-       2.4182
+       0.7197,
+       2.2668
       ],
       "source": "prior"
      },
@@ -524,35 +540,35 @@
       "match": "gpt-6-luna|xhigh|GitHub Copilot",
       "setting_pill": "effort: xhigh",
       "setting_tip": "effort",
-      "weight": 0.033,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.4625,
-      "c_mean": 0.0285,
-      "cost_to_finish": 1.5738,
-      "ci": [
-       0.7789,
-       2.3609
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "gpt-6.1-terra",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "xhigh",
-      "match": "gpt-6.1-terra|xhigh|GitHub Copilot",
-      "setting_pill": "effort: xhigh",
-      "setting_tip": "effort",
       "weight": 0.0325,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
-      "c_mean": 0.0363,
-      "cost_to_finish": 1.5816,
+      "c_mean": 0.0285,
+      "cost_to_finish": 1.4833,
       "ci": [
-       0.7892,
-       2.3745
+       0.7367,
+       2.2116
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "gemini-4-hydrogen",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "low",
+      "match": "gemini-4-hydrogen|low|GitHub Copilot",
+      "setting_pill": "effort: low",
+      "setting_tip": "effort",
+      "weight": 0.032,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.4625,
+      "c_mean": 0.0998,
+      "cost_to_finish": 1.5546,
+      "ci": [
+       0.7698,
+       2.2757
       ],
       "source": "prior"
      },
@@ -564,35 +580,15 @@
       "match": "claude-haiku-5-5|low|Anthropic API",
       "setting_pill": "effort: low",
       "setting_tip": "effort",
-      "weight": 0.0275,
+      "weight": 0.029,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0077,
-      "cost_to_finish": 1.553,
+      "cost_to_finish": 1.4625,
       "ci": [
-       0.7436,
-       2.339
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "gemini-4-hydrogen",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "medium",
-      "match": "gemini-4-hydrogen|medium|GitHub Copilot",
-      "setting_pill": "effort: medium",
-      "setting_tip": "effort",
-      "weight": 0.0267,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.4625,
-      "c_mean": 0.0943,
-      "cost_to_finish": 1.6396,
-      "ci": [
-       0.861,
-       2.4186
+       0.6848,
+       2.2142
       ],
       "source": "prior"
      },
@@ -604,35 +600,35 @@
       "match": "gemini-3.8-flash|medium|GitHub Copilot",
       "setting_pill": "effort: medium",
       "setting_tip": "effort",
-      "weight": 0.0265,
+      "weight": 0.0267,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.1662,
-      "cost_to_finish": 1.7115,
+      "cost_to_finish": 1.621,
       "ci": [
-       0.8485,
-       2.4888
+       0.8473,
+       2.3889
       ],
       "source": "prior"
      },
      {
-      "model": "claude-haiku-5.5",
+      "model": "gemini-4-hydrogen",
       "route": "copilot",
       "route_name": "GitHub Copilot",
-      "setting": "high",
-      "match": "claude-haiku-5.5|high|GitHub Copilot",
-      "setting_pill": "effort: high",
+      "setting": "medium",
+      "match": "gemini-4-hydrogen|medium|GitHub Copilot",
+      "setting_pill": "effort: medium",
       "setting_tip": "effort",
-      "weight": 0.0245,
+      "weight": 0.0262,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
-      "c_mean": 0.0101,
-      "cost_to_finish": 1.5554,
+      "c_mean": 0.0943,
+      "cost_to_finish": 1.5491,
       "ci": [
-       0.7477,
-       2.347
+       0.8387,
+       2.2471
       ],
       "source": "prior"
      },
@@ -644,15 +640,15 @@
       "match": "claude-haiku-5-5|high|Anthropic API",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0245,
+      "weight": 0.026,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0135,
-      "cost_to_finish": 1.5588,
+      "cost_to_finish": 1.4683,
       "ci": [
-       0.7125,
-       2.3172
+       0.6684,
+       2.1614
       ],
       "source": "prior"
      },
@@ -669,10 +665,10 @@
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.0082,
-      "cost_to_finish": 1.5535,
+      "cost_to_finish": 1.463,
       "ci": [
-       0.7919,
-       2.33
+       0.7139,
+       2.2355
       ],
       "source": "prior"
      },
@@ -684,15 +680,35 @@
       "match": "qwen3.8-flash|default|Qwen Cloud",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.0238,
+      "weight": 0.0243,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.1499,
-      "cost_to_finish": 1.6952,
+      "cost_to_finish": 1.6047,
       "ci": [
-       0.9374,
-       2.4793
+       0.8399,
+       2.3903
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "claude-haiku-5.5",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "high",
+      "match": "claude-haiku-5.5|high|GitHub Copilot",
+      "setting_pill": "effort: high",
+      "setting_tip": "effort",
+      "weight": 0.0238,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.4625,
+      "c_mean": 0.0101,
+      "cost_to_finish": 1.4649,
+      "ci": [
+       0.7113,
+       2.2136
       ],
       "source": "prior"
      },
@@ -709,10 +725,10 @@
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.008,
-      "cost_to_finish": 1.5533,
+      "cost_to_finish": 1.4628,
       "ci": [
-       0.7001,
-       2.3135
+       0.6679,
+       2.1825
       ],
       "source": "prior"
      },
@@ -729,10 +745,10 @@
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.1883,
-      "cost_to_finish": 1.7336,
+      "cost_to_finish": 1.6431,
       "ci": [
-       0.9347,
-       2.5269
+       0.8958,
+       2.4004
       ],
       "source": "prior"
      },
@@ -744,15 +760,15 @@
       "match": "gemini-3.8-flash|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0213,
+      "weight": 0.0217,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.2192,
-      "cost_to_finish": 1.7645,
+      "cost_to_finish": 1.674,
       "ci": [
-       0.9123,
-       2.5473
+       0.8691,
+       2.4049
       ],
       "source": "prior"
      },
@@ -764,15 +780,15 @@
       "match": "gpt-5.6-luna|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.019,
+      "weight": 0.0173,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.3322,
-      "cost_to_finish": 1.8775,
+      "cost_to_finish": 1.787,
       "ci": [
-       0.9918,
-       2.8879
+       0.9254,
+       2.7175
       ],
       "source": "prior"
      },
@@ -784,15 +800,15 @@
       "match": "kimi-k3.1-pro|think-off|Qwen Cloud",
       "setting_pill": "thinking: off",
       "setting_tip": "think",
-      "weight": 0.0175,
+      "weight": 0.016,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.2471,
-      "cost_to_finish": 1.7924,
+      "cost_to_finish": 1.7019,
       "ci": [
-       0.8784,
-       2.5902
+       0.9467,
+       2.4653
       ],
       "source": "prior"
      },
@@ -804,15 +820,15 @@
       "match": "qwen4-35b-a3b|default|Qwen Cloud",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.0005,
+      "weight": 0.0008,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4625,
       "c_mean": 0.1759,
-      "cost_to_finish": 1.7212,
+      "cost_to_finish": 1.6307,
       "ci": [
-       0.9163,
-       2.4766
+       0.8665,
+       2.3456
       ],
       "source": "prior"
      }
@@ -937,28 +953,34 @@
      "match": "claude-haiku-5-5|medium|Anthropic API",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "n": 1,
-     "s": 1,
+     "n": 2,
+     "s": 2,
      "p": 1.0,
      "wilson": [
-      0.2065,
+      0.3424,
       1.0
      ],
-     "mean_cost": 0.004,
-     "spend_per_solved": 0.004,
-     "median_min_solved": 0.9,
-     "mean_min": 0.9,
-     "cost_to_finish": 0.004,
-     "ctf_ci": null,
-     "time_to_finish": 0.9,
-     "ttf_ci": null,
+     "mean_cost": 0.0035,
+     "spend_per_solved": 0.0035,
+     "median_min_solved": 0.8,
+     "mean_min": 0.8,
+     "cost_to_finish": 0.0035,
+     "ctf_ci": [
+      0.003,
+      0.004
+     ],
+     "time_to_finish": 0.8,
+     "ttf_ci": [
+      0.6,
+      0.9333
+     ],
      "ttf_prior": false,
-     "spent_as_run": 0.004,
-     "spent_now": 0.004,
+     "spent_as_run": 0.007,
+     "spent_now": 0.007,
      "compacted": {
       "k": 0,
-      "n": 1,
-      "median_peak_pct": 2
+      "n": 2,
+      "median_peak_pct": 1
      },
      "badge": "provisional",
      "rank": null
@@ -1395,13 +1417,13 @@
      "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.5978,
+     "weight": 0.597,
      "n": 51,
      "s": 49,
-     "cost_to_finish": 0.2314,
+     "cost_to_finish": 0.2224,
      "ci": [
-      0.1158,
-      0.3946
+      0.113,
+      0.3756
      ],
      "source": "live",
      "explore": false,
@@ -1415,13 +1437,13 @@
      "match": "qwen3.8-flash|default|Qwen Cloud",
      "setting_pill": "effort: default",
      "setting_tip": "effort",
-     "weight": 0.2092,
+     "weight": 0.212,
      "n": 39,
      "s": 36,
-     "cost_to_finish": 0.3214,
+     "cost_to_finish": 0.3061,
      "ci": [
-      0.1544,
-      0.5469
+      0.1485,
+      0.5183
      ],
      "source": "live",
      "explore": false,
@@ -1435,13 +1457,13 @@
      "match": "gemini-4-hydrogen|medium|GitHub Copilot",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.1042,
+     "weight": 0.103,
      "n": 2,
      "s": 2,
-     "cost_to_finish": 0.624,
+     "cost_to_finish": 0.5924,
      "ci": [
-      0.1567,
-      1.3466
+      0.152,
+      1.2711
      ],
      "source": "live",
      "explore": true,
@@ -1455,13 +1477,13 @@
      "match": "gpt-6.1-terra|medium|GitHub Copilot",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.0555,
+     "weight": 0.0575,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.8038,
+     "cost_to_finish": 0.7589,
      "ci": [
-      0.2039,
-      1.6152
+      0.1945,
+      1.5224
      ],
      "source": "prior",
      "explore": true,
@@ -1475,13 +1497,13 @@
      "match": "gemini-3.8-flash|medium|GitHub Copilot",
      "setting_pill": "effort: medium",
      "setting_tip": "effort",
-     "weight": 0.03,
+     "weight": 0.0272,
      "n": 0,
      "s": 0,
-     "cost_to_finish": 0.8151,
+     "cost_to_finish": 0.7814,
      "ci": [
-      0.2393,
-      1.7708
+      0.2354,
+      1.6821
      ],
      "source": "prior",
      "explore": true,
@@ -1498,10 +1520,10 @@
      "weight": 0.0032,
      "n": 1,
      "s": 1,
-     "cost_to_finish": 0.9404,
+     "cost_to_finish": 0.886,
      "ci": [
-      0.4365,
-      1.4906
+      0.4116,
+      1.4036
      ],
      "source": "live",
      "explore": true,
@@ -1517,14 +1539,30 @@
     "setting_pill": "effort: high",
     "setting_tip": "effort",
     "reason": "earned",
-    "cost_to_finish": 2.875,
-    "n": 30,
+    "cost_to_finish": 2.7066,
+    "n": 32,
     "ci": [
-     2.1549,
-     3.6116
+     2.0279,
+     3.4238
     ]
    },
    "bailout_candidates": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "match": "claude-haiku-5-5|medium|Anthropic API",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "cost_to_finish": 1.6695,
+     "n": 1,
+     "ci": [
+      0.1147,
+      3.8298
+     ],
+     "eligible": false
+    },
     {
      "model": "qwen3.8-flash",
      "route": "qwen",
@@ -1552,8 +1590,8 @@
      "cost_to_finish": 1.7921,
      "n": 1,
      "ci": [
-      0.2076,
-      4.091
+      0.2526,
+      4.014
      ],
      "eligible": false
     },
@@ -1581,11 +1619,11 @@
      "match": "claude-sonnet-5-5|high|Anthropic API",
      "setting_pill": "effort: high",
      "setting_tip": "effort",
-     "cost_to_finish": 2.875,
-     "n": 30,
+     "cost_to_finish": 2.7066,
+     "n": 32,
      "ci": [
-      2.1549,
-      3.6116
+      2.0279,
+      3.4238
      ],
      "eligible": true
     },
@@ -1616,8 +1654,8 @@
      "cost_to_finish": 3.3673,
      "n": 1,
      "ci": [
-      1.1358,
-      4.9139
+      1.1472,
+      4.9265
      ],
      "eligible": false
     },
@@ -1680,15 +1718,15 @@
       "match": "qwen3.8-flash|default|Qwen Cloud",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.323,
+      "weight": 0.3252,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.5341,
       "c_mean": 0.0601,
-      "cost_to_finish": 1.3996,
+      "cost_to_finish": 1.3211,
       "ci": [
-       0.6512,
-       2.2364
+       0.5613,
+       2.0924
       ],
       "source": "prior"
      },
@@ -1700,15 +1738,15 @@
       "match": "claude-haiku-5.5|max|GitHub Copilot",
       "setting_pill": "effort: max",
       "setting_tip": "effort",
-      "weight": 0.3195,
+      "weight": 0.3098,
       "n": 1.0,
       "s": 0.0,
       "p_mean": 0.3546,
       "c_mean": 0.1431,
-      "cost_to_finish": 1.9986,
+      "cost_to_finish": 1.8899,
       "ci": [
-       1.3462,
-       2.6368
+       1.2372,
+       2.473
       ],
       "source": "live"
      },
@@ -1720,15 +1758,15 @@
       "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.1037,
+      "weight": 0.1072,
       "n": 1.0,
       "s": 0.0,
       "p_mean": 0.4897,
       "c_mean": 0.0783,
-      "cost_to_finish": 1.5454,
+      "cost_to_finish": 1.4595,
       "ci": [
-       0.7797,
-       2.2787
+       0.7693,
+       2.161
       ],
       "source": "live"
      },
@@ -1740,37 +1778,17 @@
       "match": "gemini-4-hydrogen|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0432,
+      "weight": 0.0382,
       "n": 2.0,
       "s": 0.0,
       "p_mean": 0.37,
       "c_mean": 0.962,
-      "cost_to_finish": 2.7732,
+      "cost_to_finish": 2.6672,
       "ci": [
-       1.8891,
-       3.7259
+       1.7114,
+       3.5654
       ],
       "source": "live"
-     },
-     {
-      "model": "gemini-3.8-flash",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "medium",
-      "match": "gemini-3.8-flash|medium|GitHub Copilot",
-      "setting_pill": "effort: medium",
-      "setting_tip": "effort",
-      "weight": 0.0257,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.485,
-      "c_mean": 0.2401,
-      "cost_to_finish": 1.7207,
-      "ci": [
-       0.8512,
-       2.5166
-      ],
-      "source": "prior"
      },
      {
       "model": "mai-code-2",
@@ -1780,15 +1798,15 @@
       "match": "mai-code-2|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0248,
+      "weight": 0.0283,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.485,
       "c_mean": 0.3329,
-      "cost_to_finish": 1.8135,
+      "cost_to_finish": 1.7268,
       "ci": [
-       0.9334,
-       2.6956
+       0.869,
+       2.6
       ],
       "source": "prior"
      },
@@ -1800,35 +1818,35 @@
       "match": "kimi-k3.1-pro|think-off|Qwen Cloud",
       "setting_pill": "thinking: off",
       "setting_tip": "think",
-      "weight": 0.0238,
+      "weight": 0.0278,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.485,
       "c_mean": 0.2979,
-      "cost_to_finish": 1.7785,
+      "cost_to_finish": 1.6918,
       "ci": [
-       0.9827,
-       2.5847
+       0.9178,
+       2.4645
       ],
       "source": "prior"
      },
      {
-      "model": "kimi-k3.1-pro",
-      "route": "qwen",
-      "route_name": "Qwen Cloud",
-      "setting": "default",
-      "match": "kimi-k3.1-pro|default|Qwen Cloud",
-      "setting_pill": "effort: default",
+      "model": "gemini-3.8-flash",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "medium",
+      "match": "gemini-3.8-flash|medium|GitHub Copilot",
+      "setting_pill": "effort: medium",
       "setting_tip": "effort",
-      "weight": 0.0232,
+      "weight": 0.0245,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.485,
-      "c_mean": 0.3026,
-      "cost_to_finish": 1.7832,
+      "c_mean": 0.2401,
+      "cost_to_finish": 1.634,
       "ci": [
-       0.9622,
-       2.5685
+       0.87,
+       2.4349
       ],
       "source": "prior"
      },
@@ -1840,15 +1858,15 @@
       "match": "gemini-4-hydrogen|medium|GitHub Copilot",
       "setting_pill": "effort: medium",
       "setting_tip": "effort",
-      "weight": 0.0225,
+      "weight": 0.0222,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4361,
       "c_mean": 0.0849,
-      "cost_to_finish": 1.7061,
+      "cost_to_finish": 1.6112,
       "ci": [
-       0.9397,
-       2.4478
+       0.8519,
+       2.2787
       ],
       "source": "prior"
      },
@@ -1860,15 +1878,35 @@
       "match": "gemini-4-hydrogen|low|GitHub Copilot",
       "setting_pill": "effort: low",
       "setting_tip": "effort",
-      "weight": 0.0168,
+      "weight": 0.0215,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.4254,
       "c_mean": 0.1664,
-      "cost_to_finish": 1.8184,
+      "cost_to_finish": 1.7216,
       "ci": [
-       1.0573,
-       2.5492
+       0.9651,
+       2.4013
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "kimi-k3.1-pro",
+      "route": "qwen",
+      "route_name": "Qwen Cloud",
+      "setting": "default",
+      "match": "kimi-k3.1-pro|default|Qwen Cloud",
+      "setting_pill": "effort: default",
+      "setting_tip": "effort",
+      "weight": 0.0205,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.485,
+      "c_mean": 0.3026,
+      "cost_to_finish": 1.6965,
+      "ci": [
+       0.9264,
+       2.5006
       ],
       "source": "prior"
      },
@@ -1880,15 +1918,15 @@
       "match": "gpt-5.6-luna|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0163,
+      "weight": 0.016,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.485,
       "c_mean": 0.4722,
-      "cost_to_finish": 1.9528,
+      "cost_to_finish": 1.8661,
       "ci": [
-       1.0977,
-       2.8241
+       1.0558,
+       2.6979
       ],
       "source": "prior"
      },
@@ -1900,15 +1938,15 @@
       "match": "gemini-3.8-flash|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0132,
+      "weight": 0.014,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.485,
       "c_mean": 0.4486,
-      "cost_to_finish": 1.9292,
+      "cost_to_finish": 1.8425,
       "ci": [
-       1.0268,
-       2.7807
+       1.0304,
+       2.6734
       ],
       "source": "prior"
      },
@@ -1920,15 +1958,15 @@
       "match": "gpt-6.1-terra|medium|GitHub Copilot",
       "setting_pill": "effort: medium",
       "setting_tip": "effort",
-      "weight": 0.0085,
+      "weight": 0.009,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.455,
       "c_mean": 0.037,
-      "cost_to_finish": 1.6039,
+      "cost_to_finish": 1.5121,
       "ci": [
-       0.7889,
-       2.3415
+       0.7431,
+       2.2351
       ],
       "source": "prior"
      },
@@ -1940,75 +1978,15 @@
       "match": "gpt-6.1-terra|xhigh|GitHub Copilot",
       "setting_pill": "effort: xhigh",
       "setting_tip": "effort",
-      "weight": 0.007,
+      "weight": 0.0075,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.455,
       "c_mean": 0.0386,
-      "cost_to_finish": 1.6055,
+      "cost_to_finish": 1.5137,
       "ci": [
-       0.7565,
-       2.3921
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "qwen4-35b-a3b",
-      "route": "qwen",
-      "route_name": "Qwen Cloud",
-      "setting": "think-4k",
-      "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
-      "setting_pill": "thinking: 4k tokens",
-      "setting_tip": "think",
-      "weight": 0.0063,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.425,
-      "c_mean": 0.229,
-      "cost_to_finish": 1.8821,
-      "ci": [
-       1.0545,
-       2.6356
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "gpt-6.1-terra",
-      "route": "copilot",
-      "route_name": "GitHub Copilot",
-      "setting": "high",
-      "match": "gpt-6.1-terra|high|GitHub Copilot",
-      "setting_pill": "effort: high",
-      "setting_tip": "effort",
-      "weight": 0.0055,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.44,
-      "c_mean": 0.1258,
-      "cost_to_finish": 1.7358,
-      "ci": [
-       0.9917,
-       2.4911
-      ],
-      "source": "prior"
-     },
-     {
-      "model": "claude-haiku-5-5",
-      "route": "anthropic",
-      "route_name": "Anthropic API",
-      "setting": "medium",
-      "match": "claude-haiku-5-5|medium|Anthropic API",
-      "setting_pill": "effort: medium",
-      "setting_tip": "effort",
-      "weight": 0.0053,
-      "n": 0.0,
-      "s": 0.0,
-      "p_mean": 0.3751,
-      "c_mean": 0.0129,
-      "cost_to_finish": 1.8095,
-      "ci": [
-       1.083,
-       2.4616
+       0.778,
+       2.2136
       ],
       "source": "prior"
      },
@@ -2020,15 +1998,35 @@
       "match": "claude-haiku-5.5|default|GitHub Copilot",
       "setting_pill": "effort: default",
       "setting_tip": "effort",
-      "weight": 0.0043,
+      "weight": 0.0055,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.3751,
       "c_mean": 0.0155,
-      "cost_to_finish": 1.8121,
+      "cost_to_finish": 1.7069,
       "ci": [
-       1.1292,
-       2.4437
+       1.0358,
+       2.3369
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "gpt-6.1-terra",
+      "route": "copilot",
+      "route_name": "GitHub Copilot",
+      "setting": "high",
+      "match": "gpt-6.1-terra|high|GitHub Copilot",
+      "setting_pill": "effort: high",
+      "setting_tip": "effort",
+      "weight": 0.0053,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.44,
+      "c_mean": 0.1258,
+      "cost_to_finish": 1.6415,
+      "ci": [
+       0.8921,
+       2.3363
       ],
       "source": "prior"
      },
@@ -2040,15 +2038,55 @@
       "match": "claude-sonnet-5-5|low|Anthropic API",
       "setting_pill": "effort: low",
       "setting_tip": "effort",
-      "weight": 0.0032,
+      "weight": 0.005,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.2874,
       "c_mean": 0.0852,
-      "cost_to_finish": 2.1339,
+      "cost_to_finish": 2.0139,
       "ci": [
-       1.507,
-       2.6437
+       1.4475,
+       2.4803
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "qwen4-35b-a3b",
+      "route": "qwen",
+      "route_name": "Qwen Cloud",
+      "setting": "think-4k",
+      "match": "qwen4-35b-a3b|think-4k|Qwen Cloud",
+      "setting_pill": "thinking: 4k tokens",
+      "setting_tip": "think",
+      "weight": 0.0047,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.425,
+      "c_mean": 0.229,
+      "cost_to_finish": 1.7853,
+      "ci": [
+       0.9612,
+       2.4908
+      ],
+      "source": "prior"
+     },
+     {
+      "model": "claude-haiku-5-5",
+      "route": "anthropic",
+      "route_name": "Anthropic API",
+      "setting": "medium",
+      "match": "claude-haiku-5-5|medium|Anthropic API",
+      "setting_pill": "effort: medium",
+      "setting_tip": "effort",
+      "weight": 0.0032,
+      "n": 0.0,
+      "s": 0.0,
+      "p_mean": 0.3751,
+      "c_mean": 0.0129,
+      "cost_to_finish": 1.7043,
+      "ci": [
+       1.0527,
+       2.3111
       ],
       "source": "prior"
      },
@@ -2060,35 +2098,15 @@
       "match": "claude-haiku-5.5|high|GitHub Copilot",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0025,
+      "weight": 0.0022,
       "n": 3.0,
       "s": 1.0,
       "p_mean": 0.3667,
       "c_mean": 0.0718,
-      "cost_to_finish": 1.8925,
+      "cost_to_finish": 1.7859,
       "ci": [
-       1.2805,
-       2.4968
-      ],
-      "source": "live"
-     },
-     {
-      "model": "claude-sonnet-5-5",
-      "route": "anthropic",
-      "route_name": "Anthropic API",
-      "setting": "high",
-      "match": "claude-sonnet-5-5|high|Anthropic API",
-      "setting_pill": "effort: high",
-      "setting_tip": "effort",
-      "weight": 0.0008,
-      "n": 11.0,
-      "s": 0.0,
-      "p_mean": 0.2042,
-      "c_mean": 0.867,
-      "cost_to_finish": 3.1549,
-      "ci": [
-       2.5901,
-       3.6403
+       1.1592,
+       2.3436
       ],
       "source": "live"
      },
@@ -2100,17 +2118,37 @@
       "match": "claude-haiku-5-5|low|Anthropic API",
       "setting_pill": "effort: low",
       "setting_tip": "effort",
-      "weight": 0.0005,
+      "weight": 0.0013,
       "n": 0.0,
       "s": 0.0,
       "p_mean": 0.3571,
       "c_mean": 0.0142,
-      "cost_to_finish": 1.8625,
+      "cost_to_finish": 1.7543,
       "ci": [
-       1.1595,
-       2.4503
+       1.0803,
+       2.3366
       ],
       "source": "prior"
+     },
+     {
+      "model": "claude-sonnet-5-5",
+      "route": "anthropic",
+      "route_name": "Anthropic API",
+      "setting": "high",
+      "match": "claude-sonnet-5-5|high|Anthropic API",
+      "setting_pill": "effort: high",
+      "setting_tip": "effort",
+      "weight": 0.001,
+      "n": 11.0,
+      "s": 0.0,
+      "p_mean": 0.2042,
+      "c_mean": 0.867,
+      "cost_to_finish": 3.0209,
+      "ci": [
+       2.4587,
+       3.4855
+      ],
+      "source": "live"
      },
      {
       "model": "claude-haiku-5-5",
@@ -2120,15 +2158,15 @@
       "match": "claude-haiku-5-5|high|Anthropic API",
       "setting_pill": "effort: high",
       "setting_tip": "effort",
-      "weight": 0.0005,
+      "weight": 0.0,
       "n": 1.0,
       "s": 0.0,
       "p_mean": 0.3486,
       "c_mean": 0.2701,
-      "cost_to_finish": 2.1429,
+      "cost_to_finish": 2.0332,
       "ci": [
-       1.3723,
-       2.8099
+       1.3099,
+       2.6628
       ],
       "source": "live"
      }
@@ -2153,10 +2191,10 @@
       "s": 0.0,
       "p_mean": 0.3091,
       "c_mean": 0.286,
-      "cost_to_finish": 2.2723,
+      "cost_to_finish": 2.156,
       "ci": [
-       1.6111,
-       2.8637
+       1.5353,
+       2.7121
       ],
       "source": "live"
      },
@@ -2173,10 +2211,10 @@
       "s": 0.0,
       "p_mean": 0.388,
       "c_mean": 0.7394,
-      "cost_to_finish": 2.4989,
+      "cost_to_finish": 2.3958,
       "ci": [
-       1.5459,
-       3.3953
+       1.4801,
+       3.2681
       ],
       "source": "live"
      },
@@ -2193,10 +2231,10 @@
       "s": 0.0,
       "p_mean": 0.37,
       "c_mean": 0.9754,
-      "cost_to_finish": 2.7866,
+      "cost_to_finish": 2.6806,
       "ci": [
-       1.7681,
-       3.733
+       1.7189,
+       3.5878
       ],
       "source": "live"
      },
@@ -2213,10 +2251,10 @@
       "s": 0.0,
       "p_mean": 0.2771,
       "c_mean": 1.6362,
-      "cost_to_finish": 3.7145,
+      "cost_to_finish": 3.5928,
       "ci": [
-       2.8412,
-       4.4775
+       2.7413,
+       4.3405
       ],
       "source": "live"
      }
@@ -2581,7 +2619,7 @@
    "bands": {
     "source": "live-window",
     "n": 50,
-    "live_finished": 154,
+    "live_finished": 157,
     "great_max": 0.0133,
     "fine_max": 0.1007
    }
@@ -2714,8 +2752,8 @@
       "c_mean": 4.7665,
       "cost_to_finish": 8.4087,
       "ci": [
-       2.9961,
-       16.6454
+       2.9265,
+       16.7038
       ],
       "source": "prior"
      },
@@ -2734,8 +2772,8 @@
       "c_mean": 3.8305,
       "cost_to_finish": 7.4727,
       "ci": [
-       2.8105,
-       14.1668
+       2.8263,
+       14.4656
       ],
       "source": "prior"
      },
@@ -2754,8 +2792,8 @@
       "c_mean": 4.0784,
       "cost_to_finish": 7.7206,
       "ci": [
-       2.8263,
-       15.0826
+       2.9634,
+       14.8628
       ],
       "source": "prior"
      },
@@ -2794,8 +2832,8 @@
       "c_mean": 4.5549,
       "cost_to_finish": 8.1971,
       "ci": [
-       2.9265,
-       16.1246
+       2.8105,
+       16.1499
       ],
       "source": "prior"
      }
@@ -2824,6 +2862,316 @@
   }
  ],
  "tasks": [
+  {
+   "id": "73f157ed643a",
+   "url": "https://opengoat.com/pnp/lemmas/og-73f157ed643a",
+   "label": "L2 task #74",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (a b c e p q r s L U : ℤ), a < b → c < e → 0 < L → L ≤ U → ((∃ x y : ℤ, p ≤ x ∧ x ≤ q ∧ r ≤ y ∧ y ≤ s ∧ L ≤ y - x ∧ y - x ≤ U ∧ x < a ∧ b < y ∧ x < c ∧ e < y) ↔ (p ≤ (min (min q (a - 1)) (c - 1)) ∧ (max (max r (b + 1)) (e + 1)) ≤ s ∧ p + L ≤ s ∧ (max (max r (b + 1)) (e + 1)) ≤ (min (min q (a - 1)) (c - 1)) + U))",
+   "taken": "2026-12-11T15:41:05Z",
+   "settled": "2026-12-12",
+   "settled_at": "2026-12-12T17:39:30Z",
+   "final": "BAILED-OUT",
+   "final_text": "solved by the bailout model",
+   "attempts": [
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "PASS",
+     "cost_usd": 0.0507,
+     "metered": true,
+     "wall_min": 0.7,
+     "start": "2026-12-11T15:41:11Z",
+     "end": "2026-12-11T15:41:51Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 12751,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 2.1,
+     "handin": {
+      "result": "accepted",
+      "at": "2026-12-11T15:43:02Z"
+     },
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 3,
+      "edits": 0,
+      "reads": 0,
+      "shell": 1,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 12751
+     }
+    }
+   ],
+   "total_cost": 0.0507,
+   "total_min": 0.7,
+   "after_first": true,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": true,
+   "bailout_cost": 0.0507,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "medium",
+     "match": "gemini-4-hydrogen|medium|GitHub Copilot",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "why": "quota"
+    },
+    {
+     "model": "gpt-6.1-terra",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "medium",
+     "match": "gpt-6.1-terra|medium|GitHub Copilot",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "why": "quota"
+    }
+   ],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
+   "id": "110516e5157d",
+   "url": "https://opengoat.com/pnp/lemmas/og-110516e5157d",
+   "label": "L2 task #80",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (a b c e d L U p q : ℤ), a < b → c < e → 0 < d → p < q → ((∃ s : ℤ, L ≤ s ∧ s ≤ U ∧ b < s ∧ e < s ∧ (s + d ≤ p ∨ q ≤ s)) ↔ ((max (max L (b + 1)) (e + 1)) ≤ min U (p - d) ∨ max (max (max L (b + 1)) (e + 1)) q ≤ U))",
+   "taken": "2026-12-11T16:11:38Z",
+   "settled": "2026-12-12",
+   "settled_at": "2026-12-12T17:38:44Z",
+   "final": "BAILED-OUT",
+   "final_text": "solved by the bailout model",
+   "attempts": [
+    {
+     "model": "claude-sonnet-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "high",
+     "match": "claude-sonnet-5-5|high|Anthropic API",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 3,
+     "role": "bailout",
+     "outcome": "PASS",
+     "cost_usd": 0.0379,
+     "metered": true,
+     "wall_min": 0.6,
+     "start": "2026-12-11T16:11:45Z",
+     "end": "2026-12-11T16:12:19Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 11025,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 2.5,
+     "handin": {
+      "result": "accepted",
+      "at": "2026-12-11T16:13:28Z"
+     },
+     "why": "strongest-in-cap",
+     "activity": {
+      "steps": 3,
+      "edits": 0,
+      "reads": 0,
+      "shell": 1,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 11025
+     }
+    }
+   ],
+   "total_cost": 0.0379,
+   "total_min": 0.6,
+   "after_first": true,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": true,
+   "bailout_cost": 0.0379,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [
+    {
+     "model": "gemini-4-hydrogen",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "medium",
+     "match": "gemini-4-hydrogen|medium|GitHub Copilot",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "why": "quota"
+    },
+    {
+     "model": "gpt-5.6-luna",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "high",
+     "match": "gpt-5.6-luna|high|GitHub Copilot",
+     "setting_pill": "effort: high",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "rescue",
+     "why": "quota"
+    }
+   ],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
+  {
+   "id": "367f6fd00baa",
+   "url": "https://opengoat.com/pnp/lemmas/og-367f6fd00baa",
+   "label": "L2 task #83",
+   "level": 2,
+   "kind": "prove",
+   "title": "Prove a level 2 statement in Lean",
+   "goal": "∀ (s₀ s₁ s₂ : ℚ), (∃ a b : ℚ, s₀ = a + b ∧ s₁ = 9 * a + 11 * b ∧ s₂ = 81 * a + 121 * b) ↔ s₂ + 99 * s₀ = 20 * s₁",
+   "taken": "2026-12-11T16:24:01Z",
+   "settled": "2026-12-12",
+   "settled_at": "2026-12-12T17:38:39Z",
+   "final": "SOLVED",
+   "final_text": "solved on the first try",
+   "attempts": [
+    {
+     "model": "claude-haiku-5-5",
+     "route": "anthropic",
+     "route_name": "Anthropic API",
+     "setting": "medium",
+     "match": "claude-haiku-5-5|medium|Anthropic API",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "rung": 2,
+     "role": "first",
+     "outcome": "PASS",
+     "cost_usd": 0.003,
+     "metered": true,
+     "wall_min": 0.6,
+     "start": "2026-12-11T16:24:07Z",
+     "end": "2026-12-11T16:24:43Z",
+     "harness_epoch": "e1",
+     "compactions": 0,
+     "peak_context": 13008,
+     "context_limit": 1000000,
+     "compaction_trigger": 934464,
+     "judge_calls": 1,
+     "nudges": 0,
+     "load1_mean": 3.2,
+     "handin": {
+      "result": "accepted",
+      "at": "2026-12-11T16:26:00Z"
+     },
+     "why": "learned",
+     "activity": {
+      "steps": 4,
+      "edits": 1,
+      "reads": 3,
+      "shell": 1,
+      "judge_calls": 1,
+      "judge_pass": 1,
+      "judge_fail": 0,
+      "nudges": 0,
+      "ctx_now": 13008
+     }
+    }
+   ],
+   "total_cost": 0.003,
+   "total_min": 0.6,
+   "after_first": false,
+   "rescue": false,
+   "rescue_cost": 0,
+   "bailout": false,
+   "bailout_cost": 0,
+   "backstop": false,
+   "feedback": [],
+   "skipped": [
+    {
+     "model": "gemini-3.8-flash",
+     "route": "copilot",
+     "route_name": "GitHub Copilot",
+     "setting": "medium",
+     "match": "gemini-3.8-flash|medium|GitHub Copilot",
+     "setting_pill": "effort: medium",
+     "setting_tip": "effort",
+     "rung": 1,
+     "role": "first",
+     "why": "quota"
+    }
+   ],
+   "stage": {
+    "at": 5,
+    "verdict": "accepted"
+   },
+   "plan": [
+    {
+     "model": "claude-haiku-5-5",
+     "setting": "medium",
+     "setting_pill": "effort: medium",
+     "route_name": "Anthropic API",
+     "role": "first"
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "setting": "high",
+     "setting_pill": "effort: high",
+     "route_name": "Anthropic API",
+     "role": "bailout"
+    }
+   ]
+  },
   {
    "id": "496faa3b206f",
    "url": "https://opengoat.com/pnp/lemmas/og-496faa3b206f",
@@ -2956,18 +3304,18 @@
      "end": null,
      "harness_epoch": "e1",
      "activity": {
-      "steps": 14,
-      "edits": 3,
+      "steps": 18,
+      "edits": 4,
       "reads": 6,
-      "shell": 7,
-      "judge_calls": 3,
+      "shell": 8,
+      "judge_calls": 4,
       "judge_pass": 0,
-      "judge_fail": 3,
+      "judge_fail": 4,
       "nudges": 0,
-      "ctx_now": 30951
+      "ctx_now": 36725
      },
-     "cost_so_far": 0.0207,
-     "last_event": "2026-12-12T17:37:54Z"
+     "cost_so_far": 0.0261,
+     "last_event": "2026-12-12T17:39:14Z"
     }
    ],
    "total_cost": 0,
@@ -10865,103 +11213,6 @@
    ]
   },
   {
-   "id": "367f6fd00baa",
-   "url": "https://opengoat.com/pnp/lemmas/og-367f6fd00baa",
-   "label": "L2 task #83",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (s₀ s₁ s₂ : ℚ), (∃ a b : ℚ, s₀ = a + b ∧ s₁ = 9 * a + 11 * b ∧ s₂ = 81 * a + 121 * b) ↔ s₂ + 99 * s₀ = 20 * s₁",
-   "taken": "2026-12-11T16:24:01Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-haiku-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "medium",
-     "match": "claude-haiku-5-5|medium|Anthropic API",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "outcome": "PASS",
-     "cost_usd": 0.003,
-     "metered": true,
-     "wall_min": 0.6,
-     "start": "2026-12-11T16:24:07Z",
-     "end": "2026-12-11T16:24:43Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 13008,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 1,
-     "nudges": 0,
-     "load1_mean": 3.2,
-     "why": "learned",
-     "activity": {
-      "steps": 4,
-      "edits": 1,
-      "reads": 3,
-      "shell": 1,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 13008
-     }
-    }
-   ],
-   "total_cost": 0.003,
-   "total_min": 0.6,
-   "after_first": true,
-   "rescue": true,
-   "rescue_cost": 0.003,
-   "bailout": false,
-   "bailout_cost": 0,
-   "backstop": false,
-   "feedback": [],
-   "skipped": [
-    {
-     "model": "gemini-3.8-flash",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "medium",
-     "match": "gemini-3.8-flash|medium|GitHub Copilot",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "why": "quota"
-    }
-   ],
-   "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": null
-   },
-   "plan": [
-    {
-     "model": "claude-haiku-5-5",
-     "setting": "medium",
-     "setting_pill": "effort: medium",
-     "route_name": "Anthropic API",
-     "role": "rescue"
-    },
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
    "id": "b9b930b9d653",
    "url": "https://opengoat.com/pnp/lemmas/og-b9b930b9d653",
    "label": "L2 task #81",
@@ -11149,108 +11400,6 @@
      "setting_pill": "effort: high",
      "route_name": "GitHub Copilot",
      "role": "rescue"
-    }
-   ]
-  },
-  {
-   "id": "110516e5157d",
-   "url": "https://opengoat.com/pnp/lemmas/og-110516e5157d",
-   "label": "L2 task #80",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (a b c e d L U p q : ℤ), a < b → c < e → 0 < d → p < q → ((∃ s : ℤ, L ≤ s ∧ s ≤ U ∧ b < s ∧ e < s ∧ (s + d ≤ p ∨ q ≤ s)) ↔ ((max (max L (b + 1)) (e + 1)) ≤ min U (p - d) ∨ max (max (max L (b + 1)) (e + 1)) q ≤ U))",
-   "taken": "2026-12-11T16:11:38Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-sonnet-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 3,
-     "role": "bailout",
-     "outcome": "PASS",
-     "cost_usd": 0.0379,
-     "metered": true,
-     "wall_min": 0.6,
-     "start": "2026-12-11T16:11:45Z",
-     "end": "2026-12-11T16:12:19Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 11025,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 1,
-     "nudges": 0,
-     "load1_mean": 2.5,
-     "why": "strongest-in-cap",
-     "activity": {
-      "steps": 3,
-      "edits": 0,
-      "reads": 0,
-      "shell": 1,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 11025
-     }
-    }
-   ],
-   "total_cost": 0.0379,
-   "total_min": 0.6,
-   "after_first": true,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": true,
-   "bailout_cost": 0.0379,
-   "backstop": false,
-   "feedback": [],
-   "skipped": [
-    {
-     "model": "gemini-4-hydrogen",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "medium",
-     "match": "gemini-4-hydrogen|medium|GitHub Copilot",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "why": "quota"
-    },
-    {
-     "model": "gpt-5.6-luna",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "high",
-     "match": "gpt-5.6-luna|high|GitHub Copilot",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "why": "quota"
-    }
-   ],
-   "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": null
-   },
-   "plan": [
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "bailout"
     }
    ]
   },
@@ -11641,108 +11790,6 @@
      "route_name": "GitHub Copilot",
      "role": "rescue"
     },
-    {
-     "model": "claude-sonnet-5-5",
-     "setting": "high",
-     "setting_pill": "effort: high",
-     "route_name": "Anthropic API",
-     "role": "bailout"
-    }
-   ]
-  },
-  {
-   "id": "73f157ed643a",
-   "url": "https://opengoat.com/pnp/lemmas/og-73f157ed643a",
-   "label": "L2 task #74",
-   "level": 2,
-   "kind": "prove",
-   "title": "Prove a level 2 statement in Lean",
-   "goal": "∀ (a b c e p q r s L U : ℤ), a < b → c < e → 0 < L → L ≤ U → ((∃ x y : ℤ, p ≤ x ∧ x ≤ q ∧ r ≤ y ∧ y ≤ s ∧ L ≤ y - x ∧ y - x ≤ U ∧ x < a ∧ b < y ∧ x < c ∧ e < y) ↔ (p ≤ (min (min q (a - 1)) (c - 1)) ∧ (max (max r (b + 1)) (e + 1)) ≤ s ∧ p + L ≤ s ∧ (max (max r (b + 1)) (e + 1)) ≤ (min (min q (a - 1)) (c - 1)) + U))",
-   "taken": "2026-12-11T15:41:05Z",
-   "settled": null,
-   "settled_at": null,
-   "final": "OPEN",
-   "final_text": "in progress",
-   "attempts": [
-    {
-     "model": "claude-sonnet-5-5",
-     "route": "anthropic",
-     "route_name": "Anthropic API",
-     "setting": "high",
-     "match": "claude-sonnet-5-5|high|Anthropic API",
-     "setting_pill": "effort: high",
-     "setting_tip": "effort",
-     "rung": 3,
-     "role": "bailout",
-     "outcome": "PASS",
-     "cost_usd": 0.0507,
-     "metered": true,
-     "wall_min": 0.7,
-     "start": "2026-12-11T15:41:11Z",
-     "end": "2026-12-11T15:41:51Z",
-     "harness_epoch": "e1",
-     "compactions": 0,
-     "peak_context": 12751,
-     "context_limit": 1000000,
-     "compaction_trigger": 934464,
-     "judge_calls": 1,
-     "nudges": 0,
-     "load1_mean": 2.1,
-     "why": "strongest-in-cap",
-     "activity": {
-      "steps": 3,
-      "edits": 0,
-      "reads": 0,
-      "shell": 1,
-      "judge_calls": 1,
-      "judge_pass": 1,
-      "judge_fail": 0,
-      "nudges": 0,
-      "ctx_now": 12751
-     }
-    }
-   ],
-   "total_cost": 0.0507,
-   "total_min": 0.7,
-   "after_first": true,
-   "rescue": false,
-   "rescue_cost": 0,
-   "bailout": true,
-   "bailout_cost": 0.0507,
-   "backstop": false,
-   "feedback": [],
-   "skipped": [
-    {
-     "model": "gemini-4-hydrogen",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "medium",
-     "match": "gemini-4-hydrogen|medium|GitHub Copilot",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "rung": 1,
-     "role": "first",
-     "why": "quota"
-    },
-    {
-     "model": "gpt-6.1-terra",
-     "route": "copilot",
-     "route_name": "GitHub Copilot",
-     "setting": "medium",
-     "match": "gpt-6.1-terra|medium|GitHub Copilot",
-     "setting_pill": "effort: medium",
-     "setting_tip": "effort",
-     "rung": 2,
-     "role": "rescue",
-     "why": "quota"
-    }
-   ],
-   "stage": {
-    "at": 4,
-    "verdict": "pending",
-    "since": null
-   },
-   "plan": [
     {
      "model": "claude-sonnet-5-5",
      "setting": "high",
