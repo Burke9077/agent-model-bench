@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T21:19:03Z",
+ "generated": "2026-12-12T21:36:30Z",
  "id": "55e437209f81",
  "url": "https://opengoat.com/pnp/lemmas/og-55e437209f81",
  "label": "L2 task #169",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-12T20:14:02Z",
+  "since": "2026-12-12T21:33:58Z",
   "note": null
  },
  "plan": [
@@ -50,26 +50,31 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "HOLD-CUT",
+   "cost_usd": 0.2548,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 82.3,
    "start": "2026-12-12T20:14:02Z",
-   "end": null,
+   "end": "2026-12-12T21:36:22Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 158368,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 9,
+   "nudges": 0,
+   "load1_mean": 4.4,
    "activity": {
-    "steps": 34,
-    "edits": 13,
+    "steps": 35,
+    "edits": 14,
     "reads": 9,
     "shell": 5,
     "judge_calls": 9,
     "judge_pass": 0,
     "judge_fail": 9,
     "nudges": 0,
-    "ctx_now": 152887
-   },
-   "cost_so_far": 0.2359,
-   "last_event": "2026-12-12T21:15:59Z"
+    "ctx_now": 158368
+   }
   }
  ],
  "feeds": [
@@ -356,7 +361,7 @@
      "k": "step",
      "n": 27,
      "ctx": 120493,
-     "usd": 0.1766
+     "usd": 0.1767
     },
     {
      "t": 1797109148.3,
@@ -405,14 +410,14 @@
      "k": "step",
      "n": 31,
      "ctx": 137482,
-     "usd": 0.2122
+     "usd": 0.2123
     },
     {
      "t": 1797110149.7,
      "k": "step",
      "n": 32,
      "ctx": 138579,
-     "usd": 0.2241,
+     "usd": 0.2242,
      "tools": {
       "shell": 1
      }
@@ -432,10 +437,25 @@
      "k": "step",
      "n": 34,
      "ctx": 152887,
-     "usd": 0.2359,
+     "usd": 0.236,
      "tools": {
       "read": 1
      }
+    },
+    {
+     "t": 1797110524.4,
+     "k": "step",
+     "n": 35,
+     "ctx": 158368,
+     "usd": 0.2548,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797111382.6,
+     "k": "end",
+     "o": "HOLD-CUT"
     }
    ]
   }
