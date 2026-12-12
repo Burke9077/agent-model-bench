@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T00:26:41Z",
+ "generated": "2026-12-12T00:34:09Z",
  "id": "7347ffc10e99",
  "url": "https://opengoat.com/pnp/lemmas/og-7347ffc10e99",
  "label": "L2 task #152",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (a b c d i u v o : Bool), (a.toNat + 2 * b.toNat + 4 * o.toNat = c.toNat + 2 * d.toNat + i.toNat + u.toNat + 2 * v.toNat) → (b = false ∨ i = true ∨ u = true ∨ o = false)",
  "taken": "2026-12-12T00:21:28Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 1,
    "nudges": 0,
    "load1_mean": 1.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T00:23:22Z"
+   },
    "activity": {
     "steps": 6,
     "edits": 2,
