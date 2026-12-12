@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-12T06:32:34Z",
+ "generated": "2026-12-12T06:39:37Z",
  "id": "24c6a8759c6c",
  "url": "https://opengoat.com/pnp/lemmas/og-24c6a8759c6c",
  "label": "L2 task #163",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let χ : ZMod 3 → ℚ × ℚ := fun a => if a = 0 then (1, 0) else if a = 1 then (0, 1) else (-1, -1); ∀ (r : ℕ) (v : Fin r → ZMod 3), (∑ c : Fin r → ZMod 3, (χ (∑ j : Fin r, c j * v j)).1, ∑ c : Fin r → ZMod 3, (χ (∑ j : Fin r, c j * v j)).2) = if (∀ j : Fin r, v j = 0) then ((3 : ℚ) ^ r, 0) else (0, 0)",
  "taken": "2026-12-12T05:25:19Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-12",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -57,6 +56,10 @@
    "judge_calls": 5,
    "nudges": 0,
    "load1_mean": 2.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-12T05:32:56Z"
+   },
    "activity": {
     "steps": 19,
     "edits": 5,

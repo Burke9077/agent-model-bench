@@ -60,7 +60,7 @@ L2 task #43,22dc1842b348,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,de
 L2 task #31,2400357251e3,2,2026-12-11,SOLVED,1,first,claude-haiku-5.5,GitHub Copilot,default,PASS,0.0143,True,2.0,0,46898,1000000,3,0,e1
 L2 task,2478c3b5c63d,2,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,4.8,,,,,,e1
 L2 task #115,24c2b829748e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0026,True,0.7,0,8979,1000000,1,0,e1
-L2 task #163,24c6a8759c6c,2,,OPEN,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.1093,True,6.1,0,82664,1000000,5,0,e1
+L2 task #163,24c6a8759c6c,2,2026-12-12,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.1093,True,6.1,0,82664,1000000,5,0,e1
 L2 task #57,24cac2d83c0b,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0389,True,7.6,0,54877,1000000,4,0,e1
 L2 task #71,257897da843e,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0121,True,3.3,0,21570,1000000,4,0,e1
 L2 task #100,2663eb399a69,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.009,True,1.9,0,17149,1000000,2,0,e1
