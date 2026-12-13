@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T15:34:12Z",
+ "generated": "2026-12-13T15:36:00Z",
  "id": "78ef4ab41c1d",
  "url": "https://opengoat.com/pnp/lemmas/og-78ef4ab41c1d",
  "label": "L2 task #175",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let C := Fin 4 let V := Fin 5 → ℤ let e : V := fun i => if i = 0 then 1 else 0 let f : C → C := ![0,1,2,0] let g : C → C := ![0,0,0,3] let h : C → C := ![0,0,0,0] let j : C → C := ![0,1,2,3] let dot := fun (p x : V) => ∑ i : Fin 5, p i * x i let scan := fun (a b : C → C) (v : C → V) (w : List C) => w.foldl (fun x l i => x i - (if i = Fin.succ (b l) then dot (v (a l)) x else 0)) e ¬ ∃ (u v : C → V) (B : Fin 5 → V) (P Q : Fin 3 → V), ∀ w : List C, w.count 0 ≤ 1 → w.length ≤ 2 → ∀ t : Fin 3, let x := scan f g u w let y := scan h j v w let common := ∑ i : Fin 5, x i * dot (B i) y (common + dot (P t) x * dot (Q t) y ≠ 0 ↔ ∀ l ∈ w, l = t.succ)",
  "taken": "2026-12-13T14:51:24Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-13",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-13T15:31:24Z",
-  "note": null
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {

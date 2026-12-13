@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T15:34:12Z",
+ "generated": "2026-12-13T15:36:00Z",
  "id": "57c925a11a76",
  "url": "https://opengoat.com/pnp/lemmas/og-57c925a11a76",
  "label": "L2 task #174",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ a b : ℕ, let r := a+b+1; let k := 3; let s := 3^a; let t := 3^b; let W := Fin r → Fin 3; ∀ o : Fin k → Bool, (∃ (B : W → W → ℤ) (p : Fin k → W → Fin s) (q : Fin k → W → Fin t) (L : Fin k → W → W → Fin t → ℤ) (R : Fin k → W → W → Fin s → ℤ), let F := fun c i j : W => B i j + ∑ h : Fin k, L h c i (q h j) * R h c j (p h i); (∀ h, (o h = true → ∀ c d i v, L h c i v = L h d i v) ∧ (o h = false → ∀ c d j u, R h c j u = R h d j u)) ∧ (∀ c i j, F c i j ≠ 0 ↔ i = c ∧ j = c))",
  "taken": "2026-12-13T14:50:22Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-13",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 9,
    "nudges": 1,
    "load1_mean": 9.4,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-13T15:32:30Z"
+   },
    "activity": {
     "steps": 39,
     "edits": 19,
