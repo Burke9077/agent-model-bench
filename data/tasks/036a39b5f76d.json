@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "generated": "2026-12-13T14:45:37Z",
+ "id": "036a39b5f76d",
+ "url": "https://opengoat.com/pnp/lemmas/og-036a39b5f76d",
+ "label": "L2 task #172",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "∀ r : ℕ, ((∀ B : Fin (r + 1) → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card ≤ 1) → False) → ∀ B : Fin r → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card = 1) → (∃ S : Finset (Fin 43), S.card = 7 ∧ ∀ i, ((B i).filter fun t => t ∈ S).card = 1) → False) → (∀ B : Fin r → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card ≤ 1) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card = 1)) → (∀ B : Fin r → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card = 1) → (∃ S : Finset (Fin 43), S.card = 7 ∧ ∀ i, ((B i).filter fun t => t ∈ S).card = 1)) → (∀ B : Fin (r + 1) → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card ≤ 1) → False) → ∀ B : Fin r → Finset (Fin 43), (∀ i, (B i).card = 7) → (∀ i j, i ≠ j → ((B i).filter fun t => t ∈ B j).card ≤ 1) → False",
+ "taken": "2026-12-13T14:40:04Z",
+ "settled": "2026-12-13",
+ "final": "SOLVED",
+ "stage": {
+  "at": 5,
+  "verdict": "accepted"
+ },
+ "plan": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "first"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "rescue"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "qwen",
+   "route_name": "Qwen Cloud",
+   "setting": "default",
+   "match": "deepseek-v4.1-flash-1017|default|Qwen Cloud",
+   "setting_pill": "effort: default",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "PASS",
+   "cost_usd": 0.0077,
+   "metered": true,
+   "wall_min": 0.8,
+   "start": "2026-12-13T14:40:09Z",
+   "end": "2026-12-13T14:40:57Z",
+   "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 13638,
+   "context_limit": 1000000,
+   "compaction_trigger": 968000,
+   "judge_calls": 1,
+   "nudges": 0,
+   "load1_mean": 3.9,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-13T14:42:01Z"
+   },
+   "activity": {
+    "steps": 6,
+    "edits": 1,
+    "reads": 0,
+    "shell": 9,
+    "judge_calls": 1,
+    "judge_pass": 1,
+    "judge_fail": 0,
+    "nudges": 0,
+    "ctx_now": 13638
+   }
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "deepseek-v4.1-flash-1017",
+   "events": [
+    {
+     "t": 1797172809.6,
+     "k": "start"
+    },
+    {
+     "t": 1797172813.6,
+     "k": "step",
+     "n": 1,
+     "ctx": 6896,
+     "usd": 0.0006,
+     "tools": {
+      "shell": 2
+     }
+    },
+    {
+     "t": 1797172816.1,
+     "k": "step",
+     "n": 2,
+     "ctx": 7624,
+     "usd": 0.0014,
+     "tools": {
+      "shell": 6
+     }
+    },
+    {
+     "t": 1797172828.4,
+     "k": "step",
+     "n": 3,
+     "ctx": 11065,
+     "usd": 0.0055,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797172850.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 13440,
+     "usd": 0.0066
+    },
+    {
+     "t": 1797172850.1,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797172852.2,
+     "k": "step",
+     "n": 5,
+     "ctx": 13560,
+     "usd": 0.0071,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797172854.4,
+     "k": "step",
+     "n": 6,
+     "ctx": 13638,
+     "usd": 0.0077
+    },
+    {
+     "t": 1797172857.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ]
+  }
+ ]
+}
