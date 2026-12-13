@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T14:45:37Z",
+ "generated": "2026-12-13T14:47:44Z",
  "id": "19646eb7c738",
  "url": "https://opengoat.com/pnp/lemmas/og-19646eb7c738",
  "label": "L2 task #173",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (S T : Finset (Fin 3)), S.Nonempty → T.Nonempty → ((¬ ∃ x ∈ S, ∃ y ∈ T, x ≠ y) ↔ ∃ z, S = {z} ∧ T = {z})",
  "taken": "2026-12-13T14:41:06Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-13",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 4.0,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-13T14:44:07Z"
+   },
    "activity": {
     "steps": 9,
     "edits": 3,

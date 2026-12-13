@@ -44,7 +44,7 @@ L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,1,first,qwen3.8-flash,Qwen Clo
 L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,2,rescue,claude-sonnet-5-5,Anthropic API,high,FAIL,0.6387,True,7.4,0,75436,1000000,4,4,e1
 L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,3,bailout,claude-haiku-5.5,GitHub Copilot,max,FAIL,0.3791,True,12.1,0,188297,1000000,5,5,e1
 L2 task #38,1805bb749d57,2,2026-12-11,HANDED-BACK,4,backstop,backstop agent,Claude Code,default,FAIL,0.3469,True,2.4,,,,,,e1
-L2 task #173,19646eb7c738,2,,OPEN,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0075,True,1.9,0,14948,1000000,2,0,e1
+L2 task #173,19646eb7c738,2,2026-12-13,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.0075,True,1.9,0,14948,1000000,2,0,e1
 L2 task #75,19b947525459,2,2026-12-11,SOLVED,1,first,qwen3.8-flash,Qwen Cloud,default,PASS,0.013,True,2.9,0,21556,1000000,2,0,e1
 L2 task #123,19c8296a8fc5,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0066,True,0.8,0,11608,1000000,1,0,e1
 L2 task #133,1ac89c2a74a4,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.1779,True,10.8,0,99884,1000000,16,0,e1
