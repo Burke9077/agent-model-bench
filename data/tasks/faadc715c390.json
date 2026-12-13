@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T16:53:47Z",
+ "generated": "2026-12-13T16:58:07Z",
  "id": "faadc715c390",
  "url": "https://opengoat.com/pnp/lemmas/og-faadc715c390",
  "label": "L2 task #184",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "∀ (n m : ℕ) (p q : Fin n → Fin m → Fin 3) (L R : Fin n → Fin m → Prop) (t : Fin n → Fin 3), (∀ i j k, (∀ b, (L i b → p i b = t k) ∧ (R j b → q j b = t k)) ↔ i = j ∧ j = k) → n ≤ 3",
  "taken": "2026-12-13T16:51:23Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-13",
+ "final": "SOLVED",
  "stage": {
-  "at": 1,
-  "since": "2026-12-13T16:51:29Z",
-  "note": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -50,13 +49,24 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "PASS",
+   "cost_usd": 0.0087,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 1.9,
    "start": "2026-12-13T16:51:29Z",
-   "end": null,
+   "end": "2026-12-13T16:53:25Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 18788,
+   "context_limit": 1000000,
+   "compaction_trigger": 951616,
+   "judge_calls": 2,
+   "nudges": 0,
+   "load1_mean": 14.2,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-13T16:54:29Z"
+   },
    "activity": {
     "steps": 10,
     "edits": 1,
@@ -67,9 +77,7 @@
     "judge_fail": 1,
     "nudges": 0,
     "ctx_now": 18788
-   },
-   "cost_so_far": 0.0087,
-   "last_event": "2026-12-13T16:53:22Z"
+   }
   }
  ],
  "feeds": [
@@ -185,6 +193,11 @@
      "n": 10,
      "ctx": 18788,
      "usd": 0.0087
+    },
+    {
+     "t": 1797180805.6,
+     "k": "end",
+     "o": "PASS"
     }
    ]
   }
