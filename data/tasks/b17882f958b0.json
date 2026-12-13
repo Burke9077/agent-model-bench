@@ -1,0 +1,241 @@
+{
+ "schema": 1,
+ "generated": "2026-12-13T16:17:43Z",
+ "id": "b17882f958b0",
+ "url": "https://opengoat.com/pnp/lemmas/og-b17882f958b0",
+ "label": "L2 task #177",
+ "level": 2,
+ "kind": "prove",
+ "title": "Prove a level 2 statement in Lean",
+ "goal": "let m : Fin 7 → Fin 3 := ![0,0,1,1,2,2,0]; let E : Fin 4 → Finset (Fin 6) := ![{0,5},{2},{4},{1,3,5}]; let pathOK := fun (r : Fin 4) (h : Fin 3 → Fin 3) (x : Fin 7 → Fin 3) => (∀ i j, j ≠ m i → x i ≠ h j) ∧ ∀ e ∈ E r, x e.castSucc ≠ x e.succ; let legal := fun (e : Fin 3) (h : Fin 3 → Fin 3) => ∀ a b, a ≠ e → b ≠ e → a ≠ b → h a ≠ h b; let owns := fun (p : Fin 3 → Bool) (L R : Fin 4 → Finset (Fin 3)) => (∀ r, ∀ e ∈ L r, p e = true) ∧ (∀ r, ∀ e ∈ R r, p e = false); let allowed := fun (L R : Fin 4 → Finset (Fin 3)) (r s : Fin 4) (h : Fin 3 → Fin 3) => ∀ e ∈ L r ∪ R s, legal e h; let win := fun (L R : Fin 4 → Finset (Fin 3)) (d : Bool) (r s : Fin 4) => ∃ (h : Fin 3 → Fin 3) (x y : Fin 7 → Fin 3), allowed L R r s h ∧ pathOK r h x ∧ pathOK s h y ∧ (d = true → x 6 ≠ y 6); let fitsMasks := fun (L R : Fin 4 → Finset (Fin 3)) => (∀ r s, (L r ∪ R s).Nonempty) ∧ (∀ r, ∀ e ∈ L r ∪ R r, e.val ≠ r.val); ∀ L R : Fin 4 → Finset (Fin 3), fitsMasks L R → ∀ W : Bool → Fin 4 → Fin 4 → ℤ, (∀ d r s, W d r s ≠ 0 ↔ win L R d r s) → ∀ r s, W false r s - W true r s ≠ 0 ↔ r = s",
+ "taken": "2026-12-13T16:12:20Z",
+ "settled": null,
+ "final": "OPEN",
+ "stage": {
+  "at": 1,
+  "since": "2026-12-13T16:12:26Z",
+  "note": null
+ },
+ "plan": [
+  {
+   "model": "claude-haiku-5-5",
+   "setting": "medium",
+   "setting_pill": "effort: medium",
+   "route_name": "Anthropic API",
+   "role": "first"
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "setting": "think-4k",
+   "setting_pill": "thinking: 4k tokens",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-haiku-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "medium",
+   "match": "claude-haiku-5-5|medium|Anthropic API",
+   "setting_pill": "effort: medium",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-13T16:12:26Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 15,
+    "edits": 5,
+    "reads": 5,
+    "shell": 8,
+    "judge_calls": 1,
+    "judge_pass": 0,
+    "judge_fail": 1,
+    "nudges": 0,
+    "ctx_now": 109858
+   },
+   "cost_so_far": 0.056,
+   "last_event": "2026-12-13T16:17:44Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "claude-haiku-5-5",
+   "events": [
+    {
+     "t": 1797178346.4,
+     "k": "start"
+    },
+    {
+     "t": 1797178350.7,
+     "k": "step",
+     "n": 1,
+     "ctx": 9958,
+     "usd": 0.0004,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178352.4,
+     "k": "step",
+     "n": 2,
+     "ctx": 10652,
+     "usd": 0.0007,
+     "tools": {
+      "read": 5
+     }
+    },
+    {
+     "t": 1797178388.8,
+     "k": "step",
+     "n": 3,
+     "ctx": 35626,
+     "usd": 0.0079,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178409.2,
+     "k": "step",
+     "n": 4,
+     "ctx": 43442,
+     "usd": 0.0115,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178411.8,
+     "k": "step",
+     "n": 5,
+     "ctx": 48618,
+     "usd": 0.0127,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178415.1,
+     "k": "step",
+     "n": 6,
+     "ctx": 48923,
+     "usd": 0.0137,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797178416.5,
+     "k": "step",
+     "n": 7,
+     "ctx": 49818,
+     "usd": 0.0143,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178421.3,
+     "k": "step",
+     "n": 8,
+     "ctx": 49876,
+     "usd": 0.0153,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797178422.2,
+     "k": "step",
+     "n": 9,
+     "ctx": 50886,
+     "usd": 0.016,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178495.1,
+     "k": "step",
+     "n": 10,
+     "ctx": 51782,
+     "usd": 0.0247,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797178496.1,
+     "k": "step",
+     "n": 11,
+     "ctx": 67900,
+     "usd": 0.0272,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178600.3,
+     "k": "step",
+     "n": 12,
+     "ctx": 68580,
+     "usd": 0.0406,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797178601.2,
+     "k": "step",
+     "n": 13,
+     "ctx": 93795,
+     "usd": 0.0444,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797178654.5,
+     "k": "step",
+     "n": 14,
+     "ctx": 94754,
+     "usd": 0.053,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797178664.3,
+     "k": "step",
+     "n": 15,
+     "ctx": 109858,
+     "usd": 0.056
+    },
+    {
+     "t": 1797178664.3,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 1
+    }
+   ]
+  }
+ ]
+}

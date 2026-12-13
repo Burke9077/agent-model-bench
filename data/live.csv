@@ -226,6 +226,7 @@ L2 task #141,d5236096378f,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Q
 L2 task #48,d61c114ec556,2,2026-12-11,RESCUED,2,rescue,claude-sonnet-5-5,Anthropic API,high,PASS,0.0337,True,0.6,0,10683,1000000,1,0,e1
 L2 task #143,d850875a92f6,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0493,True,3.0,0,45747,1000000,5,0,e1
 L2 task #99,da2694649acc,2,2026-12-11,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0093,True,1.0,0,13484,1000000,1,0,e1
+L2 task #178,dbe421d2514a,2,2026-12-13,SOLVED,1,first,claude-haiku-5-5,Anthropic API,medium,PASS,0.0015,True,0.6,0,12715,1000000,1,0,e1
 L1 task,dddd350d15e6,1,2026-12-11,OUT-OF-SCOPE,1,backstop,backstop agent,Claude Code,default,PASS,,False,6.5,,,,,,e1
 L2 task #176,de7ab04031fd,2,2026-12-13,SOLVED,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,PASS,0.0161,True,1.0,0,27802,1000000,2,0,e1
 L2 task #158,e176f1cbffd0,2,2026-12-12,BACKSTOP,1,first,deepseek-v4.1-flash-1017,Qwen Cloud,default,DQ-COST,0.5773,True,46.1,0,347240,1000000,1,5,e1
