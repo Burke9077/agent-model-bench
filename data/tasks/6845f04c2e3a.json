@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T16:52:06Z",
+ "generated": "2026-12-13T16:53:47Z",
  "id": "6845f04c2e3a",
  "url": "https://opengoat.com/pnp/lemmas/og-6845f04c2e3a",
  "label": "L2 task #183",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let m : Fin 7 → Fin 3 := ![0,0,1,1,2,2,0]; let E : Fin 4 → Finset (Fin 6) := ![{0,5},{2},{4},{1,3,5}]; let pathOK := fun (r : Fin 4) (h : Fin 3 → Fin 3) (x : Fin 7 → Fin 3) => (∀ i j, j ≠ m i → x i ≠ h j) ∧ ∀ e ∈ E r, x e.castSucc ≠ x e.succ; let oneColour := fun h : Fin 3 → Fin 3 => ∀ a b, h a = h b; let patternOK := fun (r : Fin 4) (h : Fin 3 → Fin 3) => ∀ a b : Fin 3, (h a = h b ↔ a = b ∨ (r.val < 3 ∧ a.val ≠ r.val ∧ b.val ≠ r.val)); ∀ (r : Fin 4) h x, r.val < 3 → patternOK r h → pathOK r h x → ∀ i, (m i).val ≠ r.val → ∀ j, x i ≠ h j",
  "taken": "2026-12-13T16:46:16Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-13",
+ "final": "SOLVED",
  "stage": {
-  "at": 4,
-  "verdict": "pending",
-  "since": null
+  "at": 5,
+  "verdict": "accepted"
  },
  "plan": [
   {
@@ -64,6 +63,10 @@
    "judge_calls": 2,
    "nudges": 0,
    "load1_mean": 14.6,
+   "handin": {
+    "result": "accepted",
+    "at": "2026-12-13T16:49:41Z"
+   },
    "activity": {
     "steps": 7,
     "edits": 2,
