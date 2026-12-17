@@ -1,0 +1,554 @@
+{
+ "updated": "2026-12-17T05:52:47Z",
+ "results": "2026-12-17T05:44:21Z",
+ "running": [],
+ "recent": [
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #189",
+   "start": "2026-12-17T04:37:16Z",
+   "spend_usd": 0.5088,
+   "compactions": 0,
+   "updated": "2026-12-17T05:38:42Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "3e94a00cfbaf",
+   "steps": 49,
+   "judge_calls": 0,
+   "judge_pass": 0,
+   "judge_fail": 0,
+   "nudges": 1,
+   "feed_tail": [
+    {
+     "t": 1797485763.2,
+     "k": "step",
+     "n": 45,
+     "ctx": 249780,
+     "usd": 0.4569,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797485783.8,
+     "k": "step",
+     "n": 46,
+     "ctx": 251867,
+     "usd": 0.4662,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797485792.6,
+     "k": "step",
+     "n": 47,
+     "ctx": 253473,
+     "usd": 0.4753,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797485824.9,
+     "k": "step",
+     "n": 48,
+     "ctx": 254593,
+     "usd": 0.4884,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797485918.5,
+     "k": "step",
+     "n": 49,
+     "ctx": 259001,
+     "usd": 0.5088,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797485919.5,
+     "k": "end",
+     "o": "DQ-COST"
+    }
+   ],
+   "context_tokens": 259001,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-17T05:38:42Z",
+   "outcome": "DQ-COST"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "route": "Anthropic API",
+   "setting": "low",
+   "task": "L2 task #187",
+   "start": "2026-12-17T04:31:37Z",
+   "spend_usd": 0.0098,
+   "compactions": 0,
+   "updated": "2026-12-17T04:34:19Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "16a2439cf6c4",
+   "steps": 12,
+   "judge_calls": 2,
+   "judge_pass": 0,
+   "judge_fail": 2,
+   "nudges": 5,
+   "feed_tail": [
+    {
+     "t": 1797482013.5,
+     "k": "step",
+     "n": 10,
+     "ctx": 26854,
+     "usd": 0.0088
+    },
+    {
+     "t": 1797482015.7,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797482021.1,
+     "k": "step",
+     "n": 11,
+     "ctx": 27212,
+     "usd": 0.0094
+    },
+    {
+     "t": 1797482023.7,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797482028.7,
+     "k": "step",
+     "n": 12,
+     "ctx": 27798,
+     "usd": 0.0098
+    },
+    {
+     "t": 1797482031.7,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ],
+   "context_tokens": 27798,
+   "compaction_trigger": 934464,
+   "context_limit": 1000000,
+   "end": "2026-12-17T04:34:19Z",
+   "outcome": "FAIL"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "route": "Anthropic API",
+   "setting": "low",
+   "task": "L2 task #186",
+   "start": "2026-12-17T04:28:25Z",
+   "spend_usd": 0.0113,
+   "compactions": 0,
+   "updated": "2026-12-17T04:31:36Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "537976e1b897",
+   "steps": 11,
+   "judge_calls": 3,
+   "judge_pass": 0,
+   "judge_fail": 3,
+   "nudges": 5,
+   "feed_tail": [
+    {
+     "t": 1797481834.9,
+     "k": "step",
+     "n": 9,
+     "ctx": 27772,
+     "usd": 0.0104
+    },
+    {
+     "t": 1797481837.9,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797481864.5,
+     "k": "step",
+     "n": 10,
+     "ctx": 28274,
+     "usd": 0.0108
+    },
+    {
+     "t": 1797481864.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797481866.2,
+     "k": "step",
+     "n": 11,
+     "ctx": 28477,
+     "usd": 0.0113
+    },
+    {
+     "t": 1797481869.9,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ],
+   "context_tokens": 28477,
+   "compaction_trigger": 934464,
+   "context_limit": 1000000,
+   "end": "2026-12-17T04:31:36Z",
+   "outcome": "FAIL"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "route": "Anthropic API",
+   "setting": "low",
+   "task": "L2 task #185",
+   "start": "2026-12-17T04:25:19Z",
+   "spend_usd": 0.0172,
+   "compactions": 0,
+   "updated": "2026-12-17T04:28:15Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "caea79f85133",
+   "steps": 15,
+   "judge_calls": 2,
+   "judge_pass": 0,
+   "judge_fail": 2,
+   "nudges": 7,
+   "feed_tail": [
+    {
+     "t": 1797481652.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797481653.0,
+     "k": "step",
+     "n": 13,
+     "ctx": 48486,
+     "usd": 0.0154
+    },
+    {
+     "t": 1797481654.6,
+     "k": "step",
+     "n": 14,
+     "ctx": 48961,
+     "usd": 0.016
+    },
+    {
+     "t": 1797481658.1,
+     "k": "nudge",
+     "n": 7
+    },
+    {
+     "t": 1797481667.5,
+     "k": "step",
+     "n": 15,
+     "ctx": 49333,
+     "usd": 0.0172
+    },
+    {
+     "t": 1797481670.1,
+     "k": "end",
+     "o": "FAIL"
+    }
+   ],
+   "context_tokens": 49333,
+   "compaction_trigger": 934464,
+   "context_limit": 1000000,
+   "end": "2026-12-17T04:28:15Z",
+   "outcome": "FAIL"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #184",
+   "start": "2026-12-13T16:51:29Z",
+   "spend_usd": 0.0087,
+   "compactions": 0,
+   "updated": "2026-12-13T16:53:55Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "faadc715c390",
+   "steps": 10,
+   "judge_calls": 2,
+   "judge_pass": 1,
+   "judge_fail": 1,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797180791.3,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797180791.4,
+     "k": "step",
+     "n": 7,
+     "ctx": 18246,
+     "usd": 0.0074
+    },
+    {
+     "t": 1797180794.2,
+     "k": "step",
+     "n": 8,
+     "ctx": 18379,
+     "usd": 0.0078,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797180798.2,
+     "k": "step",
+     "n": 9,
+     "ctx": 18455,
+     "usd": 0.0082,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797180802.4,
+     "k": "step",
+     "n": 10,
+     "ctx": 18788,
+     "usd": 0.0087
+    },
+    {
+     "t": 1797180805.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 18788,
+   "compaction_trigger": 951616,
+   "context_limit": 1000000,
+   "end": "2026-12-13T16:53:55Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #183",
+   "start": "2026-12-13T16:46:22Z",
+   "spend_usd": 0.0245,
+   "compactions": 0,
+   "updated": "2026-12-13T16:48:53Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "6845f04c2e3a",
+   "steps": 7,
+   "judge_calls": 2,
+   "judge_pass": 1,
+   "judge_fail": 1,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797180476.1,
+     "k": "step",
+     "n": 4,
+     "ctx": 32972,
+     "usd": 0.0207,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797180507.0,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797180507.1,
+     "k": "step",
+     "n": 5,
+     "ctx": 34078,
+     "usd": 0.0221
+    },
+    {
+     "t": 1797180509.6,
+     "k": "step",
+     "n": 6,
+     "ctx": 34485,
+     "usd": 0.0233,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797180512.9,
+     "k": "step",
+     "n": 7,
+     "ctx": 34562,
+     "usd": 0.0245
+    },
+    {
+     "t": 1797180516.8,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 34562,
+   "compaction_trigger": 968000,
+   "context_limit": 1000000,
+   "end": "2026-12-13T16:48:53Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "route": "Anthropic API",
+   "setting": "medium",
+   "task": "L2 task #182",
+   "start": "2026-12-13T16:44:14Z",
+   "spend_usd": 0.0026,
+   "compactions": 0,
+   "updated": "2026-12-13T16:44:56Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "78aa7bb8ad24",
+   "steps": 3,
+   "judge_calls": 1,
+   "judge_pass": 1,
+   "judge_fail": 0,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797180254.2,
+     "k": "start"
+    },
+    {
+     "t": 1797180261.4,
+     "k": "step",
+     "n": 1,
+     "ctx": 9300,
+     "usd": 0.0016,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797180276.7,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797180276.8,
+     "k": "step",
+     "n": 2,
+     "ctx": 12345,
+     "usd": 0.0023,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797180278.0,
+     "k": "step",
+     "n": 3,
+     "ctx": 13033,
+     "usd": 0.0026
+    },
+    {
+     "t": 1797180280.3,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 13033,
+   "compaction_trigger": 934464,
+   "context_limit": 1000000,
+   "end": "2026-12-13T16:44:56Z",
+   "outcome": "PASS"
+  },
+  {
+   "model": "qwen3.8-flash",
+   "route": "Qwen Cloud",
+   "setting": "default",
+   "task": "L2 task #181",
+   "start": "2026-12-13T16:39:11Z",
+   "spend_usd": 0.0098,
+   "compactions": 0,
+   "updated": "2026-12-13T16:42:30Z",
+   "round": "live",
+   "level": 2,
+   "role": "first",
+   "id": "acfd0850ef8d",
+   "steps": 11,
+   "judge_calls": 1,
+   "judge_pass": 1,
+   "judge_fail": 0,
+   "nudges": 0,
+   "feed_tail": [
+    {
+     "t": 1797180083.0,
+     "k": "step",
+     "n": 8,
+     "ctx": 19472,
+     "usd": 0.0086,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797180110.6,
+     "k": "judge",
+     "v": "PASS"
+    },
+    {
+     "t": 1797180110.7,
+     "k": "step",
+     "n": 9,
+     "ctx": 19562,
+     "usd": 0.009
+    },
+    {
+     "t": 1797180114.2,
+     "k": "step",
+     "n": 10,
+     "ctx": 19718,
+     "usd": 0.0093,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797180118.8,
+     "k": "step",
+     "n": 11,
+     "ctx": 19785,
+     "usd": 0.0098
+    },
+    {
+     "t": 1797180121.6,
+     "k": "end",
+     "o": "PASS"
+    }
+   ],
+   "context_tokens": 19785,
+   "compaction_trigger": 951616,
+   "context_limit": 1000000,
+   "end": "2026-12-13T16:42:30Z",
+   "outcome": "PASS"
+  }
+ ],
+ "flags": {}
+}
