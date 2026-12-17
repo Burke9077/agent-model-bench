@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T04:28:21Z",
+ "generated": "2026-12-17T04:30:29Z",
  "id": "537976e1b897",
  "url": "https://opengoat.com/pnp/lemmas/og-537976e1b897",
  "label": "L2 task #186",
@@ -13,10 +13,165 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-17T04:28:13Z",
-  "note": "starting"
+  "since": "2026-12-17T04:28:25Z",
+  "note": null
  },
- "plan": null,
- "attempts": [],
- "feeds": []
+ "plan": [
+  {
+   "model": "claude-haiku-5-5",
+   "setting": "low",
+   "setting_pill": "effort: low",
+   "route_name": "Anthropic API",
+   "role": "first"
+  },
+  {
+   "model": "deepseek-v4.1-flash-1017",
+   "setting": "default",
+   "setting_pill": "effort: default",
+   "route_name": "Qwen Cloud",
+   "role": "rescue"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "setting": "high",
+   "setting_pill": "effort: high",
+   "route_name": "Anthropic API",
+   "role": "bailout"
+  }
+ ],
+ "attempts": [
+  {
+   "model": "claude-haiku-5-5",
+   "route": "anthropic",
+   "route_name": "Anthropic API",
+   "setting": "low",
+   "match": "claude-haiku-5-5|low|Anthropic API",
+   "setting_pill": "effort: low",
+   "setting_tip": "effort",
+   "rung": 1,
+   "role": "first",
+   "outcome": "RUNNING",
+   "cost_usd": null,
+   "metered": true,
+   "wall_min": null,
+   "start": "2026-12-17T04:28:25Z",
+   "end": null,
+   "harness_epoch": "e1",
+   "activity": {
+    "steps": 8,
+    "edits": 1,
+    "reads": 0,
+    "shell": 1,
+    "judge_calls": 2,
+    "judge_pass": 0,
+    "judge_fail": 2,
+    "nudges": 3,
+    "ctx_now": 27415
+   },
+   "cost_so_far": 0.01,
+   "last_event": "2026-12-17T04:30:26Z"
+  }
+ ],
+ "feeds": [
+  {
+   "rung": 1,
+   "role": "first",
+   "model": "claude-haiku-5-5",
+   "events": [
+    {
+     "t": 1797481705.7,
+     "k": "start"
+    },
+    {
+     "t": 1797481709.8,
+     "k": "step",
+     "n": 1,
+     "ctx": 10149,
+     "usd": 0.0004,
+     "tools": {
+      "shell": 1
+     }
+    },
+    {
+     "t": 1797481750.1,
+     "k": "step",
+     "n": 2,
+     "ctx": 14837,
+     "usd": 0.0056
+    },
+    {
+     "t": 1797481753.7,
+     "k": "nudge",
+     "n": 1
+    },
+    {
+     "t": 1797481759.3,
+     "k": "step",
+     "n": 3,
+     "ctx": 23870,
+     "usd": 0.0071
+    },
+    {
+     "t": 1797481785.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797481785.6,
+     "k": "step",
+     "n": 4,
+     "ctx": 24916,
+     "usd": 0.0081,
+     "tools": {
+      "edit": 1
+     }
+    },
+    {
+     "t": 1797481787.4,
+     "k": "step",
+     "n": 5,
+     "ctx": 26242,
+     "usd": 0.0086
+    },
+    {
+     "t": 1797481789.8,
+     "k": "nudge",
+     "n": 2
+    },
+    {
+     "t": 1797481794.6,
+     "k": "step",
+     "n": 6,
+     "ctx": 26641,
+     "usd": 0.0091
+    },
+    {
+     "t": 1797481797.8,
+     "k": "nudge",
+     "n": 3
+    },
+    {
+     "t": 1797481824.9,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797481825.0,
+     "k": "step",
+     "n": 7,
+     "ctx": 27200,
+     "usd": 0.0095
+    },
+    {
+     "t": 1797481826.8,
+     "k": "step",
+     "n": 8,
+     "ctx": 27415,
+     "usd": 0.01
+    }
+   ]
+  }
+ ]
 }

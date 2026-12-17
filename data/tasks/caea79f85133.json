@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T04:28:21Z",
+ "generated": "2026-12-17T04:30:29Z",
  "id": "caea79f85133",
  "url": "https://opengoat.com/pnp/lemmas/og-caea79f85133",
  "label": "L2 task #185",
@@ -9,12 +9,11 @@
  "title": "Prove a level 2 statement in Lean",
  "goal": "let I := Fin 3 let V := I → ℤ let Mat := Matrix I I ℤ let L := Option I × Bool let Reader := L → Mat let Coef := I → Fin 2 → V let D := fun c : I ↦ (some c,true) let K := fun c : I ↦ (some c,false) let legal := fun w : List L ↦ (w.filter fun e ↦ e.1.isNone).length ≤ 1 let ok := fun (w : List L) (c : I) ↦ ∀ e ∈ w, e.2 = true ∨ e.1 = some c let setup := fun (A : Reader) (p s : I → Bool) ↦ ∃ u v : V, (∀ i j, A (none,true) i j = A (none,false) i j + u i * v j) ∧ ∀ c : I, ((A (D c)).det = 0 ↔ s c = true) ∧ ∃ (a b : V) (h : ℤ), ∀ i j, A (K c) i j = A (none,false) i j + a i * b j ∧ A (D c) i j = A (K c) i j + (if p c then u i else u i + h * a i) * (if p c then v j + h * b j else v j) let evalR := fun (A : Reader) (x : V) (w : List L) ↦ w.foldl (fun z e ↦ (A e).mulVec z) x let valR := fun (P : Coef) (c : I) (x : V) (k : Fin 2) ↦ ∑ i, P c k i * x i let score := fun (A B : Reader) (x y : V) (P Q : Coef) (w : List L) (c : I) ↦ ∑ k : Fin 2, valR P c (evalR A x w) k * valR Q c (evalR B y w.reverse) k let exactOn := fun (s : List L → I → ℤ) (w : List L) ↦ ∀ c, s w c ≠ 0 ↔ ok w c let short := fun (s : List L → I → ℤ) ↦ ∀ w : List L, legal w → w.length ≤ 2 → exactOn s w let survives := fun (p q l r : I → Bool) ↦ ∃ (A B : Reader) (x y : V) (P Q : Coef), setup A p l ∧ setup B q r ∧ let s := score A B x y P Q short s ∧ ∀ i j : I, r i = true → l j = true → (∀ e : L, exactOn s [D i,e,D j]) ∧ ∀ e f : L, legal [e,f] → ∀ c : I, ¬ ok [e,f] c → s [D i,e,f,D j] c = 0; ¬ survives ![true,true,false] ![tr …",
  "taken": "2026-12-17T04:23:52Z",
- "settled": null,
- "final": "OPEN",
+ "settled": "2026-12-17",
+ "final": "HANDED-BACK",
  "stage": {
-  "at": 1,
-  "since": "2026-12-17T04:25:17Z",
-  "note": null
+  "at": 5,
+  "verdict": "handed back"
  },
  "plan": [
   {
