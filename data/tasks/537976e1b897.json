@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T04:30:29Z",
+ "generated": "2026-12-17T04:32:00Z",
  "id": "537976e1b897",
  "url": "https://opengoat.com/pnp/lemmas/og-537976e1b897",
  "label": "L2 task #186",
@@ -13,7 +13,7 @@
  "final": "OPEN",
  "stage": {
   "at": 1,
-  "since": "2026-12-17T04:28:25Z",
+  "since": "2026-12-17T04:28:22Z",
   "note": null
  },
  "plan": [
@@ -50,26 +50,31 @@
    "setting_tip": "effort",
    "rung": 1,
    "role": "first",
-   "outcome": "RUNNING",
-   "cost_usd": null,
+   "outcome": "FAIL",
+   "cost_usd": 0.0113,
    "metered": true,
-   "wall_min": null,
+   "wall_min": 2.7,
    "start": "2026-12-17T04:28:25Z",
-   "end": null,
+   "end": "2026-12-17T04:31:09Z",
    "harness_epoch": "e1",
+   "compactions": 0,
+   "peak_context": 28477,
+   "context_limit": 1000000,
+   "compaction_trigger": 934464,
+   "judge_calls": 3,
+   "nudges": 5,
+   "load1_mean": 7.0,
    "activity": {
-    "steps": 8,
+    "steps": 11,
     "edits": 1,
     "reads": 0,
     "shell": 1,
-    "judge_calls": 2,
+    "judge_calls": 3,
     "judge_pass": 0,
-    "judge_fail": 2,
-    "nudges": 3,
-    "ctx_now": 27415
-   },
-   "cost_so_far": 0.01,
-   "last_event": "2026-12-17T04:30:26Z"
+    "judge_fail": 3,
+    "nudges": 5,
+    "ctx_now": 28477
+   }
   }
  ],
  "feeds": [
@@ -132,7 +137,7 @@
      "k": "step",
      "n": 5,
      "ctx": 26242,
-     "usd": 0.0086
+     "usd": 0.0087
     },
     {
      "t": 1797481789.8,
@@ -144,7 +149,7 @@
      "k": "step",
      "n": 6,
      "ctx": 26641,
-     "usd": 0.0091
+     "usd": 0.0092
     },
     {
      "t": 1797481797.8,
@@ -162,7 +167,7 @@
      "k": "step",
      "n": 7,
      "ctx": 27200,
-     "usd": 0.0095
+     "usd": 0.0096
     },
     {
      "t": 1797481826.8,
@@ -170,6 +175,48 @@
      "n": 8,
      "ctx": 27415,
      "usd": 0.01
+    },
+    {
+     "t": 1797481829.9,
+     "k": "nudge",
+     "n": 4
+    },
+    {
+     "t": 1797481834.9,
+     "k": "step",
+     "n": 9,
+     "ctx": 27772,
+     "usd": 0.0105
+    },
+    {
+     "t": 1797481837.9,
+     "k": "nudge",
+     "n": 5
+    },
+    {
+     "t": 1797481864.5,
+     "k": "step",
+     "n": 10,
+     "ctx": 28274,
+     "usd": 0.0109
+    },
+    {
+     "t": 1797481864.5,
+     "k": "judge",
+     "v": "FAIL",
+     "err": 0
+    },
+    {
+     "t": 1797481866.2,
+     "k": "step",
+     "n": 11,
+     "ctx": 28477,
+     "usd": 0.0113
+    },
+    {
+     "t": 1797481869.9,
+     "k": "end",
+     "o": "FAIL"
     }
    ]
   }
